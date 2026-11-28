@@ -2058,7 +2058,7 @@ header.topbar-modern .logo-img{width:44px;height:44px;border-radius:50%;object-f
 
 /* Facts 4-column card grid */
 .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:18px 0}
-.fact{background:var(--surface2);border-radius:14px;padding:13px 14px}
+.fact{background:var(--surface2);border-radius:14px;padding:14px 15px;border:1px solid rgba(231,213,186,.4);transition:transform .15s ease}
 .fact span{display:block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .fact b{font-size:17px;color:var(--ink);display:block;margin-top:2px}
 .pubdate{color:var(--muted);font-size:14px;margin:0 0 12px}
@@ -2096,7 +2096,7 @@ header.topbar-modern .logo-img{width:44px;height:44px;border-radius:50%;object-f
 .two-col ol li::before{content:counter(zw-step) ".";position:absolute;inset-inline-start:0;top:0;font-weight:800;color:var(--red);direction:ltr}
 
 /* Tip & Nutrition box */
-.tip{background:#fdf0e4;border:1.5px solid #e8b08f;border-radius:16px;padding:15px 16px;margin-top:20px;color:#5a2e16}
+.tip{background:#fdf3e8;border:1.5px solid #e2bca4;border-radius:16px;padding:16px 18px;margin-top:22px;color:#542c16;box-shadow:0 2px 8px rgba(68,38,18,.03)}
 @media (prefers-color-scheme: dark){.tip{background:#3a2a20;border-color:#7a4a2e;color:#f3d9c2}}
 .tip h4{font-size:16px;font-weight:800;margin:0 0 3px;font-family:inherit}
 .tip b{display:block;margin-bottom:3px}
@@ -2125,7 +2125,7 @@ header.topbar-modern .logo-img{width:44px;height:44px;border-radius:50%;object-f
 .recipe-pairs a{color:var(--red);font-weight:700;text-decoration:none;font-size:15px}
 
 /* E-E-A-T Verified Box */
-.eeat-box{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--red);border-radius:14px;padding:16px 20px;margin:24px 0}
+.eeat-box{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--red);border-radius:14px;padding:18px 22px;margin:26px 0;box-shadow:0 2px 10px rgba(68,38,18,.04)}
 .eeat-box h4{margin:0 0 4px;color:var(--ink);font-size:18px;font-family:"Cormorant Garamond",Georgia,serif;font-weight:700}
 .eeat-box p{margin:0;font-size:14.5px;color:var(--muted)}
 
