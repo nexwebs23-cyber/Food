@@ -145,18 +145,27 @@
 <noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet"></noscript>
 <style>
 :root{
-  --bg:#faf3e7; --surface:#fffdf8; --surface2:#f6e9d6; --ink:#2b241d; --muted:#77614e;
-  --line:#e7d5ba; --red:#b84f28; --red-dark:#96401f; --orange:#d96c3f; --green:#357a4e;
-  --gold:#c07a1a; --chip:#f9e8d2; --shadow:0 14px 32px rgba(68,38,18,.14);
-  --radius:20px;
-  --header-bg:#23201c; --header-surface:#2d2923; --header-ink:#f6ead9; --header-muted:#c6b49c;
-  --header-line:#4a4237; --accent:#d96c3f; --accent-ink:#fff6ea;
+  --bg:#fbf8f3; --surface:#ffffff; --surface2:#f7f2ea; --ink:#241e19; --muted:#6c5e52;
+  --line:#e8ded2; --line-subtle:#f0e8dc; --red:#a8431e; --red-dark:#8c3414; --orange:#c85a2b;
+  --green:#2e6b44; --gold:#b57318; --chip:#f3ece2;
+  --shadow-sm:0 1px 2px rgba(36,30,25,.04);
+  --shadow:0 2px 8px rgba(36,30,25,.06), 0 1px 2px rgba(36,30,25,.04);
+  --shadow-lg:0 8px 24px rgba(36,30,25,.09), 0 2px 6px rgba(36,30,25,.04);
+  --radius:10px; --radius-sm:6px; --radius-lg:14px;
+  --header-bg:#1e1a17; --header-surface:#292420; --header-ink:#f8f3ec; --header-muted:#b8aba0;
+  --header-line:#3d3630; --accent:#c85a2b; --accent-ink:#fff8f0;
 }
 @media (prefers-color-scheme: dark){
-  :root{ --bg:#23201c; --surface:#2d2923; --surface2:#3a342c; --ink:#f6ead9; --muted:#c6b49c;
-  --line:#4a4237; --red:#e07a4e; --red-dark:#ec8f63; --orange:#e07a4e; --chip:#3a342c; --shadow:0 14px 32px rgba(0,0,0,.45);
-  --header-bg:#1b1814; --header-surface:#26221c; --header-ink:#f6ead9; --header-muted:#c6b49c;
-  --header-line:#4a4237; --accent:#e07a4e; --accent-ink:#fff6ea; }
+  :root{
+    --bg:#1a1715; --surface:#231f1c; --surface2:#2e2925; --ink:#f5eee6; --muted:#baa99b;
+    --line:#3a332d; --line-subtle:#2d2824; --red:#d9653b; --red-dark:#e6784f; --orange:#d9653b;
+    --green:#4a9463; --gold:#d48b28; --chip:#2e2925;
+    --shadow-sm:0 1px 2px rgba(0,0,0,.3);
+    --shadow:0 3px 12px rgba(0,0,0,.45);
+    --shadow-lg:0 10px 30px rgba(0,0,0,.6);
+    --header-bg:#141210; --header-surface:#1e1a17; --header-ink:#f5eee6; --header-muted:#baa99b;
+    --header-line:#332c26; --accent:#d9653b; --accent-ink:#fff8f0;
+  }
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -230,7 +239,7 @@ h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-hei
 .btn-ghost{background:var(--surface);color:var(--ink);border:1.5px solid var(--line)}
 .btn-ghost:hover{border-color:var(--red)}
 .hero-photo{position:relative}
-.hero-photo img{width:100%;height:430px;object-fit:cover;border-radius:20px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-photo img{width:100%;height:430px;object-fit:cover;border-radius:var(--radius-lg);box-shadow:var(--shadow);border:1px solid var(--line)}
 .hero-caption{position:absolute;left:14px;right:14px;bottom:14px;background:rgba(35,32,28,.86);color:#f6ead9;border-radius:14px;padding:12px 14px;display:flex;justify-content:space-between;gap:12px;align-items:center}
 .hero-caption strong{font-size:16px}
 .hero-caption span{font-size:13px;opacity:.85}
@@ -241,8 +250,8 @@ h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-hei
 
 /* Modern Food Portal UI enhancements */
 .category-showcase{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:16px;margin:28px 0 32px;text-align:center}
-.cat-card{display:flex;flex-direction:column;align-items:center;text-decoration:none;color:var(--ink);padding:16px 12px;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:0 2px 8px rgba(68,38,18,.04);transition:transform .2s cubic-bezier(.2,0,0,1),box-shadow .2s cubic-bezier(.2,0,0,1),border-color .2s ease}
-.cat-card:hover{transform:translateY(-3px);box-shadow:0 8px 24px rgba(68,38,18,.10);border-color:var(--orange)}
+.cat-card{display:flex;flex-direction:column;align-items:center;text-decoration:none;color:var(--ink);padding:14px 10px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);transition:all .15s ease}
+.cat-card:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:var(--red)}
 .cat-card-icon{width:56px;height:56px;border-radius:50%;background:var(--chip);display:grid;place-items:center;font-size:26px;margin-bottom:10px;transition:transform .2s ease}
 .cat-card strong{font-size:13px;font-weight:700;line-height:1.2}
 
@@ -287,8 +296,8 @@ h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-hei
   .explore-more-bar{column-span:all;text-align:center;padding:36px 0 20px;width:100%;margin:0 auto;clear:both}
   .explore-more-bar .btn{display:inline-block;padding:14px 34px;font-size:16px;font-weight:600;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(224,40,40,.25);transition:transform .15s ease,box-shadow .15s ease}
   .explore-more-bar .btn:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(224,40,40,.35)}
-.pin{break-inside:avoid;margin:0 0 22px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:0 2px 12px rgba(68,38,18,.06);transition:transform .22s cubic-bezier(.2,0,0,1),box-shadow .22s cubic-bezier(.2,0,0,1)}
-.pin:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(68,38,18,.12);border-color:var(--line)}
+.pin{break-inside:avoid;margin:0 0 20px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.pin:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:var(--line)}
 .pin-img{position:relative;overflow:hidden;display:block}
 .pin-img img{width:100%;height:auto;object-fit:cover}
 .img-open{display:block;width:100%;border:0;padding:0;background:none;text-decoration:none;color:inherit}
@@ -332,8 +341,8 @@ footer a{color:var(--muted)}
 .recipe-view h1,.recipe-view h2.view-h1{font-size:clamp(34px,4.6vw,50px);margin:0 0 12px;font-weight:600}#listView h2.view-h1,#notFoundView h2.view-h1{font-size:2em;margin:.67em 0}
 .recipe-body .intro{color:var(--muted);font-size:17px;max-width:64ch;line-height:1.65}
 .recipe-hero{margin:0 0 18px}
-.recipe-hero img{width:100%;max-width:720px;height:400px;object-fit:cover;border-radius:20px;box-shadow:var(--shadow);border:1px solid var(--line)}
-.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:18px 0}
+.recipe-hero img{width:100%;max-width:760px;height:410px;object-fit:cover;border-radius:var(--radius-lg);box-shadow:var(--shadow);border:1px solid var(--line)}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0;padding:14px 16px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm)}
 /* recipe video: thumbnail + play button until played; only Beef Nihari has a video */
 .video-area{margin:20px 0 2px}
 .video-area h3{font-size:26px;margin:0 0 10px;font-weight:600}
@@ -366,7 +375,7 @@ footer a{color:var(--muted)}
 .video-soon[hidden]{display:none}
 .video-soon p{margin:0;font-size:16px;font-weight:600;max-width:46ch;line-height:1.5}
 .video-back{border:0;border-radius:10px;background:#fff6ea;color:#23201c;padding:10px 18px;font-weight:800;font-size:14px}
-.fact{background:var(--surface2);border-radius:14px;padding:13px 14px}
+.fact{background:transparent;border-radius:0;padding:4px 6px;border:none;border-right:1px solid var(--line-subtle)}
 .fact span{display:block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .fact b{font-size:17px}
 .two-col{display:grid;grid-template-columns:1fr 1.25fr;gap:26px;margin-top:8px}
@@ -374,12 +383,12 @@ footer a{color:var(--muted)}
 .two-col ul,.two-col ol{margin:0;padding-left:20px}
 .two-col ol{list-style:none;counter-reset:zw-step;padding-left:0;padding-right:0}
 .two-col ol li{counter-increment:zw-step;position:relative;padding-inline-start:36px;margin:8px 0}
-.two-col ol li::before{content:counter(zw-step) ".";position:absolute;inset-inline-start:0;top:0;font-weight:800;color:var(--red);direction:ltr;unicode-bidi:isolate}
+.two-col ol li::before{content:counter(zw-step);position:absolute;inset-inline-start:0;top:1px;font-family:"Cormorant Garamond",Georgia,serif;font-size:16px;font-weight:700;color:var(--red);background:var(--surface2);width:24px;height:24px;border-radius:50%;display:grid;place-items:center;line-height:1;border:1px solid var(--line);direction:ltr;unicode-bidi:isolate}
 .fact b,.pin .meta b{unicode-bidi:isolate}
 [dir="rtl"] .two-col ol{padding-left:0;padding-right:0}
 .two-col li{margin:7px 0;color:var(--muted)}
 .two-col li b{color:var(--ink)}
-.tip{background:#fdf3e8;border:1.5px solid #e2bca4;border-radius:16px;padding:16px 18px;margin-top:22px;color:#542c16;box-shadow:0 2px 8px rgba(68,38,18,.03)}
+.tip{background:var(--surface2);border:1px solid var(--line);border-left:4px solid var(--red);border-radius:var(--radius);padding:16px 20px;margin-top:24px;color:var(--ink);box-shadow:var(--shadow-sm)}
 @media (prefers-color-scheme: dark){.tip{background:#3a2a20;border-color:#7a4a2e;color:#f3d9c2}}
 .tip b{display:block;margin-bottom:3px}
 .recipe-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
