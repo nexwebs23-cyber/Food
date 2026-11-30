@@ -1080,5 +1080,65 @@
     "proteinContent": 3.0,
     "fatContent": 9.0,
     "carbohydrateContent": 32.0
+  },
+  "beef-wellington": {
+    "calories": 620,
+    "proteinContent": 48,
+    "fatContent": 36,
+    "carbohydrateContent": 24
+  },
+  "swedish-christmas-meatballs": {
+    "calories": 490,
+    "proteinContent": 34,
+    "fatContent": 32,
+    "carbohydrateContent": 16
+  },
+  "roast-prime-rib": {
+    "calories": 680,
+    "proteinContent": 52,
+    "fatContent": 50,
+    "carbohydrateContent": 2
+  },
+  "german-gluhwein": {
+    "calories": 160,
+    "proteinContent": 0,
+    "fatContent": 0,
+    "carbohydrateContent": 14
+  },
+  "christmas-pavlova": {
+    "calories": 280,
+    "proteinContent": 4,
+    "fatContent": 14,
+    "carbohydrateContent": 36
+  },
+  "green-bean-casserole": {
+    "calories": 220,
+    "proteinContent": 5,
+    "fatContent": 14,
+    "carbohydrateContent": 20
+  },
+  "crispy-roast-potatoes": {
+    "calories": 260,
+    "proteinContent": 4,
+    "fatContent": 12,
+    "carbohydrateContent": 36
+  },
+  "candied-sweet-potatoes": {
+    "calories": 310,
+    "proteinContent": 3,
+    "fatContent": 12,
+    "carbohydrateContent": 50
+  },
+  "white-chocolate-fudge": {
+    "calories": 190,
+    "proteinContent": 3,
+    "fatContent": 9,
+    "carbohydrateContent": 24
+  },
+  "christmas-fruitcake": {
+    "calories": 390,
+    "proteinContent": 5,
+    "fatContent": 15,
+    "carbohydrateContent": 62
   }
 }
