@@ -1140,5 +1140,65 @@
     "proteinContent": 5,
     "fatContent": 15,
     "carbohydrateContent": 62
+  },
+  "yorkshire-pudding": {
+    "calories": 118,
+    "proteinContent": 4.2,
+    "fatContent": 5.8,
+    "carbohydrateContent": 12.1
+  },
+  "homemade-cranberry-sauce": {
+    "calories": 112,
+    "proteinContent": 0.3,
+    "fatContent": 0.1,
+    "carbohydrateContent": 28.4
+  },
+  "potatoes-dauphinoise": {
+    "calories": 385,
+    "proteinContent": 9.8,
+    "fatContent": 24.5,
+    "carbohydrateContent": 32.0
+  },
+  "baked-brie-fig-pecans": {
+    "calories": 195,
+    "proteinContent": 6.4,
+    "fatContent": 13.8,
+    "carbohydrateContent": 12.2
+  },
+  "puerto-rican-coquito": {
+    "calories": 290,
+    "proteinContent": 4.1,
+    "fatContent": 14.5,
+    "carbohydrateContent": 36.2
+  },
+  "italian-new-year-lentils": {
+    "calories": 248,
+    "proteinContent": 13.2,
+    "fatContent": 7.6,
+    "carbohydrateContent": 33.4
+  },
+  "japanese-toshikoshi-soba": {
+    "calories": 420,
+    "proteinContent": 16.5,
+    "fatContent": 8.2,
+    "carbohydrateContent": 68.0
+  },
+  "southern-hoppin-john": {
+    "calories": 345,
+    "proteinContent": 13.8,
+    "fatContent": 5.4,
+    "carbohydrateContent": 60.2
+  },
+  "classic-chocolate-fondue": {
+    "calories": 390,
+    "proteinContent": 4.5,
+    "fatContent": 28.6,
+    "carbohydrateContent": 31.0
+  },
+  "spiced-apple-cider": {
+    "calories": 128,
+    "proteinContent": 0.2,
+    "fatContent": 0.3,
+    "carbohydrateContent": 31.8
   }
 }
