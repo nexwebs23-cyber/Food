@@ -2392,7 +2392,7 @@ SHARE_JS = ('<script>\n'
 
 def page_shell(title, desc, url, og_img, og_alt, json_ld_blocks, body,
                og_type='website', article_dates=None, hreflang=None,
-               html_lang='en', current_path='/', lang_code='en'):
+               html_lang='en', current_path='/', lang_code='en', noindex=False):
     """Full static HTML page. title must already be capped at 60 chars.
     og_type is 'article' on recipe pages (with article:published_time /
     article:modified_time only when article_dates gives real dates) and
@@ -2417,12 +2417,14 @@ def page_shell(title, desc, url, og_img, og_alt, json_ld_blocks, body,
         alt_links = ''.join(
             '<link rel="alternate" hreflang="%s" href="%s">\n'
             % (esc(code), esc(href)) for code, href in hreflang)
+    robots_tag = '<meta name="robots" content="noindex, follow">\n' if noindex else ''
     head = ('<!DOCTYPE html>\n<html lang="%s">\n<head>\n<meta charset="utf-8">\n'
             '<meta name="viewport" content="width=device-width,'
             ' initial-scale=1, viewport-fit=cover">\n'
+            '%s'
             '<meta name="google-adsense-account" content="ca-pub-4766868021895107">\n'
             '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4766868021895107" crossorigin="anonymous"></script>\n'
-            % html_lang)
+            % (html_lang, robots_tag))
     return (head +
             '<title>' + esc(title) + '</title>\n'
             '<meta name="description" content="' + esc(desc) + '">\n'
@@ -3157,11 +3159,10 @@ def recipe_page(data, recipe, lang='en', dates=None):
         pairs_lis = ''.join('<li><a href="/recipe/%s">%s</a></li>' % (esc(sid), esc(stitle)) for sid, stitle in pairs)
         pairs_html = '<div class="recipe-pairs"><h2>What to Serve With This Dish</h2><ul>' + pairs_lis + '</ul></div>\n'
 
-    # 10. E-E-A-T and Ads
+    # 10. E-E-A-T
     eeat_html = (
         '<div class="eeat-box"><h3>Verified by Zaika Worlds Kitchen</h3>'
         '<p>This recipe was tested and standardized by home cooking specialists to guarantee accurate ingredient ratios, reliable prep times, and authentic regional taste.</p></div>\n'
-        '<div class="ad-slot" aria-hidden="true">&mdash; Advertisement &mdash;</div>\n'
     )
 
     # 11. Navigation links
@@ -3228,8 +3229,10 @@ def recipe_page(data, recipe, lang='en', dates=None):
         + '</div></div>\n'
     )
 
-    return page_shell(title, desc, url, img_url, img_alt,
-                      recipe_json_ld(data, recipe, tx, url, lang, desc,
+    is_untranslated_dup = (lang != 'en' and not data['extra'].get(recipe['id'], {}).get(lang))
+    canonical_url = (SITE + '/recipe/' + recipe['id']) if is_untranslated_dup else url
+    return page_shell(title, desc, canonical_url, img_url, img_alt,
+                      recipe_json_ld(data, recipe, tx, canonical_url, lang, desc,
                                      video_date,
                                      article_date=article.get('published')),
                       body, og_type='article',
@@ -3237,7 +3240,8 @@ def recipe_page(data, recipe, lang='en', dates=None):
                       hreflang=hreflang_links(path),
                       html_lang=LANG_HREFLANG[lang],
                       current_path=path,
-                      lang_code=lang)
+                      lang_code=lang,
+                      noindex=is_untranslated_dup)
 
 def list_json_ld(li):
     cld = {"@context": "https://schema.org", "@type": "CollectionPage",
