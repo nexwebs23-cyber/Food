@@ -1200,5 +1200,65 @@
     "proteinContent": 0.2,
     "fatContent": 0.3,
     "carbohydrateContent": 31.8
+  },
+  "sage-onion-stuffing": {
+    "calories": 235,
+    "proteinContent": 6.2,
+    "fatContent": 11.4,
+    "carbohydrateContent": 27.5
+  },
+  "honey-glazed-carrots": {
+    "calories": 142,
+    "proteinContent": 1.2,
+    "fatContent": 5.8,
+    "carbohydrateContent": 22.4
+  },
+  "roasted-brussels-sprouts": {
+    "calories": 185,
+    "proteinContent": 4.8,
+    "fatContent": 11.2,
+    "carbohydrateContent": 18.6
+  },
+  "christmas-sugar-cookies": {
+    "calories": 168,
+    "proteinContent": 1.8,
+    "fatContent": 6.4,
+    "carbohydrateContent": 26.2
+  },
+  "christmas-peppermint-bark": {
+    "calories": 215,
+    "proteinContent": 2.4,
+    "fatContent": 12.8,
+    "carbohydrateContent": 24.5
+  },
+  "greek-vasilopita-cake": {
+    "calories": 310,
+    "proteinContent": 5.8,
+    "fatContent": 13.2,
+    "carbohydrateContent": 42.6
+  },
+  "spanish-roscon-de-reyes": {
+    "calories": 335,
+    "proteinContent": 7.4,
+    "fatContent": 11.5,
+    "carbohydrateContent": 51.0
+  },
+  "korean-tteokguk-soup": {
+    "calories": 395,
+    "proteinContent": 18.2,
+    "fatContent": 9.4,
+    "carbohydrateContent": 58.6
+  },
+  "french-gougeres-puffs": {
+    "calories": 148,
+    "proteinContent": 6.5,
+    "fatContent": 9.8,
+    "carbohydrateContent": 8.4
+  },
+  "pomegranate-holiday-mocktail": {
+    "calories": 92,
+    "proteinContent": 0.4,
+    "fatContent": 0.1,
+    "carbohydrateContent": 22.8
   }
 }
