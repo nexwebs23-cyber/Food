@@ -1260,5 +1260,65 @@
     "proteinContent": 0.4,
     "fatContent": 0.1,
     "carbohydrateContent": 22.8
+  },
+  "fluffy-buttermilk-pancakes": {
+    "calories": 245,
+    "proteinContent": 7.2,
+    "fatContent": 8.4,
+    "carbohydrateContent": 35.6
+  },
+  "chocolate-chip-cookies": {
+    "calories": 210,
+    "proteinContent": 2.6,
+    "fatContent": 10.8,
+    "carbohydrateContent": 26.4
+  },
+  "moist-banana-bread": {
+    "calories": 265,
+    "proteinContent": 4.2,
+    "fatContent": 9.6,
+    "carbohydrateContent": 41.8
+  },
+  "fudgy-homemade-brownies": {
+    "calories": 280,
+    "proteinContent": 3.8,
+    "fatContent": 15.2,
+    "carbohydrateContent": 33.5
+  },
+  "classic-french-toast": {
+    "calories": 320,
+    "proteinContent": 11.4,
+    "fatContent": 12.8,
+    "carbohydrateContent": 39.2
+  },
+  "chicken-alfredo-pasta": {
+    "calories": 640,
+    "proteinContent": 36.5,
+    "fatContent": 31.2,
+    "carbohydrateContent": 52.4
+  },
+  "baked-mac-and-cheese": {
+    "calories": 585,
+    "proteinContent": 24.8,
+    "fatContent": 32.4,
+    "carbohydrateContent": 48.0
+  },
+  "authentic-guacamole": {
+    "calories": 165,
+    "proteinContent": 2.1,
+    "fatContent": 14.8,
+    "carbohydrateContent": 8.9
+  },
+  "crispy-belgian-waffles": {
+    "calories": 295,
+    "proteinContent": 7.8,
+    "fatContent": 12.6,
+    "carbohydrateContent": 37.5
+  },
+  "classic-beef-chili": {
+    "calories": 410,
+    "proteinContent": 29.4,
+    "fatContent": 15.6,
+    "carbohydrateContent": 36.8
   }
 }
