@@ -1,0 +1,70 @@
+{
+ "id": "authentic-guacamole",
+ "name": "Authentic Chunky Guacamole",
+ "desc": "Fresh, vibrant Mexican guacamole mashed chunky with ripe Hass avocados, finely diced red onion, jalapeno, cilantro, fresh lime, and sea salt.",
+ "alt": "Vibrant green chunky guacamole with red onion, tomatoes, and cilantro in a stone molcajete with tortilla chips",
+ "cat": "world-food",
+ "catLabel_en": "World Food",
+ "servings": "6",
+ "diff_en": "Easy",
+ "time": 10,
+ "extra_en": {
+  "desc": "Fresh, vibrant Mexican guacamole mashed chunky with ripe Hass avocados, finely diced red onion, jalapeno, cilantro, fresh lime, and sea salt.",
+  "intro": "Real Mexican guacamole needs no sour cream, no mayo, and no garlic powder—just perfectly ripe Hass avocados, sharp red onion, fresh jalapeno, fragrant cilantro, plenty of fresh lime juice, and enough salt to wake everything up. Mashing the avocados gently with a fork so you keep creamy chunks makes every scoop with a warm tortilla chip taste fresh and bright.",
+  "ing": [
+   "3 large ripe Hass avocados (yield gently to thumb pressure)",
+   "1/4 cup finely diced red or white onion",
+   "1 small jalapeno or serrano chili, finely minced (remove seeds for mild heat)",
+   "1/3 cup fresh cilantro leaves and tender stems, finely chopped",
+   "1 medium ripe Roma tomato, seeds removed and finely diced",
+   "2 to 3 tbsp freshly squeezed lime juice (from 1.5 to 2 limes)",
+   "3/4 tsp kosher salt (or to taste)"
+  ],
+  "steps": [
+   "Halve the ripe avocados lengthwise, twist apart, remove the pits, and scoop the flesh into a medium bowl (or stone molcajete).",
+   "Add the kosher salt and 2 tablespoons of fresh lime juice right away. Mash gently with a fork until mostly creamy while leaving plenty of chunky avocado pieces.",
+   "Fold in the finely diced red onion, minced jalapeno, and chopped cilantro.",
+   "Gently fold in the seeded, diced Roma tomato last so it does not turn the guacamole watery.",
+   "Taste and adjust with an extra squeeze of lime juice or pinch of salt. Serve immediately with crisp tortilla chips."
+  ],
+  "tip": "Always remove the wet, seedy core of the tomato before dicing—otherwise the tomato juice pools at the bottom and dilutes the guacamole.",
+  "alt": "Vibrant green chunky guacamole with red onion, tomatoes, and cilantro in a stone molcajete with tortilla chips",
+  "faq": [
+   [
+    "How do I pick ripe avocados for guacamole?",
+    "Look for dark, bumpy Hass avocados that give slightly under gentle palm pressure—not rock-hard and not mushy around the stem."
+   ],
+   [
+    "Does leaving the avocado pit in the bowl stop browning?",
+    "No, browning is caused by oxygen touching the surface. Pressing plastic wrap directly onto the guacamole surface is the only method that actually works."
+   ],
+   [
+    "Is guacamole supposed to have tomatoes?",
+    "Traditional purists sometimes omit them, while many Mexican households fold in seeded Roma tomatoes for color and freshness—both are great."
+   ],
+   [
+    "How do I make guacamole less spicy?",
+    "Remove all the seeds and white inner ribs from the jalapeno, or leave the chili out completely."
+   ],
+   [
+    "Can I make guacamole a few hours before a party?",
+    "Yes, make it up to 3 hours ahead, add an extra squeeze of lime on top, press plastic wrap directly against the surface, and keep chilled."
+   ]
+  ],
+  "notes": [
+   "If raw red onion tastes too sharp to you, rinse the diced onion in a small strainer under cold water for 10 seconds and pat dry before adding.",
+   "Salt is the biggest flavor lever in guacamole; if it tastes flat, add one more pinch of salt and a squeeze of lime."
+  ],
+  "mistakes": [
+   "Using hard, underripe avocados that will not mash and taste grassy.",
+   "Pureeing the avocados in a food processor, which turns guacamole into smooth baby food.",
+   "Using bottled lime juice instead of fresh limes."
+  ],
+  "variations": [
+   "Add 1/4 cup of fresh pomegranate seeds or diced mango for a festive holiday guacamole.",
+   "Sprinkle crumbled cotija cheese and toasted pepitas (pumpkin seeds) on top.",
+   "Add 1 small grated garlic clove if you love garlicky guacamole."
+  ],
+  "storage": "Best eaten fresh. To keep leftovers bright green for 24 hours, pack tightly into a container, press plastic wrap directly onto the surface to block all air, and refrigerate."
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "id": "thai-mango-sticky-rice",
+ "name": "Thai Mango Sticky Rice",
+ "desc": "Fragrant steamed glutinous sticky rice bathed in sweet coconut milk, served alongside luscious slices of sweet honey mango and crowned with toasted mung beans.",
+ "alt": "Sweet ripe yellow mango slices with warm coconut sticky rice and salted coconut cream drizzle",
+ "cat": "meetha",
+ "catLabel_en": "Dessert",
+ "servings": "4 people",
+ "diff_en": "Easy",
+ "time": 35,
+ "extra_en": {
+  "faq": [
+   [
+    "What is the secret to making the best Thai Mango Sticky Rice?",
+    "Honestly, it's about sticking to the technique and the resting times. Use fresh ingredients, keep everything balanced, and follow the step-by-step method as written."
+   ],
+   [
+    "Can I prepare Thai Mango Sticky Rice in advance or freeze leftovers?",
+    "Yes. Leftovers keep in an airtight container in the fridge for up to 3 to 4 days. Reheat gently on low heat or in the oven so the texture stays right."
+   ],
+   [
+    "Can I add protein or customize the vegetables in Thai Mango Sticky Rice?",
+    "Absolutely. It's a versatile recipe, so you can add tofu, paneer, chickpeas, or seasonal vegetables and still keep the authentic spice base intact."
+   ],
+   [
+    "What is the most common mistake to avoid when cooking Thai Mango Sticky Rice?",
+    "Rushing. Either the heat is too high or the resting step gets skipped. Cook at the recommended temperature and let the flavours come together properly."
+   ],
+   [
+    "What dishes or sides pair best with Thai Mango Sticky Rice?",
+    "It goes beautifully with traditional regional sides, steamed rice, flatbreads, or a fresh salad. Anything that balances the richness a little."
+   ],
+   [
+    "How should I reheat Thai Mango Sticky Rice so it does not dry out?",
+    "Reheat it gently over medium-low heat with a small splash of water or broth, covered with a lid so the steam brings the moisture back."
+   ]
+  ],
+  "desc": "Fragrant steamed glutinous sticky rice bathed in sweet coconut milk, served alongside luscious slices of sweet honey mango and crowned with toasted mung beans.",
+  "intro": "Thai Mango Sticky Rice is Thailand's most legendary dessert, and it's become a hit all over the world. Thai glutinous sweet rice gets gently steamed, then soaked in rich, aromatic coconut nectar. That creaminess is the perfect contrast to chilled, juicy, sweet honey mangoes.",
+  "ing": [
+   "Thai glutinous sweet rice (sticky rice) 1.5 cups (300g), soaked for 4 hours or overnight",
+   "Ripe sweet honey mangoes (Nam Dok Mai or Alphonso/Ataulfo) 2 large, peeled and sliced",
+   "Coconut cream or full-fat coconut milk 1.5 cups (360ml)",
+   "Granulated sugar 0.5 cup (100g)",
+   "Salt 0.75 tsp (crucial for balancing the coconut sweetness)",
+   "Pandan leaf 1 tied in a knot (optional for authentic aroma)",
+   "Crispy toasted yellow split mung beans or toasted white sesame seeds 1 tbsp (for garnish)"
+  ],
+  "steps": [
+   "Drain the soaked sticky rice well, then steam it in a cheesecloth-lined steamer basket over boiling water for 25 to 30 minutes, until soft and translucent.",
+   "While the rice steams, combine 1 cup coconut milk, sugar, 0.5 tsp salt, and the tied pandan leaf in a small saucepan over medium heat. Warm it gently until the sugar completely dissolves. Don't let it boil.",
+   "Transfer the hot steamed rice to a heatproof bowl, pour the warm sweet coconut mixture over it, and stir gently. Cover tightly and let it rest for 20 minutes so it fully absorbs the liquid.",
+   "In another small saucepan, simmer the remaining 0.5 cup coconut milk with 0.25 tsp salt and 0.5 tsp rice flour, until it thickens slightly into a rich salted coconut topping sauce.",
+   "To serve, mound a scoop of warm coconut sticky rice onto plates next to freshly sliced ripe mango, drizzle generously with the salted coconut sauce, and sprinkle with crispy toasted mung beans."
+  ],
+  "tip": "Always soak the glutinous sticky rice for at least 4 hours before steaming. And here's the street vendor secret: balance the sweet rice with a slightly salted coconut cream drizzle.",
+  "alt": "Sweet ripe yellow mango slices with warm coconut sticky rice and salted coconut cream drizzle",
+  "notes": [
+   "Use full-fat dairy and fresh whole spices for authentic richness in Thai Mango Sticky Rice.",
+   "Measure sweetening carefully; taste hot mixtures slightly warmer than room temperature as perceived sweetness drops upon cooling.",
+   "Use heavy-bottomed cookware to prevent scorching milk solids or sugar syrups."
+  ],
+  "mistakes": [
+   "Cooking over rushing high heat; Thai Mango Sticky Rice requires gentle simmering so sugar dissolves cleanly without burning.",
+   "Under-chilling before slicing or serving, which causes desserts to lose crisp or set structure."
+  ],
+  "variations": [
+   "Cardamom & saffron boost: steep crushed saffron threads in 2 tbsp warm milk and fold in at the end.",
+   "Nut substitute: swap almonds or pistachios with toasted cashews or chopped walnuts according to taste."
+  ],
+  "storage": "Store in an airtight container in the refrigerator for up to 4 days. Serve chilled or gently bring to room temperature before enjoying."
+ }
+}

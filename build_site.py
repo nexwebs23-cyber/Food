@@ -1532,6 +1532,56 @@ def js_json(obj):
 
 
 # ---------------------------------------------------------------------------
+# External translations: per-recipe JSON files under translations/recipes/
+# (one file per recipe id) hold translations for recipes the fat source
+# has none for. They merge into `data` after extraction — missing entries
+# only, so anything in the fat source always wins. This keeps the 132
+# later-added recipes fully translated in all 13 languages without
+# bloating index.html, and survives fat-source pushes (2026-12-05).
+# File shape: {"id": rid,
+#   "extra":      {"hi": {10 keys}, "ru": {10 keys}},
+#   "extra_new":  {"es": {10 keys}, ... 10 langs},
+#   "lang_new":   {"es": [name, desc, alt], ... 10 langs},
+#   "lang_data":  {"hi": {10 keys}, "ru": {10 keys}}}
+# ---------------------------------------------------------------------------
+
+def merge_external_translations(data):
+    tdir = os.path.join(ROOT, 'translations', 'recipes')
+    if not os.path.isdir(tdir):
+        return 0
+    merged = 0
+    for fn in sorted(os.listdir(tdir)):
+        if not fn.endswith('.json'):
+            continue
+        with open(os.path.join(tdir, fn), encoding='utf-8') as f:
+            t = json.load(f)
+        rid = t.get('id') or fn[:-len('.json')]
+        for lang, obj in (t.get('extra') or {}).items():
+            slot = data['extra'].setdefault(rid, {})
+            if lang not in slot and obj:
+                slot[lang] = obj
+                merged += 1
+        for lang, obj in (t.get('extra_new') or {}).items():
+            slot = data['extra_new'].setdefault(lang, {})
+            if rid not in slot and obj:
+                slot[rid] = obj
+                merged += 1
+        for lang, arr in (t.get('lang_new') or {}).items():
+            if not arr:
+                continue
+            if _lang_new_arr({'id': rid}, data, lang):
+                continue
+            data['lang_new_raw'].setdefault(rid, {})[lang] = arr
+            merged += 1
+        for lang, obj in (t.get('lang_data') or {}).items():
+            slot = data['lang_data'].setdefault(rid, {})
+            if lang not in slot and obj:
+                slot[lang] = obj
+                merged += 1
+    return merged
+
+
+# ---------------------------------------------------------------------------
 # Extraction: parse every data block out of index.html
 # ---------------------------------------------------------------------------
 
@@ -4850,6 +4900,9 @@ def main(argv):
         return 0
 
     data = extract_all(src)
+    n_merged = merge_external_translations(data)
+    if n_merged:
+        print('Merged %d external translation entries' % n_merged)
     fat_bytes = len(src.encode('utf-8'))
     print('Parsed: %d recipes, %d categories, %d countries; '
           'UI langs %d, INFO langs %d'

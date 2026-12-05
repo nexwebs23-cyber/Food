@@ -1,0 +1,72 @@
+{
+ "id": "crispy-belgian-waffles",
+ "name": "Crispy Belgian Waffles",
+ "desc": "Feather-light Belgian waffles with shatteringly crisp golden outsides and deep pockets, made with whipped egg whites and a touch of cornstarch.",
+ "alt": "Golden crispy Belgian waffles with deep pockets topped with fresh berries, whipped cream, and maple syrup",
+ "cat": "breakfast",
+ "catLabel_en": "Breakfast",
+ "servings": "6",
+ "diff_en": "Easy",
+ "time": 30,
+ "extra_en": {
+  "desc": "Feather-light Belgian waffles with shatteringly crisp golden outsides and deep pockets, made with whipped egg whites and a touch of cornstarch.",
+  "intro": "A real Belgian waffle should crunch lightly when your fork cuts through it and stay airy as a cloud inside—never heavy like a pancake pressed in an iron. Two simple bakery tricks make that happen: replacing a little of the flour with cornstarch for crispness, and whipping the egg whites separately into soft peaks before folding them into the batter right before cooking.",
+  "ing": [
+   "220g all-purpose flour",
+   "30g (1/4 cup) cornstarch",
+   "2 tbsp granulated sugar",
+   "2 tsp baking powder and 1/2 tsp baking soda",
+   "1/2 tsp fine sea salt",
+   "2 large eggs, separated (whites and yolks in separate bowls)",
+   "400ml whole milk or buttermilk",
+   "90g unsalted butter, melted and cooled",
+   "1.5 tsp pure vanilla extract"
+  ],
+  "steps": [
+   "Preheat your Belgian waffle iron to medium-high heat so it is thoroughly hot before the first waffle goes in.",
+   "Whisk the flour, cornstarch, sugar, baking powder, baking soda, and salt together in a large bowl.",
+   "In a separate bowl, beat the egg whites with a hand mixer for 2 minutes until stiff, glossy peaks form.",
+   "Whisk the egg yolks, milk, cooled melted butter, and vanilla extract into the dry ingredients just until smooth. Gently fold the whipped egg whites into the batter in two additions so you keep all that air.",
+   "Lightly grease the hot waffle iron, pour in the recommended amount of batter, close the lid, and cook for 4 to 5 minutes until steam stops escaping and the waffles are deeply golden and crisp. Serve immediately with berries, whipped cream, and maple syrup."
+  ],
+  "tip": "Never stack hot waffles on a plate while cooking the rest—the trapped steam makes them soft instantly. Set finished waffles in a single layer on a wire cooling rack.",
+  "alt": "Golden crispy Belgian waffles with deep pockets topped with fresh berries, whipped cream, and maple syrup",
+  "faq": [
+   [
+    "Why add cornstarch to waffle batter?",
+    "Cornstarch reduces gluten formation and draws out surface moisture, creating a crisp exterior that stays crunchy longer."
+   ],
+   [
+    "Do I really need to whip the egg whites separately?",
+    "Yes—it takes 2 minutes and makes the waffles noticeably lighter and crispier than mixing whole eggs in."
+   ],
+   [
+    "Why did my waffles stick to the iron?",
+    "Either the iron was not hot enough before pouring, or the lid was lifted before the crust had set."
+   ],
+   [
+    "Can I keep waffles warm in the oven?",
+    "Yes, place them directly on the oven rack (not a solid pan) at 95C (200F) so air circulates underneath."
+   ],
+   [
+    "Can I use a regular waffle maker instead of a deep Belgian one?",
+    "Yes! The batter works identically; you will just get thinner, extra-crispy waffles in about 3 minutes."
+   ]
+  ],
+  "notes": [
+   "Adding 30g of cornstarch lowers the protein content of the flour, which is what gives Belgian waffles their delicate crisp shell.",
+   "Wait until the waffle iron stops steaming heavily before peeking; opening too early tears the waffle in half."
+  ],
+  "mistakes": [
+   "Pouring batter into a lukewarm waffle iron, which leads to pale, sticking waffles.",
+   "Stirring the whipped egg whites vigorously instead of folding gently.",
+   "Piling hot waffles on top of each other on a serving plate."
+  ],
+  "variations": [
+   "Fold 1/2 teaspoon of ground cinnamon and 1/4 teaspoon of nutmeg into the dry ingredients.",
+   "Stir 60g of mini chocolate chips or finely chopped toasted pecans into the batter.",
+   "Serve savory-style with crispy fried chicken and hot honey."
+  ],
+  "storage": "Cool completely on a wire rack and freeze in a zip-top bag for up to 2 months. Reheat straight from frozen in a toaster or 200C oven for 4 minutes until crisp."
+ }
+}

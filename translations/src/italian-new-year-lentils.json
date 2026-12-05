@@ -1,0 +1,72 @@
+{
+ "id": "italian-new-year-lentils",
+ "name": "Italian New Year Lentils (Lenticchie)",
+ "desc": "Savory Italian New Year's Eve lentils slowly braised with soffritto, rosemary, and tomato paste for good fortune in the coming year.",
+ "alt": "Hearty Italian New Year lentils simmered with carrots, celery, rosemary, and olive oil in a terracotta bowl",
+ "cat": "world-food",
+ "catLabel_en": "World Food",
+ "servings": "6",
+ "diff_en": "Easy",
+ "time": 45,
+ "extra_en": {
+  "desc": "Savory Italian New Year's Eve lentils slowly braised with soffritto, rosemary, and tomato paste for good fortune in the coming year.",
+  "intro": "Across Italy, eating a warm bowl of lenticchie just after midnight on New Year's Eve is a centuries-old tradition—their small, round shape symbolizes coins and prosperity for the year ahead. Even without the folklore, this is deeply comforting winter cooking: tiny brown or green lentils simmered slowly with sweet carrots, celery, onion, fresh rosemary, and good olive oil until tender and brothy.",
+  "ing": [
+   "300g small brown or Castelluccio lentils, rinsed",
+   "3 tbsp extra-virgin olive oil, plus more for drizzling",
+   "1 medium yellow onion, finely diced",
+   "2 medium carrots, finely diced",
+   "2 celery stalks, finely diced",
+   "3 garlic cloves, minced",
+   "2 tbsp tomato paste",
+   "2 sprigs fresh rosemary and 1 bay leaf",
+   "900ml vegetable or chicken broth",
+   "Salt and freshly cracked black pepper"
+  ],
+  "steps": [
+   "Heat the olive oil in a heavy pot or Dutch oven over medium-low heat. Add the diced onion, carrot, and celery with a pinch of salt and cook slowly for 10 minutes until soft and sweet, without browning.",
+   "Stir in the minced garlic and tomato paste and cook for 2 minutes until the paste darkens slightly and smells rich.",
+   "Add the rinsed lentils, rosemary sprigs, bay leaf, and broth. Bring to a boil, then lower the heat to a gentle simmer.",
+   "Cook uncovered for 25 to 30 minutes, stirring occasionally, until the lentils are tender but still hold their shape and the broth has thickened into a glossy sauce. Add a splash of water if it looks dry.",
+   "Remove the rosemary stems and bay leaf. Season generously with salt and black pepper, ladle into warm bowls, and finish with a generous drizzle of extra-virgin olive oil."
+  ],
+  "tip": "Wait until the lentils are almost tender before adding the final salt—salting heavily at the start can toughen the skins of older lentils.",
+  "alt": "Hearty Italian New Year lentils simmered with carrots, celery, rosemary, and olive oil in a terracotta bowl",
+  "faq": [
+   [
+    "Do I need to soak the lentils before cooking?",
+    "No. Small brown or green lentils cook in 25 to 30 minutes without soaking—just rinse them well and check for tiny pebbles."
+   ],
+   [
+    "Why do Italians eat lentils on New Year's Eve?",
+    "Because lentils resemble tiny coins, eating them at midnight is believed to bring wealth and good luck in the new year."
+   ],
+   [
+    "Can I use canned lentils to save time?",
+    "You can use 2 drained cans of lentils and cut the broth to 300ml, simmering for just 12 minutes, though dried lentils give a much richer broth."
+   ],
+   [
+    "What should I serve with Italian lentils?",
+    "Crusty sourdough bread, creamy polenta, or roast meats all pair wonderfully."
+   ],
+   [
+    "Are these lentils vegan?",
+    "Yes, as long as you use vegetable broth, the entire dish is naturally vegan and gluten-free."
+   ]
+  ],
+  "notes": [
+   "Small Italian Castelluccio or French Puy lentils hold their shape best during simmering. Avoid red split lentils here, as they break down into a puree."
+  ],
+  "mistakes": [
+   "Rushing the soffritto over high heat instead of letting the onion, carrot, and celery soften gently.",
+   "Boiling the lentils vigorously, which splits the skins and turns the pot mushy.",
+   "Skipping the finishing drizzle of good raw olive oil—it wakes up the entire dish."
+  ],
+  "variations": [
+   "Serve alongside sliced cotechino or grilled Italian sausage for the classic Northern Italian feast.",
+   "Add a splash of red wine vinegar or lemon juice right before serving to brighten the earthy broth.",
+   "Stir in a handful of baby spinach or lacinato kale during the last 3 minutes of cooking."
+  ],
+  "storage": "Lentils taste even better the next day. Store in the fridge for up to 4 days or freeze for 2 months; thin with a splash of broth when reheating."
+ }
+}

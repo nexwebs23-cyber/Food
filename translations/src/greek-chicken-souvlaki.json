@@ -1,0 +1,80 @@
+{
+ "id": "greek-chicken-souvlaki",
+ "name": "Greek Chicken Souvlaki",
+ "desc": "Skewered chicken breast marinated in olive oil, lemon, garlic, and wild oregano, grilled with pita and tzatziki.",
+ "alt": "Charcoal grilled skewered Greek chicken souvlaki with cucumber tzatziki pita and olives with ZaikaWorlds logo",
+ "cat": "grill",
+ "catLabel_en": "Grill",
+ "servings": "4 people",
+ "diff_en": "Easy",
+ "time": 30,
+ "extra_en": {
+  "faq": [
+   [
+    "What is the secret to making the best Greek Chicken Souvlaki?",
+    "Honestly, it's patience. Follow the technique and the resting times, use fresh ingredients, and keep the balance between the chicken and the marinade as written in the method."
+   ],
+   [
+    "Can I prepare Greek Chicken Souvlaki in advance or freeze leftovers?",
+    "Yes. Leftovers keep in an airtight container in the fridge for up to 3 to 4 days. Reheat gently, on low heat or in the oven, so the texture stays right."
+   ],
+   [
+    "Can I make a vegetarian or lighter version of Greek Chicken Souvlaki?",
+    "Yes, you can swap the meat for firm tofu, mushrooms, paneer or mixed vegetables. Just adjust the cooking times so nothing overcooks."
+   ],
+   [
+    "What is the most common mistake to avoid when cooking Greek Chicken Souvlaki?",
+    "Rushing. Either the heat is too high or the resting step gets skipped. Cook it at the recommended temperature and let the flavours come together properly."
+   ],
+   [
+    "What dishes or sides pair best with Greek Chicken Souvlaki?",
+    "It goes beautifully with traditional regional sides, steamed rice, flatbreads, or a fresh salad. Anything that cuts through the richness a little."
+   ],
+   [
+    "How should I reheat Greek Chicken Souvlaki so it does not dry out?",
+    "Reheat it gently over medium-low heat with a small splash of water or broth, covered with a lid so the steam brings the moisture back."
+   ]
+  ],
+  "desc": "Skewered chicken breast marinated in olive oil, lemon, garlic, and wild oregano, grilled with pita and tzatziki.",
+  "intro": "Souvlaki is simple Greek grilling done right. Cubes of chicken breast steep in good olive oil, fresh lemon juice, garlic, and dried oregano, then thread onto skewers and grill over hot coals. Wrap them in warm pita bread with homemade garlic tzatziki, sliced tomatoes, and red onion.",
+  "ing": [
+   "Boneless chicken breast or thighs cut into 1.5-inch cubes 700g",
+   "Greek extra virgin olive oil 0.25 cup",
+   "Fresh lemon juice 3 tbsp",
+   "Minced fresh garlic 4 cloves",
+   "Dried Greek wild oregano 1.5 tbsp",
+   "Dried thyme 1 tsp, ground coriander 0.5 tsp",
+   "Sea salt 1.25 tsp, black pepper 1 tsp",
+   "Warm Greek pita flatbreads 4",
+   "Creamy Greek Tzatziki sauce (strained yogurt, grated cucumber, garlic, dill) 1 cup",
+   "Sliced ripe tomatoes, red onion rings, and Kalamata olives for serving"
+  ],
+  "steps": [
+   "In a non-reactive bowl, whisk the extra virgin olive oil, lemon juice, minced garlic, wild oregano, thyme, coriander, salt and black pepper into an aromatic marinade.",
+   "Add the chicken cubes and toss thoroughly so every piece is generously coated. Cover and marinate in the refrigerator for at least 1 hour (up to 6 hours).",
+   "If you're using wooden bamboo skewers, soak them in water for 30 minutes so they don't scorch.",
+   "Thread 5 to 6 marinated chicken cubes tightly onto each skewer.",
+   "Heat a heavy outdoor grill or indoor ridged cast-iron grill pan over medium-high heat. Lightly brush the grates with olive oil.",
+   "Grill the skewers for 10 to 12 minutes total, turning every 3 minutes, until beautifully charred on all sides and the internal temperature reaches 165°F (74°C).",
+   "Move the skewers to a platter. Squeeze fresh lemon juice over the hot meat and tent loosely with foil for 3 minutes to lock in the juices.",
+   "Warm the pita flatbreads on the grill for 1 minute.",
+   "Serve the hot skewers with warm pita, a generous scoop of cool cucumber-dill tzatziki, ripe tomato slices, red onion and Kalamata olives."
+  ],
+  "tip": "Soak wooden skewers in water for 30 minutes before threading the meat so they do not catch fire on the grill.",
+  "alt": "Charcoal grilled skewered Greek chicken souvlaki with cucumber tzatziki pita and olives with ZaikaWorlds logo",
+  "notes": [
+   "Marinate meat for at least 3 hours or overnight; yogurt and acidic papaya or citrus tenderize deeper fibers in Greek Chicken Souvlaki.",
+   "Thread meat onto skewers evenly without packing pieces too tightly so heat circulates uniformly across all sides.",
+   "Baste with melted ghee or butter during the final 2 minutes of grilling to seal in juices and develop a charred crust."
+  ],
+  "mistakes": [
+   "Cooking directly over roaring open flames before coals have ashed over, which chars the exterior while meat remains raw inside.",
+   "Skipping the 5-minute rest after grilling, causing juices to bleed out on the platter."
+  ],
+  "variations": [
+   "Oven broil method: broil on the top rack over a foil-lined wire rack at 240°C with door slightly ajar for authentic smoky char.",
+   "Air fryer: cook at 200°C for 12-14 minutes, turning halfway and basting once."
+  ],
+  "storage": "Store refrigerated in an airtight glass container for up to 3 days. Reheat on a hot dry griddle or tawa with a drop of oil for 2 minutes to restore sizzle."
+ }
+}

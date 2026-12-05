@@ -1,0 +1,70 @@
+{
+ "id": "honey-glazed-carrots",
+ "name": "Honey Glazed Roasted Carrots",
+ "desc": "Tender roasted carrots with caramelized amber edges, tossed in warm butter, runny honey, fresh thyme, and flaky sea salt.",
+ "alt": "Glossy honey glazed roasted carrots with caramelized edges and fresh thyme on a stoneware platter",
+ "cat": "world-food",
+ "catLabel_en": "World Food",
+ "servings": "6",
+ "diff_en": "Easy",
+ "time": 40,
+ "extra_en": {
+  "desc": "Tender roasted carrots with caramelized amber edges, tossed in warm butter, runny honey, fresh thyme, and flaky sea salt.",
+  "intro": "Boiling carrots washes away half their sweetness; roasting them at high heat concentrates it. By roasting the carrots first in olive oil until they start to blister and brown, and only tossing them with butter and honey for the last ten minutes, you get a glossy, sticky glaze without scorching the sugars on the baking sheet.",
+  "ing": [
+   "900g carrots, peeled and cut into even batons or halved lengthwise",
+   "2 tbsp olive oil",
+   "30g unsalted butter, melted",
+   "3 tbsp runny honey",
+   "4 sprigs fresh thyme, leaves picked",
+   "1 tbsp fresh lemon juice",
+   "1 tsp flaky sea salt and 1/2 tsp cracked black pepper"
+  ],
+  "steps": [
+   "Preheat the oven to 210C (190C fan). Line a large rimmed baking sheet with parchment paper for easy cleanup.",
+   "Toss the carrots with the olive oil, half the salt, and black pepper. Spread them out in a single layer with space between each piece so they roast instead of steam.",
+   "Roast for 20 minutes until the carrots are nearly tender and starting to brown at the tips.",
+   "Whisk together the melted butter, honey, and thyme leaves. Pull the tray from the oven, pour the honey butter over the carrots, and toss to coat evenly.",
+   "Return to the oven for 8 to 10 minutes until deeply caramelized and glossy. Finish with a squeeze of lemon juice and the remaining flaky salt before serving."
+  ],
+  "tip": "Add the honey only during the final 10 minutes of roasting—if it goes in at the beginning, the honey burns before the carrots are tender.",
+  "alt": "Glossy honey glazed roasted carrots with caramelized edges and fresh thyme on a stoneware platter",
+  "faq": [
+   [
+    "Do I need to peel the carrots?",
+    "If using young, thin Dutch or heirloom carrots, a good scrub is enough. Older, thick carrots taste sweeter when peeled."
+   ],
+   [
+    "Can I use baby carrots?",
+    "Yes, just pat them completely dry first and check for tenderness 5 minutes earlier."
+   ],
+   [
+    "Why did my honey burn on the tray?",
+    "Oven temperatures vary and honey scorches quickly—lining the tray with parchment and adding honey only for the last 8 to 10 minutes prevents burning."
+   ],
+   [
+    "Can I make these ahead for Christmas dinner?",
+    "Roast them 80% of the way earlier in the day, then toss with the honey butter and finish for 10 minutes right before serving."
+   ],
+   [
+    "What herbs work besides thyme?",
+    "Fresh rosemary, tarragon, or flat-leaf parsley all pair well with honeyed carrots."
+   ]
+  ],
+  "notes": [
+   "Cut thicker carrot tops in half lengthwise so every piece is roughly the same thickness and finishes cooking at the same time.",
+   "A quick squeeze of fresh lemon juice right at the end cuts through the sweetness of the honey."
+  ],
+  "mistakes": [
+   "Crowding the carrots into a small roasting dish, which traps steam and leaves them pale and soggy.",
+   "Adding honey at the very start of roasting, causing dark burnt patches on the pan.",
+   "Skipping the salt—sweet carrots need good flaky salt to taste balanced."
+  ],
+  "variations": [
+   "Swap honey for pure maple syrup and olive oil for a fully vegan holiday side.",
+   "Add 1/2 teaspoon of ground cumin or smoked paprika to the olive oil for warm spice.",
+   "Scatter toasted chopped hazelnuts or crumbled feta over the platter right before serving."
+  ],
+  "storage": "Keep in an airtight container in the fridge for up to 3 days. Reheat in a 200C oven for 8 minutes."
+ }
+}

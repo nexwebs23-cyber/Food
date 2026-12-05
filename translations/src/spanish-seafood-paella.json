@@ -1,0 +1,79 @@
+{
+ "id": "spanish-seafood-paella",
+ "name": "Traditional Spanish Seafood Paella",
+ "desc": "Authentic Valencian seafood paella brimming with saffron-infused bomba rice, jumbo prawns, blue mussels, tender calamari, sweet bell peppers, and the signature crispy socarrat crust.",
+ "alt": "Traditional Spanish seafood paella in pan with saffron bomba rice prawns mussels and crispy socarrat",
+ "cat": "world",
+ "catLabel_en": "World Food",
+ "servings": "6 people",
+ "diff_en": "Medium",
+ "time": 50,
+ "extra_en": {
+  "faq": [
+   [
+    "Can I substitute Bomba rice with long-grain Basmati or Jasmine rice?",
+    "No. Long-grain rice doesn't absorb liquid well and lacks the starch structure paella needs. If you can't get Bomba rice, use Calasparra or Italian Arborio rice."
+   ],
+   [
+    "What is socarrat and how do I achieve it without burning?",
+    "Socarrat is the coveted caramelized, crispy crust of rice at the bottom of the pan. In the final 2 minutes of cooking, turn the heat up to high until you hear crackling and smell that toasted popcorn aroma."
+   ],
+   [
+    "Why shouldn't I stir paella while it is simmering?",
+    "Stirring releases excess starch from the rice, which makes the paella gummy like risotto instead of fluffy and separate. It also stops the bottom socarrat crust from forming."
+   ],
+   [
+    "Can I use frozen seafood for paella?",
+    "Yes, but make sure it's completely thawed and patted thoroughly dry with paper towels. Excess moisture will make the rice soggy."
+   ],
+   [
+    "What can I substitute for saffron threads if unavailable?",
+    "Real Spanish saffron gives a floral aroma and golden color nothing else quite matches. But a pinch of ground turmeric mixed with sweet smoked paprika gives a similar yellow hue."
+   ],
+   [
+    "How do I reheat leftover seafood paella?",
+    "Reheat it in a wide skillet over medium heat with a light drizzle of olive oil to re-crisp the bottom. Or warm it gently in an oven, covered with aluminum foil, at 350°F (175°C)."
+   ]
+  ],
+  "desc": "Authentic Valencian seafood paella brimming with saffron-infused bomba rice, jumbo prawns, blue mussels, tender calamari, sweet bell peppers, and the signature crispy socarrat crust.",
+  "intro": "Traditional Spanish seafood paella (Paella de Marisco) is Spain's most iconic dish, and it's worth learning properly. Short-grain Spanish Bomba rice slowly absorbs a fragrant homemade seafood sofrito stock infused with saffron threads, sweet smoked Spanish paprika (pimentón), and ripe grated tomatoes. It's studded with fresh jumbo tiger prawns, juicy mussels in their shells, tender calamari rings, and sweet fire-roasted peppers. And it finishes with that legendary crispy caramelized rice crust, the socarrat.",
+  "ing": [
+   "Spanish Bomba rice (or short-grain Valencia rice) 2.5 cups (500g)",
+   "Rich seafood or fish stock (caldo de marisco) warmed with saffron 5.5 cups (1.3 liters)",
+   "Spanish saffron threads 0.5 tsp gently toasted and steeped",
+   "Jumbo tiger prawns (shell-on) 12 prawns",
+   "Fresh blue mussels scrubbed and debearded 12 to 16 mussels",
+   "Fresh calamari (squid) cleaned and sliced into rings 250g (9 oz)",
+   "Extra virgin Spanish olive oil 0.33 cup",
+   "Sofrito: 1 large onion finely diced, 4 cloves garlic minced, 2 ripe grated tomatoes, 1 sweet red bell pepper sliced into strips",
+   "Sweet Spanish smoked paprika (pimentón dulce) 1.5 tbsp",
+   "Sweet green peas 0.5 cup, fresh flat-leaf parsley chopped, fresh lemon wedges for serving"
+  ],
+  "steps": [
+   "Heat Spanish olive oil in a 14 to 16-inch wide carbon steel paella pan over medium heat. Sear the jumbo prawns for 1.5 minutes per side, until pink, then remove and set aside.",
+   "In the same fragrant oil, sauté the diced onions, sliced red bell peppers, and calamari rings for 5 minutes, until soft.",
+   "Add the minced garlic, grated tomatoes, and smoked paprika. Cook the sofrito down for 6 to 8 minutes, until jammy, dark red, and fragrant.",
+   "Pour in the Spanish Bomba rice and stir constantly for 2 minutes, so every grain gets coated in the rich tomato sofrito oil.",
+   "Pour in the warm saffron seafood stock and 1 tsp sea salt. Spread the rice evenly across the pan with a wooden spoon. Do NOT stir the rice again once the stock starts simmering.",
+   "Simmer over medium-high heat for 8 minutes, then turn the heat down to medium-low for 10 minutes, until the liquid is mostly absorbed.",
+   "Nestle the seared prawns, cleaned mussels (hinge side down), and sweet green peas into the rice. Cook covered with foil for 5 minutes, until the mussels pop open.",
+   "To form the socarrat: turn the heat up to high for the final 2 minutes, until you hear crackling and smell toasted caramel rice. Don't burn it. Rest for 5 minutes before garnishing with parsley and lemon wedges."
+  ],
+  "tip": "The cardinal rule of authentic Spanish paella: never stir the rice after the stock goes in. Leaving it undisturbed lets the starches settle and creates that prized crunchy bottom crust, the socarrat.",
+  "alt": "Traditional Spanish seafood paella in pan with saffron bomba rice prawns mussels and crispy socarrat",
+  "notes": [
+   "Use the freshest produce and authentic regional seasonings for the truest expression of Traditional Spanish Seafood Paella.",
+   "Season in thoughtful layers during each cooking phase rather than dumping all salt and spices at the end.",
+   "Rest cooked proteins on a clean cutting board for 5-10 minutes before carving to allow juices to redistribute."
+  ],
+  "mistakes": [
+   "Overcrowding the skillet or baking tray, which leads to steaming rather than high-heat browning.",
+   "Using pre-ground dull spices instead of grinding or blooming fresh whole spices in hot oil."
+  ],
+  "variations": [
+   "Alternative protein or vegetarian option: adapt with paneer, tofu, or seasonal vegetables adjusted for shorter cooking time.",
+   "Lighter touch: reduce cooking oil or butter by one third without compromising core seasoning balance."
+  ],
+  "storage": "Keep leftovers in an airtight container in the refrigerator for up to 3 days. Reheat gently in a covered skillet or oven until heated through."
+ }
+}

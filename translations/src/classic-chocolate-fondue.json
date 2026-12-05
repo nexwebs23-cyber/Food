@@ -1,0 +1,69 @@
+{
+ "id": "classic-chocolate-fondue",
+ "name": "Classic Dark Chocolate Fondue",
+ "desc": "Velvety, glossy dark chocolate fondue made in 10 minutes with heavy cream, vanilla, and a pinch of espresso for New Year's Eve dipping.",
+ "alt": "Glossy melted dark chocolate fondue in a ceramic pot surrounded by fresh strawberries, bananas, marshmallows, and pound cake",
+ "cat": "desserts",
+ "catLabel_en": "Desserts",
+ "servings": "6",
+ "diff_en": "Easy",
+ "time": 15,
+ "extra_en": {
+  "desc": "Velvety, glossy dark chocolate fondue made in 10 minutes with heavy cream, vanilla, and a pinch of espresso for New Year's Eve dipping.",
+  "intro": "A warm pot of dark chocolate fondue in the center of the table turns New Year's Eve dessert into an easy, interactive gathering with almost zero stress. The secret to a glossy, dippable ganache that never seizes is using real chopped bar chocolate (not chocolate chips, which contain stabilizers) and melting it gently into hot heavy cream off the heat. A tiny pinch of salt and espresso powder makes the chocolate taste twice as deep.",
+  "ing": [
+   "300g good-quality dark chocolate (60% to 70% cocoa), finely chopped",
+   "240ml heavy (double) cream",
+   "1 tbsp unsalted butter",
+   "1 tsp pure vanilla extract",
+   "1/4 tsp instant espresso powder (optional)",
+   "1 pinch fine sea salt",
+   "For dipping: fresh strawberries, sliced bananas, pound cake cubes, pretzels, marshmallows"
+  ],
+  "steps": [
+   "Place the finely chopped dark chocolate in a heatproof bowl.",
+   "Heat the heavy cream, espresso powder, and salt in a small saucepan over medium heat until tiny bubbles form around the edges—do not let it boil.",
+   "Pour the hot cream over the chopped chocolate and let it sit undisturbed for 2 minutes to soften the chocolate.",
+   "Stir gently from the center outward with a spatula until completely smooth and glossy. Stir in the butter and vanilla extract until melted.",
+   "Transfer to a warmed ceramic fondue pot over a low tealight candle and serve immediately with bowls of fruit, cake, and pretzels."
+  ],
+  "tip": "Chop the chocolate finely and evenly so it melts completely from the residual heat of the cream without needing direct flame.",
+  "alt": "Glossy melted dark chocolate fondue in a ceramic pot surrounded by fresh strawberries, bananas, marshmallows, and pound cake",
+  "faq": [
+   [
+    "What if I do not own a fondue pot?",
+    "Serve it in a pre-warmed thick ceramic bowl or a mini slow cooker set to 'Warm.' A thick stoneware bowl holds heat for 20 to 30 minutes."
+   ],
+   [
+    "Why did my chocolate fondue get too thick?",
+    "Chocolate thickens as it cools. Whisk in 1 to 2 tablespoons of warm heavy cream or milk to loosen it right back up."
+   ],
+   [
+    "What are the best salty dippers for chocolate fondue?",
+    "Salty pretzel rods, potato chips, and buttery shortbread cookies balance the rich dark chocolate brilliantly."
+   ],
+   [
+    "Can I use milk chocolate instead?",
+    "Yes, but reduce the heavy cream to 180ml since milk chocolate has less cocoa butter and melts thinner than dark chocolate."
+   ],
+   [
+    "How do I keep sliced bananas and apples from browning?",
+    "Toss apple and banana slices lightly in a teaspoon of lemon or orange juice before arranging them on the platter."
+   ]
+  ],
+  "notes": [
+   "Adding a tablespoon of butter right at the end gives the fondue a mirror-like sheen and keeps the texture silky even as it cools slightly."
+  ],
+  "mistakes": [
+   "Using chocolate chips instead of chopped bar chocolate—chips have emulsifiers that make fondue thick and dull.",
+   "Boiling the cream or overheating the chocolate over direct heat, which causes the fat to separate.",
+   "Letting even a drop of water fall into the melted chocolate, which can make it seize."
+  ],
+  "variations": [
+   "Stir in 2 tablespoons of smooth peanut butter or hazelnut spread for a nutty twist.",
+   "Add 1/2 teaspoon of orange zest or 1/4 teaspoon of peppermint extract for a festive holiday note.",
+   "Use half dark chocolate and half milk chocolate if serving young kids who prefer a sweeter dip."
+  ],
+  "storage": "Leftover fondue sets into a rich truffle ganache in the fridge for up to 5 days. Rewarm gently in 15-second microwave bursts or over a bowl of hot water, adding a splash of cream if needed."
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "id": "italian-panettone",
+ "name": "Authentic Italian Holiday Panettone",
+ "desc": "Milanese Christmas sweet bread with a light, airy crumb, citrus zest, vanilla, candied orange, and rum raisins.",
+ "alt": "Tall artisanal golden Italian Panettone cake sliced to show candied orange citron and raisins",
+ "cat": "meetha",
+ "catLabel_en": "Dessert",
+ "servings": "12 people",
+ "diff_en": "Hard",
+ "time": 240,
+ "extra_en": {
+  "desc": "Milanese Christmas sweet bread with a light, airy crumb, citrus zest, vanilla, candied orange, and rum raisins.",
+  "intro": "Panettone takes time and care, but pulling a tall, golden loaf out of your own oven is worth every minute. Made with butter, egg yolks, and slow fermentation, the dough bakes into an airy crumb dotted with candied orange peel and plump rum-soaked raisins. It is soft, fragrant, and keeps well for days.",
+  "ing": [
+   "Strong high-protein bread flour (Manitoba) 4 cups (500g)",
+   "Active dry yeast 2.25 tsp (7g) bloomed in 0.5 cup warm milk",
+   "Granulated sugar 0.66 cup (130g), pure wildflower honey 2 tbsp",
+   "Egg yolks from large eggs 6 yolks, plus 1 whole egg",
+   "Unsalted high-fat European butter softened 180g (0.75 cup)",
+   "Aromatics: Fresh zest of 1 unwaxed orange, zest of 1 lemon, pure vanilla bean paste 1.5 tsp",
+   "Dark seedless raisins soaked in 2 tbsp rum 1 cup (150g)",
+   "Authentic candied orange and citron peel diced 0.75 cup (120g)",
+   "Fine sea salt 1 tsp, melted butter for brushing the crown"
+  ],
+  "steps": [
+   "Prepare the pre-dough (lievito): Whisk bloomed yeast with warm milk and 1 cup flour; cover and ferment in a warm spot for 1 hour until bubbly.",
+   "Transfer pre-dough to a stand mixer fitted with dough hook; add remaining flour, sugar, honey, egg yolks, whole egg, citrus zests, vanilla, and salt; knead for 10 minutes on medium speed.",
+   "Gradually incorporate softened butter, one tablespoon at a time, kneading continuously for 15 minutes until the dough becomes extraordinarily silky, glossy, and elastic (passes the windowpane test).",
+   "Gently fold in the drained rum raisins and candied citrus peel on low speed until evenly distributed.",
+   "Shape dough into a smooth taut ball and place into a traditional 7-inch wide paper Panettone mold. Cover loosely and proof in a warm draft-free spot for 4 to 6 hours until dough crowns over the rim.",
+   "Score a shallow cross (+) on top with a razor blade, place a pat of butter in the center, and bake at 340°F (170°C) for 40 to 45 minutes until golden brown and an internal probe reads 195°F (90°C).",
+   "Immediately insert two long metal skewers through the bottom of the baked loaf and hang it upside down between two chairs for 6 hours to prevent the airy crumb from collapsing."
+  ],
+  "tip": "Slide long skewers through the base of the loaf right after baking and hang it upside down between two pots to cool. The rich dough is so soft that cooling it upright can make the dome collapse.",
+  "alt": "Tall artisanal golden Italian Panettone cake sliced to show candied orange citron and raisins",
+  "faq": [
+   [
+    "Why does authentic Panettone take multiple proofs?",
+    "Panettone is a heavily enriched brioche dough packed with butter and egg yolks. Multiple slow rises are essential to build gluten strength and create its legendary feather-light texture."
+   ],
+   [
+    "Why must Panettone be hung upside down after baking?",
+    "The high butter and egg content makes the hot crumb delicate and airy. Cooling it upright would cause gravity to pull down the dome and compress the interior."
+   ],
+   [
+    "What is Manitoba flour and why is it recommended?",
+    "Manitoba flour is high-protein wheat flour (14%+ gluten) that develops the immense elastic gluten network required to lift heavy butter and dried fruit into a tall dome."
+   ],
+   [
+    "How long does homemade Panettone stay fresh?",
+    "When sealed tightly in a plastic bag, homemade Panettone stays remarkably soft and moist for up to 1 to 2 weeks at room temperature."
+   ],
+   [
+    "Can I make Panettone without alcohol?",
+    "Yes. Simply soak the raisins in warm fresh orange juice or warm water instead of dark rum."
+   ],
+   [
+    "How is Italian Panettone traditionally served?",
+    "Panettone is cut into tall vertical wedges and served at room temperature with sweet mascarpone cream, hot espresso, or sparkling Italian Prosecco."
+   ]
+  ],
+  "notes": [
+   "Use full-fat dairy and fresh whole spices for authentic richness in Authentic Italian Holiday Panettone.",
+   "Measure sweetening carefully; taste hot mixtures slightly warmer than room temperature as perceived sweetness drops upon cooling.",
+   "Use heavy-bottomed cookware to prevent scorching milk solids or sugar syrups."
+  ],
+  "mistakes": [
+   "Cooking over rushing high heat; Authentic Italian Holiday Panettone requires gentle simmering so sugar dissolves cleanly without burning.",
+   "Under-chilling before slicing or serving, which causes desserts to lose crisp or set structure."
+  ],
+  "variations": [
+   "Cardamom & saffron boost: steep crushed saffron threads in 2 tbsp warm milk and fold in at the end.",
+   "Nut substitute: swap almonds or pistachios with toasted cashews or chopped walnuts according to taste."
+  ],
+  "storage": "Store in an airtight container in the refrigerator for up to 4 days. Serve chilled or gently bring to room temperature before enjoying."
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "id": "thai-basil-chicken",
+ "name": "Thai Basil Chicken",
+ "desc": "Fiery minced chicken stir-fried at high heat with fragrant holy basil, garlic, and Thai bird's eye chilies, served over jasmine rice with a crispy fried egg.",
+ "alt": "Sizzling spicy Thai holy basil chicken over jasmine rice topped with crispy fried runny egg",
+ "cat": "world",
+ "catLabel_en": "World Food",
+ "servings": "3 people",
+ "diff_en": "Easy",
+ "time": 20,
+ "extra_en": {
+  "faq": [
+   [
+    "What is the secret to making the best Thai Basil Chicken?",
+    "Honestly, it's about sticking to the technique and the resting times. Use fresh ingredients, keep everything balanced, and follow the step-by-step method as written."
+   ],
+   [
+    "Can I prepare Thai Basil Chicken in advance or freeze leftovers?",
+    "Yes. Leftovers keep in an airtight container in the fridge for up to 3 to 4 days. Reheat gently on low heat or in the oven so the texture stays right."
+   ],
+   [
+    "Can I make a vegetarian or lighter version of Thai Basil Chicken?",
+    "Yes. Swap the meat for firm tofu, mushrooms, paneer, or mixed vegetables, and adjust the cooking times so nothing overcooks."
+   ],
+   [
+    "What is the most common mistake to avoid when cooking Thai Basil Chicken?",
+    "Rushing. Either the heat is too high or the resting step gets skipped. Cook at the recommended temperature and let the flavours come together properly."
+   ],
+   [
+    "What dishes or sides pair best with Thai Basil Chicken?",
+    "It goes beautifully with traditional regional sides, steamed rice, flatbreads, or a fresh salad. Anything that balances the richness a little."
+   ],
+   [
+    "How should I reheat Thai Basil Chicken so it does not dry out?",
+    "Reheat it gently over medium-low heat with a small splash of water or broth, covered with a lid so the steam brings the moisture back."
+   ]
+  ],
+  "desc": "Fiery minced chicken stir-fried at high heat with fragrant holy basil, garlic, and Thai bird's eye chilies, served over jasmine rice with a crispy fried egg.",
+  "intro": "Pad Krapow Gai is Thailand's undisputed national comfort dish, basically the king of Bangkok street food. Minced chicken gets seared over scorching wok heat with holy basil leaves and crushed red chilies, then crowned with that famous Thai-style fried egg with golden, crispy, ruffled edges.",
+  "ing": [
+   "Boneless chicken thighs or breast finely minced 500g (1.1 lbs)",
+   "Fresh Thai holy basil (or Italian sweet basil) leaves 2 packed cups",
+   "Thai bird's eye chilies (prik kee noo) 5 to 7 chilies (adjust to heat preference)",
+   "Fresh garlic cloves 8 cloves",
+   "Oyster sauce 1.5 tbsp",
+   "Light soy sauce 1 tbsp, dark sweet soy sauce (Kecap Manis) 1 tsp",
+   "Fish sauce 1 tbsp",
+   "Granulated sugar 1 tsp, water or chicken broth 2 tbsp",
+   "High-heat cooking oil 3 tbsp",
+   "Large eggs 3 (for Thai crispy fried eggs)",
+   "Steamed jasmine rice for serving"
+  ],
+  "steps": [
+   "Pound the garlic and Thai bird's eye chilies together in a mortar and pestle, into a rough, aromatic paste.",
+   "In a small bowl, whisk together the oyster sauce, light soy sauce, dark soy sauce, fish sauce, sugar, and water.",
+   "Heat 2 tbsp oil in a wok over smoking high heat. Crack in an egg and spoon hot oil over the top until the edges are deeply golden and crispy but the yolk stays runny. Take it out and set it aside.",
+   "In the hot wok, add the garlic-chili paste and stir-fry rapidly for 30 seconds, until fragrant.",
+   "Toss in the minced chicken, breaking it apart with a spatula, and stir-fry for 3 to 4 minutes on high heat, until cooked through.",
+   "Pour in the sauce mixture and toss rapidly for 1 minute, until everything looks glazed.",
+   "Turn the heat off completely, toss in the fresh basil leaves straight away, and fold until they're gently wilted.",
+   "Serve immediately over hot jasmine rice, topped with the crispy fried egg."
+  ],
+  "tip": "Turn the heat off before you fold in the basil. The leftover heat in the wok wilts the leaves in seconds and keeps that fresh, peppery aroma, without turning bitter.",
+  "alt": "Sizzling spicy Thai holy basil chicken over jasmine rice topped with crispy fried runny egg",
+  "notes": [
+   "Use the freshest produce and authentic regional seasonings for the truest expression of Thai Basil Chicken.",
+   "Season in thoughtful layers during each cooking phase rather than dumping all salt and spices at the end.",
+   "Rest cooked proteins on a clean cutting board for 5-10 minutes before carving to allow juices to redistribute."
+  ],
+  "mistakes": [
+   "Overcrowding the skillet or baking tray, which leads to steaming rather than high-heat browning.",
+   "Using pre-ground dull spices instead of grinding or blooming fresh whole spices in hot oil."
+  ],
+  "variations": [
+   "Alternative protein or vegetarian option: adapt with paneer, tofu, or seasonal vegetables adjusted for shorter cooking time.",
+   "Lighter touch: reduce cooking oil or butter by one third without compromising core seasoning balance."
+  ],
+  "storage": "Keep leftovers in an airtight container in the refrigerator for up to 3 days. Reheat gently in a covered skillet or oven until heated through."
+ }
+}

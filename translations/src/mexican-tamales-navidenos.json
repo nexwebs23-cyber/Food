@@ -1,0 +1,77 @@
+{
+ "id": "mexican-tamales-navidenos",
+ "name": "Authentic Mexican Christmas Tamales",
+ "desc": "Homemade Mexican holiday tamales in corn husks, filled with tender pork in red chile sauce and chicken in salsa verde.",
+ "alt": "Steaming Mexican Christmas tamales in corn husks filled with shredded red chile pork and salsa verde",
+ "cat": "world",
+ "catLabel_en": "World Food",
+ "servings": "20 tamales",
+ "diff_en": "Hard",
+ "time": 150,
+ "extra_en": {
+  "desc": "Homemade Mexican holiday tamales in corn husks, filled with tender pork in red chile sauce and chicken in salsa verde.",
+  "intro": "Making tamales for Christmas Eve is a family event in Mexican homes. The corn masa gets beaten with broth and lard until light and spreadable, then smoothed onto softened corn husks with shredded pork in red chile or chicken in salsa verde. Steam the bundles until the husks pull cleanly away.",
+  "ing": [
+   "Dried corn husks (hojas de maíz) 30 husks, soaked in hot water for 1 hour",
+   "Masa Harina for tamales (Maseca) 4 cups (450g)",
+   "Rich pork or chicken broth warm 3 to 3.5 cups",
+   "Pork lard or vegetable shortening whipped 1.25 cups (250g)",
+   "Baking powder 1.5 tsp, fine salt 1.5 tsp",
+   "Red Chile Pork Filling: Cooked shredded pork shoulder 500g (1.1 lbs), ancho chilies 4, guajillo chilies 4, garlic 3 cloves, cumin 1 tsp, oregano 1 tsp",
+   "Salsa Verde Chicken Filling: Cooked shredded chicken 300g, salsa verde 1 cup",
+   "Garnish: Mexican crema, crumbled queso fresco, fresh cilantro"
+  ],
+  "steps": [
+   "Submerge dried corn husks in a deep pot of hot water for 1 hour until pliable; rinse clean and pat dry.",
+   "Make red chile sauce: Deseed dried ancho and guajillo chilies, toast in a dry skillet for 1 minute, boil in water for 10 minutes until soft, then blend with garlic, cumin, oregano, and salt; simmer with shredded pork for 15 minutes.",
+   "Beat the lard in a stand mixer on medium-high speed for 5 minutes until ultra-light and fluffy like whipped frosting.",
+   "Gradually add masa harina, baking powder, and salt, alternating with warm pork broth, beating for 8 minutes until dough is spreadable like peanut butter (passes the float test in water).",
+   "Lay a soaked corn husk flat on a board with tapered end facing you; spread 2 to 3 tablespoons of masa into a thin square over the top half of the husk.",
+   "Spoon 1.5 tablespoons of red chile pork down the center of the masa.",
+   "Fold the sides of the husk together so the masa encases the filling; fold the narrow bottom tail upward, leaving the top open.",
+   "Stand tamales upright (open end up) in a steamer pot lined with extra husks; steam covered over medium heat for 60 to 75 minutes until masa pulls away cleanly from the husk. Rest 10 minutes before unwrapping."
+  ],
+  "tip": "Drop a small spoonful of prepared masa into a cup of cold water. If it floats right to the top, your masa has enough air beaten into it and the steamed tamales will turn out tender.",
+  "alt": "Steaming Mexican Christmas tamales in corn husks filled with shredded red chile pork and salsa verde",
+  "faq": [
+   [
+    "What is a Tamalada and why is it held at Christmas?",
+    "A Tamalada is a traditional holiday tamale-making party where multiple generations of families gather on Christmas Eve to assemble dozens of tamales together with music and celebration."
+   ],
+   [
+    "How do I know when the tamales are fully cooked?",
+    "Remove one tamale and let it cool for 3 minutes. If the corn husk peels away effortlessly without any masa sticking to the leaf, they are perfectly done."
+   ],
+   [
+    "Can I make vegetarian Christmas tamales?",
+    "Yes! Use vegetable shortening instead of lard, vegetable broth instead of chicken broth, and fill with roasted poblano peppers (rajas), sweet corn, and Oaxaca cheese."
+   ],
+   [
+    "Can Christmas tamales be frozen?",
+    "Tamales are the ultimate freezer food! Freeze fully steamed and cooled tamales in ziplock freezer bags for up to 6 months."
+   ],
+   [
+    "What is the best way to reheat frozen tamales?",
+    "Steam them in a steamer pot for 15 minutes, or wrap in a damp paper towel and microwave for 90 seconds to restore moist, tender texture."
+   ],
+   [
+    "What traditional beverage accompanies Christmas tamales in Mexico?",
+    "They are served with warm Mexican spiced hot chocolate (Champurrado) or hot fruit punch spiced with cinnamon and guava (Ponche Navideño)."
+   ]
+  ],
+  "notes": [
+   "Use the freshest produce and authentic regional seasonings for the truest expression of Authentic Mexican Christmas Tamales.",
+   "Season in thoughtful layers during each cooking phase rather than dumping all salt and spices at the end.",
+   "Rest cooked proteins on a clean cutting board for 5-10 minutes before carving to allow juices to redistribute."
+  ],
+  "mistakes": [
+   "Overcrowding the skillet or baking tray, which leads to steaming rather than high-heat browning.",
+   "Using pre-ground dull spices instead of grinding or blooming fresh whole spices in hot oil."
+  ],
+  "variations": [
+   "Alternative protein or vegetarian option: adapt with paneer, tofu, or seasonal vegetables adjusted for shorter cooking time.",
+   "Lighter touch: reduce cooking oil or butter by one third without compromising core seasoning balance."
+  ],
+  "storage": "Keep leftovers in an airtight container in the refrigerator for up to 3 days. Reheat gently in a covered skillet or oven until heated through."
+ }
+}

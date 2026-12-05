@@ -1,0 +1,83 @@
+{
+ "id": "japanese-chicken-katsu-curry",
+ "name": "Japanese Chicken Katsu Curry",
+ "desc": "Crispy golden panko-breaded fried chicken cutlet sliced over steaming Japanese rice, smothered in rich aromatic glossy brown curry sauce.",
+ "alt": "Crispy panko chicken cutlet sliced over rice smothered in rich Japanese curry sauce with ZaikaWorlds logo",
+ "cat": "asian",
+ "catLabel_en": "Asian",
+ "servings": "4 people",
+ "diff_en": "Medium",
+ "time": 40,
+ "extra_en": {
+  "faq": [
+   [
+    "What is the secret to making the best Japanese Chicken Katsu Curry?",
+    "Honestly, it's patience. Follow the technique and the resting times, use fresh ingredients, and keep the balance between the katsu and the curry as written in the method."
+   ],
+   [
+    "Can I prepare Japanese Chicken Katsu Curry in advance or freeze leftovers?",
+    "Yes. Leftovers keep in an airtight container in the fridge for up to 3 to 4 days. Reheat gently, on low heat or in the oven, so the texture stays right."
+   ],
+   [
+    "Can I make a vegetarian or lighter version of Japanese Chicken Katsu Curry?",
+    "Yes, you can swap the meat for firm tofu, mushrooms, paneer or mixed vegetables. Just adjust the cooking times so nothing overcooks."
+   ],
+   [
+    "What is the most common mistake to avoid when cooking Japanese Chicken Katsu Curry?",
+    "Rushing. Either the heat is too high or the resting step gets skipped. Cook it at the recommended temperature and let the flavours come together properly."
+   ],
+   [
+    "What dishes or sides pair best with Japanese Chicken Katsu Curry?",
+    "It goes beautifully with traditional regional sides, steamed rice, flatbreads, or a fresh salad. Anything that cuts through the richness a little."
+   ],
+   [
+    "How should I reheat Japanese Chicken Katsu Curry so it does not dry out?",
+    "Reheat it gently over medium-low heat with a small splash of water or broth, covered with a lid so the steam brings the moisture back."
+   ]
+  ],
+  "desc": "Crispy golden panko-breaded fried chicken cutlet sliced over steaming Japanese rice, smothered in rich aromatic glossy brown curry sauce.",
+  "intro": "Katsu Curry is one of Japan's most comforting dishes, found everywhere from Tokyo alleys to train station eateries. Chicken gets coated in delicate panko breadcrumbs and fried until shatteringly crisp, then served over warm short-grain rice with a thick, mildly spiced vegetable curry sauce poured over.",
+  "ing": [
+   "Boneless skinless chicken breasts or thighs 4 cutlets (600g)",
+   "Japanese panko breadcrumbs 2 cups",
+   "All-purpose flour 0.5 cup",
+   "Eggs beaten 2 large",
+   "Japanese curry roux blocks (S&B Golden Curry or homemade) 100g",
+   "Onions thinly sliced 2 medium",
+   "Carrots cut into bite-size rolling wedges 1 large",
+   "Potatoes peeled and cubed 2 medium",
+   "Chicken stock or dashi broth 4 cups",
+   "Grated apple or honey 1 tbsp",
+   "Soy sauce 1 tbsp, Worcester sauce 1 tbsp",
+   "Cooking oil for shallow or deep frying",
+   "Steamed short-grain rice and red pickled fukujinzuke for serving"
+  ],
+  "steps": [
+   "In a medium pot, heat 1 tbsp oil over medium heat. Sauté the sliced onions slowly for 10 minutes, until soft and caramelized golden.",
+   "Add the carrot wedges and potato cubes and sauté for 3 minutes. Pour in the chicken stock, bring to a boil, skim off the foam, then cover and simmer for 15 minutes until the vegetables are fork-tender.",
+   "Turn off the heat. Break the curry roux blocks into the pot and stir until they've dissolved completely.",
+   "Stir in the grated apple, soy sauce and Worcestershire sauce. Return to low heat and simmer uncovered for 8 minutes, stirring often, until the sauce is thick and glossy.",
+   "Pound the chicken cutlets to an even 1/2-inch thickness. Season both sides with salt and black pepper.",
+   "Dredge the cutlets in flour, shaking off the excess. Dip in beaten egg, then press firmly into the panko breadcrumbs until evenly coated.",
+   "Heat 1 inch of oil in a wide skillet to 175°C (350°F). Fry the cutlets for 4 to 5 minutes, flipping once, until golden brown and cooked through (165°F internal).",
+   "Drain on a wire rack for 2 minutes, then slice diagonally into 1-inch strips.",
+   "Portion warm steamed rice onto deep plates. Place the sliced katsu on top, ladle the warm curry sauce over half the cutlet, and garnish with pickled fukujinzuke."
+  ],
+  "tip": "Rest the fried katsu on a wire rack, not paper towels. It keeps the bottom panko crunch airy before the warm curry sauce goes over.",
+  "alt": "Crispy panko chicken cutlet sliced over rice smothered in rich Japanese curry sauce with ZaikaWorlds logo",
+  "notes": [
+   "Brown onions slowly until evenly hazelnut golden; unevenly charred onions turn curry gravy bitter.",
+   "Bhunai (sautéing the masala until oil separates) is the non-negotiable step that develops true depth and mellows raw spice pungency.",
+   "Use bone-in meat pieces for gravies as marrow and gelatin yield rich, silky body that boneless meat lacks."
+  ],
+  "mistakes": [
+   "Adding cold tap water to simmering curry; always use warm or boiling water to keep cooking temperature steady.",
+   "Over-stirring tender braised meat towards the end, which shreds cooked pieces into the sauce."
+  ],
+  "variations": [
+   "Extra velvety: whisk 2 tbsp heavy cream or cashew paste into the gravy during the final 5 minutes of simmering.",
+   "Adjust spice: slit whole green chillies for fragrant aroma without raising sharp fiery heat."
+  ],
+  "storage": "Curries taste even better the next day as spices infuse into the gravy. Refrigerate airtight for up to 4 days. Reheat slowly in a covered pot over medium-low heat with a splash of hot water."
+ }
+}

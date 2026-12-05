@@ -1,0 +1,68 @@
+{
+ "id": "christmas-peppermint-bark",
+ "name": "Homemade Peppermint Bark",
+ "desc": "Crisp, snappy layers of dark chocolate and creamy white chocolate infused with cool peppermint and topped with crushed candy canes.",
+ "alt": "Shards of layered dark and white chocolate peppermint bark topped with crushed candy canes",
+ "cat": "desserts",
+ "catLabel_en": "Desserts",
+ "servings": "16",
+ "diff_en": "Easy",
+ "time": 25,
+ "extra_en": {
+  "desc": "Crisp, snappy layers of dark chocolate and creamy white chocolate infused with cool peppermint and topped with crushed candy canes.",
+  "intro": "Homemade peppermint bark takes barely twenty minutes of hands-on time and tastes miles better than store-bought tins. The only trick that separates clean, unified shards from bark that splits into two separate sheets is temperature: let the dark chocolate layer set until just firm to the touch—not rock-hard cold from the freezer—and make sure the melted white chocolate has cooled slightly before spreading it over top.",
+  "ing": [
+   "300g good-quality dark or semisweet chocolate (60% cocoa), finely chopped",
+   "300g good-quality white chocolate (with real cocoa butter), finely chopped",
+   "1/2 tsp pure peppermint extract (divided)",
+   "1 tsp neutral vegetable oil or coconut oil (optional, for smooth spreading)",
+   "8 standard peppermint candy canes, unwrapped and coarsely crushed"
+  ],
+  "steps": [
+   "Line a 23x33cm baking sheet with parchment paper or foil, smoothing out any wrinkles. Put the candy canes in a zip-top bag and crush them with a rolling pin into small pieces (sift out the finest powder if you prefer clean crunch).",
+   "Melt the chopped dark chocolate gently in a heatproof bowl set over a pan of barely simmering water (double boiler), stirring until smooth. Remove from heat and stir in 1/4 teaspoon of peppermint extract.",
+   "Pour the dark chocolate onto the lined pan and spread into an even 3mm layer with an offset spatula. Let it sit at cool room temperature (or in the fridge for 10 minutes) until just set—firm to a light touch, not icy hard.",
+   "Melt the white chocolate the same gentle way (white chocolate scorches easily, so keep the heat very low). Remove from heat, stir in the remaining 1/4 teaspoon peppermint extract, and let cool for 3 minutes until barely warm.",
+   "Pour the white chocolate over the set dark chocolate and spread quickly and gently. Immediately scatter the crushed candy canes over the top and press them in very lightly. Let set completely at room temperature for 1 to 2 hours, then break into rustic shards."
+  ],
+  "tip": "Never chill the dark chocolate layer until ice-cold before adding the white chocolate—the temperature shock is what makes the two layers separate when you snap it.",
+  "alt": "Shards of layered dark and white chocolate peppermint bark topped with crushed candy canes",
+  "faq": [
+   [
+    "Why did my peppermint bark layers separate?",
+    "This happens when the bottom dark chocolate is chilled too cold before the white layer goes on. Let the bottom set just until firm, not rock-hard."
+   ],
+   [
+    "Can I use chocolate chips instead of chopped bars?",
+    "Chopped baking bars melt much smoother and have a better snap, though good-quality chips work if you stir in 1/2 teaspoon of coconut oil."
+   ],
+   [
+    "How do I crush candy canes without making a mess?",
+    "Place unwrapped candy canes inside a heavy-duty freezer bag wrapped in a kitchen towel and tap gently with a rolling pin."
+   ],
+   [
+    "Why did my white chocolate seize?",
+    "White chocolate burns at a much lower temperature than dark chocolate. Melt it over barely warm water and pull it off the heat while a few small chunks remain to melt by stirring."
+   ],
+   [
+    "Is peppermint bark gluten-free?",
+    "Yes, as long as your chocolate bars and candy canes are certified gluten-free."
+   ]
+  ],
+  "notes": [
+   "Check the white chocolate ingredient label and choose a bar that lists 'cocoa butter' rather than palm oil—it melts smoother and tastes clean.",
+   "Use pure peppermint extract, not mint extract (which contains spearmint and tastes like toothpaste)."
+  ],
+  "mistakes": [
+   "Overheating white chocolate, which turns it clumpy and grainy instantly.",
+   "Spreading hot white chocolate onto dark chocolate, melting the two layers into a muddy swirl.",
+   "Using water-based food coloring or letting steam drip into the melted chocolate."
+  ],
+  "variations": [
+   "Use milk chocolate for the base layer if you prefer a sweeter, milder bark.",
+   "Swirl 2 tablespoons of melted dark chocolate over the white layer with a toothpick before adding candy canes.",
+   "Sprinkle a pinch of flaky sea salt alongside the crushed candy canes."
+  ],
+  "storage": "Store in an airtight tin in a cool, dry place for up to 2 weeks. Avoid storing in a humid fridge if possible, as condensation can make the candy canes sticky."
+ }
+}

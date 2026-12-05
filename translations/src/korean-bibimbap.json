@@ -1,0 +1,76 @@
+{
+ "id": "korean-bibimbap",
+ "name": "Authentic Korean Dolsot Bibimbap",
+ "desc": "Sizzling Korean rice bowl layered with seasoned namul vegetables, marinated bulgogi beef, a golden fried egg, crispy rice crust, and spicy sweet gochujang bibimbap sauce.",
+ "alt": "Sizzling Korean dolsot bibimbap stone bowl with bulgogi beef rainbow vegetables egg and gochujang",
+ "cat": "world",
+ "catLabel_en": "World Food",
+ "servings": "4 people",
+ "diff_en": "Medium",
+ "time": 40,
+ "extra_en": {
+  "faq": [
+   [
+    "What if I don't own a Korean stone dolsot bowl?",
+    "A heavy cast-iron skillet is the best alternative! Coat the bottom with toasted sesame oil, spread the rice evenly, and heat over medium heat until you get a sizzling crispy rice crust."
+   ],
+   [
+    "How do I eat bibimbap properly?",
+    "Add as much gochujang chili sauce as you like, break the soft egg yolk, and mix everything together vigorously with a spoon, until every rice grain is coated in sauce and toppings."
+   ],
+   [
+    "Can I make vegetarian bibimbap?",
+    "Bibimbap is naturally vegetarian-friendly! Skip the bulgogi beef and add pan-seared crispy tofu, king oyster mushrooms, or seasoned avocado."
+   ],
+   [
+    "Is the egg yolk safe to eat raw in dolsot bibimbap?",
+    "In a piping-hot stone pot, the intense heat of the bowl cooks the egg as you mix it into the sizzling rice. If you're using a normal bowl, fry the egg sunny-side up first."
+   ],
+   [
+    "What is nurungji in bibimbap?",
+    "Nurungji is the crunchy, golden, toasted layer of rice that forms at the bottom of the sizzling pot. It's highly prized for its nutty flavor and crunch."
+   ],
+   [
+    "How long can the prepared namul vegetables be stored?",
+    "Each seasoned vegetable side dish keeps in the fridge in separate airtight containers for up to 4 to 5 days. That makes bibimbap fantastic for weekly meal prep."
+   ]
+  ],
+  "desc": "Sizzling Korean rice bowl layered with seasoned namul vegetables, marinated bulgogi beef, a golden fried egg, crispy rice crust, and spicy sweet gochujang bibimbap sauce.",
+  "intro": "Nourishing and universally adored, Korean Dolsot Bibimbap (mixed rice with meat and assorted vegetables) is Korea's crowning culinary jewel. Steamed short-grain rice sizzles inside a blazing hot granite stone pot (dolsot) coated in toasted sesame oil, creating a crackling golden rice crust (nurungji). It's crowned with a rainbow of seasoned sautéed namul vegetables, savory soy-marinated bulgogi beef, and a golden runny egg, and it all comes to life when mixed tableside with a punchy crimson gochujang chili sauce.",
+  "ing": [
+   "Cooked short-grain Korean white rice 4 cups warm",
+   "Beef sirloin or ribeye thinly sliced (Bulgogi style) 300g (10 oz)",
+   "Bulgogi marinade: Soy sauce 2 tbsp, brown sugar 1 tbsp, toasted sesame oil 1 tbsp, minced garlic 1 tbsp, black pepper",
+   "Namul Vegetables: Fresh baby spinach 200g, soybean sprouts (kongnamul) 200g, medium carrots julienned 2, zucchini julienned 1, shiitake mushrooms sliced 6",
+   "Sesame oil and garlic for sautéing vegetables, toasted sesame seeds 2 tbsp",
+   "Large eggs 4 (sunny-side up or raw yolk for piping hot stone bowls)",
+   "Signature Bibimbap Sauce: Korean red pepper paste (gochujang) 3 tbsp, toasted sesame oil 1.5 tbsp, sugar 1 tbsp, honey 1 tsp, water 1 tbsp, rice vinegar 1 tsp, minced garlic 1 tsp"
+  ],
+  "steps": [
+   "In a bowl, toss the sliced beef with soy sauce, brown sugar, sesame oil, garlic, and black pepper. Marinate for 15 minutes.",
+   "Blanch the spinach and bean sprouts separately in boiling salted water for 1 minute. Squeeze out the excess water, then season each one separately with a drizzle of sesame oil, a pinch of salt, and minced garlic.",
+   "Sauté the julienned carrots, zucchini, and shiitake mushrooms separately in a skillet with a drop of sesame oil and a pinch of salt, for 2 minutes, until tender-crisp.",
+   "Sear the marinated bulgogi beef in the skillet over high heat for 3 to 4 minutes, until deeply caramelized.",
+   "Whisk all the Bibimbap sauce ingredients (gochujang, sesame oil, sugar, honey, vinegar, garlic, water) in a small bowl, until silky smooth.",
+   "Prepare the dolsot (or a heavy cast-iron skillet): brush the inside with 1 tbsp sesame oil, press the cooked rice firmly into the bottom, and heat over medium heat for 5 minutes, until you hear the rice crackling into a golden crust.",
+   "Arrange the seasoned vegetables and beef in colorful radiating segments over the sizzling rice bed.",
+   "Place a sunny-side-up egg in the center, sprinkle generously with toasted sesame seeds, spoon the gochujang sauce on top, and serve sizzling hot, ready to mix before eating!"
+  ],
+  "tip": "Coating the hot stone bowl or cast-iron skillet generously with toasted sesame oil is what creates that legendary crispy toasted rice crust (nurungji) at the bottom. It's what makes dolsot bibimbap irresistible.",
+  "alt": "Sizzling Korean dolsot bibimbap stone bowl with bulgogi beef rainbow vegetables egg and gochujang",
+  "notes": [
+   "Use the freshest produce and authentic regional seasonings for the truest expression of Authentic Korean Dolsot Bibimbap.",
+   "Season in thoughtful layers during each cooking phase rather than dumping all salt and spices at the end.",
+   "Rest cooked proteins on a clean cutting board for 5-10 minutes before carving to allow juices to redistribute."
+  ],
+  "mistakes": [
+   "Overcrowding the skillet or baking tray, which leads to steaming rather than high-heat browning.",
+   "Using pre-ground dull spices instead of grinding or blooming fresh whole spices in hot oil."
+  ],
+  "variations": [
+   "Alternative protein or vegetarian option: adapt with paneer, tofu, or seasonal vegetables adjusted for shorter cooking time.",
+   "Lighter touch: reduce cooking oil or butter by one third without compromising core seasoning balance."
+  ],
+  "storage": "Keep leftovers in an airtight container in the refrigerator for up to 3 days. Reheat gently in a covered skillet or oven until heated through."
+ }
+}

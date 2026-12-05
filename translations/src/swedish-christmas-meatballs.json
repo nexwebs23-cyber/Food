@@ -1,0 +1,79 @@
+{
+ "id": "swedish-christmas-meatballs",
+ "name": "Swedish Christmas Meatballs",
+ "desc": "Tender pork and beef meatballs in a rich cream sauce, served with lingonberry jam and buttery mashed potatoes.",
+ "alt": "Swedish meatballs in creamy gravy served with lingonberry jam and mashed potatoes",
+ "cat": "world-food",
+ "catLabel_en": "World Food",
+ "servings": "6",
+ "diff_en": "Easy",
+ "time": 50,
+ "extra_en": {
+  "desc": "Tender pork and beef meatballs in a rich cream sauce, served with lingonberry jam and buttery mashed potatoes.",
+  "intro": "Swedish meatballs, or kottbullar, are on the Christmas table in virtually every Swedish home. The blend of pork and beef keeps them moist, and the allspice and nutmeg give them that distinctly Scandinavian warmth. The cream gravy is simple but rich, and the lingonberry jam cuts through it perfectly. These are comfort food at their very best and they reheat well the next day, which at Christmas is always useful.",
+  "ing": [
+   "500g minced pork",
+   "250g minced beef",
+   "1 small onion, grated",
+   "1 egg",
+   "80ml double cream",
+   "60g breadcrumbs",
+   "1 tsp ground allspice",
+   "1/2 tsp ground nutmeg",
+   "Salt and white pepper",
+   "2 tbsp butter for frying",
+   "400ml beef stock",
+   "150ml double cream for sauce",
+   "1 tbsp plain flour"
+  ],
+  "steps": [
+   "Mix the breadcrumbs with 80ml cream and leave to soak for 5 minutes. Add the minced pork and beef, grated onion, egg, allspice, nutmeg, salt and white pepper. Mix well with your hands until everything is combined.",
+   "Wet your hands and roll the mixture into small balls about 3cm across. Place them on a plate as you go.",
+   "Melt the butter in a large frying pan over medium heat. Fry the meatballs in batches for 8 to 10 minutes, turning occasionally, until browned all over and cooked through. Set aside.",
+   "Pour off most of the fat, leaving about a tablespoon in the pan. Sprinkle in the flour and stir for 1 minute. Pour in the beef stock gradually, stirring to avoid lumps. Bring to a simmer, then stir in the cream. Season and simmer for 3 to 4 minutes.",
+   "Return the meatballs to the pan, coat in the sauce, and heat through for 2 minutes. Serve with lingonberry jam and mashed potatoes."
+  ],
+  "tip": "Keeping your hands damp while rolling stops the mixture sticking. Roll all the meatballs before you start frying so they go into the pan at the same size and cook evenly.",
+  "alt": "Swedish meatballs in creamy gravy served with lingonberry jam and mashed potatoes",
+  "faq": [
+   [
+    "Can I use all beef instead of pork and beef?",
+    "You can, but all-beef meatballs tend to be firmer. The pork adds fat and keeps them tender. All-beef is fine as a substitution but the texture is slightly different."
+   ],
+   [
+    "What is lingonberry jam and where do I find it?",
+    "It is a tart Scandinavian berry jam, similar to cranberry sauce but less sweet. IKEA stocks it and many supermarkets carry it in the world foods section."
+   ],
+   [
+    "Can I make these ahead and freeze them?",
+    "Yes. Freeze the cooked meatballs without the sauce. Thaw overnight and reheat in the sauce when needed."
+   ],
+   [
+    "How do I keep the meatballs from falling apart?",
+    "The soaked breadcrumbs and egg bind everything together. Make sure the breadcrumbs are fully soaked before mixing and do not overwork the mixture."
+   ],
+   [
+    "What spices go in Swedish meatballs?",
+    "Allspice and nutmeg are the traditional spices. Some recipes add white pepper and a little ground ginger too."
+   ],
+   [
+    "Can I cook them in the oven instead of frying?",
+    "Yes, bake at 200C for 15 to 18 minutes, turning once halfway through. You will get less browning but it is easier for large batches."
+   ]
+  ],
+  "notes": [
+   "A 2:1 ratio of minced pork to beef keeps meatballs juicy while retaining enough structure to hold their spherical shape.",
+   "Freshly ground allspice and white pepper provide the signature Scandinavian holiday aroma that pre-ground powders lose quickly.",
+   "Double cream soaked breadcrumbs (panade) are non-negotiable; they prevent proteins from seizing tight during frying."
+  ],
+  "mistakes": [
+   "Overworking the meat mixture. Stir just until combined or meatballs turn tough and rubbery.",
+   "Crowding the frying pan. Meatballs steam in their own juices instead of developing a deep browned crust."
+  ],
+  "variations": [
+   "Turkey meatballs: swap pork and beef for dark ground turkey leg meat; add 1 tbsp melted butter to maintain fat levels.",
+   "Gluten-free: swap breadcrumbs with equal volume of cooked mashed potatoes or certified gluten-free oats."
+  ],
+  "storage": "Cooked meatballs in gravy keep in the fridge for up to 3 days in an airtight container. Reheat gently in a saucepan over low heat with a splash of milk or beef stock. Freeze without gravy for up to 2 months."
+ }
+}

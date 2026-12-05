@@ -1,0 +1,72 @@
+{
+ "id": "puerto-rican-coquito",
+ "name": "Traditional Puerto Rican Coquito",
+ "desc": "Rich, silky Puerto Rican coconut holiday drink spiced with cinnamon, nutmeg, clove, and vanilla—chilled overnight for Christmas and New Year.",
+ "alt": "Chilled glass tumblers of creamy Puerto Rican Coquito dusted with cinnamon and garnished with cinnamon sticks",
+ "cat": "drinks",
+ "catLabel_en": "Drinks",
+ "servings": "10",
+ "diff_en": "Easy",
+ "time": 15,
+ "extra_en": {
+  "desc": "Rich, silky Puerto Rican coconut holiday drink spiced with cinnamon, nutmeg, clove, and vanilla—chilled overnight for Christmas and New Year.",
+  "intro": "Coquito is the undisputed holiday drink of Puerto Rico, poured from Thanksgiving right through New Year's Day and Three Kings' Day. Think of it as eggnog's silkier, tropical cousin—made with coconut milk, cream of coconut, evaporated milk, and sweetened condensed milk, all steeped with warm whole spices. Making a quick spiced tea base first infuses the drink with real cinnamon and clove aroma instead of gritty ground spice.",
+  "ing": [
+   "1 can (400ml) full-fat coconut milk",
+   "1 can (425g) cream of coconut (such as Coco Lopez)",
+   "1 can (354ml) evaporated milk",
+   "1 can (396g) sweetened condensed milk",
+   "120ml water",
+   "2 whole cinnamon sticks",
+   "4 whole cloves",
+   "1 whole star anise",
+   "1 tbsp pure vanilla extract",
+   "1/2 tsp freshly grated nutmeg, plus ground cinnamon for garnish"
+  ],
+  "steps": [
+   "Simmer the water, cinnamon sticks, cloves, and star anise in a small saucepan for 8 minutes until fragrant and amber-colored. Strain out the whole spices and let the spiced tea cool completely.",
+   "In a blender, combine the coconut milk, cream of coconut, evaporated milk, sweetened condensed milk, cooled spice tea, vanilla extract, and grated nutmeg.",
+   "Blend on medium speed for 45 seconds until completely smooth, creamy, and lightly frothy.",
+   "Pour into clean glass bottles, drop a fresh cinnamon stick into each bottle if desired, and seal tightly.",
+   "Refrigerate for at least 6 hours—or ideally overnight—so the flavors meld and the drink thickens. Shake well before pouring into chilled glasses and dusting with cinnamon."
+  ],
+  "tip": "Shake the bottle thoroughly every time before pouring, as natural coconut fat rises to the top when chilled.",
+  "alt": "Chilled glass tumblers of creamy Puerto Rican Coquito dusted with cinnamon and garnished with cinnamon sticks",
+  "faq": [
+   [
+    "What is the difference between coconut milk and cream of coconut?",
+    "Coconut milk is unsweetened and pourable; cream of coconut (like Coco Lopez) is thick and heavily sweetened. Using both gives Coquito its signature velvety body."
+   ],
+   [
+    "Does traditional Coquito contain eggs?",
+    "Some older family recipes include egg yolks, but most modern Puerto Rican households make it egg-free so it stays fresh longer in the fridge."
+   ],
+   [
+    "Can I make Coquito dairy-free?",
+    "Yes. Swap evaporated milk for extra coconut milk and use sweetened condensed coconut milk instead of dairy condensed milk."
+   ],
+   [
+    "Why did my Coquito separate in the fridge?",
+    "That is completely normal because coconut fat solidifies when cold. A vigorous 10-second shake brings it right back to smooth."
+   ],
+   [
+    "Can I serve Coquito over ice?",
+    "It is traditionally served neat in small chilled glasses so ice does not dilute its creamy texture."
+   ]
+  ],
+  "notes": [
+   "This version is completely egg-free and alcohol-free so everyone at the holiday table can enjoy it; adults who prefer the traditional spirited version can stir 1 to 2 tablespoons of white or spiced rum directly into their glass."
+  ],
+  "mistakes": [
+   "Using unsweetened coconut cream instead of sweetened cream of coconut, which leaves the drink too thin and less rich.",
+   "Serving it right after blending without chilling—Coquito needs cold resting time to thicken properly.",
+   "Adding too much ground cinnamon directly to the blender, which creates a gritty texture."
+  ],
+  "variations": [
+   "Add 1/2 cup of roasted pistachio butter to the blender for a popular Pistachio Coquito.",
+   "Blend in 3 tablespoons of unsweetened cocoa powder for a rich Chocolate Coquito.",
+   "Add a splash of aged Puerto Rican rum per glass for an adult New Year's Eve toast."
+  ],
+  "storage": "Keeps in sealed glass bottles in the refrigerator for up to 2 weeks. Always shake well before serving."
+ }
+}

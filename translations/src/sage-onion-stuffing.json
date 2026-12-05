@@ -1,0 +1,73 @@
+{
+ "id": "sage-onion-stuffing",
+ "name": "Sage and Onion Stuffing",
+ "desc": "Classic holiday sage and onion stuffing baked in a dish until crisp and golden on top, soft and deeply savory inside.",
+ "alt": "Golden-brown baked sage and onion stuffing with crisp herbs in a rustic ceramic dish",
+ "cat": "world-food",
+ "catLabel_en": "World Food",
+ "servings": "8",
+ "diff_en": "Easy",
+ "time": 55,
+ "extra_en": {
+  "desc": "Classic holiday sage and onion stuffing baked in a dish until crisp and golden on top, soft and deeply savory inside.",
+  "intro": "Good stuffing does not need to be baked inside a bird—in fact, baking it separately in a buttered ceramic dish gives you far more of those crisp, toasted edges everyone fights over. The whole dish rests on two simple habits: sweating the onions slowly in butter until they turn sweet and translucent, and using stale, dry bread cubes so they soak up the herbed stock without turning into mush.",
+  "ing": [
+   "400g day-old country white or sourdough bread, cut into 2cm cubes",
+   "85g unsalted butter, plus extra for greasing",
+   "2 large yellow onions, finely diced",
+   "2 celery stalks, finely diced",
+   "3 garlic cloves, minced",
+   "3 tbsp fresh sage leaves, finely chopped",
+   "2 tbsp fresh flat-leaf parsley, chopped",
+   "350ml warm vegetable or chicken stock",
+   "1 large egg, lightly beaten",
+   "1 tsp fine sea salt and 1/2 tsp cracked black pepper"
+  ],
+  "steps": [
+   "If your bread is fresh, spread the cubes on a baking sheet and dry them in a 150C oven for 15 minutes until crisp on the outside, then cool.",
+   "Preheat the oven to 190C (170C fan) and butter a 20x30cm baking dish. Melt the butter in a large skillet over medium-low heat.",
+   "Add the diced onions and celery with a pinch of salt. Cook gently for 12 to 15 minutes, stirring often, until completely soft and sweet without browning.",
+   "Stir in the garlic, chopped sage, and parsley and cook for 2 minutes until fragrant. Transfer to a large bowl with the dried bread cubes.",
+   "Whisk the beaten egg into the warm stock, then pour gradually over the bread mixture, tossing gently until evenly moistened. Spread into the baking dish, dot with a little butter, and bake uncovered for 35 to 40 minutes until deeply golden and crisp on top."
+  ],
+  "tip": "Add the stock a little at a time—different breads absorb different amounts of liquid. You want the cubes damp all the way through, never swimming in a puddle.",
+  "alt": "Golden-brown baked sage and onion stuffing with crisp herbs in a rustic ceramic dish",
+  "faq": [
+   [
+    "Can I assemble sage and onion stuffing the day before?",
+    "Yes. Assemble it in the baking dish, cover tightly, and refrigerate overnight. Pull it out 30 minutes before baking and add 5 to 10 extra minutes to the oven time."
+   ],
+   [
+    "What is the best bread for stuffing?",
+    "A crusty country loaf, sourdough, or rustic white bread cut into cubes and left out overnight works best."
+   ],
+   [
+    "Can I use dried sage instead of fresh?",
+    "Yes, use 1 tablespoon of rubbed dried sage instead of 3 tablespoons of fresh, and bloom it in the warm butter with the onions."
+   ],
+   [
+    "How do I keep stuffing from drying out?",
+    "Make sure the bread cubes are evenly moistened before baking; if the top browns too quickly, lay a loose sheet of foil over it for the last 10 minutes."
+   ],
+   [
+    "Is this recipe vegetarian?",
+    "Yes, simply use vegetable stock and it is 100% vegetarian."
+   ]
+  ],
+  "notes": [
+   "Fresh sage makes a huge difference here; dried sage can taste dusty and overpowering if used in the same quantity.",
+   "Baking the stuffing uncovered from start to finish gives you a crunchy top crust while the bottom stays tender."
+  ],
+  "mistakes": [
+   "Using fresh, soft sandwich bread, which collapses into a heavy paste as soon as the stock hits it.",
+   "Rushing the onions over high heat instead of softening them slowly in butter.",
+   "Packing the stuffing down tightly into the dish—pile it in loosely so hot air circulates and crisps the corners."
+  ],
+  "variations": [
+   "Fold in 100g of toasted chopped chestnuts or pecans before baking for classic British Christmas texture.",
+   "Add 1 diced tart apple (like Granny Smith) along with the onions for subtle sweetness.",
+   "Brown 250g of herbed sausage meat before sweating the onions for a meatier stuffing."
+  ],
+  "storage": "Store leftovers covered in the fridge for up to 3 days. Reheat uncovered at 180C for 15 minutes so the top crisps back up."
+ }
+}

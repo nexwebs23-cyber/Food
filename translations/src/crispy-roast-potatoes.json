@@ -1,0 +1,71 @@
+{
+ "id": "crispy-roast-potatoes",
+ "name": "Crispy Golden Roast Potatoes",
+ "desc": "Floury potatoes parboiled until fluffy, roughed up at the edges, and roasted in hot fat until shatteringly crispy.",
+ "alt": "Crispy golden roast potatoes on a baking tray scattered with rosemary and sea salt",
+ "cat": "world-food",
+ "catLabel_en": "World Food",
+ "servings": "6",
+ "diff_en": "Easy",
+ "time": 90,
+ "extra_en": {
+  "desc": "Floury potatoes parboiled until fluffy, roughed up at the edges, and roasted in hot fat until shatteringly crispy.",
+  "intro": "Crispy roast potatoes are non-negotiable at a British Christmas dinner. Everyone has an opinion on the method and the fat. Goose fat gives the best flavour but vegetable oil or duck fat both work well. The two things that actually matter are using a floury potato variety and roughing up the surface after parboiling. Those rough, chalky edges are where the crispiness comes from.",
+  "ing": [
+   "1.5kg Maris Piper or King Edward potatoes, peeled and cut into large chunks",
+   "4 tbsp goose fat or vegetable oil",
+   "1 head garlic, broken into unpeeled cloves",
+   "4 sprigs fresh rosemary",
+   "Flaky sea salt",
+   "Black pepper"
+  ],
+  "steps": [
+   "Preheat the oven to 220C (200C fan). Put a large roasting tin with the goose fat or oil in the oven to heat up.",
+   "Bring a large pot of well-salted water to the boil. Add the potato chunks and parboil for 8 to 10 minutes until the outside is just beginning to soften. Drain well.",
+   "Return the potatoes to the empty pot and shake it vigorously with the lid on for 10 seconds. This roughs up the edges. Season with salt and pepper.",
+   "Very carefully tip the potatoes into the hot fat. Turn them to coat each one and arrange them cut-side down in a single layer. Scatter over the garlic and rosemary.",
+   "Roast for 45 to 55 minutes, turning once halfway through, until deep golden and crisp all over. Drain on paper towel for 2 minutes, season with flaky salt, and serve immediately."
+  ],
+  "tip": "The fat must be smoking hot when the potatoes go in. If the fat is not hot enough the potatoes absorb it and go greasy instead of crispy. Heat the fat in the oven for at least 10 minutes before adding the potatoes.",
+  "alt": "Crispy golden roast potatoes on a baking tray scattered with rosemary and sea salt",
+  "faq": [
+   [
+    "What is the best potato for roasting?",
+    "Maris Piper and King Edward are the British standard. They are floury and high in starch, which gives fluffy insides and crispy outsides. Waxy potatoes do not crisp as well."
+   ],
+   [
+    "What fat is best for roast potatoes?",
+    "Goose fat gives the best flavour and crispiness. Duck fat is a close second. Good vegetable oil works well and keeps them vegan."
+   ],
+   [
+    "Why are my roast potatoes not crispy?",
+    "Usually the fat was not hot enough, the potatoes were not roughed up enough after parboiling, or the tray was overcrowded. Give them space so they roast rather than steam."
+   ],
+   [
+    "Can I parboil them the day before?",
+    "Yes. Parboil, rough up, and cool completely. Keep them uncovered in the fridge overnight. The surface dries out further which helps them crisp better the next day."
+   ],
+   [
+    "How long do roast potatoes take?",
+    "At 220C, 45 to 55 minutes is typical. Turn them once at the halfway point and do not rush them. They should be deep golden, not pale."
+   ],
+   [
+    "Can I freeze roast potatoes?",
+    "Freeze them after parboiling and roughing up, before roasting. Spread out on a tray to freeze, then bag up. Roast from frozen at 220C for 55 to 60 minutes."
+   ]
+  ],
+  "notes": [
+   "High-starch floury potatoes like Maris Piper, King Edward, or Russet are required. Waxy salad potatoes will never turn glass-crispy.",
+   "Goose fat or beef dripping produces legendary crisp crust, but duck fat or high-smoke-point sunflower oil works cleanly too."
+  ],
+  "mistakes": [
+   "Under-parboiling. Potatoes need to be cooked until fork-tender around exterior edges so roughing them creates thick starch paste.",
+   "Putting potatoes into lukewarm fat. The roasting pan fat must be smoking hot before potatoes hit the tray."
+  ],
+  "variations": [
+   "Garlic-rosemary confit: toss roasted spuds with finely minced fresh rosemary, thyme, and grated fresh garlic in the final 5 minutes.",
+   "Spiced roasties: toss parboiled spuds in 1/2 tsp turmeric, smoked paprika, and sea salt before hitting the hot dripping."
+  ],
+  "storage": "Do not cover hot roast potatoes or trapped steam softens the crust. Refrigerate leftovers uncovered on a wire rack for 3 days. Re-crisp in an air fryer at 200°C for 6 minutes."
+ }
+}

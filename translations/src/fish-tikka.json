@@ -1,0 +1,75 @@
+{
+ "id": "fish-tikka",
+ "name": "Tandoori Fish Tikka",
+ "desc": "Firm boneless fish fillets marinated in tandoori spices, ajwain (carom seeds), mustard oil, thick yogurt, and lemon juice, grilled with a smoky charred edge.",
+ "alt": "Charred Tandoori Fish Tikka cubes with lemon and ZaikaWorlds logo",
+ "cat": "fish",
+ "catLabel_en": "Fish Dishes",
+ "servings": "4 log",
+ "diff_en": "Easy",
+ "time": 30,
+ "extra_en": {
+  "faq": [
+   [
+    "What is the secret to making the best Tandoori Fish Tikka?",
+    "Honestly, it's patience. Follow the technique and don't rush the resting times, use fresh ingredients, and keep everything balanced the way the method lays out."
+   ],
+   [
+    "Can I prepare Tandoori Fish Tikka in advance or freeze leftovers?",
+    "Yes. Leftovers keep in an airtight container in the fridge for up to 3 to 4 days. Reheat gently on low heat or in the oven so the texture stays right."
+   ],
+   [
+    "Can I make a vegetarian or lighter version of Tandoori Fish Tikka?",
+    "Yes, you can swap the meat for firm tofu, mushrooms, paneer or mixed vegetables. Just adjust the cooking times so nothing overcooks."
+   ],
+   [
+    "What is the most common mistake to avoid when cooking Tandoori Fish Tikka?",
+    "Rushing. Either the heat is too high or the resting step gets skipped. Cook at the recommended temperature and let the flavours settle properly."
+   ],
+   [
+    "What dishes or sides pair best with Tandoori Fish Tikka?",
+    "It goes beautifully with traditional regional sides, steamed rice, flatbreads or a fresh salad. Anything that cuts through the richness a little."
+   ],
+   [
+    "How should I reheat Tandoori Fish Tikka so it does not dry out?",
+    "Reheat it gently over medium-low heat with a small splash of water or broth, covered with a lid so the steam brings the moisture back."
+   ]
+  ],
+  "desc": "Firm boneless fish fillets marinated in tandoori spices, ajwain (carom seeds), mustard oil, thick yogurt, and lemon juice, grilled with a smoky charred edge.",
+  "intro": "Tandoori Fish Tikka is a seafood lover's idea of a perfect barbecue. Firm cubes of fresh fish get coated in an ajwain-scented yogurt marinade with Kashmiri chili and mustard oil, then charred quickly over intense embers so they stay moist and flaky.",
+  "ing": [
+   "Boneless firm fish fillets (Surmai, Salmon, or Basa) cut into 1.5-inch cubes 750g",
+   "Thick hung yogurt 1/2 cup",
+   "Mustard oil 2 tbsp",
+   "Carom seeds (ajwain) 1 tsp crushed",
+   "Ginger-garlic paste 1 1/2 tbsp",
+   "Kashmiri red chili powder 1 1/2 tsp, turmeric powder 1/2 tsp",
+   "Roasted gram flour (besan) 2 tbsp",
+   "Lemon juice 2 tbsp, chaat masala 1 tsp, salt 1 tsp"
+  ],
+  "steps": [
+   "Rinse the fish cubes gently, pat them completely dry, and rub lightly with 1 tbsp lemon juice and 1/2 tsp salt. Rest for 10 minutes.",
+   "In a bowl, mix the roasted gram flour, mustard oil, thick yogurt, ajwain, Kashmiri chili, turmeric, ginger-garlic paste and the remaining lemon juice into a smooth marinade.",
+   "Coat the fish cubes gently with the marinade. Let them sit for 25-30 minutes. Don't marinate fish for too long.",
+   "Skewer the fish cubes carefully. Grill on medium-high heat for 8-10 minutes, basting with melted butter once halfway through.",
+   "You want charred spots on the outside while the centre stays juicy and tender.",
+   "Sprinkle tangy chaat masala over the top and serve with lemon wedges, pickled onions and mint chutney."
+  ],
+  "tip": "Fish cooks much faster than chicken. Keep the heat medium-high and don't push it past 10 minutes, or you'll lose that flakiness.",
+  "alt": "Charred Tandoori Fish Tikka cubes with lemon and ZaikaWorlds logo",
+  "notes": [
+   "Marinate meat for at least 3 hours or overnight; yogurt and acidic papaya or citrus tenderize deeper fibers in Tandoori Fish Tikka.",
+   "Thread meat onto skewers evenly without packing pieces too tightly so heat circulates uniformly across all sides.",
+   "Baste with melted ghee or butter during the final 2 minutes of grilling to seal in juices and develop a charred crust."
+  ],
+  "mistakes": [
+   "Cooking directly over roaring open flames before coals have ashed over, which chars the exterior while meat remains raw inside.",
+   "Skipping the 5-minute rest after grilling, causing juices to bleed out on the platter."
+  ],
+  "variations": [
+   "Oven broil method: broil on the top rack over a foil-lined wire rack at 240°C with door slightly ajar for authentic smoky char.",
+   "Air fryer: cook at 200°C for 12-14 minutes, turning halfway and basting once."
+  ],
+  "storage": "Store refrigerated in an airtight glass container for up to 3 days. Reheat on a hot dry griddle or tawa with a drop of oil for 2 minutes to restore sizzle."
+ }
+}

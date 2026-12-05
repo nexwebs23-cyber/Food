@@ -1,0 +1,71 @@
+{
+ "id": "french-gougeres-puffs",
+ "name": "French Gougères Cheese Puffs",
+ "desc": "Warm, airy French choux pastry puffs loaded with nutty Gruyère cheese and a hint of black pepper—the ultimate New Year's Eve party bite.",
+ "alt": "Golden-brown airy French Gougeres cheese puffs in a linen-lined bread basket",
+ "cat": "world-food",
+ "catLabel_en": "World Food",
+ "servings": "20",
+ "diff_en": "Medium",
+ "time": 40,
+ "extra_en": {
+  "desc": "Warm, airy French choux pastry puffs loaded with nutty Gruyère cheese and a hint of black pepper—the ultimate New Year's Eve party bite.",
+  "intro": "Gougères are Burgundy's gift to New Year's Eve hosting: crisp, golden cheese puffs with a light, custardy hollow center that taste incredible warm from the oven. They use classic choux pastry, which sounds intimidating until you make it once—it takes one saucepan, five minutes of stirring, and a wooden spoon. The key is drying the dough briefly over the heat before beating in the eggs, so the puffs rise tall and hollow.",
+  "ing": [
+   "120ml whole milk",
+   "120ml water",
+   "85g unsalted butter, cubed",
+   "1 tsp fine sea salt",
+   "140g all-purpose flour",
+   "4 large eggs, at room temperature",
+   "150g Gruyère or Comté cheese, finely grated (plus 2 tbsp for topping)",
+   "1/4 tsp freshly grated nutmeg and 1/2 tsp cracked black pepper"
+  ],
+  "steps": [
+   "Preheat the oven to 200C (180C fan) and line two baking sheets with parchment paper.",
+   "Bring the milk, water, butter, salt, nutmeg, and black pepper to a full rolling boil in a medium saucepan over medium-high heat.",
+   "Remove from the heat, dump in all the flour at once, and beat vigorously with a wooden spoon until a smooth ball forms. Return to medium-low heat and stir constantly for 90 seconds to dry out the dough slightly until a thin film coats the bottom of the pan.",
+   "Transfer to a bowl and let cool for 3 minutes. Beat in the eggs one at a time, mixing thoroughly after each egg until the batter is glossy and falls in a thick ribbon. Fold in the 150g grated Gruyère.",
+   "Drop rounded tablespoons (or pipe 4cm mounds) onto the lined sheets, spaced 5cm apart. Scatter the extra cheese on top and bake for 22 to 26 minutes without opening the door until puffed, deeply golden, and crisp. Serve warm."
+  ],
+  "tip": "Let the cooked flour dough cool for 3 minutes before adding the first egg so the heat does not scramble the eggs.",
+  "alt": "Golden-brown airy French Gougeres cheese puffs in a linen-lined bread basket",
+  "faq": [
+   [
+    "Can I make Gougères ahead of a New Year's Eve party?",
+    "Yes! Pipe the mounds onto a tray and freeze them solid, then store in a freezer bag. Bake straight from frozen whenever guests arrive."
+   ],
+   [
+    "Why did my Gougères deflate after baking?",
+    "They were slightly underbaked inside. Bake until deeply golden brown and crisp to the touch; you can also poke a tiny pinhole in the bottom of each puff to let steam escape."
+   ],
+   [
+    "Do I need a piping bag?",
+    "No—two teaspoons work perfectly for scooping neat mounds onto the parchment paper."
+   ],
+   [
+    "What cheese can I substitute for Gruyère?",
+    "Comté, Emmental, aged Gouda, or extra-sharp white cheddar all work well."
+   ],
+   [
+    "Can I use all water instead of half milk and half water?",
+    "Yes, all water makes them slightly crisper; half milk gives a richer, deeper golden crust."
+   ]
+  ],
+  "notes": [
+   "Do not open the oven door during the first 20 minutes—just like Yorkshire puddings, Gougères rely on trapped steam to puff.",
+   "Grating your own block of Gruyère or Comté gives far better flavor and melt than pre-shredded bagged cheese."
+  ],
+  "mistakes": [
+   "Pulling them out of the oven while still pale golden—underbaked Gougères collapse as soon as they hit cool air.",
+   "Adding all four eggs at once instead of one by one, which makes the batter slippery and hard to bring together.",
+   "Using mild mozzarella instead of an aged, nutty cheese like Gruyère, Comté, or sharp white cheddar."
+  ],
+  "variations": [
+   "Add 1 tablespoon of finely chopped fresh chives or thyme leaves with the cheese.",
+   "Swap Gruyère for sharp aged white cheddar and a tiny pinch of cayenne pepper.",
+   "Split cooled puffs and fill with herbed cream cheese or smoked salmon mousse for New Year's canapés."
+  ],
+  "storage": "Best served warm. You can freeze unbaked piped mounds on a tray, transfer to a bag, and bake straight from frozen (add 5 minutes). Baked leftovers re-crisp in a 190C oven for 4 minutes."
+ }
+}

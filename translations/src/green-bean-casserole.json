@@ -1,0 +1,75 @@
+{
+ "id": "green-bean-casserole",
+ "name": "Holiday Green Bean Casserole",
+ "desc": "Tender green beans baked in a creamy mushroom sauce and topped with crispy French fried onions.",
+ "alt": "Green bean casserole in a baking dish topped with crispy fried onions fresh from the oven",
+ "cat": "world-food",
+ "catLabel_en": "World Food",
+ "servings": "8",
+ "diff_en": "Easy",
+ "time": 50,
+ "extra_en": {
+  "desc": "Tender green beans baked in a creamy mushroom sauce and topped with crispy French fried onions.",
+  "intro": "Green bean casserole has been on the American Christmas and Thanksgiving table since 1955 and shows no sign of going anywhere. It is simple, satisfying, and the crispy onion topping is what everyone reaches for first. Making it from scratch rather than from tins gives you a noticeably better result. The mushroom cream sauce takes about 10 minutes extra and the difference is worth it.",
+  "ing": [
+   "700g fresh green beans, trimmed and cut into 5cm pieces",
+   "400g mushrooms, sliced",
+   "1 medium onion, diced",
+   "3 garlic cloves, minced",
+   "300ml double cream",
+   "200ml chicken or vegetable stock",
+   "3 tbsp butter",
+   "2 tbsp plain flour",
+   "Salt and black pepper",
+   "150g crispy fried onions (French's or homemade)"
+  ],
+  "steps": [
+   "Blanch the green beans in a large pot of boiling salted water for 5 minutes. Drain and immediately plunge into ice water to stop the cooking. Drain again and set aside.",
+   "Melt the butter in a large ovenproof pan or Dutch oven over medium heat. Fry the onion for 5 minutes until softened. Add the garlic and mushrooms and cook for 8 minutes until the mushrooms are golden.",
+   "Sprinkle in the flour and stir for 1 minute. Pour in the stock gradually, stirring, then add the cream. Simmer for 3 to 4 minutes until the sauce thickens. Season with salt and pepper.",
+   "Preheat the oven to 190C (170C fan). Add the blanched green beans to the sauce and stir to combine.",
+   "Scatter half the crispy onions over the top and bake for 20 minutes until bubbling. Remove from the oven, top with the remaining onions, and bake for a further 5 minutes. Serve hot."
+  ],
+  "tip": "Do not skip blanching the green beans first. If you add them raw, they will not cook through properly and will still be tough when the dish comes out of the oven.",
+  "alt": "Green bean casserole in a baking dish topped with crispy fried onions fresh from the oven",
+  "faq": [
+   [
+    "Can I use canned green beans?",
+    "Fresh or frozen give a much better texture. Canned beans are very soft and can turn mushy in the oven. If you use canned, skip the blanching step."
+   ],
+   [
+    "Can I prepare it the day before?",
+    "Yes. Assemble everything except the crispy onion topping, cover, and refrigerate overnight. Add the onions just before baking."
+   ],
+   [
+    "What if I do not have crispy fried onions?",
+    "Slice onions thinly, coat in seasoned flour, and shallow-fry until golden and crispy. Drain on paper towel. They are easy to make and taste better than the shop-bought version."
+   ],
+   [
+    "Can I make it vegetarian?",
+    "Use vegetable stock instead of chicken stock and it is fully vegetarian. Check the crispy onions also contain no meat-derived ingredients."
+   ],
+   [
+    "How do I reheat leftovers?",
+    "Cover the dish tightly with foil and reheat at 180C for 20 minutes. The crispy topping will soften. Add fresh crispy onions on top after reheating to restore the crunch."
+   ],
+   [
+    "Can I freeze green bean casserole?",
+    "It is best not to freeze it as the cream sauce can separate and the beans become very soft. It keeps well in the fridge for 3 days and reheats better that way."
+   ]
+  ],
+  "notes": [
+   "Fresh string beans blanched in salty boiling water for exactly 4 minutes stay snappy and retain vibrant green under the creamy sauce.",
+   "Cremini mushrooms browned in butter provide far superior umami than canned cream of mushroom soup."
+  ],
+  "mistakes": [
+   "Skipping ice bath after blanching. Residual heat continues cooking beans until they turn dull olive grey.",
+   "Dumping all fried onions in at once. Bake half inside the casserole, and reserve half for the final 5-minute crunch finish."
+  ],
+  "variations": [
+   "Bacon & cheddar: fold 100g crispy chopped bacon lardons and sharp cheddar into the mushroom sauce.",
+   "Vegan adaptation: use oat cream and nutritional yeast roux in place of heavy cream and dairy butter."
+  ],
+  "storage": "Assemble unbaked casserole without topping up to 24 hours in advance. Reheat baked leftovers at 180°C covered with foil for 15 minutes, uncovering for the last 3 minutes."
+ }
+}

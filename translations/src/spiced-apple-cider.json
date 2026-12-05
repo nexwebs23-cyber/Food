@@ -1,0 +1,70 @@
+{
+ "id": "spiced-apple-cider",
+ "name": "Warm Spiced Apple Cider",
+ "desc": "Fragrant, non-alcoholic mulled apple cider gently simmered with fresh orange slices, cinnamon sticks, star anise, cloves, and ginger.",
+ "alt": "Two glass mugs of steaming amber spiced apple cider with orange slices, star anise, cloves, and cinnamon sticks",
+ "cat": "drinks",
+ "catLabel_en": "Drinks",
+ "servings": "8",
+ "diff_en": "Easy",
+ "time": 35,
+ "extra_en": {
+  "desc": "Fragrant, non-alcoholic mulled apple cider gently simmered with fresh orange slices, cinnamon sticks, star anise, cloves, and ginger.",
+  "intro": "Nothing makes a house smell more like Christmas and New Year than a pot of spiced apple cider quietly simmering on the back burner. Starting with unfiltered, cloudy apple cider (not clear apple juice) gives you real orchard depth, while whole cinnamon sticks, star anise, cloves, and fresh ginger infuse the drink with clean, warming spice. Keep it on low heat during a holiday party and let guests ladle their own mugs.",
+  "ing": [
+   "2 liters unfiltered (cloudy) apple cider",
+   "1 large orange, thinly sliced into rounds",
+   "3 whole cinnamon sticks",
+   "2 whole star anise",
+   "6 whole cloves",
+   "4 thin slices fresh ginger",
+   "2 tbsp dark brown sugar or pure maple syrup (optional, to taste)",
+   "Extra orange slices and cinnamon sticks for garnish"
+  ],
+  "steps": [
+   "Pour the unfiltered apple cider into a large saucepan or Dutch oven.",
+   "Add the sliced orange, cinnamon sticks, star anise, cloves, and fresh ginger slices.",
+   "Bring just to a gentle simmer over medium heat, then immediately reduce the heat to the lowest setting.",
+   "Cover partially and let it steep gently for 25 to 30 minutes so the spices bloom without boiling off the fresh apple aroma.",
+   "Taste and stir in brown sugar or maple syrup only if your cider is tart. Strain through a fine-mesh sieve into warmed mugs and garnish with a fresh cinnamon stick and orange slice."
+  ],
+  "tip": "Use whole spices instead of ground cinnamon or nutmeg—ground spices never dissolve and leave a muddy layer at the bottom of the mug.",
+  "alt": "Two glass mugs of steaming amber spiced apple cider with orange slices, star anise, cloves, and cinnamon sticks",
+  "faq": [
+   [
+    "Can I use regular apple juice instead of apple cider?",
+    "Yes, clear apple juice works in a pinch, though unfiltered cloudy apple cider has a richer, fresher apple flavor."
+   ],
+   [
+    "How long can I keep spiced cider warm for a party?",
+    "After 30 minutes of steeping, strain out the orange slices and cloves so they do not turn bitter, then keep the cider warm on the lowest setting for up to 3 hours."
+   ],
+   [
+    "Can I make this in a slow cooker?",
+    "Yes! Combine everything in a slow cooker on LOW for 2 hours, then strain and switch to the 'Warm' setting."
+   ],
+   [
+    "Is spiced apple cider alcoholic?",
+    "No, American apple cider is non-alcoholic pressed apple juice, so this drink is 100% family-friendly."
+   ],
+   [
+    "Can I serve leftovers cold?",
+    "Definitely—chilled spiced cider over ice with a splash of sparkling water makes a refreshing next-day drink."
+   ]
+  ],
+  "notes": [
+   "Avoid boiling the cider aggressively; a gentle, barely bubbling steep extracts the sweet citrus oils from the orange peel without turning the drink bitter."
+  ],
+  "mistakes": [
+   "Using ground spices, which make the cider gritty and cloudy.",
+   "Leaving the orange slices steeping for hours on high heat, as the white pith eventually turns bitter.",
+   "Adding too much sugar before tasting—good orchard cider is already naturally sweet."
+  ],
+  "variations": [
+   "Add 1/2 cup of fresh cranberries to the pot for a tart, ruby-tinted Christmas punch.",
+   "Swap maple syrup for a few drops of pure vanilla extract for a cozy caramel-apple note.",
+   "Make it in a slow cooker on LOW for 2 to 3 hours for effortless party hosting."
+  ],
+  "storage": "Strain out all fruit and spices before storing. Keeps in the refrigerator for up to 5 days and reheats gently on the stovetop."
+ }
+}

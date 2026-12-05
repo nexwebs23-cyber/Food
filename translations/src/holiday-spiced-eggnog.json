@@ -1,0 +1,78 @@
+{
+ "id": "holiday-spiced-eggnog",
+ "name": "Authentic Holiday Spiced Eggnog",
+ "desc": "Creamy homemade eggnog gently cooked with milk, cream, egg yolks, pure vanilla, and freshly grated nutmeg.",
+ "alt": "Creamy homemade holiday eggnog in vintage crystal glasses with grated nutmeg and cinnamon",
+ "cat": "drinks",
+ "catLabel_en": "Drinks",
+ "servings": "8 glasses",
+ "diff_en": "Easy",
+ "time": 25,
+ "extra_en": {
+  "desc": "Creamy homemade eggnog gently cooked with milk, cream, egg yolks, pure vanilla, and freshly grated nutmeg.",
+  "intro": "Homemade eggnog is rich, creamy, and far better than anything that comes in a paper carton. This stovetop custard method gently cooks the yolks with milk, sugar, and heavy cream until it lightly coats the back of a spoon. Grate plenty of fresh nutmeg on top, chill it thoroughly, and serve cold.",
+  "ing": [
+   "Fresh large egg yolks 6",
+   "Granulated sugar 0.75 cup (150g)",
+   "Whole milk 2 cups (480ml)",
+   "Heavy whipping cream 1.5 cups (360ml)",
+   "Fresh whole nutmeg grated 1 tsp (plus extra for garnish)",
+   "Ground cinnamon 0.5 tsp, ground allspice a pinch",
+   "Pure vanilla extract 1.5 tbsp, fine salt a pinch",
+   "Optional festive spirit (bourbon, spiced rum, or brandy) 0.75 cup (180ml)",
+   "Fresh whipped cream and whole cinnamon sticks for serving"
+  ],
+  "steps": [
+   "In a medium heatproof bowl, vigorously whisk egg yolks and sugar together for 2 minutes until pale, thick, and ribbon-like.",
+   "In a heavy saucepan, combine whole milk, ground cinnamon, pinch of allspice, and freshly grated nutmeg; warm over medium heat until steaming (do not boil).",
+   "Slowly temper the eggs: Whisking continuously, ladle a few tablespoons of hot milk into the egg mixture to gently raise its temperature without curdling.",
+   "Pour the tempered egg mixture back into the saucepan with the remaining warm milk.",
+   "Cook over low heat, stirring constantly with a wooden spoon or silicone spatula, until the custard thickens slightly and coats the back of a spoon (160°F / 71°C on a thermometer; do NOT boil).",
+   "Remove immediately from heat; stir in heavy whipping cream, vanilla extract, a pinch of salt, and spirits if using.",
+   "Pour through a fine-mesh strainer into a glass pitcher; cover and refrigerate for at least 4 hours (or overnight) until thoroughly chilled and thickened.",
+   "Serve in holiday glasses crowned with whipped cream, freshly grated nutmeg, and a cinnamon stick stirrer."
+  ],
+  "tip": "Grate whole fresh nutmeg instead of using bottled ground powder. Fresh nutmeg has natural oils that give eggnog its clean, warm aroma.",
+  "alt": "Creamy homemade holiday eggnog in vintage crystal glasses with grated nutmeg and cinnamon",
+  "faq": [
+   [
+    "Is homemade eggnog safe to drink?",
+    "Yes! This traditional cooked eggnog recipe gently warms the custard to 160°F (71°C), which pasteurizes the egg yolks and eliminates any food safety concerns while retaining silky creaminess."
+   ],
+   [
+    "Can I make eggnog without alcohol?",
+    "Yes! This recipe is naturally family-friendly; simply omit the bourbon or rum and add an extra teaspoon of pure vanilla extract."
+   ],
+   [
+    "How long can homemade eggnog be stored in the fridge?",
+    "Cooked non-alcoholic eggnog stays delicious in an airtight glass bottle in the refrigerator for up to 4 days. Aged eggnog with alcohol can keep for weeks."
+   ],
+   [
+    "Why did my eggnog curdle while cooking?",
+    "The heat was too high or it wasn't stirred continuously. Always cook on low heat and never allow the custard to reach a rolling boil."
+   ],
+   [
+    "Can eggnog be served warm?",
+    "While traditional American eggnog is served cold, it is also delicious warmed gently on the stove like a hot holiday custard latte."
+   ],
+   [
+    "What is the best alcohol to add to adult Christmas eggnog?",
+    "Bourbon whiskey, dark spiced rum, or French cognac/brandy are the most harmonious pairings with the rich cream and nutmeg."
+   ]
+  ],
+  "notes": [
+   "Use the freshest produce and authentic regional seasonings for the truest expression of Authentic Holiday Spiced Eggnog.",
+   "Season in thoughtful layers during each cooking phase rather than dumping all salt and spices at the end.",
+   "Rest cooked proteins on a clean cutting board for 5-10 minutes before carving to allow juices to redistribute."
+  ],
+  "mistakes": [
+   "Overcrowding the skillet or baking tray, which leads to steaming rather than high-heat browning.",
+   "Using pre-ground dull spices instead of grinding or blooming fresh whole spices in hot oil."
+  ],
+  "variations": [
+   "Alternative protein or vegetarian option: adapt with paneer, tofu, or seasonal vegetables adjusted for shorter cooking time.",
+   "Lighter touch: reduce cooking oil or butter by one third without compromising core seasoning balance."
+  ],
+  "storage": "Keep leftovers in an airtight container in the refrigerator for up to 3 days. Reheat gently in a covered skillet or oven until heated through."
+ }
+}

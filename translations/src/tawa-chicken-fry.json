@@ -1,0 +1,77 @@
+{
+ "id": "tawa-chicken-fry",
+ "name": "Lahori Tawa Chicken Fry",
+ "desc": "Spicy, tangy street-style chicken cooked on a giant iron tawa with crushed green chilies, tomatoes, yogurt, lemon juice, and freshly ground garam masala.",
+ "alt": "Sizzling Lahori Tawa Chicken Fry on flat griddle with ZaikaWorlds logo",
+ "cat": "street-food",
+ "catLabel_en": "Street Food",
+ "servings": "4 log",
+ "diff_en": "Easy",
+ "time": 30,
+ "extra_en": {
+  "faq": [
+   [
+    "What is the secret to making the best Lahori Tawa Chicken Fry?",
+    "Honestly, it's patience. Follow the technique and don't rush the resting times, use fresh ingredients, and keep everything balanced the way the method lays out."
+   ],
+   [
+    "Can I prepare Lahori Tawa Chicken Fry in advance or freeze leftovers?",
+    "Yes. Leftovers keep in an airtight container in the fridge for up to 3 to 4 days. Reheat gently on low heat or in the oven so the texture stays right."
+   ],
+   [
+    "Can I make a vegetarian or lighter version of Lahori Tawa Chicken Fry?",
+    "Yes, you can swap the meat for firm tofu, mushrooms, paneer or mixed vegetables. Just adjust the cooking times so nothing overcooks."
+   ],
+   [
+    "What is the most common mistake to avoid when cooking Lahori Tawa Chicken Fry?",
+    "Rushing. Either the heat is too high or the resting step gets skipped. Cook at the recommended temperature and let the flavours settle properly."
+   ],
+   [
+    "What dishes or sides pair best with Lahori Tawa Chicken Fry?",
+    "It goes beautifully with traditional regional sides, steamed rice, flatbreads or a fresh salad. Anything that cuts through the richness a little."
+   ],
+   [
+    "How should I reheat Lahori Tawa Chicken Fry so it does not dry out?",
+    "Reheat it gently over medium-low heat with a small splash of water or broth, covered with a lid so the steam brings the moisture back."
+   ]
+  ],
+  "desc": "Spicy, tangy street-style chicken cooked on a giant iron tawa with crushed green chilies, tomatoes, yogurt, lemon juice, and freshly ground garam masala.",
+  "intro": "Walk through Lahore's food streets at midnight and you'll hear it before you see it: flat metal spatulas clinking against enormous iron tawas. Tawa Chicken Fry is fast, intense and deeply satisfying, with tanginess from lemons, tomatoes and fiery green chilies.",
+  "ing": [
+   "Boneless chicken breast or thigh fillets cut into strips 750g",
+   "Cooking oil or ghee 4 tbsp",
+   "Ginger-garlic paste 2 tbsp",
+   "Ripe tomatoes finely chopped 3 medium",
+   "Spicy green chilies slit 6 pieces",
+   "Thick whisked yogurt 4 tbsp",
+   "Crushed red chili flakes 1 1/2 tsp, cumin seeds 1 tsp",
+   "Coriander seeds coarsely crushed 1 tbsp, chaat masala 1 tsp",
+   "Fresh lemon juice 3 tbsp, julienned ginger 2 tbsp, salt 1 tsp"
+  ],
+  "steps": [
+   "Heat the oil or ghee on a large iron flat griddle (tawa) or wide skillet over a high flame.",
+   "Add the cumin seeds and let them sizzle for 15 seconds. Add the ginger-garlic paste and stir-fry for 1 minute.",
+   "Add the chicken pieces and fry hard with two metal spatulas for 5 minutes, until they're sealed and lightly browned.",
+   "Add the chopped tomatoes, crushed coriander seeds, chili flakes and salt. Mash the tomatoes with the spatulas while you keep tossing the chicken.",
+   "Add the whisked yogurt and cook over high heat until the gravy clings to each piece and the oil separates.",
+   "Add the slit green chilies, lemon juice and chaat masala. Toss rapidly for 2 minutes.",
+   "Garnish with plenty of julienned ginger and fresh coriander. Serve it sizzling right on the tawa with warm parathas."
+  ],
+  "tip": "High heat on a cast iron tawa really matters here. It gives you caramelized edges and a quick reduction that a standard non-stick pan just can't replicate.",
+  "alt": "Sizzling Lahori Tawa Chicken Fry on flat griddle with ZaikaWorlds logo",
+  "notes": [
+   "Use the freshest produce and authentic regional seasonings for the truest expression of Lahori Tawa Chicken Fry.",
+   "Season in thoughtful layers during each cooking phase rather than dumping all salt and spices at the end.",
+   "Rest cooked proteins on a clean cutting board for 5-10 minutes before carving to allow juices to redistribute."
+  ],
+  "mistakes": [
+   "Overcrowding the skillet or baking tray, which leads to steaming rather than high-heat browning.",
+   "Using pre-ground dull spices instead of grinding or blooming fresh whole spices in hot oil."
+  ],
+  "variations": [
+   "Alternative protein or vegetarian option: adapt with paneer, tofu, or seasonal vegetables adjusted for shorter cooking time.",
+   "Lighter touch: reduce cooking oil or butter by one third without compromising core seasoning balance."
+  ],
+  "storage": "Keep leftovers in an airtight container in the refrigerator for up to 3 days. Reheat gently in a covered skillet or oven until heated through."
+ }
+}

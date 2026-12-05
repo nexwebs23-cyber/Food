@@ -1,0 +1,80 @@
+{
+ "id": "moroccan-lamb-tagine",
+ "name": "Moroccan Lamb Tagine",
+ "desc": "North African clay-pot braise of tender lamb shoulder infused with ras el hanout, sweet dried apricots, honey, and toasted almonds.",
+ "alt": "Slow cooked meltingly tender Moroccan lamb tagine with dried apricots almonds and ras el hanout with ZaikaWorlds logo",
+ "cat": "world",
+ "catLabel_en": "World Cuisine",
+ "servings": "5 people",
+ "diff_en": "Medium",
+ "time": 90,
+ "extra_en": {
+  "faq": [
+   [
+    "What is the secret to making the best Moroccan Lamb Tagine?",
+    "Honestly, it's patience. Follow the technique and the resting times, use fresh ingredients, and keep the balance between the lamb and the spices as written in the method."
+   ],
+   [
+    "Can I prepare Moroccan Lamb Tagine in advance or freeze leftovers?",
+    "Yes. Leftovers keep in an airtight container in the fridge for up to 3 to 4 days. Reheat gently, on low heat or in the oven, so the texture stays right."
+   ],
+   [
+    "Can I make a vegetarian or lighter version of Moroccan Lamb Tagine?",
+    "Yes, you can swap the meat for firm tofu, mushrooms, paneer or mixed vegetables. Just adjust the cooking times so nothing overcooks."
+   ],
+   [
+    "What is the most common mistake to avoid when cooking Moroccan Lamb Tagine?",
+    "Rushing. Either the heat is too high or the resting step gets skipped. Cook it at the recommended temperature and let the flavours come together properly."
+   ],
+   [
+    "What dishes or sides pair best with Moroccan Lamb Tagine?",
+    "It goes beautifully with traditional regional sides, steamed rice, flatbreads, or a fresh salad. Anything that cuts through the richness a little."
+   ],
+   [
+    "How should I reheat Moroccan Lamb Tagine so it does not dry out?",
+    "Reheat it gently over medium-low heat with a small splash of water or broth, covered with a lid so the steam brings the moisture back."
+   ]
+  ],
+  "desc": "North African clay-pot braise of tender lamb shoulder infused with ras el hanout, sweet dried apricots, honey, and toasted almonds.",
+  "intro": "Tagine is the soul of Moroccan home cooking, named after the conical earthenware pot it simmers in. Bone-in lamb shoulder braises slowly in its own juices with saffron, ginger, cinnamon and ras el hanout, balanced at the end with sweet dried apricots and toasted almonds.",
+  "ing": [
+   "Bone-in lamb shoulder cut into chunks 900g",
+   "Finely chopped onions 2 large",
+   "Minced garlic 4 cloves",
+   "Authentic Ras el Hanout spice blend 1.5 tbsp",
+   "Ground ginger 1 tsp",
+   "Ground cinnamon 1 tsp",
+   "A pinch of saffron threads steeped in 0.5 cup warm water",
+   "Dried apricots plump and soft 1 cup",
+   "Pure honey 2 tbsp",
+   "Toasted whole blanched almonds 0.5 cup",
+   "Olive oil 3 tbsp",
+   "Fresh chopped coriander and mint for garnish",
+   "Salt 1.5 tsp"
+  ],
+  "steps": [
+   "In a traditional clay tagine base or a heavy Dutch oven, heat the olive oil over a medium flame. Sear the lamb chunks for 8 minutes until lightly browned on all sides.",
+   "Add the chopped onions, minced garlic, ras el hanout, ginger, cinnamon and salt. Sauté for 5 minutes, until the onions soften and the spices smell aromatic.",
+   "Pour in the steeped saffron water and 1 cup lamb or beef broth. Bring it to a simmer.",
+   "Cover tightly with the conical tagine lid (or a pot lid). Drop the heat to the lowest setting and simmer gently for 1 hour 15 minutes, until the lamb is meltingly tender.",
+   "Scatter the dried apricots over the meat and drizzle with honey. Simmer uncovered for the final 12 minutes, until the sauce is glossy and lightly reduced.",
+   "Garnish with golden toasted almonds, fresh coriander and mint. Serve straight from the tagine with couscous or crusty bread."
+  ],
+  "tip": "Keep the simmer very low. The conical lid condenses the steam and bastes the meat as it cooks, so the lamb stays succulent without needing lots of extra liquid.",
+  "alt": "Slow cooked meltingly tender Moroccan lamb tagine with dried apricots almonds and ras el hanout with ZaikaWorlds logo",
+  "notes": [
+   "Use the freshest produce and authentic regional seasonings for the truest expression of Moroccan Lamb Tagine.",
+   "Season in thoughtful layers during each cooking phase rather than dumping all salt and spices at the end.",
+   "Rest cooked proteins on a clean cutting board for 5-10 minutes before carving to allow juices to redistribute."
+  ],
+  "mistakes": [
+   "Overcrowding the skillet or baking tray, which leads to steaming rather than high-heat browning.",
+   "Using pre-ground dull spices instead of grinding or blooming fresh whole spices in hot oil."
+  ],
+  "variations": [
+   "Alternative protein or vegetarian option: adapt with paneer, tofu, or seasonal vegetables adjusted for shorter cooking time.",
+   "Lighter touch: reduce cooking oil or butter by one third without compromising core seasoning balance."
+  ],
+  "storage": "Keep leftovers in an airtight container in the refrigerator for up to 3 days. Reheat gently in a covered skillet or oven until heated through."
+ }
+}

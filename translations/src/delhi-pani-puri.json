@@ -1,0 +1,75 @@
+{
+ "id": "delhi-pani-puri",
+ "name": "Delhi Street-Style Pani Puri",
+ "desc": "Ultra-crispy hollow puris loaded with spiced potato and chickpea filling, filled to the brim with refreshing spicy mint-coriander water and sweet tamarind chutney.",
+ "alt": "Crispy golden hollow puris filled with spiced potatoes and spicy mint jaljeera water",
+ "cat": "street-food",
+ "catLabel_en": "Street Food",
+ "servings": "4 people",
+ "diff_en": "Easy",
+ "time": 30,
+ "extra_en": {
+  "faq": [
+   [
+    "What gives Delhi pani puri water its distinctive street-style tang?",
+    "Black salt (kala namak), roasted cumin powder, fresh mint puree, and dry mango powder (amchur) or fresh lemon juice. Together they create that iconic refreshing tang."
+   ],
+   [
+    "How do I keep puris crisp and crunchy?",
+    "Store the puris in an airtight container with a paper towel. If humidity makes them soft, warm them in a preheated oven at 300°F (150°C) for 3 to 5 minutes to bring back the crispness."
+   ],
+   [
+    "Can I make the flavored water ahead of time?",
+    "Yes! Making the spicy green water (teekha pani) and sweet tamarind chutney a day in advance actually lets the herbs and roasted spices infuse deeply into the water."
+   ],
+   [
+    "What is the traditional filling inside the puris?",
+    "Boiled diced potatoes with boiled black chickpeas (kala chana) or white ragda peas, seasoned with chaat masala, roasted cumin, and black salt."
+   ],
+   [
+    "How do I adjust the spice level of the teekha pani?",
+    "Adjust the amount of green bird's eye chilies blended into the mint-coriander base. And if it gets too hot, more chilled water or sweet chutney balances it out."
+   ],
+   [
+    "Can I use store-bought pani puri pellets?",
+    "Yes. Ready-to-fry dried pani puri pellets puff up into perfectly round, hollow puris within 10 seconds in hot oil, and they stay crispy for days."
+   ]
+  ],
+  "desc": "Ultra-crispy hollow puris loaded with spiced potato and chickpea filling, filled to the brim with refreshing spicy mint-coriander water and sweet tamarind chutney.",
+  "intro": "Pani Puri, also loved as Golgappa and Puchka, is India's most celebrated street food. One bite gives you crispy crunch, icy chilled tangy spicy mint water, soothing sweet tamarind chutney, and hearty spiced potatoes, all at once.",
+  "ing": [
+   "Ready-to-fry or store-bought crisp hollow puris 30 to 40 puris",
+   "Boiled potatoes peeled and diced 2 large",
+   "Boiled black chickpeas (kala chana) or yellow peas 1 cup",
+   "Fresh mint leaves 1.5 cups, fresh coriander leaves 1 cup",
+   "Green chilies 3 to 4, fresh ginger 1-inch piece",
+   "Pani Puri masala powder 2 tbsp, black salt (kala namak) 1.5 tsp, roasted cumin powder 1.5 tsp, chaat masala 1 tsp",
+   "Hing (asafoetida) a pinch, lemon juice 3 tbsp",
+   "Ice-cold filtered water 4 cups",
+   "Sweet tamarind-date chutney 0.75 cup",
+   "Crispy salted boondi 0.5 cup (for floating in the spiced water)"
+  ],
+  "steps": [
+   "For the spicy water (Teekha Pani): blend fresh mint, coriander, green chilies, and ginger with 0.5 cup cold water into a smooth green puree.",
+   "Pour the puree through a strainer into a large pitcher. Stir in 4 cups ice-cold water, black salt, roasted cumin powder, pani puri masala, chaat masala, hing, and fresh lemon juice. Mix well, float some crispy boondi on top, and chill.",
+   "For the potato filling: mash the boiled potatoes and black chickpeas roughly in a bowl with chaat masala, roasted cumin, red chili powder, salt, and chopped cilantro.",
+   "To assemble and serve: poke a thumb hole in the center of a crisp puri, add a spoonful of potato filling, drizzle with sweet tamarind chutney, plunge the puri into the icy spicy green water, and eat it in one glorious mouthful!"
+  ],
+  "tip": "Always use ice-cold water and plenty of black salt (kala namak) for the spicy water. The black salt is what gives it that authentic tangy street flavor.",
+  "alt": "Crispy golden hollow puris filled with spiced potatoes and spicy mint jaljeera water",
+  "notes": [
+   "Use the freshest produce and authentic regional seasonings for the truest expression of Delhi Street-Style Pani Puri.",
+   "Season in thoughtful layers during each cooking phase rather than dumping all salt and spices at the end.",
+   "Rest cooked proteins on a clean cutting board for 5-10 minutes before carving to allow juices to redistribute."
+  ],
+  "mistakes": [
+   "Overcrowding the skillet or baking tray, which leads to steaming rather than high-heat browning.",
+   "Using pre-ground dull spices instead of grinding or blooming fresh whole spices in hot oil."
+  ],
+  "variations": [
+   "Alternative protein or vegetarian option: adapt with paneer, tofu, or seasonal vegetables adjusted for shorter cooking time.",
+   "Lighter touch: reduce cooking oil or butter by one third without compromising core seasoning balance."
+  ],
+  "storage": "Keep leftovers in an airtight container in the refrigerator for up to 3 days. Reheat gently in a covered skillet or oven until heated through."
+ }
+}

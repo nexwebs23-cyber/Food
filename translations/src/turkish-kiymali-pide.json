@@ -1,0 +1,82 @@
+{
+ "id": "turkish-kiymali-pide",
+ "name": "Turkish Kiymali Pide",
+ "desc": "Authentic boat-shaped Turkish flatbread filled with savory spiced minced beef, peppers, tomatoes, and golden melted cheese with crispy crust.",
+ "alt": "Boat-shaped stone baked Turkish flatbread filled with spiced minced beef tomato and melted cheese with ZaikaWorlds logo",
+ "cat": "street-food",
+ "catLabel_en": "Street Food",
+ "servings": "4 people",
+ "diff_en": "Medium",
+ "time": 45,
+ "extra_en": {
+  "faq": [
+   [
+    "What is the secret to making the best Turkish Kiymali Pide?",
+    "Honestly, it's patience. Follow the technique and the resting times, use fresh ingredients, and keep the balance between the dough and the filling as written in the method."
+   ],
+   [
+    "Can I prepare Turkish Kiymali Pide in advance or freeze leftovers?",
+    "Yes. Leftovers keep in an airtight container in the fridge for up to 3 to 4 days. Reheat gently, on low heat or in the oven, so the texture stays right."
+   ],
+   [
+    "Can I make a vegetarian or lighter version of Turkish Kiymali Pide?",
+    "Yes, you can swap the meat for firm tofu, mushrooms, paneer or mixed vegetables. Just adjust the cooking times so nothing overcooks."
+   ],
+   [
+    "What is the most common mistake to avoid when cooking Turkish Kiymali Pide?",
+    "Rushing. Either the heat is too high or the resting step gets skipped. Cook it at the recommended temperature and let the flavours come together properly."
+   ],
+   [
+    "What dishes or sides pair best with Turkish Kiymali Pide?",
+    "It goes beautifully with traditional regional sides, steamed rice, flatbreads, or a fresh salad. Anything that cuts through the richness a little."
+   ],
+   [
+    "How should I reheat Turkish Kiymali Pide so it does not dry out?",
+    "Reheat it gently over medium-low heat with a small splash of water or broth, covered with a lid so the steam brings the moisture back."
+   ]
+  ],
+  "desc": "Authentic boat-shaped Turkish flatbread filled with savory spiced minced beef, peppers, tomatoes, and golden melted cheese with crispy crust.",
+  "intro": "Pide, often called Turkish pizza, is one of the most famous wood-fired street foods in Turkey. Soft yeast dough gets rolled into a long boat shape with pinched ends, filled with seasoned minced beef, sweet red peppers, tomatoes and parsley, then stone-baked until blistering and brushed with butter.",
+  "ing": [
+   "Flour for yeast dough 3 cups (375g)",
+   "Instant dry yeast 1 tsp, sugar 1 tsp, warm water 1 cup, olive oil 2 tbsp",
+   "Minced beef or lamb 400g",
+   "Finely diced sweet red pepper 1",
+   "Finely diced green pepper 1",
+   "Finely diced ripe tomatoes 1 large",
+   "Finely grated onion with juice squeezed out 1",
+   "Tomato paste 1 tbsp",
+   "Turkish chili flakes (pul biber) 1 tbsp",
+   "Black pepper & cumin 1 tsp each",
+   "Shredded Turkish kashar or mozzarella cheese 1 cup",
+   "Melted butter for crust brushing 3 tbsp",
+   "Salt 1.25 tsp"
+  ],
+  "steps": [
+   "Knead the flour, yeast, sugar, warm water, olive oil and 1 tsp salt into a smooth, elastic dough. Cover and rest for 1 hour, until doubled.",
+   "In a bowl, mix the minced beef with diced peppers, tomatoes, onion, tomato paste, pul biber, black pepper, cumin and salt into a spreadable filling.",
+   "Preheat the oven to 230°C (450°F) with a heavy baking steel or an upside-down baking sheet inside.",
+   "Divide the dough into 3 oval portions. Roll each one thinly on parchment paper into an elongated oval, about 14 inches long.",
+   "Spread the spiced meat filling evenly over the dough, leaving a 1-inch border. Sprinkle with shredded cheese.",
+   "Fold the dough edges inwards over the filling and pinch both ends tightly together into a pointed boat shape.",
+   "Slide it onto the hot baking steel. Bake for 12 to 14 minutes, until the crust is blistering golden brown and the meat is sizzling.",
+   "Brush the crust edges with melted butter straight away. Slice into thick diagonal finger pieces and serve hot with lemon wedges."
+  ],
+  "tip": "Bake it hot, on a preheated steel or stone. That mimics a traditional Turkish stone hearth and gives you a crackling bottom crust with a soft, pillowy edge.",
+  "alt": "Boat-shaped stone baked Turkish flatbread filled with spiced minced beef tomato and melted cheese with ZaikaWorlds logo",
+  "notes": [
+   "Use the freshest produce and authentic regional seasonings for the truest expression of Turkish Kiymali Pide.",
+   "Season in thoughtful layers during each cooking phase rather than dumping all salt and spices at the end.",
+   "Rest cooked proteins on a clean cutting board for 5-10 minutes before carving to allow juices to redistribute."
+  ],
+  "mistakes": [
+   "Overcrowding the skillet or baking tray, which leads to steaming rather than high-heat browning.",
+   "Using pre-ground dull spices instead of grinding or blooming fresh whole spices in hot oil."
+  ],
+  "variations": [
+   "Alternative protein or vegetarian option: adapt with paneer, tofu, or seasonal vegetables adjusted for shorter cooking time.",
+   "Lighter touch: reduce cooking oil or butter by one third without compromising core seasoning balance."
+  ],
+  "storage": "Keep leftovers in an airtight container in the refrigerator for up to 3 days. Reheat gently in a covered skillet or oven until heated through."
+ }
+}

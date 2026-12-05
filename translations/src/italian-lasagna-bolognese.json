@@ -1,0 +1,81 @@
+{
+ "id": "italian-lasagna-bolognese",
+ "name": "Classic Italian Lasagna Bolognese",
+ "desc": "Timeless Italian baked comfort dish layered with rich slow-cooked beef ragù, velvety creamy béchamel sauce, and freshly grated Parmigiano-Reggiano.",
+ "alt": "Layered Italian lasagna bolognese slice with bubbling melted parmesan and golden crust with ZaikaWorlds logo",
+ "cat": "world",
+ "catLabel_en": "World Cuisine",
+ "servings": "6 people",
+ "diff_en": "Medium",
+ "time": 75,
+ "extra_en": {
+  "faq": [
+   [
+    "What is the secret to making the best Classic Italian Lasagna Bolognese?",
+    "Honestly, it's patience. Follow the technique and the resting times, use fresh ingredients, and keep the balance between ragù, béchamel and pasta as written in the method."
+   ],
+   [
+    "Can I prepare Classic Italian Lasagna Bolognese in advance or freeze leftovers?",
+    "Yes. Leftovers keep in an airtight container in the fridge for up to 3 to 4 days. Reheat gently, on low heat or in the oven, so the texture stays right."
+   ],
+   [
+    "Can I make a vegetarian or lighter version of Classic Italian Lasagna Bolognese?",
+    "Yes, swap the meat for firm tofu, mushrooms, paneer or mixed vegetables. Just adjust the cooking times so nothing overcooks."
+   ],
+   [
+    "What is the most common mistake to avoid when cooking Classic Italian Lasagna Bolognese?",
+    "Rushing. Either the heat is too high or the resting step gets skipped. Cook it at the recommended temperature and let the flavours come together properly."
+   ],
+   [
+    "What dishes or sides pair best with Classic Italian Lasagna Bolognese?",
+    "It goes beautifully with traditional regional sides, steamed rice, flatbreads, or a fresh salad. Anything that cuts through the richness a little."
+   ],
+   [
+    "How should I reheat Classic Italian Lasagna Bolognese so it does not dry out?",
+    "Reheat it gently over medium-low heat with a small splash of water or broth, covered with a lid so the steam brings the moisture back."
+   ]
+  ],
+  "desc": "Timeless Italian baked comfort dish layered with rich slow-cooked beef ragù, velvety creamy béchamel sauce, and freshly grated Parmigiano-Reggiano.",
+  "intro": "Lasagna alla Bolognese is the pride of Emilia-Romagna, and it's quite different from the American version. There's no ricotta here. Instead you get paper-thin egg pasta sheets layered with a slow-simmered beef ragù, silky béchamel with a hint of nutmeg, and aged Parmigiano-Reggiano, all baked until bubbling and golden.",
+  "ing": [
+   "Lasagna sheet noodles 12 to 14 sheets",
+   "Ground beef lean 600g",
+   "Finely diced onion, carrot, and celery (soffritto) 1.5 cups",
+   "Tomato passata / crushed San Marzano tomatoes 2.5 cups",
+   "Tomato paste 2 tbsp",
+   "Whole milk for ragù 0.5 cup",
+   "Butter for béchamel 4 tbsp (50g)",
+   "All-purpose flour 4 tbsp (50g)",
+   "Warm milk for béchamel 3 cups (750ml)",
+   "Ground nutmeg 0.25 tsp",
+   "Grated Parmigiano-Reggiano or mozzarella 1.5 cups",
+   "Olive oil 2 tbsp, salt and black pepper to taste"
+  ],
+  "steps": [
+   "For the ragù: heat the olive oil in a pot and sauté the soffritto (onion, carrot, celery) for 6 minutes, until soft. Add the ground beef and brown it well, breaking it into small bits as it cooks.",
+   "Stir in the tomato paste, crushed tomatoes, salt and pepper. Let it simmer on low heat for 35 minutes, and stir in 0.5 cup milk near the end. It tenderizes the meat.",
+   "For the béchamel: melt the butter in a saucepan over medium heat and whisk in the flour for 1 minute to make a blond roux. Pour in the warm milk gradually, whisking hard so it stays lump-free. Simmer for 5 minutes until thick and velvety, then season with salt, pepper and ground nutmeg.",
+   "Heat the oven to 190°C (375°F) and lightly grease a 9x13 inch baking dish.",
+   "To layer: spread a ladle of béchamel and ragù over the bottom. Add a layer of pasta sheets, cover with ragù, ladle over more béchamel, and sprinkle with grated parmesan.",
+   "Repeat the layers 4 to 5 times. Finish with a generous top layer of béchamel and plenty of parmesan.",
+   "Bake uncovered for 30 to 35 minutes, until the top is bubbling, deep golden brown, and crisp at the edges.",
+   "Let it rest for 15 minutes before slicing into neat layered squares."
+  ],
+  "tip": "Give the baked lasagna a full 15 minutes to rest before cutting. The béchamel and cheese set as it sits, and you get clean, picture-perfect slices instead of a slump.",
+  "alt": "Layered Italian lasagna bolognese slice with bubbling melted parmesan and golden crust with ZaikaWorlds logo",
+  "notes": [
+   "Use the freshest produce and authentic regional seasonings for the truest expression of Classic Italian Lasagna Bolognese.",
+   "Season in thoughtful layers during each cooking phase rather than dumping all salt and spices at the end.",
+   "Rest cooked proteins on a clean cutting board for 5-10 minutes before carving to allow juices to redistribute."
+  ],
+  "mistakes": [
+   "Overcrowding the skillet or baking tray, which leads to steaming rather than high-heat browning.",
+   "Using pre-ground dull spices instead of grinding or blooming fresh whole spices in hot oil."
+  ],
+  "variations": [
+   "Alternative protein or vegetarian option: adapt with paneer, tofu, or seasonal vegetables adjusted for shorter cooking time.",
+   "Lighter touch: reduce cooking oil or butter by one third without compromising core seasoning balance."
+  ],
+  "storage": "Keep leftovers in an airtight container in the refrigerator for up to 3 days. Reheat gently in a covered skillet or oven until heated through."
+ }
+}

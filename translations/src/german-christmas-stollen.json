@@ -1,0 +1,78 @@
+{
+ "id": "german-christmas-stollen",
+ "name": "Traditional German Christmas Stollen",
+ "desc": "Traditional Dresden holiday fruit bread with rum-soaked raisins, candied peel, almonds, and a sweet marzipan center.",
+ "alt": "Dresdner Christstollen powdered sugar dusted German holiday fruit bread with marzipan center",
+ "cat": "meetha",
+ "catLabel_en": "Dessert",
+ "servings": "12 people",
+ "diff_en": "Medium",
+ "time": 90,
+ "extra_en": {
+  "desc": "Traditional Dresden holiday fruit bread with rum-soaked raisins, candied peel, almonds, and a sweet marzipan center.",
+  "intro": "Christstollen is Germany's oldest holiday bread, baked weeks ahead so the flavours have time to deepen. The yeast dough is packed with butter, spices, rum-steeped raisins, and a roll of sweet marzipan tucked right in the middle. Straight from the oven, brush it generously with melted butter and coat it in powdered sugar to lock in freshness.",
+  "ing": [
+   "All-purpose or bread flour 4 cups (500g)",
+   "Active dry yeast 1 packet (7g) bloomed in 0.75 cup warm whole milk",
+   "Granulated sugar 0.33 cup (70g), fine salt 1 tsp",
+   "Unsalted high-fat butter at room temperature 1.25 cups (280g total, divided)",
+   "Spices: Ground cardamom 0.5 tsp, ground cinnamon 0.5 tsp, ground nutmeg 0.25 tsp, pure vanilla 1 tsp",
+   "Dried fruit: Golden and dark raisins 2 cups (300g) soaked in 3 tbsp dark rum overnight",
+   "Candied orange peel (Zitronat/Orangeat) 0.75 cup (100g), slivered blanched almonds 0.5 cup",
+   "Pure almond marzipan paste rolled into a 10-inch log 200g (7 oz)",
+   "Coating: Melted butter 0.5 cup and powdered sugar 1.5 cups for generous dusting"
+  ],
+  "steps": [
+   "Soak raisins and candied citrus peel in dark rum in a covered bowl overnight; drain excess liquid.",
+   "In a large bowl, bloom yeast in warm milk with 1 tbsp sugar for 10 minutes until frothy.",
+   "Add flour, remaining sugar, spices, salt, and 0.75 cup softened butter; knead by hand or stand mixer for 8 minutes into a supple dough.",
+   "Gently fold in the rum-soaked fruit and slivered almonds until evenly dispersed throughout the dough.",
+   "Cover and let rise in a warm spot for 1 hour until puffy.",
+   "Turn dough onto a lightly floured surface, roll into an oval, place the marzipan log slightly off-center, and fold the top half over to create the signature Stollen hump shape.",
+   "Place on a parchment-lined baking sheet, let rest for 30 minutes, then bake at 350°F (175°C) for 35 to 40 minutes until golden brown.",
+   "While piping hot out of the oven, generously brush all sides with melted butter and immediately dredge with a thick, snowy layer of powdered sugar."
+  ],
+  "tip": "Brush the warm stollen with melted butter the moment it leaves the oven, then dust heavily with powdered sugar. The butter and sugar create a protective crust that keeps the bread moist for weeks.",
+  "alt": "Dresdner Christstollen powdered sugar dusted German holiday fruit bread with marzipan center",
+  "faq": [
+   [
+    "Why does Christmas Stollen taste better after resting for a few weeks?",
+    "Stollen is traditionally baked weeks before Christmas. The rum, candied citrus oils, and spices slowly diffuse through the dense crumb, creating extraordinary depth of flavor."
+   ],
+   [
+    "How should I store German Stollen to age it properly?",
+    "Wrap the cooled, sugar-coated Stollen tightly in aluminum foil and place in a cool, dry pantry or cellar for 1 to 3 weeks before slicing."
+   ],
+   [
+    "Can I make Stollen without marzipan?",
+    "Yes! While marzipan is a wildly popular modern variation, traditional Dresden Stollen is made purely with rum raisins, candied citrus peel, and almonds."
+   ],
+   [
+    "Why did the outer raisins burn during baking?",
+    "Raisins exposed directly on the surface can scorch. Simply pick off any exposed dark surface raisins before baking, or tuck them beneath the dough."
+   ],
+   [
+    "Can Stollen be frozen?",
+    "Yes. Stollen freezes exceptionally well for up to 3 months. Thaw completely at room temperature and refresh with a light dusting of powdered sugar."
+   ],
+   [
+    "What drink traditionally accompanies German Stollen?",
+    "Stollen is enjoyed during festive afternoon coffee (Kaffee und Kuchen) with hot filtered coffee, spiced tea, or warm German Glühwein (mulled wine)."
+   ]
+  ],
+  "notes": [
+   "Use full-fat dairy and fresh whole spices for authentic richness in Traditional German Christmas Stollen.",
+   "Measure sweetening carefully; taste hot mixtures slightly warmer than room temperature as perceived sweetness drops upon cooling.",
+   "Use heavy-bottomed cookware to prevent scorching milk solids or sugar syrups."
+  ],
+  "mistakes": [
+   "Cooking over rushing high heat; Traditional German Christmas Stollen requires gentle simmering so sugar dissolves cleanly without burning.",
+   "Under-chilling before slicing or serving, which causes desserts to lose crisp or set structure."
+  ],
+  "variations": [
+   "Cardamom & saffron boost: steep crushed saffron threads in 2 tbsp warm milk and fold in at the end.",
+   "Nut substitute: swap almonds or pistachios with toasted cashews or chopped walnuts according to taste."
+  ],
+  "storage": "Store in an airtight container in the refrigerator for up to 4 days. Serve chilled or gently bring to room temperature before enjoying."
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "id": "fluffy-buttermilk-pancakes",
+ "name": "Fluffy Buttermilk Pancakes",
+ "desc": "Tall, cloud-soft buttermilk pancakes with crisp golden edges, made from scratch in one bowl with real buttermilk and melted butter.",
+ "alt": "Tall stack of golden fluffy buttermilk pancakes with melting butter and maple syrup",
+ "cat": "breakfast",
+ "catLabel_en": "Breakfast",
+ "servings": "4",
+ "diff_en": "Easy",
+ "time": 25,
+ "extra_en": {
+  "desc": "Tall, cloud-soft buttermilk pancakes with crisp golden edges, made from scratch in one bowl with real buttermilk and melted butter.",
+  "intro": "Tall diner-style pancakes come down to two tiny habits: stop stirring the batter while it still has a few small lumps, and let it sit quietly on the counter for ten minutes before it touches the skillet. That short rest lets the flour hydrate and gives the baking soda time to react with the tangy buttermilk, so every pancake puffs up light and tender instead of flat and rubbery.",
+  "ing": [
+   "250g all-purpose flour",
+   "3 tbsp granulated sugar",
+   "2 tsp baking powder",
+   "1/2 tsp baking soda",
+   "1/2 tsp fine sea salt",
+   "360ml well-shaken buttermilk",
+   "2 large eggs, at room temperature",
+   "45g unsalted butter, melted and slightly cooled (plus extra for the pan)",
+   "1 tsp pure vanilla extract"
+  ],
+  "steps": [
+   "Whisk the flour, sugar, baking powder, baking soda, and salt together in a large mixing bowl.",
+   "In a jug, whisk the buttermilk, eggs, cooled melted butter, and vanilla extract until combined.",
+   "Pour the wet ingredients into the dry ingredients and fold gently with a spatula just until no dry streaks remain—leave small lumps alone. Let the batter rest for 10 minutes.",
+   "Heat a cast-iron skillet or nonstick griddle over medium-low heat and brush lightly with butter. Pour 1/3 cup (80ml) of batter per pancake onto the pan.",
+   "Cook for 2 to 3 minutes until bubbles rise and pop across the surface and the edges look set. Flip once and cook 1 to 2 minutes more until deeply golden. Serve hot with butter and warm maple syrup."
+  ],
+  "tip": "Never press down on a pancake with your spatula after flipping—pressing squeezes out the air bubbles that make it fluffy.",
+  "alt": "Tall stack of golden fluffy buttermilk pancakes with melting butter and maple syrup",
+  "faq": [
+   [
+    "Why is my first pancake always messy?",
+    "The pan temperature is still stabilizing and usually has slightly too much oil. Treat the first mini pancake as a heat test and wipe the pan lightly."
+   ],
+   [
+    "Can I make pancake batter the night before?",
+    "Baking soda reacts right away with buttermilk, so the batter loses some lift overnight. Mix the dry ingredients at night and whisk in the wet ingredients in the morning."
+   ],
+   [
+    "Why are my pancakes flat?",
+    "Either the batter was overmixed, the baking powder is old, or the batter was not given its 10-minute rest."
+   ],
+   [
+    "How do I keep pancakes warm for a crowd?",
+    "Place cooked pancakes in a single layer on a wire rack set over a baking sheet in a 95C (200F) oven."
+   ],
+   [
+    "What is the best pan for pancakes?",
+    "A heavy cast-iron griddle or thick-bottomed nonstick skillet holds even heat without hot spots."
+   ]
+  ],
+  "notes": [
+   "Always wipe out darkened butter crumbs with a paper towel between batches so later pancakes stay golden instead of burnt.",
+   "If you do not have buttermilk, stir 1.5 tablespoons of lemon juice or white vinegar into 360ml of whole milk and let it sit for 10 minutes."
+  ],
+  "mistakes": [
+   "Overmixing the batter until completely smooth, which develops gluten and turns pancakes chewy.",
+   "Cooking on heat that is too high, burning the outside while the thick center stays raw.",
+   "Using expired baking powder—test a pinch in warm water; if it does not fizz immediately, replace it."
+  ],
+  "variations": [
+   "Drop fresh blueberries or sliced bananas onto the wet batter right after pouring it onto the skillet.",
+   "Scatter dark chocolate chips onto the pancakes before flipping for weekend treats.",
+   "Replace 60g of the all-purpose flour with whole wheat flour for a nuttier breakfast."
+  ],
+  "storage": "Cool leftovers completely and freeze in a zip-top bag with parchment between pancakes for up to 2 months; reheat directly in a toaster."
+ }
+}

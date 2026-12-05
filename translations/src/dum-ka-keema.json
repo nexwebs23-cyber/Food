@@ -1,0 +1,77 @@
+{
+ "id": "dum-ka-keema",
+ "name": "Dum Ka Keema (Smoked Minced Meat)",
+ "desc": "Tender minced beef slow-cooked on gentle dum with raw papaya, fried onions, roasted spices, and infused with burning charcoal smoke.",
+ "alt": "Slow-cooked charcoal-infused aromatic minced beef with onions and mint with ZaikaWorlds logo",
+ "cat": "desi-dishes",
+ "catLabel_en": "Desi Dishes",
+ "servings": "4 people",
+ "diff_en": "Easy",
+ "time": 45,
+ "extra_en": {
+  "faq": [
+   [
+    "What's the secret to making the best Dum Ka Keema (Smoked Minced Meat)?",
+    "Patience, mostly. Follow the technique and the resting times closely, use fresh ingredients, and keep everything balanced as the method says."
+   ],
+   [
+    "Can I make Dum Ka Keema (Smoked Minced Meat) ahead of time, or freeze leftovers?",
+    "Yes. Leftovers keep in an airtight container in the fridge for up to 3 to 4 days. Reheat gently on low heat or in the oven so the texture stays right."
+   ],
+   [
+    "Can I make a vegetarian or lighter version of Dum Ka Keema (Smoked Minced Meat)?",
+    "Yes, swap the meat for firm tofu, mushrooms, paneer or mixed vegetables, and adjust the cooking times so they don't overcook."
+   ],
+   [
+    "What's the most common mistake to avoid with Dum Ka Keema (Smoked Minced Meat)?",
+    "Rushing the heat or skipping the resting step. Cook at the recommended temperature and let the flavors come together properly."
+   ],
+   [
+    "What goes well with Dum Ka Keema (Smoked Minced Meat)?",
+    "It goes beautifully with traditional regional sides, steamed rice, flatbreads, or a fresh salad. Anything that cuts through the richness a bit."
+   ],
+   [
+    "How do I reheat Dum Ka Keema (Smoked Minced Meat) without drying it out?",
+    "Reheat gently over medium-low heat with a small splash of water or broth, covered with a lid so the steam restores the moisture."
+   ]
+  ],
+  "desc": "Tender minced beef slow-cooked on gentle dum with raw papaya, fried onions, roasted spices, and infused with burning charcoal smoke.",
+  "intro": "Dum Ka Keema is an old Mughlai recipe, the kind that's been handed down for generations. Finely ground beef gets marinated with raw papaya, brown onions and potli masala, then braised slowly in its own juices on dum. The finishing touch? A live charcoal smoke at the end.",
+  "ing": [
+   "Minced beef fine (keema) 700g",
+   "Raw papaya paste 2 tbsp",
+   "Golden fried onions crushed 0.75 cup",
+   "Yogurt whisked 0.5 cup",
+   "Ginger garlic paste 2 tbsp",
+   "Roasted cumin and coriander powder 1.5 tbsp",
+   "Garam masala powder 1 tsp",
+   "Desi ghee 4 tbsp",
+   "A piece of natural charcoal and 1 tsp butter for smoking",
+   "Salt 1.25 tsp"
+  ],
+  "steps": [
+   "Marinate the minced beef with raw papaya paste, crushed fried onions, yogurt, ginger-garlic paste, roasted spices and salt for 1 hour.",
+   "Heat desi ghee in a heavy pot, add the marinated keema, and cook on a medium flame for 12 minutes, stirring to break up the lumps.",
+   "Cover the pot tightly with foil and a lid. Simmer on the lowest flame (dum) for 25 minutes, until the ghee floats to the top.",
+   "Place a small metal bowl or an onion peel in the center of the keema.",
+   "Heat a piece of natural charcoal until it's glowing red. Put it in the bowl, drop half teaspoon ghee on it, and cover the lid tightly right away for 4 minutes.",
+   "Take out the charcoal bowl, fluff the smoked mince, and garnish with sliced ginger and fresh mint."
+  ],
+  "tip": "Don't leave the burning coal in there for more than 4 minutes. A short smoke gives you that sweet tandoori aroma, but too much smoke turns the whole dish bitter.",
+  "alt": "Slow-cooked charcoal-infused aromatic minced beef with onions and mint with ZaikaWorlds logo",
+  "notes": [
+   "Brown onions slowly until evenly hazelnut golden; unevenly charred onions turn curry gravy bitter.",
+   "Bhunai (sautéing the masala until oil separates) is the non-negotiable step that develops true depth and mellows raw spice pungency.",
+   "Use bone-in meat pieces for gravies as marrow and gelatin yield rich, silky body that boneless meat lacks."
+  ],
+  "mistakes": [
+   "Adding cold tap water to simmering curry; always use warm or boiling water to keep cooking temperature steady.",
+   "Over-stirring tender braised meat towards the end, which shreds cooked pieces into the sauce."
+  ],
+  "variations": [
+   "Extra velvety: whisk 2 tbsp heavy cream or cashew paste into the gravy during the final 5 minutes of simmering.",
+   "Adjust spice: slit whole green chillies for fragrant aroma without raising sharp fiery heat."
+  ],
+  "storage": "Curries taste even better the next day as spices infuse into the gravy. Refrigerate airtight for up to 4 days. Reheat slowly in a covered pot over medium-low heat with a splash of hot water."
+ }
+}

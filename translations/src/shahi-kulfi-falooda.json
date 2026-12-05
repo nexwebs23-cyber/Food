@@ -1,0 +1,76 @@
+{
+ "id": "shahi-kulfi-falooda",
+ "name": "Traditional Shahi Kulfi",
+ "desc": "Slow-cooked dense saffron-cardamom kulfi served with chilled rose syrup, cornstarch vermicelli, and basil seeds.",
+ "alt": "Rich frozen Shahi Malai Kulfi with saffron, pistachios, and ZaikaWorlds logo",
+ "cat": "meetha",
+ "catLabel_en": "Desserts",
+ "servings": "6 servings",
+ "diff_en": "Easy",
+ "time": 50,
+ "extra_en": {
+  "faq": [
+   [
+    "What is the secret to making the best Traditional Shahi Kulfi?",
+    "Honestly, it's patience. Follow the technique and don't rush the resting times, use fresh ingredients, and keep everything balanced the way the method lays out."
+   ],
+   [
+    "Can I prepare Traditional Shahi Kulfi in advance or freeze leftovers?",
+    "Yes. Leftovers keep in an airtight container in the fridge for up to 3 to 4 days. Reheat gently on low heat or in the oven so the texture stays right."
+   ],
+   [
+    "Can I add protein or customize the vegetables in Traditional Shahi Kulfi?",
+    "Absolutely. It's versatile, so you can add tofu, paneer, chickpeas or seasonal vegetables while keeping the authentic spice base intact."
+   ],
+   [
+    "What is the most common mistake to avoid when cooking Traditional Shahi Kulfi?",
+    "Rushing. Either the heat is too high or the resting step gets skipped. Cook at the recommended temperature and let the flavours settle properly."
+   ],
+   [
+    "What dishes or sides pair best with Traditional Shahi Kulfi?",
+    "It goes beautifully with traditional regional sides, steamed rice, flatbreads or a fresh salad. Anything that cuts through the richness a little."
+   ],
+   [
+    "How should I reheat Traditional Shahi Kulfi so it does not dry out?",
+    "Reheat it gently over medium-low heat with a small splash of water or broth, covered with a lid so the steam brings the moisture back."
+   ]
+  ],
+  "desc": "Slow-cooked dense saffron-cardamom kulfi served with chilled rose syrup, cornstarch vermicelli, and basil seeds.",
+  "intro": "Kulfi is the traditional frozen treat of South Asia, far denser and richer than churned ice cream. Full-fat milk simmers slowly for hours until reduced, caramelized, and thick, flavored with cardamom, saffron, and pistachios before freezing.",
+  "ing": [
+   "Full-cream whole milk 1.5 liters",
+   "Mawa or khoya crumbled 1/2 cup (or condensed milk 1/2 cup)",
+   "Sugar 1/2 cup",
+   "Green cardamom powder 1 tsp",
+   "Saffron strands soaked in 2 tbsp warm milk 1/4 tsp",
+   "Slivered almonds and pistachios 4 tbsp",
+   "Rose water or kewra water 1 tsp"
+  ],
+  "steps": [
+   "In a heavy-bottomed, wide pan, bring the whole milk to a boil over medium-high heat. Stir constantly so it doesn't scorch.",
+   "Reduce the heat to medium-low. Keep scraping the malai (clotted cream) from the sides and bottom back into the simmering milk.",
+   "Simmer for 35-40 minutes until the milk reduces to one-third of its volume and turns a creamy beige colour.",
+   "Add the crumbled mawa, sugar, cardamom powder and saffron-infused milk. Whisk thoroughly until smooth.",
+   "Simmer for another 5 minutes, then stir in the chopped almonds, pistachios and kewra water. Turn off the heat.",
+   "Let the thickened rabri mixture cool down completely to room temperature.",
+   "Pour it into traditional metal kulfi moulds or popsicle containers. Seal tightly and freeze for at least 8 hours, or overnight.",
+   "Dip the moulds in lukewarm water for 5 seconds, unmould onto dessert plates, slice into rounds and garnish with extra pistachios."
+  ],
+  "tip": "Stir the simmering milk constantly along the bottom and sides of the pan so it does not scorch as it thickens.",
+  "alt": "Rich frozen Shahi Malai Kulfi with saffron, pistachios, and ZaikaWorlds logo",
+  "notes": [
+   "Use full-fat dairy and fresh whole spices for authentic richness in Traditional Shahi Kulfi.",
+   "Measure sweetening carefully; taste hot mixtures slightly warmer than room temperature as perceived sweetness drops upon cooling.",
+   "Use heavy-bottomed cookware to prevent scorching milk solids or sugar syrups."
+  ],
+  "mistakes": [
+   "Cooking over rushing high heat; Traditional Shahi Kulfi requires gentle simmering so sugar dissolves cleanly without burning.",
+   "Under-chilling before slicing or serving, which causes desserts to lose crisp or set structure."
+  ],
+  "variations": [
+   "Cardamom & saffron boost: steep crushed saffron threads in 2 tbsp warm milk and fold in at the end.",
+   "Nut substitute: swap almonds or pistachios with toasted cashews or chopped walnuts according to taste."
+  ],
+  "storage": "Store in an airtight container in the refrigerator for up to 4 days. Serve chilled or gently bring to room temperature before enjoying."
+ }
+}

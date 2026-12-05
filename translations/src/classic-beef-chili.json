@@ -1,0 +1,78 @@
+{
+ "id": "classic-beef-chili",
+ "name": "Classic Beef Chili",
+ "desc": "Hearty, deeply spiced classic beef chili simmered with browned ground beef, kidney beans, crushed tomatoes, smoky chili powder, and cumin.",
+ "alt": "Rich classic beef chili with kidney beans topped with shredded cheddar, sour cream, and green onions beside cornbread",
+ "cat": "world-food",
+ "catLabel_en": "World Food",
+ "servings": "6",
+ "diff_en": "Easy",
+ "time": 55,
+ "extra_en": {
+  "desc": "Hearty, deeply spiced classic beef chili simmered with browned ground beef, kidney beans, crushed tomatoes, smoky chili powder, and cumin.",
+  "intro": "A great pot of beef chili should taste like it simmered all afternoon, even when it comes together in under an hour on a weeknight. The secret is blooming your chili powder, cumin, and tomato paste directly in the hot beef drippings before adding a drop of liquid, then letting it simmer uncovered until thick, glossy, and deeply savory.",
+  "ing": [
+   "700g ground beef (85% lean)",
+   "1 tbsp olive oil",
+   "1 large yellow onion, finely diced",
+   "1 red bell pepper, diced",
+   "4 garlic cloves, minced",
+   "2.5 tbsp chili powder",
+   "1 tbsp ground cumin",
+   "1 tsp smoked paprika and 1 tsp dried oregano",
+   "1/4 tsp cayenne pepper (optional, for heat)",
+   "3 tbsp tomato paste",
+   "1 can (800g) crushed tomatoes",
+   "350ml beef broth",
+   "2 cans (400g each) red kidney beans, drained and rinsed",
+   "1.5 tsp kosher salt, 1/2 tsp black pepper, and 1 tsp brown sugar (optional)",
+   "Toppings: shredded sharp cheddar, sour cream, sliced green onions"
+  ],
+  "steps": [
+   "Heat the olive oil in a large Dutch oven over medium-high heat. Add the ground beef, season with half the salt, and cook undisturbed for 3 minutes to get deep browning, then break apart and brown completely (about 7 minutes).",
+   "Add the diced onion and red bell pepper to the pot and cook for 5 minutes until softened.",
+   "Stir in the minced garlic, tomato paste, chili powder, cumin, smoked paprika, oregano, and cayenne. Cook for 2 minutes, stirring constantly, until the spices are dark and fragrant.",
+   "Pour in the crushed tomatoes, beef broth, and rinsed kidney beans. Scrape up any browned bits from the bottom of the pot, bring to a boil, then reduce heat to low.",
+   "Simmer uncovered for 30 to 35 minutes, stirring occasionally, until thick and rich. Taste and adjust with remaining salt, black pepper, and a pinch of brown sugar if the tomatoes taste sharp. Serve hot with cheddar, sour cream, and green onions."
+  ],
+  "tip": "Simmer the chili uncovered—covering the pot traps steam and leaves you with watery soup instead of thick, scoopable chili.",
+  "alt": "Rich classic beef chili with kidney beans topped with shredded cheddar, sour cream, and green onions beside cornbread",
+  "faq": [
+   [
+    "How do I thicken chili if it is too watery?",
+    "Simmer uncovered for 10 more minutes, or mash a small scoop of the kidney beans against the side of the pot and stir back in."
+   ],
+   [
+    "Why add a tiny pinch of brown sugar to chili?",
+    "Just 1 teaspoon balances the natural acidity of canned tomatoes without making the chili taste sweet."
+   ],
+   [
+    "Can I make this beef chili in a slow cooker?",
+    "Yes—brown the beef, onions, and spices on the stove first, then transfer everything to a slow cooker on LOW for 6 hours."
+   ],
+   [
+    "How spicy is this chili?",
+    "Mild to medium—standard chili powder is mostly mild dried chilies. Add extra cayenne or diced jalapenos if you want more heat."
+   ],
+   [
+    "What goes best on the side of beef chili?",
+    "Warm skillet cornbread, crispy tortilla chips, or steamed white rice are classic pairings."
+   ]
+  ],
+  "notes": [
+   "Like most stews, chili tastes even richer the next day once the spices have settled into the beef and beans.",
+   "If you want deeper smokiness, stir in 1 teaspoon of unsweetened cocoa powder or 1 minced chipotle pepper in adobo."
+  ],
+  "mistakes": [
+   "Stirring the ground beef constantly from the first second, which steams it grey instead of searing brown.",
+   "Dumping raw chili powder into liquid without toasting it in fat first.",
+   "Under-salting at the end—beans absorb a lot of seasoning."
+  ],
+  "variations": [
+   "Use half kidney beans and half black beans for extra texture.",
+   "Swap ground beef for ground turkey or diced beef chuck (simmer chuck for 1.5 hours until tender).",
+   "Serve over baked potatoes or tortilla chips for loaded chili nachos."
+  ],
+  "storage": "Keeps in the fridge for up to 5 days and freezes brilliantly for up to 3 months."
+ }
+}

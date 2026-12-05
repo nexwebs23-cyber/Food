@@ -1,0 +1,69 @@
+{
+ "id": "pomegranate-holiday-mocktail",
+ "name": "Pomegranate Holiday Mocktail",
+ "desc": "Crisp, sparkling ruby-red New Year's Eve mocktail made with 100% pomegranate juice, fresh lime, rosemary simple syrup, and chilled ginger beer.",
+ "alt": "Two coupe glasses of ruby-red sparkling pomegranate holiday mocktail with rosemary sprigs and orange wheels",
+ "cat": "drinks",
+ "catLabel_en": "Drinks",
+ "servings": "4",
+ "diff_en": "Easy",
+ "time": 10,
+ "extra_en": {
+  "desc": "Crisp, sparkling ruby-red New Year's Eve mocktail made with 100% pomegranate juice, fresh lime, rosemary simple syrup, and chilled ginger beer.",
+  "intro": "A great New Year's Eve mocktail should feel just as celebratory as champagne—tart, aromatic, and crisp rather than overly sweet. Combining unsweetened 100% pomegranate juice with fresh lime juice, a quick piney rosemary syrup, and spicy chilled ginger beer gives you a grown-up, sparkling ruby drink that looks stunning in coupe glasses for the midnight toast.",
+  "ing": [
+   "360ml 100% unsweetened pomegranate juice, chilled",
+   "60ml freshly squeezed lime juice",
+   "60ml rosemary simple syrup (see step 1)",
+   "360ml chilled ginger beer or sparkling water",
+   "For Rosemary Syrup: 60ml water, 60g sugar, 2 sprigs fresh rosemary",
+   "Garnish: fresh pomegranate arils, 4 fresh rosemary sprigs, 4 thin blood orange or regular orange wheels"
+  ],
+  "steps": [
+   "Make the quick rosemary syrup: simmer 60ml water, 60g sugar, and 2 rosemary sprigs in a small pan for 2 minutes until the sugar dissolves. Turn off the heat, steep for 10 minutes, strain, and chill.",
+   "In a chilled pitcher, stir together the cold pomegranate juice, fresh lime juice, and 60ml of the cooled rosemary syrup.",
+   "Divide the mixture evenly among four chilled coupe or champagne glasses (or over ice in rocks glasses).",
+   "Top each glass slowly with chilled ginger beer (or sparkling water for a drier finish).",
+   "Garnish each glass with a spoonful of pomegranate arils, a thin orange wheel, and a fresh rosemary sprig slapped gently between your palms to release its aroma."
+  ],
+  "tip": "Gently slap the fresh rosemary sprig between your hands right before placing it in the glass—it releases the piney essential oils so you smell it with every sip.",
+  "alt": "Two coupe glasses of ruby-red sparkling pomegranate holiday mocktail with rosemary sprigs and orange wheels",
+  "faq": [
+   [
+    "Can I make this mocktail ahead of time for a party?",
+    "Yes, mix the pomegranate juice, lime juice, and rosemary syrup in a pitcher up to 24 hours ahead, and top with ginger beer right before serving."
+   ],
+   [
+    "Is ginger beer alcoholic?",
+    "No, standard store-bought ginger beer is a non-alcoholic spicy ginger soda (just check the label to confirm it is not an alcoholic craft version)."
+   ],
+   [
+    "Can I reduce the sugar?",
+    "Use half the rosemary syrup and top with plain sparkling water instead of ginger beer for a crisp, low-sugar drink."
+   ],
+   [
+    "What if I do not have fresh pomegranate arils for garnish?",
+    "Fresh cranberries or a twist of orange peel look equally festive."
+   ],
+   [
+    "What glasses look best for this drink?",
+    "Chilled coupe glasses, champagne flutes, or stemless wine glasses all showcase the ruby color well."
+   ]
+  ],
+  "notes": [
+   "Chill the glasses and all mixers beforehand so the drink stays crisp and fizzy without needing lots of melting ice.",
+   "Using 100% unsweetened pomegranate juice keeps the drink tart and balanced instead of syrupy."
+  ],
+  "mistakes": [
+   "Using sweetened pomegranate cocktail blend instead of pure 100% juice, which makes the mocktail cloyingly sweet.",
+   "Adding the ginger beer to the pitcher too early, which lets the carbonation go flat before serving.",
+   "Using bottled lime juice instead of freshly squeezed lime."
+  ],
+  "variations": [
+   "Swap ginger beer for chilled club soda or tonic water for a lighter, less sweet spritz.",
+   "Use fresh thyme sprigs instead of rosemary for a softer herbal note.",
+   "Make a big-batch punch bowl by quadrupling the juice, lime, and syrup, and pouring in the chilled fizz right before guests arrive."
+  ],
+  "storage": "The pomegranate-lime-rosemary base keeps in a sealed pitcher in the fridge for up to 3 days; top with fresh ginger beer only when pouring."
+ }
+}

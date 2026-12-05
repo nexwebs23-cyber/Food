@@ -1,0 +1,76 @@
+{
+ "id": "chicken-shawarma",
+ "name": "Classic Chicken Shawarma",
+ "desc": "Tender spice-marinated chicken thighs seared crisp, wrapped in warm pita with creamy garlic toum, salty wild cucumber pickles, and golden fries.",
+ "alt": "Classic Lebanese Chicken Shawarma with garlic toum and ZaikaWorlds logo",
+ "cat": "street",
+ "catLabel_en": "Street Food",
+ "servings": "4 wraps",
+ "diff_en": "Easy",
+ "time": 45,
+ "extra_en": {
+  "faq": [
+   [
+    "What is the secret to making the best Classic Chicken Shawarma?",
+    "It's following the proper technique and the resting times. Use fresh ingredients, keep everything balanced, and stick to the step-by-step method."
+   ],
+   [
+    "Can I prepare Classic Chicken Shawarma in advance or freeze leftovers?",
+    "Yes. Leftover Classic Chicken Shawarma keeps in an airtight container in the fridge for up to 3 to 4 days. Reheat it gently on low heat, or in the oven, to keep its original texture."
+   ],
+   [
+    "Can I make a vegetarian or lighter version of Classic Chicken Shawarma?",
+    "Yes. You can swap the meat for firm tofu, mushrooms, paneer, or mixed vegetables. Just adjust the cooking times so they don't overcook."
+   ],
+   [
+    "What is the most common mistake to avoid when cooking Classic Chicken Shawarma?",
+    "Rushing the heat, or skipping the resting. Cooking at the recommended temperature lets the flavours come together properly."
+   ],
+   [
+    "What dishes or sides pair best with Classic Chicken Shawarma?",
+    "Classic Chicken Shawarma goes well with traditional regional sides, steamed rice, flatbreads, or fresh salads that set off its rich profile."
+   ],
+   [
+    "How should I reheat Classic Chicken Shawarma so it does not dry out?",
+    "Reheat it gently over medium-low heat with a small splash of water or broth, covered with a lid to trap the steam and bring back the moisture."
+   ]
+  ],
+  "desc": "Tender spice-marinated chicken thighs seared crisp, wrapped in warm pita with creamy garlic toum, salty wild cucumber pickles, and golden fries.",
+  "intro": "Lebanese Chicken Shawarma is the undisputed king of Middle Eastern street food. Juicy chicken thighs marinated with warm spices, lemon juice, garlic, and cardamom, seared to charred perfection and rolled into warm flatbreads with garlic toum.",
+  "ing": [
+   "Boneless chicken thighs 700 g, sliced thinly",
+   "Garlic paste 2 tbsp, lemon juice 3 tbsp, olive oil 3 tbsp",
+   "Shawarma spices: ground cumin 1 tbsp, coriander 1 tbsp, paprika 1 tbsp, cardamom 1/2 tsp, cinnamon 1/4 tsp",
+   "Salt 1 1/2 tsp, black pepper 1 tsp",
+   "Pita bread or Lebanese flatbreads 4",
+   "Garlic toum or tahini sauce 1/2 cup",
+   "Pickled cucumbers and pickled turnips, sliced",
+   "Crisp French fries (optional for inside wrap)"
+  ],
+  "steps": [
+   "In a bowl, mix the olive oil, lemon juice, garlic paste, shawarma spices, and salt. Coat the chicken slices thoroughly and marinate for 30 minutes.",
+   "Heat a large cast-iron skillet or grill pan over medium-high heat with 1 tablespoon of oil.",
+   "Sear the chicken in batches without crowding, until deeply charred on the edges and fully cooked, about 6-8 minutes.",
+   "Warm the pita bread lightly on the same pan so it picks up the pan flavours.",
+   "Spread 2 generous tablespoons of garlic toum sauce across the centre of each pita.",
+   "Layer on the charred chicken shawarma strips, sliced pickles, and crispy french fries.",
+   "Roll tightly into wraps, toast on a dry hot pan for 1 minute for a crisp exterior, and serve straight away."
+  ],
+  "tip": "Always use skinless chicken thighs instead of breast meat. Thighs stay moist and tender under high-heat pan searing.",
+  "alt": "Classic Lebanese Chicken Shawarma with garlic toum and ZaikaWorlds logo",
+  "notes": [
+   "Use the freshest produce and authentic regional seasonings for the truest expression of Classic Chicken Shawarma.",
+   "Season in thoughtful layers during each cooking phase rather than dumping all salt and spices at the end.",
+   "Rest cooked proteins on a clean cutting board for 5-10 minutes before carving to allow juices to redistribute."
+  ],
+  "mistakes": [
+   "Overcrowding the skillet or baking tray, which leads to steaming rather than high-heat browning.",
+   "Using pre-ground dull spices instead of grinding or blooming fresh whole spices in hot oil."
+  ],
+  "variations": [
+   "Alternative protein or vegetarian option: adapt with paneer, tofu, or seasonal vegetables adjusted for shorter cooking time.",
+   "Lighter touch: reduce cooking oil or butter by one third without compromising core seasoning balance."
+  ],
+  "storage": "Keep leftovers in an airtight container in the refrigerator for up to 3 days. Reheat gently in a covered skillet or oven until heated through."
+ }
+}

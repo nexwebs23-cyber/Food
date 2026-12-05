@@ -1,0 +1,78 @@
+{
+ "id": "chicken-white-handi",
+ "name": "Restaurant Chicken White Handi",
+ "desc": "Mild, luxurious white chicken curry simmered in clay handi with cashew cream, yogurt, white pepper, roasted cumin, and butter without red chili or turmeric.",
+ "alt": "Creamy Chicken White Handi with green chilies, cream swirl, and ZaikaWorlds logo",
+ "cat": "desi",
+ "catLabel_en": "Desi Dishes",
+ "servings": "4 log",
+ "diff_en": "Easy",
+ "time": 35,
+ "extra_en": {
+  "faq": [
+   [
+    "What is the secret to making the best Restaurant Chicken White Handi?",
+    "Honestly, it's patience. Follow the technique and don't rush the resting times, use fresh ingredients, and keep everything balanced the way the method lays out."
+   ],
+   [
+    "Can I prepare Restaurant Chicken White Handi in advance or freeze leftovers?",
+    "Yes. Leftovers keep in an airtight container in the fridge for up to 3 to 4 days. Reheat gently on low heat or in the oven so the texture stays right."
+   ],
+   [
+    "Can I make a vegetarian or lighter version of Restaurant Chicken White Handi?",
+    "Yes, you can swap the meat for firm tofu, mushrooms, paneer or mixed vegetables. Just adjust the cooking times so nothing overcooks."
+   ],
+   [
+    "What is the most common mistake to avoid when cooking Restaurant Chicken White Handi?",
+    "Rushing. Either the heat is too high or the resting step gets skipped. Cook at the recommended temperature and let the flavours settle properly."
+   ],
+   [
+    "What dishes or sides pair best with Restaurant Chicken White Handi?",
+    "It goes beautifully with traditional regional sides, steamed rice, flatbreads or a fresh salad. Anything that cuts through the richness a little."
+   ],
+   [
+    "How should I reheat Restaurant Chicken White Handi so it does not dry out?",
+    "Reheat it gently over medium-low heat with a small splash of water or broth, covered with a lid so the steam brings the moisture back."
+   ]
+  ],
+  "desc": "Mild, luxurious white chicken curry simmered in clay handi with cashew cream, yogurt, white pepper, roasted cumin, and butter without red chili or turmeric.",
+  "intro": "Chicken White Handi is a favourite in fine-dining restaurants across Lahore and Karachi. It's famous for its velvety white gravy and delicately balanced spices. Boneless chicken cubes cook in an authentic clay pot and take on the rich notes of yogurt, cream and freshly crushed white pepper.",
+  "ing": [
+   "Boneless chicken breast or thigh cubes 750g",
+   "Cooking oil 3 tbsp + butter 2 tbsp",
+   "Ginger-garlic paste 2 tbsp",
+   "Cashew nut paste 3 tbsp (soaked in warm water and blended)",
+   "Whisked yogurt 1/2 cup",
+   "Fresh dairy cooking cream 1/2 cup",
+   "Green chilies finely chopped 3 pieces",
+   "White pepper powder 1 1/2 tsp, black pepper 1/2 tsp",
+   "Roasted cumin powder 1 tsp, coriander powder 1 tsp",
+   "Dried fenugreek leaves (kasuri methi) 1 tsp, salt 1 tsp"
+  ],
+  "steps": [
+   "Heat the oil and butter in an earthen clay handi or heavy pan over a medium flame. Add the ginger-garlic paste and sauté for 1 minute until fragrant.",
+   "Add the boneless chicken cubes and cook for 5-6 minutes until the chicken turns opaque and white.",
+   "Lower the flame and stir in the whisked yogurt and blended cashew paste. Keep mixing until it's smoothly incorporated.",
+   "Add the white pepper, black pepper, cumin powder, coriander powder and salt. Cook for 8 minutes until the chicken is tender and the sauce thickens.",
+   "Pour in the fresh cream and chopped green chilies. Simmer gently on a low flame for 3 minutes. Don't let it boil rapidly once the cream is in.",
+   "Rub the kasuri methi between your palms and sprinkle it over the curry along with fresh butter.",
+   "Serve it hot straight from the clay handi with garlic naan or butter paratha."
+  ],
+  "tip": "Use white pepper instead of red chili powder. It keeps the curry that pristine ivory colour while still giving you deep aromatic warmth.",
+  "alt": "Creamy Chicken White Handi with green chilies, cream swirl, and ZaikaWorlds logo",
+  "notes": [
+   "Brown onions slowly until evenly hazelnut golden; unevenly charred onions turn curry gravy bitter.",
+   "Bhunai (sautéing the masala until oil separates) is the non-negotiable step that develops true depth and mellows raw spice pungency.",
+   "Use bone-in meat pieces for gravies as marrow and gelatin yield rich, silky body that boneless meat lacks."
+  ],
+  "mistakes": [
+   "Adding cold tap water to simmering curry; always use warm or boiling water to keep cooking temperature steady.",
+   "Over-stirring tender braised meat towards the end, which shreds cooked pieces into the sauce."
+  ],
+  "variations": [
+   "Extra velvety: whisk 2 tbsp heavy cream or cashew paste into the gravy during the final 5 minutes of simmering.",
+   "Adjust spice: slit whole green chillies for fragrant aroma without raising sharp fiery heat."
+  ],
+  "storage": "Curries taste even better the next day as spices infuse into the gravy. Refrigerate airtight for up to 4 days. Reheat slowly in a covered pot over medium-low heat with a splash of hot water."
+ }
+}

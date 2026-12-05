@@ -1,0 +1,71 @@
+{
+ "id": "japanese-toshikoshi-soba",
+ "name": "Japanese Toshikoshi Soba Noodles",
+ "desc": "Traditional Japanese New Year's Eve buckwheat noodles in clear savory dashi broth, topped with scallions, kamaboko, and crisp tempura.",
+ "alt": "Bowl of Japanese Toshikoshi Soba buckwheat noodles in savory dashi broth with shrimp tempura, kamaboko, and scallions",
+ "cat": "asian",
+ "catLabel_en": "Asian Dishes",
+ "servings": "2",
+ "diff_en": "Easy",
+ "time": 25,
+ "extra_en": {
+  "desc": "Traditional Japanese New Year's Eve buckwheat noodles in clear savory dashi broth, topped with scallions, kamaboko, and crisp tempura.",
+  "intro": "On New Year's Eve in Japan, families gather for a quiet, warming bowl of Toshikoshi Soba—literally 'year-crossing noodles.' Buckwheat noodles break cleanly when bitten, symbolizing letting go of the past year's hardships, while their length wishes for a long, healthy life ahead. The broth takes barely ten minutes to build from dashi, soy sauce, and mirin, making it a peaceful, restorative meal before midnight.",
+  "ing": [
+   "200g dried soba (buckwheat) noodles",
+   "700ml dashi stock (kombu and bonito, or instant dashi)",
+   "3 tbsp Japanese soy sauce",
+   "3 tbsp mirin",
+   "1 tsp granulated sugar",
+   "2 green onions (scallions), thinly sliced on the diagonal",
+   "4 slices kamaboko (fish cake), optional",
+   "2 pieces shrimp or vegetable tempura, for topping",
+   "Shichimi togarashi (Japanese seven-spice), for serving"
+  ],
+  "steps": [
+   "Combine the dashi stock, soy sauce, mirin, and sugar in a medium saucepan. Bring to a gentle simmer over medium heat for 3 minutes, then keep warm on very low heat.",
+   "Bring a large pot of unsalted water to a rolling boil. Add the soba noodles and cook according to the package instructions (usually 4 to 5 minutes) until just tender.",
+   "Drain the noodles in a colander and rinse briefly under cold running water to wash away excess surface starch, then dip them back into hot water for 10 seconds to rewarm.",
+   "Divide the hot noodles between two deep warmed bowls and ladle the hot dashi broth over them.",
+   "Top with sliced scallions, kamaboko, and crispy tempura. Serve immediately with shichimi togarashi on the side."
+  ],
+  "tip": "Always rinse cooked soba noodles quickly under cold water before rewarming them—this removes slippery buckwheat starch and keeps the broth crystal clear.",
+  "alt": "Bowl of Japanese Toshikoshi Soba buckwheat noodles in savory dashi broth with shrimp tempura, kamaboko, and scallions",
+  "faq": [
+   [
+    "When is Toshikoshi Soba traditionally eaten?",
+    "On December 31st before midnight. Tradition says you should finish the bowl before the new year begins so you do not carry old worries forward."
+   ],
+   [
+    "Can I use instant dashi powder?",
+    "Yes. Good-quality dashi packets or hondashi granules dissolved in hot water make authentic, fast broth for home cooking."
+   ],
+   [
+    "Is soba gluten-free?",
+    "Only 100% buckwheat (juwari) soba is gluten-free. Many standard dried soba noodles contain wheat flour, so check the label if needed."
+   ],
+   [
+    "What can I use if I do not have mirin?",
+    "Mix 2 tablespoons of dry sake or water with 1 tablespoon of sugar as a quick substitute."
+   ],
+   [
+    "Why rinse the noodles if it is a hot soup?",
+    "Buckwheat releases a starchy film when boiled. A quick cold rinse firms up the bite and stops the broth from turning cloudy."
+   ]
+  ],
+  "notes": [
+   "Warm your serving bowls with hot tap water for a minute before plating; soba cools quickly, and a hot bowl keeps the broth steaming to the last sip."
+  ],
+  "mistakes": [
+   "Salting the noodle boiling water—dried soba already contains salt, so extra salt makes the dish too salty.",
+   "Overcooking the noodles by even a minute, which turns buckwheat noodles soft and mushy.",
+   "Letting the tempura sit in the broth too long before serving; place it on top right at the table."
+  ],
+  "variations": [
+   "Use kombu-and-shiitake dashi and vegetable kakiage tempura for a 100% vegetarian bowl.",
+   "Add thinly sliced simmered duck breast and charred leeks for classic Kamo Nanban soba.",
+   "Top with a soft-poached egg (tsukimi style) for extra richness."
+  ],
+  "storage": "Soba noodles soak up broth quickly, so store leftover broth and cooked noodles separately in the fridge for up to 1 day."
+ }
+}

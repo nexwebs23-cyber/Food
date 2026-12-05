@@ -1,0 +1,72 @@
+{
+ "id": "german-gluhwein",
+ "name": "German Glühwein Spiced Mulled Wine",
+ "desc": "A warming German Christmas market drink of red wine heated with cinnamon, cloves, star anise, and orange peel.",
+ "alt": "Steaming mugs of German Glühwein mulled wine with cinnamon sticks and orange slices at a Christmas market",
+ "cat": "drinks",
+ "catLabel_en": "Drinks",
+ "servings": "6",
+ "diff_en": "Easy",
+ "time": 25,
+ "extra_en": {
+  "desc": "A warming German Christmas market drink of red wine heated with cinnamon, cloves, star anise, and orange peel.",
+  "intro": "Glühwein is what you smell first at any German Christmas market. The warm spiced wine hits you a full street away. Making it at home is simple: gentle heat, good spices, and not letting it boil. Use a decent red wine but nothing expensive. The spices do most of the work. This is the drink to have on the table from early December onwards.",
+  "ing": [
+   "1 bottle (750ml) dry red wine",
+   "1 orange, sliced into rounds",
+   "1 lemon, zest only",
+   "3 cinnamon sticks",
+   "6 whole cloves",
+   "3 star anise",
+   "2 cardamom pods, lightly crushed",
+   "80g sugar or to taste",
+   "100ml water"
+  ],
+  "steps": [
+   "Combine the water, sugar, cinnamon sticks, cloves, star anise, cardamom, orange slices and lemon zest in a medium saucepan.",
+   "Heat over medium heat, stirring to dissolve the sugar. Bring to a gentle simmer and cook for 5 minutes to infuse the spices into the syrup.",
+   "Pour in the red wine and heat gently over low heat for 10 to 15 minutes. Do not let it boil or the alcohol will cook off and the flavour becomes harsh.",
+   "Taste and add more sugar if needed. Strain through a fine sieve into mugs and serve immediately with a fresh orange slice and a cinnamon stick to garnish."
+  ],
+  "tip": "Never let it boil. Keep the heat at the lowest point where you can see steam rising. Boiling makes it bitter and drives off the alcohol. Low and slow is the method.",
+  "alt": "Steaming mugs of German Glühwein mulled wine with cinnamon sticks and orange slices at a Christmas market",
+  "faq": [
+   [
+    "What wine should I use for Glühwein?",
+    "A dry, full-bodied red wine works best. Merlot, Shiraz, or a simple Cabernet Sauvignon are all good. Avoid anything too expensive as the spices will dominate the flavour."
+   ],
+   [
+    "Can I make Glühwein in advance?",
+    "Yes. Make the spice syrup ahead and store it in the fridge for up to 3 days. Add the wine and reheat gently when ready to serve."
+   ],
+   [
+    "Can I make an alcohol-free version?",
+    "Replace the wine with grape juice or cranberry juice and reduce the sugar by half as the juice is already sweet."
+   ],
+   [
+    "How long can I keep Glühwein warm?",
+    "Keep it on the lowest heat for up to 2 hours. After that the flavour starts to degrade. Do not reheat it multiple times."
+   ],
+   [
+    "What is the difference between Glühwein and mulled wine?",
+    "They are essentially the same drink. Glühwein is the German version, typically made with red wine, cinnamon, cloves, and orange. British mulled wine sometimes includes additional spices like mixed spice."
+   ],
+   [
+    "Can I use white wine?",
+    "Yes, Weißer Glühwein (white mulled wine) is popular and uses white wine with similar spices. It tends to taste lighter and fruitier."
+   ]
+  ],
+  "notes": [
+   "Pick a dry, fruity, unoaked red wine like Dornfelder, Merlot, or Zweigelt. Heavily oaked Cabernet turns unpleasantly tannic when heated.",
+   "Whole spices only. Ground spices do not dissolve and leave gritty muddy sediment at the bottom of the cups."
+  ],
+  "mistakes": [
+   "Allowing the pot to boil. Boiling evaporates ethanol and turns delicate citrus and spice oils harsh and bitter."
+  ],
+  "variations": [
+   "Mit Schuss (With a shot): spike finished mugs with 20ml of dark rum, amaretto, or brandy just before sipping.",
+   "Non-alcoholic Kinderpunsch: substitute red wine with equal parts tart cherry juice and cloudy apple cider."
+  ],
+  "storage": "Strain out all whole spices and citrus peels once warm. Kept in a glass bottle in the fridge for up to 5 days. Reheat gently on low heat without simmering."
+ }
+}

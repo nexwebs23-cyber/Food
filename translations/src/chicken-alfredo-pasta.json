@@ -1,0 +1,73 @@
+{
+ "id": "chicken-alfredo-pasta",
+ "name": "Creamy Chicken Alfredo Pasta",
+ "desc": "Silky, restaurant-style Chicken Alfredo with golden pan-seared chicken breast and fettuccine tossed in a rich garlic-Parmesan cream sauce.",
+ "alt": "Fettuccine pasta coated in glossy Parmesan Alfredo cream sauce topped with seared sliced chicken and parsley",
+ "cat": "world-food",
+ "catLabel_en": "World Food",
+ "servings": "4",
+ "diff_en": "Easy",
+ "time": 30,
+ "extra_en": {
+  "desc": "Silky, restaurant-style Chicken Alfredo with golden pan-seared chicken breast and fettuccine tossed in a rich garlic-Parmesan cream sauce.",
+  "intro": "Homemade Chicken Alfredo takes just thirty minutes and puts every jarred sauce to shame. The secret to a velvety sauce that clings to every ribbon of fettuccine—instead of turning grainy or oily—is grating a real wedge of Parmigiano-Reggiano finely yourself and melting it into warm cream off the boil, loosened with a splash of starchy pasta cooking water.",
+  "ing": [
+   "350g dried fettuccine pasta",
+   "500g boneless skinless chicken breasts, sliced in half horizontally into thin cutlets",
+   "1 tsp Italian seasoning, 1 tsp garlic powder, salt, and cracked black pepper",
+   "2 tbsp olive oil",
+   "60g unsalted butter",
+   "4 garlic cloves, finely minced",
+   "360ml heavy (double) cream",
+   "130g freshly grated Parmigiano-Reggiano cheese (finely grated)",
+   "1/4 tsp freshly grated nutmeg",
+   "2 tbsp chopped fresh flat-leaf parsley for serving"
+  ],
+  "steps": [
+   "Bring a large pot of well-salted water to a boil. Pat the chicken cutlets dry and season both sides with Italian seasoning, garlic powder, salt, and black pepper.",
+   "Heat the olive oil in a large skillet over medium-high heat. Sear the chicken for 4 to 5 minutes per side until deeply golden and cooked through (74C / 165F). Transfer to a cutting board to rest for 5 minutes, then slice into strips.",
+   "Cook the fettuccine until just al dente according to the package instructions. Scoop out and reserve 1 cup of starchy pasta water before draining.",
+   "In the same skillet over medium-low heat, melt the butter and saute the minced garlic for 1 minute until fragrant (do not brown). Pour in the heavy cream and nutmeg, bring to a gentle simmer, and cook for 3 minutes until slightly thickened.",
+   "Turn the heat to very low. Whisk in the freshly grated Parmesan a handful at a time until completely melted and silky. Toss in the hot fettuccine and a splash of reserved pasta water until glossy. Top with sliced chicken, black pepper, and fresh parsley."
+  ],
+  "tip": "Always grate your Parmesan from a block on a fine microplane or small box grater—pre-grated tubs are coated in anti-caking starch that makes Alfredo sauce gritty.",
+  "alt": "Fettuccine pasta coated in glossy Parmesan Alfredo cream sauce topped with seared sliced chicken and parsley",
+  "faq": [
+   [
+    "Why did my Alfredo sauce turn grainy?",
+    "Either pre-shredded bagged Parmesan was used, or the sauce was boiling too hot when the cheese went in. Turn the heat to low before whisking in freshly grated cheese."
+   ],
+   [
+    "Can I use half-and-half or milk instead of heavy cream?",
+    "Heavy cream reduces and emulsifies cleanly without curdling; lower-fat milk needs a flour roux to thicken."
+   ],
+   [
+    "What pasta works best besides fettuccine?",
+    "Tagliatelle, linguine, or rigatoni all hold the rich Parmesan sauce well."
+   ],
+   [
+    "How do I reheat Chicken Alfredo without it separating?",
+    "Warm it slowly in a pan on low heat with a splash of milk, stirring constantly—avoid high microwave power."
+   ],
+   [
+    "Can I add mushrooms?",
+    "Yes, saute 200g of sliced cremini mushrooms in the pan right after removing the chicken, then build the garlic cream sauce on top."
+   ]
+  ],
+  "notes": [
+   "Slicing thick chicken breasts in half horizontally (butterflying) ensures they cook evenly in 8 minutes and stay juicy.",
+   "Alfredo thickens quickly as it cools, so serve immediately in warmed bowls."
+  ],
+  "mistakes": [
+   "Boiling the sauce hard after adding the Parmesan, which makes the cheese clump and separate into oil.",
+   "Forgetting to save pasta cooking water before draining.",
+   "Overcooking the chicken breast until dry and stringy."
+  ],
+  "variations": [
+   "Toss steamed broccoli florets or baby spinach into the sauce with the pasta.",
+   "Swap chicken for garlic-seared jumbo shrimp (cook shrimp for just 2 minutes per side).",
+   "Add a pinch of crushed red pepper flakes to the garlic butter for gentle heat."
+  ],
+  "storage": "Store leftovers in the fridge for up to 3 days. Reheat gently in a skillet over low heat with 2 to 3 tablespoons of milk or water so the cream sauce stays smooth."
+ }
+}

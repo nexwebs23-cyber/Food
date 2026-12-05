@@ -1,0 +1,73 @@
+{
+ "id": "moist-banana-bread",
+ "name": "Moist Banana Bread",
+ "desc": "Ultra-moist, deeply fragrant homemade banana bread made in one bowl with heavily speckled ripe bananas, melted butter, brown sugar, and cinnamon.",
+ "alt": "Freshly baked moist banana bread loaf sliced on a wooden board with melting butter",
+ "cat": "desserts",
+ "catLabel_en": "Desserts",
+ "servings": "10",
+ "diff_en": "Easy",
+ "time": 70,
+ "extra_en": {
+  "desc": "Ultra-moist, deeply fragrant homemade banana bread made in one bowl with heavily speckled ripe bananas, melted butter, brown sugar, and cinnamon.",
+  "intro": "Great banana bread needs ugly bananas—the darker and more heavily spotted the peels, the sweeter and more intensely flavored your loaf will be. Mixing everything in one bowl with melted butter, brown sugar, and a spoonful of Greek yogurt or sour cream gives you a tender, velvety crumb with a crisp, caramelized crack down the center.",
+  "ing": [
+   "3 to 4 very ripe medium bananas, mashed well (about 340g / 1.5 cups)",
+   "85g unsalted butter, melted and slightly cooled",
+   "150g packed light brown sugar",
+   "2 large eggs, at room temperature",
+   "60g plain Greek yogurt or sour cream",
+   "1.5 tsp pure vanilla extract",
+   "220g all-purpose flour",
+   "1 tsp baking soda",
+   "1/2 tsp ground cinnamon and 1/2 tsp fine sea salt",
+   "80g toasted chopped walnuts or chocolate chips (optional)"
+  ],
+  "steps": [
+   "Preheat the oven to 175C (155C fan). Grease a 23x13cm (9x5-inch) loaf pan and line it with a parchment sling for easy lifting.",
+   "Mash the ripe bananas in a large bowl with a fork until mostly smooth. Whisk in the melted butter, brown sugar, eggs, Greek yogurt, and vanilla extract.",
+   "Sprinkle the flour, baking soda, cinnamon, and salt over the wet mixture. Fold gently with a spatula just until no dry flour remains, then fold in walnuts or chocolate chips if using.",
+   "Pour the batter into the prepared loaf pan, smooth the top, and sprinkle a tablespoon of coarse sugar down the center if you like a crunchy crust.",
+   "Bake for 55 to 65 minutes until a wooden skewer inserted in the center comes out clean or with a few moist crumbs. If the top browns too fast after 40 minutes, tent loosely with foil. Cool in the pan for 15 minutes before lifting to a wire rack."
+  ],
+  "tip": "Let the loaf cool for at least 30 minutes before slicing—cutting into piping-hot banana bread compresses the tender crumb and makes it look gummy.",
+  "alt": "Freshly baked moist banana bread loaf sliced on a wooden board with melting butter",
+  "faq": [
+   [
+    "How ripe should bananas be for banana bread?",
+    "Heavily speckled brown or almost black peels are ideal—the starches have converted to natural sugars."
+   ],
+   [
+    "Why did my banana bread sink in the middle?",
+    "Either it was slightly underbaked in the center, or too much baking soda was added. Always test the deepest center with a skewer."
+   ],
+   [
+    "Can I use oil instead of butter?",
+    "Yes, 80ml of neutral vegetable oil or melted coconut oil makes an equally moist loaf, though butter gives richer flavor."
+   ],
+   [
+    "Can I make muffins with this batter?",
+    "Yes! Divide into a 12-cup lined muffin tin and bake at 180C for 18 to 22 minutes."
+   ],
+   [
+    "Can I use frozen bananas?",
+    "Yes—thaw them completely in a bowl and include the sweet brown liquid they release when mashing."
+   ]
+  ],
+  "notes": [
+   "If your bananas are still yellow, bake them unpeeled on a foil-lined sheet at 150C for 15 to 20 minutes until the skins turn black and soft, then cool and mash.",
+   "Using brown sugar instead of white sugar adds both moisture and a warm caramel flavor."
+  ],
+  "mistakes": [
+   "Using firm, barely ripe yellow bananas, which give a bland, starchy loaf.",
+   "Overmixing the flour, which creates tunnels and a tough, rubbery texture.",
+   "Pulling the loaf out too early—deep loaf pans take a full 55 to 65 minutes to bake through the center."
+  ],
+  "variations": [
+   "Swirl 3 tablespoons of warmed peanut butter or Nutella through the top of the batter before baking.",
+   "Slice one extra banana lengthwise and lay the halves cut-side up on top of the batter before baking.",
+   "Add 1/4 teaspoon of freshly grated nutmeg and 1/4 teaspoon of ground cardamom for spiced banana bread."
+  ],
+  "storage": "Wrap tightly once completely cool; keeps moist at room temperature for 4 days or in the fridge for 1 week. Slices freeze cleanly for 3 months."
+ }
+}

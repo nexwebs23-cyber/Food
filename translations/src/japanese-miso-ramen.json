@@ -1,0 +1,76 @@
+{
+ "id": "japanese-miso-ramen",
+ "name": "Authentic Japanese Miso Ramen",
+ "desc": "Rich savory Hokkaido-style miso ramen with springy noodles, tender pork belly chashu, custardy ajitsuke tamago egg, sweet corn, and aromatic sesame chili oil.",
+ "alt": "Authentic Japanese miso ramen bowl with chashu pork ajitsuke tamago egg sweet corn and nori",
+ "cat": "world",
+ "catLabel_en": "World Food",
+ "servings": "4 people",
+ "diff_en": "Medium",
+ "time": 45,
+ "extra_en": {
+  "faq": [
+   [
+    "Can I use store-bought ramen noodles instead of fresh noodles?",
+    "Yes! Good dried Japanese ramen noodles or frozen fresh ramen noodles work well. Just avoid the instant wavy deep-fried brick noodles if you want authentic texture."
+   ],
+   [
+    "What is the difference between red and white miso for ramen?",
+    "White miso (Shiromiso) is mild, slightly sweet, and creamy. Red miso (Akamiso) is fermented longer, so it's salty and pungent. Blending both gives you the best depth of flavor."
+   ],
+   [
+    "Can I make vegetarian or vegan miso ramen?",
+    "Easily! Swap the chicken/pork broth for a rich kombu seaweed and dried shiitake mushroom dashi stock, and top it with pan-seared firm tofu and king oyster mushrooms."
+   ],
+   [
+    "How do I make the jammy ramen egg (ajitsuke tamago)?",
+    "Boil large eggs straight from the fridge for exactly 6 minutes and 30 seconds. Plunge them into ice water, peel gently, and marinate in a mixture of soy sauce, mirin, and water for 4 to 12 hours."
+   ],
+   [
+    "Why shouldn't I boil the miso soup after adding miso paste?",
+    "Boiling scorches the delicate probiotic enzymes in the fermented miso paste, and the broth separates. You lose that velvety mouthfeel and fresh aroma."
+   ],
+   [
+    "How long does homemade ramen broth stay fresh?",
+    "The strained broth keeps in an airtight container in the fridge for up to 4 days, or frozen for up to 3 months, with no loss of flavor."
+   ]
+  ],
+  "desc": "Rich savory Hokkaido-style miso ramen with springy noodles, tender pork belly chashu, custardy ajitsuke tamago egg, sweet corn, and aromatic sesame chili oil.",
+  "intro": "Craving a proper Japanese miso ramen made from scratch? This authentic Sapporo-style homemade ramen has a deeply flavorful, umami-rich pork and chicken dashi broth, whisked with red and white fermented soybean miso paste, toasted sesame oil, and garlic. It's loaded with springy fresh ramen noodles and traditional toppings, including melt-in-your-mouth chashu pork belly, jammy soy-marinated eggs (ajitsuke tamago), crisp menma bamboo shoots, and sweet buttered corn. Real Tokyo ramen shop quality, straight to your table.",
+  "ing": [
+   "Fresh ramen noodles (curly chijire-men) 4 portions (600g)",
+   "Rich chicken and pork bone stock (or dashi broth) 6 cups (1.5 liters)",
+   "Japanese red (Akamiso) and white (Shiromiso) fermented miso paste blended 0.5 cup (120g)",
+   "Ground pork or finely sliced tender chashu pork belly 300g (10 oz)",
+   "Toasted sesame oil 2 tbsp, Japanese mirin 2 tbsp, soy sauce (shoyu) 1.5 tbsp",
+   "Garlic minced 4 cloves, fresh ginger grated 1 tbsp",
+   "Toasted white sesame seeds ground 2 tbsp",
+   "Toppings: 4 soft-boiled ramen eggs (ajitsuke tamago) halved, sweet corn kernels 0.5 cup with butter",
+   "Garnish: Crisp menma (fermented bamboo shoots), fresh bean sprouts, toasted nori seaweed sheets, finely sliced green scallions, chili oil (rayu)"
+  ],
+  "steps": [
+   "Heat 2 tbsp toasted sesame oil in a heavy soup pot over medium heat. Sauté the minced garlic, grated ginger, and ground pork for 4 minutes, until the meat is nicely browned.",
+   "Add the blended red and white miso paste, mirin, soy sauce, and ground sesame seeds. Stir-fry constantly on low heat for 2 minutes, so the miso base caramelizes into a fragrant tare.",
+   "Pour in the warm chicken and dashi broth, whisking well to completely dissolve the miso paste. Bring it to a gentle simmer for 15 minutes, so all the umami notes come together.",
+   "In a separate pot of rapidly boiling water, cook the fresh ramen noodles according to the package instructions (about 90 seconds to 2 minutes for a firm al dente texture). Drain vigorously.",
+   "Divide the piping hot miso broth equally among 4 deep ramen bowls, then gently fold in the cooked springy noodles.",
+   "Arrange the toppings: tender chashu slices, halved custardy ramen egg, buttered sweet corn, crisp menma, fresh bean sprouts, and sliced scallions. Tuck a square nori sheet on the rim and drizzle with rayu chili oil."
+  ],
+  "tip": "Never let the miso broth boil hard after the miso paste goes in. Boiling destroys the delicate aromatic probiotics and the nuanced umami flavors of fermented Japanese miso.",
+  "alt": "Authentic Japanese miso ramen bowl with chashu pork ajitsuke tamago egg sweet corn and nori",
+  "notes": [
+   "Simmer bones and aromatics low and slow without boiling hard to achieve clear, intensely gelatinous broth.",
+   "Boil fresh noodles separately in plain boiling water and drain thoroughly before adding to hot seasoned broth.",
+   "Warm your serving bowls with hot water before assembling so piping hot soup stays hot to the last spoonful."
+  ],
+  "mistakes": [
+   "Cooking noodles directly in the soup broth; excess starch makes the broth cloudy and heavy.",
+   "Letting cooked noodles sit in broth waiting to be served, causing them to bloat and turn soggy."
+  ],
+  "variations": [
+   "Spicy chilli kick: drizzle seasoned garlic-chilli oil or rayu over the bowl at the table.",
+   "Vegetarian broth: simmer charred onions, ginger, dried shiitake mushrooms, and kombu for a rich vegetarian alternative."
+  ],
+  "storage": "Always store strained broth and cooked noodles in separate containers in the fridge for up to 3 days. Reheat broth to a rolling boil and pour over freshly warmed noodles."
+ }
+}

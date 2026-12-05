@@ -1,0 +1,80 @@
+{
+ "id": "classic-smash-cheeseburger",
+ "name": "Classic Smash Cheeseburger",
+ "desc": "Crispy lacy-edged smashed beef patties smothered in melting American cheddar, crisp lettuce, ripe tomato, and tangy secret burger sauce on a toasted brioche bun.",
+ "alt": "Double patty smash cheeseburger with melting cheddar lettuce tomato on brioche bun with ZaikaWorlds logo",
+ "cat": "street-food",
+ "catLabel_en": "Street Food",
+ "servings": "4 people",
+ "diff_en": "Easy",
+ "time": 20,
+ "extra_en": {
+  "faq": [
+   [
+    "What is the secret to making the best Classic Smash Cheeseburger?",
+    "Honestly, it's patience. Follow the technique and the resting times, use fresh ingredients, and keep the balance between the beef and the sauce as written in the method."
+   ],
+   [
+    "Can I prepare Classic Smash Cheeseburger in advance or freeze leftovers?",
+    "Yes. Leftovers keep in an airtight container in the fridge for up to 3 to 4 days. Reheat gently, on low heat or in the oven, so the texture stays right."
+   ],
+   [
+    "Can I make a vegetarian or lighter version of Classic Smash Cheeseburger?",
+    "Yes, you can swap the meat for firm tofu, mushrooms, paneer or mixed vegetables. Just adjust the cooking times so nothing overcooks."
+   ],
+   [
+    "What is the most common mistake to avoid when cooking Classic Smash Cheeseburger?",
+    "Rushing. Either the heat is too high or the resting step gets skipped. Cook it at the recommended temperature and let the flavours come together properly."
+   ],
+   [
+    "What dishes or sides pair best with Classic Smash Cheeseburger?",
+    "It goes beautifully with traditional regional sides, steamed rice, flatbreads, or a fresh salad. Anything that cuts through the richness a little."
+   ],
+   [
+    "How should I reheat Classic Smash Cheeseburger so it does not dry out?",
+    "Reheat it gently over medium-low heat with a small splash of water or broth, covered with a lid so the steam brings the moisture back."
+   ]
+  ],
+  "desc": "Crispy lacy-edged smashed beef patties smothered in melting American cheddar, crisp lettuce, ripe tomato, and tangy secret burger sauce on a toasted brioche bun.",
+  "intro": "The Smash Cheeseburger is a global sensation, and one of the most searched comfort foods on Pinterest and TikTok. Fresh ground beef balls get smashed paper-thin onto a searing cast-iron griddle, which builds those crispy, caramelized lacy crusts while keeping all the beef juices inside.",
+  "ing": [
+   "Fresh ground beef chuck (80/20 lean to fat ratio) 600g, divided into 8 balls",
+   "Brioche burger buns 4 buns, split and buttered",
+   "American cheddar cheese slices 8 slices",
+   "Crisp butterhead or iceberg lettuce leaves 4 large",
+   "Ripe beefsteak tomatoes sliced 4 thick slices",
+   "Dill pickle chips 16 slices",
+   "Mayonnaise 0.5 cup",
+   "Yellow mustard 1.5 tbsp, ketchup 2 tbsp, sweet pickle relish 1 tbsp",
+   "Garlic powder 0.5 tsp, smoked paprika 0.5 tsp",
+   "Coarse kosher salt & freshly cracked black pepper"
+  ],
+  "steps": [
+   "In a small bowl, whisk the mayonnaise, yellow mustard, ketchup, pickle relish, garlic powder and smoked paprika into a velvety secret burger sauce.",
+   "Heat a large heavy cast-iron skillet or flat-top griddle on high heat until lightly smoking. Toast the buttered brioche bun halves for 1 to 2 minutes until golden and crisp, then set aside.",
+   "Place 2 loose ground beef balls (75g each) onto the dry, smoking hot surface.",
+   "Immediately lay a square of parchment paper over each ball and press down firmly with a heavy flat burger press or sturdy metal spatula, smashing the meat paper-thin so the edges flare out.",
+   "Season generously with kosher salt and black pepper. Cook undisturbed for 2 minutes, until the edges are deeply browned, crisp and lacy.",
+   "Scrape firmly beneath the patties with a sharp spatula so the caramelized crust stays attached to the burger. Then flip.",
+   "Top each sizzling patty with a slice of American cheddar cheese right away. Cook for just 1 minute, until the cheese is completely molten.",
+   "Stack one cheesy patty on top of the other.",
+   "To assemble: spread a generous tablespoon of secret sauce on the bottom toasted bun. Add pickles, tomato and lettuce, place the double cheesy smash patties on top, drizzle more sauce on the top bun, crown the burger, and serve hot."
+  ],
+  "tip": "High fat content (80/20) and a screaming-hot, ungreased griddle are non-negotiable. Smashed beef needs direct contact with dry searing metal to develop that crunchy lacy crust.",
+  "alt": "Double patty smash cheeseburger with melting cheddar lettuce tomato on brioche bun with ZaikaWorlds logo",
+  "notes": [
+   "Use the freshest produce and authentic regional seasonings for the truest expression of Classic Smash Cheeseburger.",
+   "Season in thoughtful layers during each cooking phase rather than dumping all salt and spices at the end.",
+   "Rest cooked proteins on a clean cutting board for 5-10 minutes before carving to allow juices to redistribute."
+  ],
+  "mistakes": [
+   "Overcrowding the skillet or baking tray, which leads to steaming rather than high-heat browning.",
+   "Using pre-ground dull spices instead of grinding or blooming fresh whole spices in hot oil."
+  ],
+  "variations": [
+   "Alternative protein or vegetarian option: adapt with paneer, tofu, or seasonal vegetables adjusted for shorter cooking time.",
+   "Lighter touch: reduce cooking oil or butter by one third without compromising core seasoning balance."
+  ],
+  "storage": "Keep leftovers in an airtight container in the refrigerator for up to 3 days. Reheat gently in a covered skillet or oven until heated through."
+ }
+}

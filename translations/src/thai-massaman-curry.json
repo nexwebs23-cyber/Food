@@ -1,0 +1,77 @@
+{
+ "id": "thai-massaman-curry",
+ "name": "Thai Massaman Beef Curry",
+ "desc": "Tender melt-in-your-mouth beef simmered in a velvety coconut curry spiced with cardamom, cinnamon, roasted peanuts, and golden baby potatoes.",
+ "alt": "Rich aromatic Thai Massaman beef curry with tender beef baby potatoes and roasted peanuts",
+ "cat": "world",
+ "catLabel_en": "World Food",
+ "servings": "5 people",
+ "diff_en": "Medium",
+ "time": 75,
+ "extra_en": {
+  "faq": [
+   [
+    "What is the secret to making the best Thai Massaman Beef Curry?",
+    "Honestly, it's about sticking to the technique and the resting times. Use fresh ingredients, keep everything balanced, and follow the step-by-step method as written."
+   ],
+   [
+    "Can I prepare Thai Massaman Beef Curry in advance or freeze leftovers?",
+    "Yes. Leftovers keep in an airtight container in the fridge for up to 3 to 4 days. Reheat gently on low heat or in the oven so the texture stays right."
+   ],
+   [
+    "Can I make a vegetarian or lighter version of Thai Massaman Beef Curry?",
+    "Yes. Swap the meat for firm tofu, mushrooms, paneer, or mixed vegetables, and adjust the cooking times so nothing overcooks."
+   ],
+   [
+    "What is the most common mistake to avoid when cooking Thai Massaman Beef Curry?",
+    "Rushing. Either the heat is too high or the resting step gets skipped. Cook at the recommended temperature and let the flavours come together properly."
+   ],
+   [
+    "What dishes or sides pair best with Thai Massaman Beef Curry?",
+    "It goes beautifully with traditional regional sides, steamed rice, flatbreads, or a fresh salad. Anything that balances the richness a little."
+   ],
+   [
+    "How should I reheat Thai Massaman Beef Curry so it does not dry out?",
+    "Reheat it gently over medium-low heat with a small splash of water or broth, covered with a lid so the steam brings the moisture back."
+   ]
+  ],
+  "desc": "Tender melt-in-your-mouth beef simmered in a velvety coconut curry spiced with cardamom, cinnamon, roasted peanuts, and golden baby potatoes.",
+  "intro": "Thai Massaman Curry (Massaman Neua) has been voted one of the world's most delicious foods by CNN Travel, more than once. It's where Persian-Indian spices meet Thai coconut cream. Mildly spicy, subtly sweet, and wonderfully nutty, it's a masterclass in balance.",
+  "ing": [
+   "Beef chuck or beef shank cut into 1.5-inch cubes 750g (1.6 lbs)",
+   "Authentic Massaman curry paste 4 tbsp (60g)",
+   "Full-fat coconut milk 2 cans (800ml total), divided into cream and thin milk",
+   "Baby yellow potatoes halved 400g (14 oz)",
+   "Shallots or pearl onions peeled whole 8 to 10",
+   "Roasted unsalted peanuts 0.33 cup (50g)",
+   "Tamarind paste concentrate 2.5 tbsp",
+   "Palm sugar (or brown sugar) 2 tbsp",
+   "Fish sauce 2 tbsp",
+   "Whole spices: 1 cinnamon stick, 3 green cardamom pods bruised, 2 star anise"
+  ],
+  "steps": [
+   "Spoon 0.5 cup of the thick coconut cream from the top of the can into a heavy Dutch oven over medium heat. Fry it until the oil begins to separate.",
+   "Add the Massaman curry paste, cinnamon stick, bruised cardamom, and star anise. Stir-fry for 3 to 4 minutes, until it's properly fragrant.",
+   "Add the beef cubes and toss them in the spiced coconut paste for 3 minutes, so they're evenly coated.",
+   "Pour in the remaining coconut milk, bring it to a gentle simmer, and cover with the lid slightly ajar. Cook on low heat for 50 minutes, until the beef is tender.",
+   "Add the baby potatoes, whole shallots, roasted peanuts, tamarind paste, palm sugar, and fish sauce. Simmer uncovered for 20 minutes, until the potatoes are fork-tender and the sauce is thick and glossy.",
+   "Taste it and balance the holy trinity of Massaman: sweet from the palm sugar, tangy from the tamarind, savory from the fish sauce. Serve warm with steamed jasmine rice."
+  ],
+  "tip": "Cracking the coconut cream at the start, until the red oil separates, is the authentic Thai secret. It's what gives this curry its glossy sheen and deep aromatic depth.",
+  "alt": "Rich aromatic Thai Massaman beef curry with tender beef baby potatoes and roasted peanuts",
+  "notes": [
+   "Brown onions slowly until evenly hazelnut golden; unevenly charred onions turn curry gravy bitter.",
+   "Bhunai (sautéing the masala until oil separates) is the non-negotiable step that develops true depth and mellows raw spice pungency.",
+   "Use bone-in meat pieces for gravies as marrow and gelatin yield rich, silky body that boneless meat lacks."
+  ],
+  "mistakes": [
+   "Adding cold tap water to simmering curry; always use warm or boiling water to keep cooking temperature steady.",
+   "Over-stirring tender braised meat towards the end, which shreds cooked pieces into the sauce."
+  ],
+  "variations": [
+   "Extra velvety: whisk 2 tbsp heavy cream or cashew paste into the gravy during the final 5 minutes of simmering.",
+   "Adjust spice: slit whole green chillies for fragrant aroma without raising sharp fiery heat."
+  ],
+  "storage": "Curries taste even better the next day as spices infuse into the gravy. Refrigerate airtight for up to 4 days. Reheat slowly in a covered pot over medium-low heat with a splash of hot water."
+ }
+}
