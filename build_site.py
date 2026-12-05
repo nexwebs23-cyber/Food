@@ -708,6 +708,28 @@ def hreflang_links(path):
     return out
 
 
+def has_translation(data, rid, lang):
+    """True when a real translation exists for recipe rid in lang (not the
+    English fallback). English always counts; hi/ru live in EXTRA objects,
+    the other 10 languages in EXTRA_NEW."""
+    if lang == 'en':
+        return True
+    if lang in EXTRA_OBJ_LANGS:
+        return bool(data['extra'].get(rid, {}).get(lang))
+    return bool(data['extra_new'].get(lang, {}).get(rid))
+
+
+def recipe_hreflang_links(data, recipe, path):
+    """hreflang alternates for a recipe page: only the language variants
+    that have a real translation (plus x-default). Untranslated variants
+    are noindex duplicates canonicalised to English and must not be
+    declared as alternates ('Hreflang to non-canonical' audit error)."""
+    out = [(LANG_HREFLANG[lang], lang_url(path, lang)) for lang in LANGS
+           if has_translation(data, recipe['id'], lang)]
+    out.append(('x-default', SITE + path))
+    return out
+
+
 def r_text_lang(recipe, data, lang):
     """Long-form text for a recipe in any language (what rText() returns
     for LANG). English/hi/ru come from EXTRA objects; the other 10 from
@@ -2418,6 +2440,8 @@ def page_shell(title, desc, url, og_img, og_alt, json_ld_blocks, body,
             '<link rel="alternate" hreflang="%s" href="%s">\n'
             % (esc(code), esc(href)) for code, href in hreflang)
     robots_tag = '<meta name="robots" content="noindex, follow">\n' if noindex else ''
+    robots_index_tag = ('' if noindex else
+                        '<meta name="robots" content="index, follow, max-image-preview:large">\n')
     head = ('<!DOCTYPE html>\n<html lang="%s">\n<head>\n<meta charset="utf-8">\n'
             '<meta name="viewport" content="width=device-width,'
             ' initial-scale=1, viewport-fit=cover">\n'
@@ -2428,7 +2452,7 @@ def page_shell(title, desc, url, og_img, og_alt, json_ld_blocks, body,
     return (head +
             '<title>' + esc(title) + '</title>\n'
             '<meta name="description" content="' + esc(desc) + '">\n'
-            '<meta name="robots" content="index, follow, max-image-preview:large">\n'
+            + robots_index_tag +
             '<link rel="canonical" href="' + esc(url) + '">\n'
             + alt_links +
             '<meta property="og:type" content="' + esc(og_type) + '">\n'
@@ -3229,7 +3253,7 @@ def recipe_page(data, recipe, lang='en', dates=None):
         + '</div></div>\n'
     )
 
-    is_untranslated_dup = (lang != 'en' and not data['extra'].get(recipe['id'], {}).get(lang))
+    is_untranslated_dup = not has_translation(data, recipe['id'], lang)
     canonical_url = (SITE + '/recipe/' + recipe['id']) if is_untranslated_dup else url
     return page_shell(title, desc, canonical_url, img_url, img_alt,
                       recipe_json_ld(data, recipe, tx, canonical_url, lang, desc,
@@ -3237,7 +3261,8 @@ def recipe_page(data, recipe, lang='en', dates=None):
                                      article_date=article.get('published')),
                       body, og_type='article',
                       article_dates=article or None,
-                      hreflang=hreflang_links(path),
+                      hreflang=(None if is_untranslated_dup
+                                else recipe_hreflang_links(data, recipe, path)),
                       html_lang=LANG_HREFLANG[lang],
                       current_path=path,
                       lang_code=lang,
@@ -4489,12 +4514,21 @@ def validate_build(data):
     if ui_trend and [by_id[i]['name'] for i in TREND_IDS] != ui_trend:
         problems.append('TREND_IDS %r do not match UI trendCards %r'
                         % (TREND_IDS, ui_trend))
-    # Sitemap must list exactly the pages built (+ the homepage).
+    # Sitemap must list exactly the indexable pages built (+ the homepage).
+    # Untranslated localized duplicates are built (noindex, canonical to
+    # English) but deliberately kept out of the sitemap.
     def norm(u):
         return u.rstrip('/') or '/'
     want = {norm('https://www.zaikaworlds.com/')}
+    _pfx2lang = {v: k for k, v in LANG_PREFIX.items()}
     for rel in pages:
         d = rel[:-len('/index.html')] if rel.endswith('/index.html') else rel
+        _parts = d.split('/')
+        if (len(_parts) == 3 and _parts[0] in _pfx2lang
+                and _parts[1] == 'recipe'
+                and not has_translation(data, _parts[2],
+                                        _pfx2lang[_parts[0]])):
+            continue
         want.add(norm('https://www.zaikaworlds.com/' + d))
     got = {norm(u) for u in generate_sitemap_urls(data)}
     if got != want:
@@ -4781,7 +4815,11 @@ def generate_sitemap_urls(data):
     for lang in LANGS[1:]:
         urls.append('/' + LANG_PREFIX[lang] + '/')
         for r in data['recipes']:
-            urls.append('/%s/recipe/%s' % (LANG_PREFIX[lang], r['id']))
+            # Only indexable (really translated) variants belong in the
+            # sitemap; untranslated duplicates are noindex + canonical to
+            # English ('Noindex/Non-canonical page in sitemap' errors).
+            if has_translation(data, r['id'], lang):
+                urls.append('/%s/recipe/%s' % (LANG_PREFIX[lang], r['id']))
     for slug in sorted(data['cat_by_slug']):
         urls.append('/category/' + slug)
     for slug in sorted(data['country_by_slug']):
