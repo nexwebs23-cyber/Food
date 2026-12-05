@@ -1,0 +1,875 @@
+{
+ "id": "lahori-fried-fish",
+ "extra": {
+  "hi": {
+   "intro": "लाहौरी तली हुई मछली लाहौर के गवालमंडी की सर्दियों की स्ट्रीट-फूड किंवदंती है। यह अपने पंख जैसे हल्के, कुरकुरे बाहरी हिस्से और अंदर भाप उठाती, नम मछली की परतों के लिए पसंद की जाती है, जो सुगंधित अजवाइन और कुचले मसालों से स्वादिष्ट होती हैं।",
+   "ing": [
+    "सफ़ेद मछली के फिले (रोहू, सोल या कॉड) मोटे टुकड़ों में कटे 750 g",
+    "बेसन 1 कप, चावल का आटा 2 बड़े चम्मच (अतिरिक्त कुरकुरेपन के लिए)",
+    "अजवाइन 1 बड़ा चम्मच हथेलियों के बीच कुचली हुई",
+    "अदरक-लहसुन का पेस्ट 2 बड़े चम्मच, नींबू का रस 3 बड़े चम्मच",
+    "कुचली लाल मिर्च के फ्लेक 1 बड़ा चम्मच, भुना धनिया पाउडर 1 बड़ा चम्मच, जीरा पाउडर 1 छोटा चम्मच",
+    "हल्दी 1/2 छोटा चम्मच, चाट मसाला 1 छोटा चम्मच, स्वादानुसार नमक",
+    "गहरे तलने के लिए सरसों का तेल या वनस्पति तेल"
+   ],
+   "steps": [
+    "मछली के टुकड़ों को धोएं और रसोई के तौलियों से अच्छी तरह सुखाएं।",
+    "मछली को नींबू के रस, अदरक-लहसुन के पेस्ट, कुचली अजवाइन, हल्दी और 1 छोटा चम्मच नमक के साथ 20 मिनट मैरीनेट करें।",
+    "एक कटोरे में बेसन, चावल का आटा, मिर्च के फ्लेक, धनिया पाउडर, जीरा और थोड़ा ठंडा पानी मिलाकर चिकना, गाढ़ा लेप वाला घोल बनाएं।",
+    "हर मैरीनेट किए मछली के टुकड़े को घोल में बराबर लपेटें।",
+    "कड़ाही या डीप फ्रायर में तेल 180°C (350°F) तक गर्म करें।",
+    "मछली के टुकड़ों को धीरे से गर्म तेल में बैचों में डालें बिना भीड़ किए। कुरकुरे और सुनहरे भूरे होने तक 4-5 मिनट तलें।",
+    "तार की रैक पर निकालें ताकि वे कुरकुरे रहें।",
+    "तुरंत तीखा चाट मसाला छिड़कें और मीठी-खट्टी इमली की चटनी और प्याज़ के छल्लों के साथ गर्म परोसें।"
+   ],
+   "tip": "परोसने से ठीक पहले तेज़ आंच पर 1 मिनट दोबारा तलने से आपको वह खास स्ट्रीट-वेंडर वाला अति-कुरकुरा खोल मिलता है।",
+   "notes": [
+    "कुरकुरी लाहौरी तली हुई मछली की सबसे सच्ची अभिव्यक्ति के लिए सबसे ताज़ी उपज और असली क्षेत्रीय मसाले इस्तेमाल करें।",
+    "अंत में सारा नमक और मसाले डालने के बजाय हर पकाने के चरण में सोच-समझकर परतों में मसाला डालें।",
+    "पके प्रोटीन को काटने से पहले साफ़ कटिंग बोर्ड पर 5-10 मिनट आराम दें ताकि रस फिर से फैल जाए।"
+   ],
+   "mistakes": [
+    "कड़ाही या बेकिंग ट्रे में भीड़ करना, जिससे तेज़ आंच पर भूनने के बजाय भाप बनती है।",
+    "पहले से पिसे फीके मसाले इस्तेमाल करना बजाय ताज़े साबुत मसाले पीसने या गर्म तेल में खिलाने के।"
+   ],
+   "variations": [
+    "वैकल्पिक प्रोटीन या शाकाहारी विकल्प: कम पकाने के समय के हिसाब से पनीर, टोफ़ू या मौसमी सब्ज़ियों के साथ बनाएं।",
+    "हल्का स्पर्श: मूल मसाला संतुलन से समझौता किए बिना पकाने का तेल या मक्खन एक तिहाई कम करें।"
+   ],
+   "storage": "बचा हुआ खाना हवा बंद डिब्बे में फ्रिज में 3 दिन तक रखें। ढकी कड़ाही या ओवन में हल्के से दोबारा गर्म करें जब तक पूरी तरह गर्म न हो जाए।",
+   "faq": [
+    [
+     "सबसे अच्छी कुरकुरी लाहौरी तली हुई मछली बनाने का राज़ क्या है?",
+     "यह सही तकनीक और आराम के समय का पालन करना है। ताज़ी सामग्री इस्तेमाल करें, सब कुछ संतुलित रखें और चरण-दर-चरण विधि पर टिके रहें।"
+    ],
+    [
+     "क्या मैं कुरकुरी लाहौरी तली हुई मछली पहले से बना सकता हूँ या बचा हुआ खाना फ्रीज़ कर सकता हूँ?",
+     "हाँ। बची हुई कुरकुरी लाहौरी तली हुई मछली हवा बंद डिब्बे में फ्रिज में 3 से 4 दिन तक रहती है। इसकी मूल बनावट बनाए रखने के लिए धीमी आंच पर या ओवन में हल्के से दोबारा गर्म करें।"
+    ],
+    [
+     "क्या मैं कुरकुरी लाहौरी तली हुई मछली का शाकाहारी या हल्का संस्करण बना सकता हूँ?",
+     "हाँ। आप मांस की जगह सख्त टोफ़ू, मशरूम, पनीर या मिली-जुली सब्ज़ियां डाल सकते हैं। बस पकाने का समय इस तरह बदलें कि वे ज़्यादा न पकें।"
+    ],
+    [
+     "कुरकुरी लाहौरी तली हुई मछली बनाते समय सबसे आम गलती कौन सी है जिससे बचना चाहिए?",
+     "आंच में जल्दबाज़ी करना, या आराम छोड़ना। सुझाए गए तापमान पर पकाने से स्वाद ठीक से घुलते हैं।"
+    ],
+    [
+     "कुरकुरी लाहौरी तली हुई मछली के साथ कौन से व्यंजन या साइड सबसे अच्छे लगते हैं?",
+     "कुरकुरी लाहौरी तली हुई मछली पारंपरिक क्षेत्रीय साइड, उबले चावल, रोटियों या ताज़े सलाद के साथ अच्छी लगती है जो इसके भरपूर स्वाद को उभारते हैं।"
+    ],
+    [
+     "कुरकुरी लाहौरी तली हुई मछली को दोबारा कैसे गर्म करूं ताकि वह सूखे नहीं?",
+     "इसे मध्यम-धीमी आंच पर थोड़े पानी या शोरबे के छींटे के साथ हल्के से दोबारा गर्म करें, ढक्कन से ढककर भाप रोकें और नमी वापस लाएं।"
+    ]
+   ]
+  },
+  "ru": {
+   "intro": "Lahori Fried Fish Lahore ke Gawalmandi ki sardiyon ki street-food legend hai. Ye apnay pankh jaisay halkay, kurkuray bahari hissay aur andar bhaap uthati, nam machhli ki parton ke liye pasand ki jati hai, jo khushboodar ajwain aur kuchlay masalon se mazedar hoti hain.",
+   "ing": [
+    "Safed machhli ke fillet (Rohu, Sole, ya Cod) motay tukdon mein katay 750 g",
+    "Besan 1 cup, chawal ka aata 2 bade chammach (zyada kurkuraypan ke liye)",
+    "Ajwain 1 bada chammach hatheliyon ke darmiyan kuchli hui",
+    "Adrak-lehsun ka paste 2 bade chammach, neembu ka ras 3 bade chammach",
+    "Kuchli laal mirch ke flakes 1 bada chammach, bhuna dhania powder 1 bada chammach, zeera powder 1 chhota chammach",
+    "Haldi 1/2 chhota chammach, chaat masala 1 chhota chammach, zaiqay ke mutabiq namak",
+    "Gehray talnay ke liye sarson ka tel ya vegetable oil"
+   ],
+   "steps": [
+    "Machhli ke tukdon ko dhoyen aur rasoi ke tauliyon se achhi tarah sukhayen.",
+    "Machhli ko neembu ke ras, adrak-lehsun ke paste, kuchli ajwain, haldi aur 1 chhota chammach namak ke saath 20 minute marinate karen.",
+    "Ek katoray mein besan, chawal ka aata, mirch ke flakes, dhania powder, zeera aur thoda thanda paani mila kar hamwaar, gaadha coating wala ghol banayen.",
+    "Har marinate kiye machhli ke tukday ko ghol mein barabar lapeten.",
+    "Karahi ya deep fryer mein tel 180°C (350°F) tak garam karen.",
+    "Machhli ke tukdon ko aahista se garam tel mein batches mein daalen bina bheer kiye. Kurkuray aur sunehray bhooray honay tak 4-5 minute talen.",
+    "Taar ki rack par nikaalen taake wo kurkuray rahen.",
+    "Foran teekha chaat masala chhirken aur meethi-khatti imli ki chutney aur pyaz ke chhalloon ke saath garam parosen."
+   ],
+   "tip": "Parosnay se theek pehle tez aanch par 1 minute dobara talnay se aap ko wo khaas street-vendor wala bohat kurkura khol milta hai.",
+   "notes": [
+    "Crispy Lahori Fried Fish ki sab se sachhi izhaar ke liye sab se taza paidawaar aur asli ilaqai masalay istemal karen.",
+    "Aakhir mein saara namak aur masalay daalnay ke bajaye har pakanay ke marhalay mein soch samajh kar parton mein masala daalen.",
+    "Pakay protein ko kaantnay se pehle saaf cutting board par 5-10 minute aaram den taake ras phir se phail jaye."
+   ],
+   "mistakes": [
+    "Karahi ya baking tray mein bheer karna, jis se tez aanch par bhoonnay ke bajaye bhaap banti hai.",
+    "Pehle se pisay pheekay masalay istemal karna bajaye tazay saabit masalay peesnay ya garam tel mein khilaanay ke."
+   ],
+   "variations": [
+    "Mutabadil protein ya sabzi wala option: kam pakanay ke waqt ke hisaab se paneer, tofu ya mausami sabziyon ke saath banayen.",
+    "Halka touch: asal masala tawazun se samjhota kiye bina pakanay ka tel ya makkhan ek tihaai kam karen."
+   ],
+   "storage": "Bacha hua khana hawa band dabbay mein fridge mein 3 din tak rakhen. Dhaki karahi ya oven mein halkay se dobara garam karen jab tak poori tarah garam na ho jaye.",
+   "faq": [
+    [
+     "Sab se achhi Crispy Lahori Fried Fish bananay ka raaz kya hai?",
+     "Ye sahi technique aur aaram ke waqt ki pabandi hai. Taza ajza istemal karen, sab kuch mutawazin rakhen aur step-by-step tarkeeb par tikay rahen."
+    ],
+    [
+     "Kya main Crispy Lahori Fried Fish pehle se bana sakta hoon ya bacha hua khana freeze kar sakta hoon?",
+     "Ji haan. Bachi hui Crispy Lahori Fried Fish hawa band dabbay mein fridge mein 3 se 4 din tak rehti hai. Is ki asal banawat barqarar rakhnay ke liye dheemi aanch par ya oven mein halkay se dobara garam karen."
+    ],
+    [
+     "Kya main Crispy Lahori Fried Fish ka sabzi wala ya halka version bana sakta hoon?",
+     "Ji haan. Aap gosht ki jagah sakht tofu, mushroom, paneer ya mili juli sabziyan daal saktay hain. Bas pakanay ka waqt is tarah badlen ke wo zyada na paken."
+    ],
+    [
+     "Crispy Lahori Fried Fish banatay waqt sab se aam ghalti konsi hai jis se bachna chahiye?",
+     "Aanch mein jaldbaazi karna, ya aaram chhorna. Tajweez karda darja hararat par pakanay se zaiqay theek se ghultay hain."
+    ],
+    [
+     "Crispy Lahori Fried Fish ke saath konsay khanay ya sides sab se achay lagtay hain?",
+     "Crispy Lahori Fried Fish riwayati ilaqai sides, ublay chawal, rotiyon ya tazay salad ke saath achhi lagti hai jo is ke bharpoor zaiqay ko ubhaartay hain."
+    ],
+    [
+     "Crispy Lahori Fried Fish ko dobara kaisay garam karoon taake wo sookhay nahi?",
+     "Isay darmiyani-dheemi aanch par thoday paani ya shorbay ke chheentay ke saath halkay se dobara garam karen, dhakkan se dhak kar bhaap roken aur nami wapas layen."
+    ]
+   ]
+  }
+ },
+ "extra_new": {
+  "es": {
+   "intro": "El pescado frito estilo Lahori es una leyenda de la comida callejera de invierno de Gawalmandi en Lahore. Es amado por su exterior crujiente y ligero como una pluma y las láminas de pescado jugosas y humeantes del interior, sazonadas con ajwain aromático y especias machacadas.",
+   "ing": [
+    "Filetes de pescado blanco (Rohu, lenguado o bacalao) cortados en rodajas gruesas 750 g",
+    "Harina de garbanzo (besan) 1 taza, harina de arroz 2 cucharadas (para un extra crujiente)",
+    "Semillas de ajowan (ajwain) 1 cucharada machacadas entre las palmas",
+    "Pasta de jengibre y ajo 2 cucharadas, zumo de limón 3 cucharadas",
+    "Copos de chile rojo machacados 1 cucharada, cilantro en polvo tostado 1 cucharada, comino en polvo 1 cucharadita",
+    "Cúrcuma 1/2 cucharadita, chaat masala 1 cucharadita, sal al gusto",
+    "Aceite de mostaza o aceite vegetal para freír en abundante aceite"
+   ],
+   "steps": [
+    "Lava y seca bien los trozos de pescado con toallas de cocina.",
+    "Marina el pescado con zumo de limón, pasta de jengibre y ajo, ajwain machacado, cúrcuma y 1 cucharadita de sal durante 20 minutos.",
+    "En un bol, mezcla la harina de garbanzo, la harina de arroz, los copos de chile, el cilantro en polvo, el comino y un poco de agua fría para formar una masa de cobertura suave y espesa.",
+    "Cubre cada trozo de pescado marinado de manera uniforme con la masa.",
+    "Calienta el aceite en un wok o freidora a 180°C (350°F).",
+    "Desliza con cuidado los trozos de pescado en el aceite caliente por tandas sin amontonarlos. Fríe de 4-5 minutos hasta que estén crujientes y dorados.",
+    "Escurre sobre una rejilla para que se mantengan crujientes.",
+    "Espolvorea enseguida con chaat masala picante y sirve caliente con chutney de tamarindo agridulce y aros de cebolla."
+   ],
+   "tip": "Freír dos veces durante 1 minuto a fuego alto justo antes de servir te da esa cáscara ultra crujiente característica de los vendedores callejeros.",
+   "notes": [
+    "Usa los productos más frescos y condimentos regionales auténticos para la expresión más fiel del pescado frito crujiente estilo Lahori.",
+    "Sazona en capas meditadas durante cada fase de cocción en lugar de echar toda la sal y las especias al final.",
+    "Deja reposar las proteínas cocidas en una tabla de cortar limpia de 5-10 minutos antes de cortarlas para que los jugos se redistribuyan."
+   ],
+   "mistakes": [
+    "Amontonar la sartén o la bandeja de horno, lo que lleva a cocer al vapor en lugar de dorar a fuego alto.",
+    "Usar especias ya molidas y sin fuerza en lugar de moler o florecer especias enteras frescas en aceite caliente."
+   ],
+   "variations": [
+    "Proteína alternativa u opción vegetariana: adapta con paneer, tofu o verduras de temporada ajustadas a un tiempo de cocción más corto.",
+    "Toque más ligero: reduce el aceite de cocina o la mantequilla en un tercio sin comprometer el equilibrio básico de condimentos."
+   ],
+   "storage": "Guarda las sobras en un recipiente hermético en la nevera hasta 3 días. Recalienta suavemente en una sartén tapada o en el horno hasta que esté bien caliente.",
+   "faq": [
+    [
+     "¿Cuál es el secreto para hacer el mejor pescado frito crujiente estilo Lahori?",
+     "Es seguir la técnica adecuada y los tiempos de reposo. Usa ingredientes frescos, mantén todo equilibrado y cíñete al método paso a paso."
+    ],
+    [
+     "¿Puedo preparar el pescado frito crujiente estilo Lahori con antelación o congelar las sobras?",
+     "Sí. El pescado frito crujiente estilo Lahori sobrante se conserva en un recipiente hermético en la nevera hasta 3 o 4 días. Recaliéntalo suavemente a fuego bajo, o en el horno, para mantener su textura original."
+    ],
+    [
+     "¿Puedo hacer una versión vegetariana o más ligera del pescado frito crujiente estilo Lahori?",
+     "Sí. Puedes cambiar la carne por tofu firme, champiñones, paneer o verduras mixtas. Solo ajusta los tiempos de cocción para que no se pasen."
+    ],
+    [
+     "¿Cuál es el error más común que hay que evitar al cocinar pescado frito crujiente estilo Lahori?",
+     "Apresurar el fuego, o saltarse el reposo. Cocinar a la temperatura recomendada permite que los sabores se integren bien."
+    ],
+    [
+     "¿Qué platos o acompañamientos combinan mejor con el pescado frito crujiente estilo Lahori?",
+     "El pescado frito crujiente estilo Lahori va bien con acompañamientos regionales tradicionales, arroz al vapor, panes planos o ensaladas frescas que realzan su perfil rico."
+    ],
+    [
+     "¿Cómo debo recalentar el pescado frito crujiente estilo Lahori para que no se seque?",
+     "Recaliéntalo suavemente a fuego medio-bajo con un chorrito de agua o caldo, tapado con una tapa para atrapar el vapor y devolver la humedad."
+    ]
+   ]
+  },
+  "fr": {
+   "intro": "Le poisson frit façon Lahori est une légende hivernale de la street food de Gawalmandi à Lahore. Il est aimé pour son extérieur croustillant léger comme une plume et les lamelles de poisson fondantes et fumantes à l'intérieur, assaisonnées d'ajwain aromatique et d'épices concassées.",
+   "ing": [
+    "Filets de poisson blanc (Rohu, sole ou cabillaud) coupés en tranches épaisses 750 g",
+    "Farine de pois chiche (besan) 1 tasse, farine de riz 2 cuillères à soupe (pour plus de croustillant)",
+    "Graines de carom (ajwain) 1 cuillère à soupe écrasées entre les paumes",
+    "Pâte de gingembre et d'ail 2 cuillères à soupe, jus de citron 3 cuillères à soupe",
+    "Flocons de piment rouge concassés 1 cuillère à soupe, coriandre en poudre grillée 1 cuillère à soupe, cumin en poudre 1 cuillère à café",
+    "Curcuma 1/2 cuillère à café, chaat masala 1 cuillère à café, sel au goût",
+    "Huile de moutarde ou huile végétale pour la friture"
+   ],
+   "steps": [
+    "Lavez et séchez soigneusement les morceaux de poisson avec des serviettes de cuisine.",
+    "Faites mariner le poisson avec le jus de citron, la pâte de gingembre et d'ail, l'ajwain écrasé, le curcuma et 1 cuillère à café de sel pendant 20 minutes.",
+    "Dans un bol, mélangez la farine de pois chiche, la farine de riz, les flocons de piment, la coriandre en poudre, le cumin et un peu d'eau froide pour former une pâte d'enrobage lisse et épaisse.",
+    "Enrobez uniformément chaque morceau de poisson mariné dans la pâte.",
+    "Chauffez l'huile dans un wok ou une friteuse à 180°C (350°F).",
+    "Glissez doucement les morceaux de poisson dans l'huile chaude par fournées sans les entasser. Faites frire 4-5 minutes jusqu'à ce qu'ils soient croustillants et dorés.",
+    "Égouttez sur une grille pour qu'ils restent croustillants.",
+    "Saupoudrez aussitôt de chaat masala épicé et servez chaud avec un chutney de tamarin aigre-doux et des rondelles d'oignon."
+   ],
+   "tip": "Frire deux fois pendant 1 minute à feu vif juste avant de servir donne cette croûte ultra croustillante signature des vendeurs de rue.",
+   "notes": [
+    "Utilisez les produits les plus frais et des assaisonnements régionaux authentiques pour l'expression la plus fidèle du poisson frit croustillant façon Lahori.",
+    "Assaisonnez en couches réfléchies pendant chaque phase de cuisson plutôt que de tout mettre le sel et les épices à la fin.",
+    "Laissez reposer les protéines cuites sur une planche à découper propre pendant 5-10 minutes avant de les découper pour que les jus se redistribuent."
+   ],
+   "mistakes": [
+    "Surcharger la poêle ou la plaque de cuisson, ce qui conduit à cuire à la vapeur plutôt qu'à dorer à feu vif.",
+    "Utiliser des épices prémoulues fades au lieu de moudre ou de faire fleurir des épices entières fraîches dans l'huile chaude."
+   ],
+   "variations": [
+    "Protéine alternative ou option végétarienne : adaptez avec du paneer, du tofu ou des légumes de saison ajustés à un temps de cuisson plus court.",
+    "Touche plus légère : réduisez l'huile de cuisson ou le beurre d'un tiers sans compromettre l'équilibre de base des assaisonnements."
+   ],
+   "storage": "Conservez les restes dans un récipient hermétique au réfrigérateur jusqu'à 3 jours. Réchauffez doucement dans une poêle couverte ou au four jusqu'à ce que ce soit bien chaud.",
+   "faq": [
+    [
+     "Quel est le secret pour réussir le meilleur poisson frit croustillant façon Lahori ?",
+     "C'est suivre la bonne technique et les temps de repos. Utilisez des ingrédients frais, gardez tout équilibré et tenez-vous à la méthode étape par étape."
+    ],
+    [
+     "Puis-je préparer le poisson frit croustillant façon Lahori à l'avance ou congeler les restes ?",
+     "Oui. Le poisson frit croustillant façon Lahori restant se garde dans un récipient hermétique au réfrigérateur jusqu'à 3 à 4 jours. Réchauffez-le doucement à feu doux, ou au four, pour garder sa texture d'origine."
+    ],
+    [
+     "Puis-je faire une version végétarienne ou plus légère du poisson frit croustillant façon Lahori ?",
+     "Oui. Vous pouvez remplacer la viande par du tofu ferme, des champignons, du paneer ou des légumes mélangés. Ajustez simplement les temps de cuisson pour qu'ils ne soient pas trop cuits."
+    ],
+    [
+     "Quelle est l'erreur la plus courante à éviter en cuisinant le poisson frit croustillant façon Lahori ?",
+     "Précipiter le feu, ou sauter le repos. Cuire à la température recommandée permet aux saveurs de bien se marier."
+    ],
+    [
+     "Quels plats ou accompagnements vont le mieux avec le poisson frit croustillant façon Lahori ?",
+     "Le poisson frit croustillant façon Lahori va bien avec des accompagnements régionaux traditionnels, du riz vapeur, des pains plats ou des salades fraîches qui relèvent son profil riche."
+    ],
+    [
+     "Comment réchauffer le poisson frit croustillant façon Lahori pour qu'il ne dessèche pas ?",
+     "Réchauffez-le doucement à feu moyen-doux avec un petit filet d'eau ou de bouillon, couvert d'un couvercle pour piéger la vapeur et ramener l'humidité."
+    ]
+   ]
+  },
+  "ar": {
+   "intro": "سمك لاهوري المقلي هو أسطورة طعام الشارع الشتوي من غوالماندي في لاهور. يُحب لقشرته الخارجية المقرمشة الخفيفة كالريش ورقائق السمك الرطبة المتصاعدة البخار في الداخل، المتبلة بالأجواين العطري والتوابل المسحوقة.",
+   "ing": [
+    "فيليه سمك أبيض (روهو أو سول أو قد) مقطع إلى شرائح سميكة 750 g",
+    "دقيق الحمص (بيسان) 1 كوب، دقيق الأرز 2 ملعقة كبيرة (لقرمشة إضافية)",
+    "بذور الأجوين (أجواين) 1 ملعقة كبيرة مسحوقة بين راحتي اليد",
+    "معجون الزنجبيل والثوم 2 ملعقة كبيرة، عصير الليمون 3 ملاعق كبيرة",
+    "رقائق الفلفل الأحمر المسحوقة 1 ملعقة كبيرة، مسحوق الكزبرة المحمصة 1 ملعقة كبيرة، مسحوق الكمون 1 ملعقة صغيرة",
+    "كركم 1/2 ملعقة صغيرة، شات ماسالا 1 ملعقة صغيرة، ملح حسب الذوق",
+    "زيت الخردل أو زيت نباتي للقلي العميق"
+   ],
+   "steps": [
+    "اغسل قطع السمك وجففها جيداً بمناشف المطبخ.",
+    "تبّل السمك بعصير الليمون ومعجون الزنجبيل والثوم والأجواين المسحوق والكركم و1 ملعقة صغيرة من الملح لمدة 20 دقيقة.",
+    "في وعاء، اخلط دقيق الحمص ودقيق الأرز ورقائق الفلفل ومسحوق الكزبرة والكمون وقليلاً من الماء البارد لتشكيل خليط تغطية ناعم وسميك.",
+    "غط كل قطعة سمك متبلة بالتساوي بالخليط.",
+    "سخن الزيت في مقلاة ووك أو مقلاة عميقة إلى 180°C (350°F).",
+    "زلّق قطع السمك برفق في الزيت الساخن على دفعات دون ازدحام. اقلها لمدة 4-5 دقائق حتى تصبح مقرمشة وذهبية اللون.",
+    "صفّها على رف سلكي حتى تبقى مقرمشة.",
+    "رش فوراً بشات ماسالا الحار وقدمه ساخناً مع صلصة التمر الهندي الحلوة والحامضة وحلقات البصل."
+   ],
+   "tip": "القلي المزدوج لمدة 1 دقيقة على نار عالية قبل التقديم مباشرة يمنحك تلك القشرة فائقة القرمشة المميزة لبائعي الشوارع.",
+   "notes": [
+    "استخدم المنتجات الطازجة والتوابل الإقليمية الأصيلة للتعبير الأصدق عن سمك لاهوري المقلي المقرمش.",
+    "تبّل في طبقات مدروسة خلال كل مرحلة طهي بدلاً من إلقاء كل الملح والتوابل في النهاية.",
+    "اترك البروتينات المطهوة ترتاح على لوح تقطيع نظيف لمدة 5-10 دقائق قبل التقطيع للسماح للعصائر بإعادة التوزيع."
+   ],
+   "mistakes": [
+    "ازدحام المقلاة أو صينية الخبز، مما يؤدي إلى الطهي بالبخار بدلاً من التحمير على نار عالية.",
+    "استخدام توابل مطحونة مسبقاً باهتة بدلاً من طحن أو إزهار التوابل الكاملة الطازجة في الزيت الساخن."
+   ],
+   "variations": [
+    "بروتين بديل أو خيار نباتي: تكيف مع البانير أو التوفو أو الخضروات الموسمية المعدلة لوقت طهي أقصر.",
+    "لمسة أخف: قلل زيت الطهي أو الزبدة بمقدار الثلث دون المساس بتوازن التوابل الأساسي."
+   ],
+   "storage": "احفظ البقايا في وعاء محكم في الثلاجة حتى 3 أيام. أعد تسخينها برفق في مقلاة مغطاة أو فرن حتى تسخن تماماً.",
+   "faq": [
+    [
+     "ما سر صنع أفضل سمك لاهوري مقلي مقرمش؟",
+     "إنه اتباع التقنية الصحيحة وأوقات الراحة. استخدم مكونات طازجة وحافظ على التوازن والتزم بالطريقة خطوة بخطوة."
+    ],
+    [
+     "هل يمكنني تحضير سمك لاهوري المقلي المقرمش مسبقاً أو تجميد البقايا؟",
+     "نعم. يبقى سمك لاهوري المقلي المقرمش المتبقي في وعاء محكم في الثلاجة حتى 3 إلى 4 أيام. أعد تسخينه برفق على نار هادئة، أو في الفرن، للحفاظ على قوامه الأصلي."
+    ],
+    [
+     "هل يمكنني صنع نسخة نباتية أو أخف من سمك لاهوري المقلي المقرمش؟",
+     "نعم. يمكنك استبدال اللحم بالتوفو المتماسك أو الفطر أو البانير أو خضروات مشكلة. فقط اضبط أوقات الطهي حتى لا تفرط في النضج."
+    ],
+    [
+     "ما الخطأ الأكثر شيوعاً الذي يجب تجنبه عند طهي سمك لاهوري المقلي المقرمش؟",
+     "التسرع في الحرارة، أو تخطي الراحة. الطهي على درجة الحرارة الموصى بها يسمح للنكهات بالتجانس بشكل صحيح."
+    ],
+    [
+     "ما الأطباق أو الجوانب التي تناسب سمك لاهوري المقلي المقرمش بشكل أفضل؟",
+     "يتناسب سمك لاهوري المقلي المقرمش مع الجوانب الإقليمية التقليدية أو الأرز المطهو على البخار أو الخبز المسطح أو السلطات الطازجة التي تبرز نكهته الغنية."
+    ],
+    [
+     "كيف أعيد تسخين سمك لاهوري المقلي المقرمش حتى لا يجف؟",
+     "أعد تسخينه برفق على نار متوسطة منخفضة مع رشة صغيرة من الماء أو المرق، مغطى بغطاء لحبس البخار وإعادة الرطوبة."
+    ]
+   ]
+  },
+  "pt": {
+   "intro": "O peixe frito estilo Lahori é uma lenda da comida de rua de inverno de Gawalmandi, em Lahore. É amado por seu exterior crocante e leve como uma pena e pelas lascas de peixe úmidas e fumegantes por dentro, temperadas com ajwain aromático e especiarias amassadas.",
+   "ing": [
+    "Filés de peixe branco (Rohu, linguado ou bacalhau) cortados em fatias grossas 750 g",
+    "Farinha de grão-de-bico (besan) 1 xícara, farinha de arroz 2 colheres de sopa (para crocância extra)",
+    "Sementes de ajowan (ajwain) 1 colher de sopa amassadas entre as palmas",
+    "Pasta de gengibre e alho 2 colheres de sopa, suco de limão 3 colheres de sopa",
+    "Flocos de pimenta vermelha amassados 1 colher de sopa, coentro em pó torrado 1 colher de sopa, cominho em pó 1 colher de chá",
+    "Cúrcuma 1/2 colher de chá, chaat masala 1 colher de chá, sal a gosto",
+    "Óleo de mostarda ou óleo vegetal para fritar"
+   ],
+   "steps": [
+    "Lave e seque bem os pedaços de peixe com toalhas de cozinha.",
+    "Marine o peixe com suco de limão, pasta de gengibre e alho, ajwain amassado, cúrcuma e 1 colher de chá de sal por 20 minutos.",
+    "Em uma tigela, misture a farinha de grão-de-bico, a farinha de arroz, os flocos de pimenta, o coentro em pó, o cominho e um pouco de água fria para formar uma massa de cobertura lisa e espessa.",
+    "Cubra cada pedaço de peixe marinado uniformemente com a massa.",
+    "Aqueça o óleo em uma wok ou fritadeira a 180°C (350°F).",
+    "Deslize suavemente os pedaços de peixe no óleo quente em lotes sem amontoar. Frite por 4-5 minutos até ficar crocante e dourado.",
+    "Escorra em uma grade para que fiquem crocantes.",
+    "Polvilhe imediatamente com chaat masala picante e sirva quente com chutney de tamarindo agridoce e rodelas de cebola."
+   ],
+   "tip": "Fritar duas vezes por 1 minuto em fogo alto logo antes de servir dá aquela casca ultra crocante característica dos vendedores de rua.",
+   "notes": [
+    "Use os produtos mais frescos e temperos regionais autênticos para a expressão mais fiel do peixe frito crocante estilo Lahori.",
+    "Tempere em camadas pensadas durante cada fase de cozimento, em vez de jogar todo o sal e as especiarias no final.",
+    "Descanse as proteínas cozidas em uma tábua de corte limpa por 5-10 minutos antes de fatiar para permitir que os sucos se redistribuam."
+   ],
+   "mistakes": [
+    "Amontoar a frigideira ou a assadeira, o que leva a cozinhar no vapor em vez de dourar em fogo alto.",
+    "Usar especiarias pré-moídas sem graça em vez de moer ou florescer especiarias inteiras frescas em óleo quente."
+   ],
+   "variations": [
+    "Proteína alternativa ou opção vegetariana: adapte com paneer, tofu ou legumes da estação ajustados para um tempo de cozimento mais curto.",
+    "Toque mais leve: reduza o óleo de cozinha ou a manteiga em um terço sem comprometer o equilíbrio básico de temperos."
+   ],
+   "storage": "Guarde as sobras em recipiente hermético na geladeira por até 3 dias. Reaqueça suavemente em frigideira tampada ou forno até aquecer bem.",
+   "faq": [
+    [
+     "Qual é o segredo para fazer o melhor peixe frito crocante estilo Lahori?",
+     "É seguir a técnica adequada e os tempos de descanso. Use ingredientes frescos, mantenha tudo equilibrado e siga o método passo a passo."
+    ],
+    [
+     "Posso preparar o peixe frito crocante estilo Lahori com antecedência ou congelar as sobras?",
+     "Sim. O peixe frito crocante estilo Lahori que sobra dura em recipiente hermético na geladeira por até 3 a 4 dias. Reaqueça suavemente em fogo baixo, ou no forno, para manter sua textura original."
+    ],
+    [
+     "Posso fazer uma versão vegetariana ou mais leve do peixe frito crocante estilo Lahori?",
+     "Sim. Você pode trocar a carne por tofu firme, cogumelos, paneer ou legumes mistos. Apenas ajuste os tempos de cozimento para não cozinharem demais."
+    ],
+    [
+     "Qual é o erro mais comum a evitar ao cozinhar peixe frito crocante estilo Lahori?",
+     "Apressar o fogo, ou pular o descanso. Cozinhar na temperatura recomendada permite que os sabores se integrem direito."
+    ],
+    [
+     "Quais pratos ou acompanhamentos combinam melhor com o peixe frito crocante estilo Lahori?",
+     "O peixe frito crocante estilo Lahori vai bem com acompanhamentos regionais tradicionais, arroz no vapor, pães achatados ou saladas frescas que realçam seu perfil rico."
+    ],
+    [
+     "Como reaquecer o peixe frito crocante estilo Lahori para não ressecar?",
+     "Reaqueça suavemente em fogo médio-baixo com um fio de água ou caldo, tampado para prender o vapor e trazer a umidade de volta."
+    ]
+   ]
+  },
+  "rus": {
+   "intro": "Жареная рыба по-лахорски: зимняя легенда уличной еды из Гавалманди в Лахоре. Её любят за лёгкую, как пёрышко, хрустящую корочку и дымящиеся влажные хлопья рыбы внутри, приправленные ароматным аджваном и толчёными специями.",
+   "ing": [
+    "Филе белой рыбы (роху, морской язык или треска), нарезанное толстыми ломтиками, 750 g",
+    "Нутовая мука (бесан) 1 стакан, рисовая мука 2 столовые ложки (для дополнительной хрусткости)",
+    "Семена аджвана (ajwain) 1 столовая ложка, растёртые между ладонями",
+    "Имбирно-чесночная паста 2 столовые ложки, лимонный сок 3 столовые ложки",
+    "Толчёные хлопья красного чили 1 столовая ложка, жареный кориандр в порошке 1 столовая ложка, зира в порошке 1 чайная ложка",
+    "Куркума 1/2 чайной ложки, чаат масала 1 чайная ложка, соль по вкусу",
+    "Горчичное масло или растительное масло для жарки во фритюре"
+   ],
+   "steps": [
+    "Вымойте и тщательно обсушите кусочки рыбы кухонными полотенцами.",
+    "Замаринуйте рыбу в лимонном соке, имбирно-чесночной пасте, толчёном аджване, куркуме и 1 чайной ложке соли на 20 минут.",
+    "В миске смешайте нутовую муку, рисовую муку, хлопья чили, кориандр в порошке, зиру и немного холодной воды, чтобы получился гладкий густой кляр.",
+    "Равномерно покройте каждый маринованный кусочек рыбы кляром.",
+    "Разогрейте масло в воке или фритюрнице до 180°C (350°F).",
+    "Осторожно опускайте кусочки рыбы в горячее масло партиями, не переполняя. Жарьте 4-5 минут до хрустящей золотистой корочки.",
+    "Выложите на решётку, чтобы они оставались хрустящими.",
+    "Сразу посыпьте острым чаат масала и подавайте горячим со сладко-кислым тамариндовым чатни и кольцами лука."
+   ],
+   "tip": "Повторная жарка в течение 1 минуты на сильном огне прямо перед подачей даёт ту самую фирменную ультрахрустящую корочку уличных торговцев.",
+   "notes": [
+    "Используйте самые свежие продукты и настоящие региональные приправы для самого верного выражения хрустящей жареной рыбы по-лахорски.",
+    "Приправляйте продуманными слоями на каждом этапе готовки, а не высыпайте всю соль и специи в конце.",
+    "Дайте приготовленным белкам отдохнуть на чистой разделочной доске 5-10 минут перед нарезкой, чтобы соки перераспределились."
+   ],
+   "mistakes": [
+    "Переполненность сковороды или противня, что приводит к готовке на пару вместо обжаривания на сильном огне.",
+    "Использование заранее молотых тусклых специй вместо измельчения или раскрытия свежих цельных специй в горячем масле."
+   ],
+   "variations": [
+    "Альтернативный белок или вегетарианский вариант: адаптируйте с паниром, тофу или сезонными овощами, скорректировав время готовки в меньшую сторону.",
+    "Более лёгкий вариант: уменьшите количество масла или сливочного масла на треть, не нарушая базовый баланс приправ."
+   ],
+   "storage": "Храните остатки в герметичном контейнере в холодильнике до 3 дней. Осторожно разогрейте в закрытой сковороде или духовке, пока полностью не прогреется.",
+   "faq": [
+    [
+     "В чём секрет лучшей хрустящей жареной рыбы по-лахорски?",
+     "В соблюдении правильной техники и времени отдыха. Используйте свежие ингредиенты, держите всё в балансе и придерживайтесь пошагового метода."
+    ],
+    [
+     "Можно ли приготовить хрустящую жареную рыбу по-лахорски заранее или заморозить остатки?",
+     "Да. Оставшаяся хрустящая жареная рыба по-лахорски хранится в герметичном контейнере в холодильнике до 3 или 4 дней. Разогрейте осторожно на слабом огне или в духовке, чтобы сохранить исходную текстуру."
+    ],
+    [
+     "Можно ли сделать вегетарианскую или более лёгкую версию хрустящей жареной рыбы по-лахорски?",
+     "Да. Можно заменить мясо плотным тофу, грибами, паниром или смешанными овощами. Просто скорректируйте время готовки, чтобы они не переготовились."
+    ],
+    [
+     "Какую самую распространённую ошибку следует избегать при приготовлении хрустящей жареной рыбы по-лахорски?",
+     "Спешку с огнём или пропуск отдыха. Готовка при рекомендованной температуре позволяет вкусам правильно соединиться."
+    ],
+    [
+     "Какие блюда или гарниры лучше всего сочетаются с хрустящей жареной рыбой по-лахорски?",
+     "Хрустящая жареная рыба по-лахорски хорошо сочетается с традиционными региональными гарнирами, рисом на пару, лепёшками или свежими салатами, которые подчёркивают её насыщенный вкус."
+    ],
+    [
+     "Как разогреть хрустящую жареную рыбу по-лахорски, чтобы она не пересохла?",
+     "Разогревайте осторожно на средне-слабом огне с небольшим количеством воды или бульона, накрыв крышкой, чтобы пар вернул влагу."
+    ]
+   ]
+  },
+  "zh": {
+   "intro": "拉合尔炸鱼是拉合尔 Gawalmandi 的冬季街头小吃传奇。它以羽毛般轻盈酥脆的外壳和内部热气腾腾、湿润的鱼片而深受喜爱，用芳香的藏茴香籽和碾碎的香料调味。",
+   "ing": [
+    "白鱼片（罗胡鱼、鳎鱼或鳕鱼）切成厚片 750 g",
+    "鹰嘴豆粉（besan）1 杯，米粉 2 汤匙（增加酥脆度）",
+    "藏茴香籽（ajwain）1 汤匙在掌间碾碎",
+    "姜蒜泥 2 汤匙，柠檬汁 3 汤匙",
+    "碾碎的红辣椒片 1 汤匙，烤香菜粉 1 汤匙，孜然粉 1 茶匙",
+    "姜黄 1/2 茶匙，恰特马萨拉 1 茶匙，盐适量",
+    "芥末油或植物油，用于油炸"
+   ],
+   "steps": [
+    "将鱼块洗净并用厨房纸巾彻底擦干。",
+    "将鱼用柠檬汁、姜蒜泥、碾碎的藏茴香籽、姜黄和 1 茶匙盐腌制 20 分钟。",
+    "在碗中将鹰嘴豆粉、米粉、辣椒片、香菜粉、孜然和少许冷水混合，形成光滑浓稠的裹粉面糊。",
+    "将每块腌好的鱼均匀裹上面糊。",
+    "在炒锅或油炸锅中将油加热至 180°C (350°F)。",
+    "将鱼块分批轻轻滑入热油中，不要拥挤。炸 4-5 分钟，直到酥脆金黄。",
+    "放在铁丝架上沥油，使其保持酥脆。",
+    "立即撒上辛辣的恰特马萨拉，配酸甜罗望子酸辣酱和洋葱圈趁热食用。"
+   ],
+   "tip": "上桌前用大火再炸 1 分钟，能得到街头小贩标志性的超酥脆外壳。",
+   "notes": [
+    "使用最新鲜的食材和正宗的地方调料，以最真实地呈现酥脆拉合尔炸鱼。",
+    "在每个烹饪阶段有层次地调味，而不是在最后把所有盐和香料都倒进去。",
+    "将煮熟的蛋白质在干净的砧板上静置 5-10 分钟再切，以便汁液重新分布。"
+   ],
+   "mistakes": [
+    "炒锅或烤盘太挤，导致蒸煮而不是高温煎黄。",
+    "使用预先磨好的平淡香料，而不是在热油中现磨或激发新鲜整香料。"
+   ],
+   "variations": [
+    "替代蛋白质或素食选项：用印度奶酪、豆腐或时令蔬菜调整，缩短烹饪时间。",
+    "更清淡：减少三分之一的食用油或黄油，同时不影响核心调味平衡。"
+   ],
+   "storage": "将剩菜密封冷藏可保存 3 天。在盖盖的煎锅或烤箱中轻轻加热至完全热透。",
+   "faq": [
+    [
+     "做出最好的酥脆拉合尔炸鱼的秘诀是什么？",
+     "遵循正确的技巧和静置时间。使用新鲜食材，保持一切平衡，并坚持逐步方法。"
+    ],
+    [
+     "我可以提前准备酥脆拉合尔炸鱼或冷冻剩菜吗？",
+     "可以。剩下的酥脆拉合尔炸鱼在密封容器中冷藏可保存 3 到 4 天。用小火或在烤箱中轻轻加热，以保持其原有口感。"
+    ],
+    [
+     "我可以做素食版或清淡版的酥脆拉合尔炸鱼吗？",
+     "可以。您可以用老豆腐、蘑菇、印度奶酪或什锦蔬菜代替肉。只需调整烹饪时间，以免煮过头。"
+    ],
+    [
+     "做酥脆拉合尔炸鱼时最应避免的常见错误是什么？",
+     "急于加热，或跳过静置。按建议温度烹饪能让味道充分融合。"
+    ],
+    [
+     "哪些菜肴或配菜最适合搭配酥脆拉合尔炸鱼？",
+     "酥脆拉合尔炸鱼与传统地方配菜、蒸米饭、扁面包或新鲜沙拉搭配都很好，能衬托其浓郁风味。"
+    ],
+    [
+     "如何重新加热酥脆拉合尔炸鱼才不会变干？",
+     "用中小火加一点水或高汤轻轻加热，并盖上锅盖锁住蒸汽，带回水分。"
+    ]
+   ]
+  },
+  "ja": {
+   "intro": "ラホール風フライドフィッシュは、ラホールのガワルマンディの冬のストリートフードの伝説です。羽のように軽いカリッとした外側と、中の湯気立つしっとりした魚の身が愛され、香り高いアジワインと砕いたスパイスで味付けされています。",
+   "ing": [
+    "白身魚の切り身（ロフ、ソール、またはタラ）を厚切りにしたもの 750 g",
+    "ひよこ豆粉（ベサン）1 カップ、米粉 大さじ 2（さらにカリッとさせるため）",
+    "アジョワンシード（アジワイン）大さじ 1、手のひらでつぶす",
+    "しょうがにんにくペースト 大さじ 2、レモン汁 大さじ 3",
+    "砕いた赤唐辛子フレーク 大さじ 1、ローストコリアンダー粉 大さじ 1、クミン粉 小さじ 1",
+    "ターメリック 小さじ 1/2、チャートマサラ 小さじ 1、塩 適量",
+    "揚げ物用のマスタードオイルまたは植物油"
+   ],
+   "steps": [
+    "魚の切り身を洗い、キッチンペーパーでしっかり乾かす。",
+    "魚をレモン汁、しょうがにんにくペースト、つぶしたアジワイン、ターメリック、塩小さじ 1 で 20 分マリネする。",
+    "ボウルにひよこ豆粉、米粉、唐辛子フレーク、コリアンダー粉、クミン、少量の冷水を混ぜ、なめらかで濃い衣の生地を作る。",
+    "マリネした魚の切り身を均等に衣で包む。",
+    "中華鍋またはフライヤーで油を 180°C (350°F) に熱する。",
+    "魚の切り身を混み合わないよう数回に分けて熱い油にそっと入れる。カリッと黄金色になるまで 4-5 分揚げる。",
+    "ワイヤーラックにのせて油を切り、カリッと感を保つ。",
+    "すぐに辛いチャートマサラを振り、甘酸っぱいタマリンドチャツネと玉ねぎリングを添えて熱々を供する。"
+   ],
+   "tip": "供する直前に強火で 1 分二度揚げすると、屋台の名物である超カリッとした衣が得られます。",
+   "notes": [
+    "クリスピー・ラホール風フライドフィッシュの最も忠実な表現には、最も新鮮な食材と本格的な地方の調味料を使ってください。",
+    "最後に塩とスパイスを全部入れるのではなく、調理の各段階で考えられた層で味付けしてください。",
+    "調理したタンパク質は、切る前に清潔なまな板で 5-10 分休ませ、肉汁を再分配させてください。"
+   ],
+   "mistakes": [
+    "フライパンや天板を詰め込みすぎること。強火で焼き色をつける代わりに蒸してしまいます。",
+    "新鮮なホールスパイスを熱い油で挽いたり香りを出したりする代わりに、挽いてある風味の薄いスパイスを使うこと。"
+   ],
+   "variations": [
+    "代替タンパク質またはベジタリアンオプション：短い調理時間に合わせてパニール、豆腐、季節の野菜でアレンジする。",
+    "軽い仕上がり：基本の味付けバランスを損なわずに、調理油またはバターを3分の1減らす。"
+   ],
+   "storage": "残りは密閉容器で冷蔵庫に 3 日まで保存してください。蓋をしたフライパンやオーブンで、しっかり温まるまで優しく温め直してください。",
+   "faq": [
+    [
+     "最高のクリスピー・ラホール風フライドフィッシュを作る秘訣は何ですか？",
+     "適切な技法と休ませる時間を守ることです。新鮮な材料を使い、全体のバランスを保ち、手順に従ってください。"
+    ],
+    [
+     "クリスピー・ラホール風フライドフィッシュを事前に作ったり、残りを冷凍したりできますか？",
+     "はい。残ったクリスピー・ラホール風フライドフィッシュは密閉容器で冷蔵庫に 3〜4 日保存できます。元の食感を保つため、弱火かオーブンで優しく温め直してください。"
+    ],
+    [
+     "クリスピー・ラホール風フライドフィッシュのベジタリアン版や軽い版は作れますか？",
+     "はい。肉を固めの豆腐、きのこ、パニール、またはミックス野菜に替えることができます。煮すぎないよう調理時間を調整してください。"
+    ],
+    [
+     "クリスピー・ラホール風フライドフィッシュを作るときに避けるべき最も一般的な失敗は何ですか？",
+     "火を急ぐこと、または休ませることを飛ばすことです。推奨温度で調理すると味がしっかりなじみます。"
+    ],
+    [
+     "クリスピー・ラホール風フライドフィッシュに最も合う料理や付け合わせは何ですか？",
+     "クリスピー・ラホール風フライドフィッシュは、伝統的な地方の付け合わせ、蒸しご飯、フラットブレッド、またはその濃厚な味わいを引き立てる新鮮なサラダとよく合います。"
+    ],
+    [
+     "クリスピー・ラホール風フライドフィッシュを乾燥させずに温め直すにはどうすればよいですか？",
+     "中弱火で水かスープを少し加え、蓋をして蒸気を閉じ込め、水分を戻しながら優しく温め直してください。"
+    ]
+   ]
+  },
+  "de": {
+   "intro": "Gebratener Fisch nach Lahori-Art ist eine winterliche Streetfood-Legende aus Gawalmandi in Lahore. Er wird geliebt für sein federleichtes, knuspriges Äußeres und die dampfenden, saftigen Fischflocken im Inneren, gewürzt mit aromatischem Ajwain und zerstoßenen Gewürzen.",
+   "ing": [
+    "Weißfischfilets (Rohu, Seezunge oder Kabeljau), in dicke Scheiben geschnitten, 750 g",
+    "Kichererbsenmehl (Besan) 1 Tasse, Reismehl 2 EL (für extra Knusprigkeit)",
+    "Ajowan-Samen (Ajwain) 1 EL, zwischen den Handflächen zerstoßen",
+    "Ingwer-Knoblauch-Paste 2 EL, Zitronensaft 3 EL",
+    "Zerstoßene rote Chiliflocken 1 EL, geröstetes Korianderpulver 1 EL, Kreuzkümmelpulver 1 TL",
+    "Kurkuma 1/2 TL, Chaat Masala 1 TL, Salz nach Geschmack",
+    "Senföl oder Pflanzenöl zum Frittieren"
+   ],
+   "steps": [
+    "Waschen und trocknen Sie die Fischstücke gründlich mit Küchentüchern.",
+    "Marinieren Sie den Fisch mit Zitronensaft, Ingwer-Knoblauch-Paste, zerstoßenem Ajwain, Kurkuma und 1 TL Salz für 20 Minuten.",
+    "Mischen Sie in einer Schüssel Kichererbsenmehl, Reismehl, Chiliflocken, Korianderpulver, Kreuzkümmel und etwas kaltes Wasser zu einem glatten, dicken Überzugteig.",
+    "Überziehen Sie jedes marinierte Fischstück gleichmäßig mit dem Teig.",
+    "Erhitzen Sie Öl in einem Wok oder einer Fritteuse auf 180°C (350°F).",
+    "Lassen Sie die Fischstücke vorsichtig in Chargen in das heiße Öl gleiten, ohne es zu überfüllen. Braten Sie 4-5 Minuten, bis sie knusprig und goldbraun sind.",
+    "Lassen Sie sie auf einem Gitter abtropfen, damit sie knusprig bleiben.",
+    "Bestäuben Sie sofort mit würzigem Chaat Masala und servieren Sie heiß mit süß-saurem Tamarinden-Chutney und Zwiebelringen."
+   ],
+   "tip": "Zweimaliges Frittieren für 1 Minute bei hoher Hitze direkt vor dem Servieren gibt Ihnen diese charakteristische ultraknusprige Kruste der Straßenverkäufer.",
+   "notes": [
+    "Verwenden Sie die frischesten Produkte und authentische regionale Gewürze für den wahrhaftigsten Ausdruck des knusprigen gebratenen Fischs nach Lahori-Art.",
+    "Würzen Sie in durchdachten Schichten während jeder Kochphase, statt am Ende alles Salz und alle Gewürze hineinzuwerfen.",
+    "Lassen Sie gekochte Proteine vor dem Schneiden 5-10 Minuten auf einem sauberen Schneidebrett ruhen, damit sich die Säfte neu verteilen."
+   ],
+   "mistakes": [
+    "Die Pfanne oder das Backblech überfüllen, was zu Dämpfen statt Bräunen bei hoher Hitze führt.",
+    "Vorgemahlene fade Gewürze verwenden, statt frische ganze Gewürze zu mahlen oder in heißem Öl aufzublühen."
+   ],
+   "variations": [
+    "Alternative Protein- oder vegetarische Option: mit Paneer, Tofu oder saisonalem Gemüse anpassen, angepasst an kürzere Garzeit.",
+    "Leichtere Note: Kochöl oder Butter um ein Drittel reduzieren, ohne das grundlegende Gewürzgleichgewicht zu gefährden."
+   ],
+   "storage": "Bewahren Sie Reste in einem luftdichten Behälter im Kühlschrank bis zu 3 Tage auf. Wärmen Sie sanft in einer abgedeckten Pfanne oder im Ofen auf, bis sie durchgewärmt sind.",
+   "faq": [
+    [
+     "Was ist das Geheimnis für den besten knusprigen gebratenen Fisch nach Lahori-Art?",
+     "Es ist das Befolgen der richtigen Technik und der Ruhezeiten. Verwenden Sie frische Zutaten, halten Sie alles ausgewogen und bleiben Sie bei der Schritt-für-Schritt-Methode."
+    ],
+    [
+     "Kann ich knusprigen gebratenen Fisch nach Lahori-Art im Voraus zubereiten oder Reste einfrieren?",
+     "Ja. Übrig gebliebener knuspriger gebratener Fisch nach Lahori-Art hält sich in einem luftdichten Behälter im Kühlschrank bis zu 3 bis 4 Tage. Wärmen Sie ihn sanft bei niedriger Hitze oder im Ofen auf, um seine ursprüngliche Textur zu erhalten."
+    ],
+    [
+     "Kann ich eine vegetarische oder leichtere Version des knusprigen gebratenen Fischs nach Lahori-Art machen?",
+     "Ja. Sie können das Fleisch durch festen Tofu, Pilze, Paneer oder gemischtes Gemüse ersetzen. Passen Sie einfach die Garzeiten an, damit sie nicht übergaren."
+    ],
+    [
+     "Was ist der häufigste Fehler, den man beim Kochen von knusprigem gebratenem Fisch nach Lahori-Art vermeiden sollte?",
+     "Die Hitze hetzen oder das Ruhen überspringen. Garen bei der empfohlenen Temperatur lässt die Aromen richtig zusammenkommen."
+    ],
+    [
+     "Welche Gerichte oder Beilagen passen am besten zu knusprigem gebratenem Fisch nach Lahori-Art?",
+     "Knuspriger gebratener Fisch nach Lahori-Art passt gut zu traditionellen regionalen Beilagen, gedämpftem Reis, Fladenbroten oder frischen Salaten, die sein reiches Profil zur Geltung bringen."
+    ],
+    [
+     "Wie sollte ich knusprigen gebratenen Fisch nach Lahori-Art aufwärmen, damit er nicht austrocknet?",
+     "Wärmen Sie ihn sanft bei mittlerer bis niedriger Hitze mit einem kleinen Schuss Wasser oder Brühe auf, mit einem Deckel abgedeckt, um den Dampf einzuschließen und die Feuchtigkeit zurückzubringen."
+    ]
+   ]
+  },
+  "tr": {
+   "intro": "Lahori usulü kızarmış balık, Lahor'daki Gawalmandi'den kış sokak lezzeti efsanesidir. Tüy kadar hafif, çıtır dış kısmı ve içinde buharı tüten, nemli balık pulları ile sevilir; aromatik ajwain ve ezilmiş baharatlarla tatlandırılır.",
+   "ing": [
+    "Kalın dilimler halinde kesilmiş beyaz balık filetoları (Rohu, dil balığı veya morina) 750 g",
+    "Nohut unu (besan) 1 su bardağı, pirinç unu 2 yemek kaşığı (ekstra çıtırlık için)",
+    "Ajowan tohumu (ajwain) 1 yemek kaşığı avuçlar arasında ezilmiş",
+    "Zencefil-sarımsak ezmesi 2 yemek kaşığı, limon suyu 3 yemek kaşığı",
+    "Ezilmiş kırmızı pul biber 1 yemek kaşığı, kavrulmuş kişniş tozu 1 yemek kaşığı, kimyon tozu 1 çay kaşığı",
+    "Zerdeçal 1/2 çay kaşığı, chaat masala 1 çay kaşığı, damak zevkine göre tuz",
+    "Derin kızartma için hardal yağı veya bitkisel yağ"
+   ],
+   "steps": [
+    "Balık parçalarını yıkayın ve mutfak havlularıyla iyice kurulayın.",
+    "Balığı limon suyu, zencefil-sarımsak ezmesi, ezilmiş ajwain, zerdeçal ve 1 çay kaşığı tuz ile 20 dakika marine edin.",
+    "Bir kapta nohut unu, pirinç unu, pul biber, kişniş tozu, kimyon ve biraz soğuk suyu karıştırarak pürüzsüz, koyu bir kaplama hamuru oluşturun.",
+    "Her marine edilmiş balık parçasını hamura eşit şekilde bulayın.",
+    "Yağı bir wok veya fritözde 180°C (350°F) sıcaklığa ısıtın.",
+    "Balık parçalarını kalabalık yapmadan partiler halinde sıcak yağa nazikçe kaydırın. Çıtır ve altın kahverengi olana kadar 4-5 dakika kızartın.",
+    "Çıtır kalmaları için tel ızgara üzerinde süzün.",
+    "Hemen baharatlı chaat masala serpin ve tatlı-ekşi demirhindi chutney'si ve soğan halkalarıyla sıcak servis edin."
+   ],
+   "tip": "Servis etmeden hemen önce yüksek ateşte 1 dakika çift kızartma, size o karakteristik sokak satıcısı ultra çıtır kabuğunu verir.",
+   "notes": [
+    "Çıtır Lahori usulü kızarmış balığın en gerçek ifadesi için en taze ürünleri ve otantik bölgesel baharatları kullanın.",
+    "Sonunda tüm tuz ve baharatları dökmek yerine, her pişirme aşamasında düşünceli katmanlar halinde baharatlayın.",
+    "Pişmiş proteinleri, suların yeniden dağılması için dilimlemeden önce temiz bir kesme tahtasında 5-10 dakika dinlendirin."
+   ],
+   "mistakes": [
+    "Tavayı veya fırın tepsisini aşırı doldurmak, bu da yüksek ateşte kızartma yerine buharda pişirmeye yol açar.",
+    "Taze bütün baharatları öğütmek veya sıcak yağda açmak yerine önceden öğütülmüş soluk baharatlar kullanmak."
+   ],
+   "variations": [
+    "Alternatif protein veya vejetaryen seçenek: daha kısa pişirme süresine ayarlanmış paneer, tofu veya mevsim sebzeleriyle uyarlayın.",
+    "Daha hafif dokunuş: temel baharat dengesini bozmadan pişirme yağını veya tereyağını üçte bir oranında azaltın."
+   ],
+   "storage": "Artanları hava geçirmez kapta buzdolabında 3 güne kadar saklayın. Kapaklı bir tavada veya fırında iyice ısınana kadar hafifçe tekrar ısıtın.",
+   "faq": [
+    [
+     "En iyi çıtır Lahori usulü kızarmış balığı yapmanın sırrı nedir?",
+     "Doğru tekniği ve dinlenme sürelerini takip etmektir. Taze malzemeler kullanın, her şeyi dengeli tutun ve adım adım yönteme bağlı kalın."
+    ],
+    [
+     "Çıtır Lahori usulü kızarmış balığı önceden hazırlayabilir veya artanları dondurabilir miyim?",
+     "Evet. Artan çıtır Lahori usulü kızarmış balık, hava geçirmez kapta buzdolabında 3 ila 4 güne kadar dayanır. Orijinal dokusunu korumak için kısık ateşte veya fırında hafifçe tekrar ısıtın."
+    ],
+    [
+     "Çıtır Lahori usulü kızarmış balığın vejetaryen veya daha hafif bir versiyonunu yapabilir miyim?",
+     "Evet. Eti sert tofu, mantar, paneer veya karışık sebzelerle değiştirebilirsiniz. Sadece fazla pişmemeleri için pişirme sürelerini ayarlayın."
+    ],
+    [
+     "Çıtır Lahori usulü kızarmış balık pişirirken kaçınılması gereken en yaygın hata nedir?",
+     "Ateşi acele ettirmek veya dinlenmeyi atlamak. Önerilen sıcaklıkta pişirmek, lezzetlerin düzgünce birleşmesini sağlar."
+    ],
+    [
+     "Hangi yemekler veya garnitürler çıtır Lahori usulü kızarmış balık ile en iyi eşleşir?",
+     "Çıtır Lahori usulü kızarmış balık, geleneksel bölgesel garnitürler, buharda pilav, yufka ekmekler veya zengin profilini ortaya çıkaran taze salatalarla iyi gider."
+    ],
+    [
+     "Çıtır Lahori usulü kızarmış balığı kurumaması için nasıl tekrar ısıtmalıyım?",
+     "Orta-kısık ateşte az miktarda su veya et suyu ile, buharı hapsetmek ve nemi geri getirmek için kapakla kapatarak hafifçe tekrar ısıtın."
+    ]
+   ]
+  },
+  "bn": {
+   "intro": "লাহোরি ভাজা মাছ লাহোরের গাওয়ালমন্ডির শীতকালীন স্ট্রিট-ফুড কিংবদন্তি। এটি তার পালকের মতো হালকা, মচমচে বাইরের অংশ এবং ভিতরে ভাপ ওঠা, আর্দ্র মাছের ফ্লেকের জন্য প্রিয়, সুগন্ধি জোয়ান এবং গুঁড়ো মশলা দিয়ে স্বাদযুক্ত।",
+   "ing": [
+    "সাদা মাছের ফিলে (রুই, সোল বা কড) মোটা টুকরো করে কাটা 750 g",
+    "বেসন 1 কাপ, চালের গুঁড়ো 2 টেবিল চামচ (অতিরিক্ত মচমচে ভাবের জন্য)",
+    "জোয়ান 1 টেবিল চামচ হাতের তালুর মাঝে গুঁড়ো করা",
+    "আদা-রসুন বাটা 2 টেবিল চামচ, লেবুর রস 3 টেবিল চামচ",
+    "গুঁড়ো লাল মরিচের ফ্লেক 1 টেবিল চামচ, ভাজা ধনে গুঁড়ো 1 টেবিল চামচ, জিরা গুঁড়ো 1 চা চামচ",
+    "হলুদ 1/2 চা চামচ, চাট মশলা 1 চা চামচ, স্বাদমতো লবণ",
+    "গভীর ভাজার জন্য সরিষার তেল বা উদ্ভিজ্জ তেল"
+   ],
+   "steps": [
+    "মাছের টুকরোগুলি ধুয়ে রান্নাঘরের তোয়ালে দিয়ে ভালো করে শুকান।",
+    "মাছ লেবুর রস, আদা-রসুন বাটা, গুঁড়ো জোয়ান, হলুদ এবং 1 চা চামচ লবণ দিয়ে 20 মিনিট ম্যারিনেট করুন।",
+    "একটি বাটিতে বেসন, চালের গুঁড়ো, মরিচের ফ্লেক, ধনে গুঁড়ো, জিরা এবং অল্প ঠান্ডা পানি মিশিয়ে মসৃণ, ঘন লেপের গোলা তৈরি করুন।",
+    "প্রতিটি ম্যারিনেট করা মাছের টুকরো গোলায় সমানভাবে মুড়ুন।",
+    "কড়াই বা ডিপ ফ্রায়ারে তেল 180°C (350°F) পর্যন্ত গরম করুন।",
+    "মাছের টুকরোগুলি ভিড় না করে ব্যাচে গরম তেলে আলতো করে ছাড়ুন। মচমচে ও সোনালি বাদামি হওয়া পর্যন্ত 4-5 মিনিট ভাজুন।",
+    "তারের র্যাকে তুলুন যাতে সেগুলি মচমচে থাকে।",
+    "সঙ্গে সঙ্গে ঝাল চাট মশলা ছিটিয়ে মিষ্টি-টক তেঁতুলের চাটনি ও পেঁয়াজের রিংসহ গরম পরিবেশন করুন।"
+   ],
+   "tip": "পরিবেশনের ঠিক আগে বেশি আঁচে 1 মিনিট দুবার ভাজলে আপনি সেই বিশেষ স্ট্রিট-ভেন্ডর অতি-মচমচে খোলস পাবেন।",
+   "notes": [
+    "মচমচে লাহোরি ভাজা মাছের সবচেয়ে সত্যিকারের প্রকাশের জন্য সবচেয়ে তাজা উপকরণ এবং খাঁটি আঞ্চলিক মশলা ব্যবহার করুন।",
+    "শেষে সব লবণ ও মশলা ঢেলে দেওয়ার বদলে প্রতিটি রান্নার ধাপে ভেবেচিন্তে স্তরে স্তরে মশলা দিন।",
+    "কাটার আগে রান্না করা প্রোটিন পরিষ্কার কাটিং বোর্ডে 5-10 মিনিট বিশ্রাম দিন যাতে রস আবার ছড়িয়ে যায়।"
+   ],
+   "mistakes": [
+    "কড়াই বা বেকিং ট্রেতে ভিড় করা, যার ফলে বেশি আঁচে ভাজার বদলে ভাপে রান্না হয়।",
+    "তাজা গোটা মশলা গুঁড়ো করা বা গরম তেলে ফোটানোর বদলে আগে থেকে গুঁড়ো করা বিবর্ণ মশলা ব্যবহার করা।"
+   ],
+   "variations": [
+    "বিকল্প প্রোটিন বা নিরামিষ বিকল্প: কম রান্নার সময় অনুযায়ী পনির, টোফু বা মৌসুমি সবজি দিয়ে তৈরি করুন।",
+    "হালকা ছোঁয়া: মূল মশলার ভারসাম্যে আপস না করে রান্নার তেল বা মাখন এক তৃতীয়াংশ কমান।"
+   ],
+   "storage": "অবশিষ্টাংশ বায়ুরোধী পাত্রে ফ্রিজে 3 দিন পর্যন্ত রাখুন। ঢাকা কড়াই বা ওভেনে আলতো করে আবার গরম করুন যতক্ষণ না পুরোপুরি গরম হয়।",
+   "faq": [
+    [
+     "সেরা মচমচে লাহোরি ভাজা মাছ তৈরির রহস্য কী?",
+     "এটি সঠিক কৌশল এবং বিশ্রামের সময় মেনে চলা। তাজা উপকরণ ব্যবহার করুন, সবকিছু ভারসাম্যপূর্ণ রাখুন এবং ধাপে ধাপে পদ্ধতিতে অটল থাকুন।"
+    ],
+    [
+     "আমি কি মচমচে লাহোরি ভাজা মাছ আগে থেকে তৈরি করতে বা অবশিষ্টাংশ ফ্রিজে রাখতে পারি?",
+     "হ্যাঁ। অবশিষ্ট মচমচে লাহোরি ভাজা মাছ বায়ুরোধী পাত্রে ফ্রিজে 3 থেকে 4 দিন পর্যন্ত থাকে। এর মূল গঠন বজায় রাখতে কম আঁচে বা ওভেনে আলতো করে আবার গরম করুন।"
+    ],
+    [
+     "আমি কি মচমচে লাহোরি ভাজা মাছের নিরামিষ বা হালকা সংস্করণ তৈরি করতে পারি?",
+     "হ্যাঁ। আপনি মাংসের বদলে শক্ত টোফু, মাশরুম, পনির বা মিশ্র সবজি দিতে পারেন। শুধু রান্নার সময় এমনভাবে সামঞ্জস্য করুন যাতে সেগুলি বেশি রান্না না হয়।"
+    ],
+    [
+     "মচমচে লাহোরি ভাজা মাছ রান্নার সময় সবচেয়ে সাধারণ ভুল কোনটি যা এড়ানো উচিত?",
+     "আঁচে তাড়াহুড়ো করা, বা বিশ্রাম বাদ দেওয়া। প্রস্তাবিত তাপমাত্রায় রান্না করলে স্বাদগুলি ঠিকমতো মিশে যায়।"
+    ],
+    [
+     "মচমচে লাহোরি ভাজা মাছের সাথে কোন খাবার বা সাইড সবচেয়ে ভালো যায়?",
+     "মচমচে লাহোরি ভাজা মাছ ঐতিহ্যবাহী আঞ্চলিক সাইড, ভাপে রান্না করা ভাত, রুটি বা তাজা সালাদের সাথে ভালো যায় যা এর সমৃদ্ধ স্বাদকে ফুটিয়ে তোলে।"
+    ],
+    [
+     "মচমচে লাহোরি ভাজা মাছ শুকিয়ে না যাওয়ার জন্য কীভাবে আবার গরম করব?",
+     "মাঝারি-কম আঁচে একটু পানি বা ঝোলের ছিটা দিয়ে আলতো করে আবার গরম করুন, ঢাকনা দিয়ে ঢেকে বাষ্প আটকে আর্দ্রতা ফিরিয়ে আনুন।"
+    ]
+   ]
+  }
+ },
+ "lang_new": {
+  "es": [
+   "Pescado frito crujiente estilo Lahori",
+   "Filetes crujientes de pescado de agua dulce marinados en semillas de ajowan (ajwain), ajo, chiles rojos y zumo de limón, rebozados en una masa ligera de harina de garbanzo especiada y fritos en abundante aceite.",
+   "Pescado frito crujiente estilo Lahori con chaat masala y el logo de ZaikaWorlds"
+  ],
+  "fr": [
+   "Poisson frit croustillant façon Lahori",
+   "Filets de poisson d'eau douce croustillants marinés aux graines de carom (ajwain), à l'ail, aux piments rouges et au jus de citron, enrobés d'une pâte légère à la farine de pois chiche épicée et frits.",
+   "Poisson frit croustillant façon Lahori avec chaat masala et le logo ZaikaWorlds"
+  ],
+  "ar": [
+   "سمك لاهوري مقلي مقرمش",
+   "فيليه سمك مياه عذبة مقرمش متبل ببذور الأجوين (أجواين) والثوم والفلفل الأحمر وعصير الليمون، مغطى بخليط خفيف من دقيق الحمص المتبل ومقلي بعمق.",
+   "سمك لاهوري مقلي مقرمش مع شات ماسالا وشعار ZaikaWorlds"
+  ],
+  "pt": [
+   "Peixe frito crocante estilo Lahori",
+   "Filés crocantes de peixe de água doce marinados em sementes de ajowan (ajwain), alho, pimentas vermelhas e suco de limão, empanados em uma massa leve de farinha de grão-de-bico temperada e fritos.",
+   "Peixe frito crocante estilo Lahori com chaat masala e o logotipo da ZaikaWorlds"
+  ],
+  "rus": [
+   "Хрустящая жареная рыба по-лахорски",
+   "Хрустящее филе пресноводной рыбы, маринованное в семенах аджвана (ajwain), чесноке, красном перце чили и лимонном соке, в лёгком пряном кляре из нутовой муки, обжаренное во фритюре.",
+   "Хрустящая жареная рыба по-лахорски с чаат масала и логотипом ZaikaWorlds"
+  ],
+  "zh": [
+   "酥脆拉合尔炸鱼",
+   "酥脆的淡水鱼片，用藏茴香籽（ajwain）、大蒜、红辣椒和柠檬汁腌制，裹上轻盈的香辣鹰嘴豆粉面糊后油炸。",
+   "酥脆拉合尔炸鱼配恰特马萨拉和 ZaikaWorlds 标志"
+  ],
+  "ja": [
+   "クリスピー・ラホール風フライドフィッシュ",
+   "アジョワンシード（アジワイン）、にんにく、赤唐辛子、レモン汁でマリネし、軽いスパイス入りひよこ豆粉の衣をつけて揚げた、クリスピーな淡水魚の切り身。",
+   "チャートマサラと ZaikaWorlds ロゴ付きクリスピー・ラホール風フライドフィッシュ"
+  ],
+  "de": [
+   "Knuspriger gebratener Fisch nach Lahori-Art",
+   "Knusprige Süßwasserfischfilets, mariniert in Ajowan-Samen (Ajwain), Knoblauch, roten Chilis und Zitronensaft, in einem luftigen, gewürzten Kichererbsenmehl-Teig frittiert.",
+   "Knuspriger gebratener Fisch nach Lahori-Art mit Chaat Masala und ZaikaWorlds-Logo"
+  ],
+  "tr": [
+   "Çıtır Lahori Usulü Kızarmış Balık",
+   "Ajowan tohumu (ajwain), sarımsak, kırmızı biber ve limon suyunda marine edilmiş, hafif baharatlı nohut unu hamuruna bulanıp derin yağda kızartılmış çıtır tatlı su balığı filetoları.",
+   "Chaat masala ve ZaikaWorlds logosu ile çıtır Lahori usulü kızarmış balık"
+  ],
+  "bn": [
+   "মচমচে লাহোরি ভাজা মাছ",
+   "জোয়ান (আজওয়াইন), রসুন, লাল মরিচ এবং লেবুর রসে ম্যারিনেট করা মচমচে মশলাদার মিঠা পানির মাছের ফিলে, হালকা মশলাদার বেসনের গোলায় মুড়ে গভীর তেলে ভাজা।",
+   "চাট মশলা এবং ZaikaWorlds লোগোসহ মচমচে লাহোরি ভাজা মাছ"
+  ]
+ },
+ "lang_data": {
+  "hi": {
+   "name": "कुरकुरी लाहौरी तली हुई मछली",
+   "catLabel": "मछली के व्यंजन",
+   "diff": "आसान",
+   "servings": "4 लोगों के लिए",
+   "desc": "अजवाइन, लहसुन, लाल मिर्च और नींबू के रस में मैरीनेट किए गए कुरकुरे मसालेदार मीठे पानी की मछली के फिले, हल्के मसालेदार बेसन के घोल में लपेटकर गहरे तेल में तले हुए।",
+   "intro": "लाहौरी तली हुई मछली लाहौर के गवालमंडी की सर्दियों की स्ट्रीट-फूड किंवदंती है। यह अपने पंख जैसे हल्के, कुरकुरे बाहरी हिस्से और अंदर भाप उठाती, नम मछली की परतों के लिए पसंद की जाती है, जो सुगंधित अजवाइन और कुचले मसालों से स्वादिष्ट होती हैं।",
+   "ing": [
+    "सफ़ेद मछली के फिले (रोहू, सोल या कॉड) मोटे टुकड़ों में कटे 750 g",
+    "बेसन 1 कप, चावल का आटा 2 बड़े चम्मच (अतिरिक्त कुरकुरेपन के लिए)",
+    "अजवाइन 1 बड़ा चम्मच हथेलियों के बीच कुचली हुई",
+    "अदरक-लहसुन का पेस्ट 2 बड़े चम्मच, नींबू का रस 3 बड़े चम्मच",
+    "कुचली लाल मिर्च के फ्लेक 1 बड़ा चम्मच, भुना धनिया पाउडर 1 बड़ा चम्मच, जीरा पाउडर 1 छोटा चम्मच",
+    "हल्दी 1/2 छोटा चम्मच, चाट मसाला 1 छोटा चम्मच, स्वादानुसार नमक",
+    "गहरे तलने के लिए सरसों का तेल या वनस्पति तेल"
+   ],
+   "steps": [
+    "मछली के टुकड़ों को धोएं और रसोई के तौलियों से अच्छी तरह सुखाएं।",
+    "मछली को नींबू के रस, अदरक-लहसुन के पेस्ट, कुचली अजवाइन, हल्दी और 1 छोटा चम्मच नमक के साथ 20 मिनट मैरीनेट करें।",
+    "एक कटोरे में बेसन, चावल का आटा, मिर्च के फ्लेक, धनिया पाउडर, जीरा और थोड़ा ठंडा पानी मिलाकर चिकना, गाढ़ा लेप वाला घोल बनाएं।",
+    "हर मैरीनेट किए मछली के टुकड़े को घोल में बराबर लपेटें।",
+    "कड़ाही या डीप फ्रायर में तेल 180°C (350°F) तक गर्म करें।",
+    "मछली के टुकड़ों को धीरे से गर्म तेल में बैचों में डालें बिना भीड़ किए। कुरकुरे और सुनहरे भूरे होने तक 4-5 मिनट तलें।",
+    "तार की रैक पर निकालें ताकि वे कुरकुरे रहें।",
+    "तुरंत तीखा चाट मसाला छिड़कें और मीठी-खट्टी इमली की चटनी और प्याज़ के छल्लों के साथ गर्म परोसें।"
+   ],
+   "tip": "परोसने से ठीक पहले तेज़ आंच पर 1 मिनट दोबारा तलने से आपको वह खास स्ट्रीट-वेंडर वाला अति-कुरकुरा खोल मिलता है।",
+   "alt": "चाट मसाला और ZaikaWorlds लोगो के साथ कुरकुरी लाहौरी तली हुई मछली"
+  },
+  "ru": {
+   "name": "Crispy Lahori Fried Fish",
+   "catLabel": "Machhli Ke Khane",
+   "diff": "Aasan",
+   "servings": "4 log",
+   "desc": "Ajwain, lehsun, laal mirch aur neembu ke ras mein marinate kiye gaye kurkuray masaledar meethay paani ki machhli ke fillet, halkay masaledar besan ke ghol mein lapait kar gehray tel mein talay hue.",
+   "intro": "Lahori Fried Fish Lahore ke Gawalmandi ki sardiyon ki street-food legend hai. Ye apnay pankh jaisay halkay, kurkuray bahari hissay aur andar bhaap uthati, nam machhli ki parton ke liye pasand ki jati hai, jo khushboodar ajwain aur kuchlay masalon se mazedar hoti hain.",
+   "ing": [
+    "Safed machhli ke fillet (Rohu, Sole, ya Cod) motay tukdon mein katay 750 g",
+    "Besan 1 cup, chawal ka aata 2 bade chammach (zyada kurkuraypan ke liye)",
+    "Ajwain 1 bada chammach hatheliyon ke darmiyan kuchli hui",
+    "Adrak-lehsun ka paste 2 bade chammach, neembu ka ras 3 bade chammach",
+    "Kuchli laal mirch ke flakes 1 bada chammach, bhuna dhania powder 1 bada chammach, zeera powder 1 chhota chammach",
+    "Haldi 1/2 chhota chammach, chaat masala 1 chhota chammach, zaiqay ke mutabiq namak",
+    "Gehray talnay ke liye sarson ka tel ya vegetable oil"
+   ],
+   "steps": [
+    "Machhli ke tukdon ko dhoyen aur rasoi ke tauliyon se achhi tarah sukhayen.",
+    "Machhli ko neembu ke ras, adrak-lehsun ke paste, kuchli ajwain, haldi aur 1 chhota chammach namak ke saath 20 minute marinate karen.",
+    "Ek katoray mein besan, chawal ka aata, mirch ke flakes, dhania powder, zeera aur thoda thanda paani mila kar hamwaar, gaadha coating wala ghol banayen.",
+    "Har marinate kiye machhli ke tukday ko ghol mein barabar lapeten.",
+    "Karahi ya deep fryer mein tel 180°C (350°F) tak garam karen.",
+    "Machhli ke tukdon ko aahista se garam tel mein batches mein daalen bina bheer kiye. Kurkuray aur sunehray bhooray honay tak 4-5 minute talen.",
+    "Taar ki rack par nikaalen taake wo kurkuray rahen.",
+    "Foran teekha chaat masala chhirken aur meethi-khatti imli ki chutney aur pyaz ke chhalloon ke saath garam parosen."
+   ],
+   "tip": "Parosnay se theek pehle tez aanch par 1 minute dobara talnay se aap ko wo khaas street-vendor wala bohat kurkura khol milta hai.",
+   "alt": "Chaat masala aur ZaikaWorlds logo ke saath Crispy Lahori Fried Fish"
+  }
+ }
+}

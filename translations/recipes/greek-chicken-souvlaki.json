@@ -1,0 +1,931 @@
+{
+ "id": "greek-chicken-souvlaki",
+ "extra": {
+  "hi": {
+   "intro": "सूवलाकी सही तरीके से की गई सरल यूनानी ग्रिलिंग है। चिकन ब्रेस्ट के टुकड़े अच्छे जैतून तेल, ताज़े नींबू के रस, लहसुन और सूखे ओरिगैनो में भिगोए जाते हैं, फिर सीखों पर लगाकर गरम कोयलों पर ग्रिल किए जाते हैं। उन्हें घर की बनी लहसुन त्ज़ात्ज़िकी, कटे टमाटर और लाल प्याज़ के साथ गरम पीटा ब्रेड में लपेटें।",
+   "ing": [
+    "हड्डी रहित चिकन ब्रेस्ट या जांघ, 1.5-इंच के टुकड़ों में कटी हुई 700g",
+    "यूनानी एक्स्ट्रा वर्जिन जैतून तेल 0.25 कप",
+    "ताज़ा नींबू का रस 3 tbsp",
+    "कटा ताज़ा लहसुन 4 कलियाँ",
+    "सूखा यूनानी जंगली ओरिगैनो 1.5 tbsp",
+    "सूखी थाइम 1 tsp, पिसा धनिया 0.5 tsp",
+    "समुद्री नमक 1.25 tsp, काली मिर्च 1 tsp",
+    "गरम यूनानी पीटा फ्लैटब्रेड 4",
+    "क्रीमी यूनानी त्ज़ात्ज़िकी सॉस (छना दही, कसा खीरा, लहसुन, डिल) 1 कप",
+    "परोसने के लिए कटे पके टमाटर, लाल प्याज़ के छल्ले और कलामाटा जैतून"
+   ],
+   "steps": [
+    "एक गैर-प्रतिक्रियाशील कटोरे में एक्स्ट्रा वर्जिन जैतून तेल, नींबू का रस, कटा लहसुन, जंगली ओरिगैनो, थाइम, धनिया, नमक और काली मिर्च फेंटकर खुशबूदार मैरिनेड बनाएँ।",
+    "चिकन के टुकड़े डालकर अच्छी तरह मिलाएँ ताकि हर टुकड़ा उदारता से लिपट जाए। ढककर फ्रिज में कम से कम 1 घंटे (6 घंटे तक) मैरिनेट करें।",
+    "यदि आप लकड़ी की बाँस की सीखें इस्तेमाल कर रहे हैं, तो उन्हें 30 मिनट पानी में भिगोएँ ताकि वे जलें नहीं।",
+    "हर सीख पर 5 से 6 मैरिनेट किए चिकन टुकड़े कसकर लगाएँ।",
+    "एक भारी आउटडोर ग्रिल या इंडोर उभरी हुई कास्ट-आयरन ग्रिल पैन को मध्यम-तेज़ आंच पर गरम करें। ग्रेट्स पर हल्का जैतून तेल लगाएँ।",
+    "सीखों को कुल 10 से 12 मिनट ग्रिल करें, हर 3 मिनट में पलटते हुए, जब तक वे सभी तरफ से खूबसूरती से सिंक न जाएँ और अंदर का तापमान 165°F (74°C) तक न पहुँच जाए।",
+    "सीखों को एक प्लेट में रखें। गरम गोश्त पर ताज़ा नींबू का रस निचोड़ें और रस बंद करने के लिए 3 मिनट ढीले से फॉयल से ढकें।",
+    "पीटा फ्लैटब्रेड को ग्रिल पर 1 मिनट गरम करें।",
+    "गरम सीखों को गरम पीटा, ठंडी खीरा-डिल त्ज़ात्ज़िकी की उदार मात्रा, पके टमाटर के टुकड़े, लाल प्याज़ और कलामाटा जैतून के साथ परोसें।"
+   ],
+   "tip": "मांस लगाने से पहले लकड़ी की सीखों को 30 मिनट पानी में भिगोएँ ताकि वे ग्रिल पर आग न पकड़ें।",
+   "notes": [
+    "मांस को कम से कम 3 घंटे या रात भर मैरिनेट करें; दही और अम्लीय पपीता या खट्टे फल यूनानी चिकन सूवलाकी में गहरे रेशों को नरम करते हैं।",
+    "मांस को सीखों पर समान रूप से लगाएँ, टुकड़ों को ज़्यादा कसकर न भरें ताकि गर्मी सभी तरफ समान रूप से घूम सके।",
+    "ग्रिलिंग के आखिरी 2 मिनट में पिघला घी या मक्खन लगाएँ ताकि रस बंद हो जाए और सिंकी हुई परत बने।"
+   ],
+   "mistakes": [
+    "कोयलों के राख होने से पहले सीधे भड़कती खुली लपटों पर पकाना, जिससे बाहरी हिस्सा जल जाता है जबकि मांस अंदर से कच्चा रहता है।",
+    "ग्रिलिंग के बाद 5 मिनट का आराम छोड़ना, जिससे रस प्लेट पर बह जाता है।"
+   ],
+   "variations": [
+    "ओवन ब्रॉयल विधि: असली धुएँदार सिंकाई के लिए फॉयल लगी तार रैक पर सबसे ऊपरी रैक पर दरवाज़ा थोड़ा खुला रखकर 240°C पर ब्रॉयल करें।",
+    "एयर फ्रायर: आधे रास्ते में पलटते और एक बार तेल लगाते हुए 200°C पर 12-14 मिनट पकाएँ।"
+   ],
+   "storage": "हवा-बंद काँच के डिब्बे में फ्रिज में 3 दिन तक रखें। तेज़ सूखी तवे पर तेल की एक बूँद के साथ 2 मिनट गरम करके सिज़ल वापस लाएँ।",
+   "faq": [
+    [
+     "सबसे अच्छा यूनानी चिकन सूवलाकी बनाने का राज़ क्या है?",
+     "सच कहूँ तो, सब्र। तकनीक और आराम के समय का पालन करें, ताज़ा सामग्री इस्तेमाल करें, और विधि में लिखे अनुसार चिकन और मैरिनेड के बीच संतुलन बनाए रखें।"
+    ],
+    [
+     "क्या मैं यूनानी चिकन सूवलाकी पहले से बना सकता हूँ या बचा हुआ खाना फ्रीज़ कर सकता हूँ?",
+     "हाँ। बचा हुआ खाना हवा-बंद डिब्बे में फ्रिज में 3 से 4 दिन तक रहता है। हल्के से गरम करें, धीमी आंच पर या ओवन में, ताकि बनावट सही रहे।"
+    ],
+    [
+     "क्या मैं यूनानी चिकन सूवलाकी का शाकाहारी या हल्का संस्करण बना सकता हूँ?",
+     "हाँ, आप मांस की जगह सख्त टोफ़ू, मशरूम, पनीर या मिली-जुली सब्ज़ियाँ इस्तेमाल कर सकते हैं। बस पकाने का समय समायोजित करें ताकि कुछ भी ज़्यादा न पके।"
+    ],
+    [
+     "यूनानी चिकन सूवलाकी बनाते समय सबसे आम गलती कौन सी है जिससे बचना चाहिए?",
+     "जल्दबाज़ी। या तो आंच ज़्यादा तेज़ होती है या आराम का कदम छूट जाता है। सुझाए गए तापमान पर पकाएँ और स्वादों को ठीक से घुलने-मिलने दें।"
+    ],
+    [
+     "यूनानी चिकन सूवलाकी के साथ कौन से व्यंजन या साइड्स सबसे अच्छे लगते हैं?",
+     "यह पारंपरिक क्षेत्रीय साइड्स, भाप में पके चावल, रोटियों या ताज़े सलाद के साथ खूबसूरती से जाता है। कोई भी चीज़ जो भरपूरपन को थोड़ा कम करे।"
+    ],
+    [
+     "यूनानी चिकन सूवलाकी को कैसे गरम करूँ ताकि वह सूखे नहीं?",
+     "मध्यम-धीमी आंच पर थोड़ा पानी या शोरबा डालकर हल्के से गरम करें, ढक्कन से ढककर ताकि भाप नमी वापस ला दे।"
+    ]
+   ]
+  },
+  "ru": {
+   "intro": "Souvlaki sahi tareeqe se ki gayi saada Greek grilling hai. Chicken breast ke tukre ache zaitoon ke tel, taze nimbu ke ras, lehsun aur sookhe oregano mein bhigoye jate hain, phir seekhon par laga kar garam koylon par grill kiye jate hain. Inhein ghar ki bani lehsun tzatziki, kate tamatar aur laal pyaaz ke saath garam pita bread mein lapetein.",
+   "ing": [
+    "Haddi ke baghair chicken breast ya raan, 1.5-inch ke tukron mein kati hui 700g",
+    "Greek extra virgin zaitoon ka tel 0.25 cup",
+    "Taza nimbu ka ras 3 tbsp",
+    "Kata taza lehsun 4 kaliyan",
+    "Sookha Greek jangli oregano 1.5 tbsp",
+    "Sookhi thyme 1 tsp, pisa dhaniya 0.5 tsp",
+    "Samandari namak 1.25 tsp, kaali mirch 1 tsp",
+    "Garam Greek pita flatbreads 4",
+    "Creamy Greek Tzatziki sauce (chhana dahi, kasa kheera, lehsun, dill) 1 cup",
+    "Serve karne ke liye kate pake tamatar, laal pyaaz ke challe aur Kalamata zaitoon"
+   ],
+   "steps": [
+    "Ek ghair-reactive piyale mein extra virgin zaitoon ka tel, nimbu ka ras, kata lehsun, jangli oregano, thyme, dhaniya, namak aur kaali mirch phent kar khushbudar marinade banayein.",
+    "Chicken ke tukre daal kar achhi tarah milayein taake har tukra khoob lipat jaye. Dhak kar fridge mein kam az kam 1 ghanta (6 ghante tak) marinate karein.",
+    "Agar aap lakri ki bamboo seekhein istemal kar rahe hain, to unhein 30 minute paani mein bhigoyein taake woh jalein nahi.",
+    "Har seekh par 5 se 6 marinate kiye chicken tukre kas kar lagayein.",
+    "Ek bhaari outdoor grill ya indoor ubhri hui cast-iron grill pan ko darmiyani-tez aanch par garam karein. Grates par halka zaitoon ka tel lagayein.",
+    "Seekhon ko kul 10 se 12 minute grill karein, har 3 minute mein palatte hue, jab tak woh tamam taraf se khoobsurti se sink na jayein aur andar ka darja hararat 165°F (74°C) tak na pohanch jaye.",
+    "Seekhon ko ek plate mein rakhein. Garam gosht par taza nimbu ka ras nichorein aur ras band karne ke liye 3 minute dheele se foil se dhakein.",
+    "Pita flatbreads ko grill par 1 minute garam karein.",
+    "Garam seekhon ko garam pita, thandi kheera-dill tzatziki ki bharpoor miqdar, pake tamatar ke tukre, laal pyaaz aur Kalamata zaitoon ke saath serve karein."
+   ],
+   "tip": "Gosht lagane se pehle lakri ki seekhon ko 30 minute paani mein bhigoyein taake woh grill par aag na pakrein.",
+   "notes": [
+    "Gosht ko kam az kam 3 ghante ya raat bhar marinate karein; dahi aur tezabi papita ya khatte phal Greek Chicken Souvlaki mein gehre reshon ko narm karte hain.",
+    "Gosht ko seekhon par barabar lagayein, tukron ko zyada kas kar na bharein taake garmi tamam taraf barabar ghoom sake.",
+    "Grilling ke aakhri 2 minute mein pighla ghee ya makkhan lagayein taake ras band ho jaye aur sinki hui parat bane."
+   ],
+   "mistakes": [
+    "Koylon ke raakh hone se pehle seedha bharakti khuli lapton par pakana, jis se bahari hissa jal jata hai jabke gosht andar se kacha rehta hai.",
+    "Grilling ke baad 5 minute ka rest chhorna, jis se ras plate par beh jata hai."
+   ],
+   "variations": [
+    "Oven broil tareeqa: asli dhuein dar sinkai ke liye foil lagi wire rack par sab se oopari rack par darwaza thoda khula rakh kar 240°C par broil karein.",
+    "Air fryer: aadhe raaste mein palatte aur ek baar tel lagate hue 200°C par 12-14 minute pakayein."
+   ],
+   "storage": "Airtight sheeshe ke dabbe mein fridge mein 3 din tak rakhein. Tez sookhe tawa par tel ki ek boond ke saath 2 minute garam karke sizzle wapas layein.",
+   "faq": [
+    [
+     "Sab se acha Greek Chicken Souvlaki banane ka raaz kya hai?",
+     "Sach kahoon to, sabr. Technique aur resting time ki pairvi karein, taza ajza istemal karein, aur method mein likhe mutabiq chicken aur marinade ke darmiyan tawazun barqarar rakhein."
+    ],
+    [
+     "Kya mein Greek Chicken Souvlaki pehle se bana sakta hoon ya bacha hua khana freeze kar sakta hoon?",
+     "Haan. Bacha hua khana airtight dabbe mein fridge mein 3 se 4 din tak rehta hai. Halke se garam karein, dheemi aanch par ya oven mein, taake banawat sahi rahe."
+    ],
+    [
+     "Kya mein Greek Chicken Souvlaki ka vegetarian ya halka version bana sakta hoon?",
+     "Haan, aap gosht ki jagah sakht tofu, mushrooms, paneer ya mixed sabziyan istemal kar sakte hain. Bas pakane ka waqt adjust karein taake kuch bhi zyada na pake."
+    ],
+    [
+     "Greek Chicken Souvlaki banate waqt sab se aam ghalti konsi hai jis se bachna chahiye?",
+     "Jaldbaazi. Ya to aanch zyada tez hoti hai ya resting ka qadam chhoot jata hai. Tajweez karda darja hararat par pakayein aur zaiqon ko theek se ghulne milne dein."
+    ],
+    [
+     "Greek Chicken Souvlaki ke saath konsi dishes ya sides sab se achi lagti hain?",
+     "Yeh riwayati ilaqai sides, bhaap mein pake chawal, rotiyon ya taze salad ke saath khoobsurti se jata hai. Koi bhi cheez jo bharpoorpan ko thoda kam kare."
+    ],
+    [
+     "Greek Chicken Souvlaki ko kaise garam karoon taake woh sookhe nahi?",
+     "Darmiyani-dheemi aanch par thoda paani ya shorba daal kar halke se garam karein, dhakkan se dhak kar taake bhaap nami wapas la de."
+    ]
+   ]
+  }
+ },
+ "extra_new": {
+  "es": {
+   "intro": "El souvlaki es la parrilla griega sencilla bien hecha. Los cubos de pechuga de pollo se remojan en buen aceite de oliva, jugo de limón fresco, ajo y orégano seco, luego se ensartan en brochetas y se asan sobre brasas calientes. Envuélvelos en pan de pita caliente con tzatziki de ajo casero, tomates en rodajas y cebolla roja.",
+   "ing": [
+    "Pechuga de pollo o muslos sin hueso cortados en cubos de 1.5 pulgadas 700g",
+    "Aceite de oliva virgen extra griego 0.25 taza",
+    "Jugo de limón fresco 3 cucharadas",
+    "Ajo fresco picado 4 dientes",
+    "Orégano silvestre griego seco 1.5 cucharadas",
+    "Tomillo seco 1 cucharadita, cilantro molido 0.5 cucharadita",
+    "Sal marina 1.25 cucharaditas, pimienta negra 1 cucharadita",
+    "Panes de pita griegos calientes 4",
+    "Salsa tzatziki griega cremosa (yogur colado, pepino rallado, ajo, eneldo) 1 taza",
+    "Tomates maduros en rodajas, aros de cebolla roja y aceitunas Kalamata para servir"
+   ],
+   "steps": [
+    "En un bol no reactivo, bate el aceite de oliva virgen extra, el jugo de limón, el ajo picado, el orégano silvestre, el tomillo, el cilantro, la sal y la pimienta negra hasta obtener una marinada aromática.",
+    "Agrega los cubos de pollo y mezcla bien para que cada trozo quede generosamente cubierto. Tapa y marina en el refrigerador durante al menos 1 hora (hasta 6 horas).",
+    "Si usas brochetas de bambú de madera, remójalas en agua durante 30 minutos para que no se quemen.",
+    "Ensarta de 5 a 6 cubos de pollo marinado bien apretados en cada brocheta.",
+    "Calienta una parrilla exterior pesada o una sartén grill de hierro fundido estriada a fuego medio-alto. Unta ligeramente las rejillas con aceite de oliva.",
+    "Asa las brochetas durante 10 a 12 minutos en total, girándolas cada 3 minutos, hasta que estén bien doradas por todos lados y la temperatura interna alcance 165°F (74°C).",
+    "Pasa las brochetas a una fuente. Exprime jugo de limón fresco sobre la carne caliente y cúbrelas holgadamente con papel aluminio durante 3 minutos para sellar los jugos.",
+    "Calienta los panes de pita en la parrilla durante 1 minuto.",
+    "Sirve las brochetas calientes con pita caliente, una generosa cucharada de tzatziki frío de pepino y eneldo, rodajas de tomate maduro, cebolla roja y aceitunas Kalamata."
+   ],
+   "tip": "Remoja las brochetas de madera en agua durante 30 minutos antes de ensartar la carne para que no se prendan fuego en la parrilla.",
+   "notes": [
+    "Marina la carne durante al menos 3 horas o toda la noche; el yogur y la papaya ácida o los cítricos ablandan las fibras más profundas en el souvlaki de pollo griego.",
+    "Ensarta la carne en las brochetas de manera uniforme sin apretar demasiado los trozos para que el calor circule uniformemente por todos lados.",
+    "Unta con ghee o mantequilla derretida durante los últimos 2 minutos de asado para sellar los jugos y formar una costra dorada."
+   ],
+   "mistakes": [
+    "Cocinar directamente sobre llamas abiertas rugientes antes de que las brasas se cubran de ceniza, lo que quema el exterior mientras la carne queda cruda por dentro.",
+    "Saltarse el reposo de 5 minutos después de asar, lo que hace que los jugos se escapen en la fuente."
+   ],
+   "variations": [
+    "Método de asado al horno: gratina en la rejilla superior sobre una rejilla de alambre forrada con papel aluminio a 240°C con la puerta entreabierta para un dorado ahumado auténtico.",
+    "Freidora de aire: cocina a 200°C durante 12-14 minutos, girando a mitad de cocción y untando una vez."
+   ],
+   "storage": "Guarda en el refrigerador en un recipiente de vidrio hermético hasta por 3 días. Calienta en una plancha o tawa caliente y seca con una gota de aceite durante 2 minutos para recuperar el chisporroteo.",
+   "faq": [
+    [
+     "¿Cuál es el secreto para hacer el mejor souvlaki de pollo griego?",
+     "Sinceramente, es la paciencia. Sigue la técnica y los tiempos de reposo, usa ingredientes frescos y mantén el equilibrio entre el pollo y la marinada tal como está escrito en el método."
+    ],
+    [
+     "¿Puedo preparar el souvlaki de pollo griego con antelación o congelar las sobras?",
+     "Sí. Las sobras se conservan en un recipiente hermético en el refrigerador hasta por 3 a 4 días. Calienta suavemente, a fuego bajo o en el horno, para que la textura se mantenga bien."
+    ],
+    [
+     "¿Puedo hacer una versión vegetariana o más ligera del souvlaki de pollo griego?",
+     "Sí, puedes cambiar la carne por tofu firme, champiñones, paneer o verduras mixtas. Solo ajusta los tiempos de cocción para que nada se cocine de más."
+    ],
+    [
+     "¿Cuál es el error más común que hay que evitar al cocinar souvlaki de pollo griego?",
+     "Las prisas. O el fuego está demasiado alto o se salta el paso de reposo. Cocínalo a la temperatura recomendada y deja que los sabores se integren bien."
+    ],
+    [
+     "¿Qué platos o guarniciones combinan mejor con el souvlaki de pollo griego?",
+     "Va de maravilla con guarniciones regionales tradicionales, arroz al vapor, panes planos o una ensalada fresca. Cualquier cosa que corte un poco la riqueza."
+    ],
+    [
+     "¿Cómo recaliento el souvlaki de pollo griego para que no se seque?",
+     "Caliéntalo suavemente a fuego medio-bajo con un chorrito de agua o caldo, tapado con una tapa para que el vapor recupere la humedad."
+    ]
+   ]
+  },
+  "fr": {
+   "intro": "Le souvlaki, c'est la grillade grecque simple bien faite. Des cubes de blanc de poulet marinent dans une bonne huile d'olive, du jus de citron frais, de l'ail et de l'origan séché, puis sont enfilés sur des brochettes et grillés sur des braises chaudes. Enveloppez-les dans un pain pita chaud avec un tzatziki à l'ail maison, des tomates tranchées et de l'oignon rouge.",
+   "ing": [
+    "Blanc de poulet ou cuisses désossés coupés en cubes de 1.5 pouce 700g",
+    "Huile d'olive extra vierge grecque 0.25 tasse",
+    "Jus de citron frais 3 cuillères à soupe",
+    "Ail frais émincé 4 gousses",
+    "Origan sauvage grec séché 1.5 cuillères à soupe",
+    "Thym séché 1 cuillère à café, coriandre moulue 0.5 cuillère à café",
+    "Sel de mer 1.25 cuillères à café, poivre noir 1 cuillère à café",
+    "Pains pita grecs chauds 4",
+    "Sauce tzatziki grecque crémeuse (yaourt égoutté, concombre râpé, ail, aneth) 1 tasse",
+    "Tomates mûres tranchées, rondelles d'oignon rouge et olives Kalamata pour servir"
+   ],
+   "steps": [
+    "Dans un bol non réactif, fouettez l'huile d'olive extra vierge, le jus de citron, l'ail émincé, l'origan sauvage, le thym, la coriandre, le sel et le poivre noir pour obtenir une marinade aromatique.",
+    "Ajoutez les cubes de poulet et mélangez soigneusement pour que chaque morceau soit généreusement enrobé. Couvrez et laissez mariner au réfrigérateur au moins 1 heure (jusqu'à 6 heures).",
+    "Si vous utilisez des brochettes en bambou, faites-les tremper dans l'eau pendant 30 minutes pour qu'elles ne brûlent pas.",
+    "Enfilez 5 à 6 cubes de poulet mariné bien serrés sur chaque brochette.",
+    "Faites chauffer un gril extérieur lourd ou une poêle grill en fonte rainurée à feu moyen-vif. Badigeonnez légèrement les grilles d'huile d'olive.",
+    "Grillez les brochettes pendant 10 à 12 minutes au total, en les retournant toutes les 3 minutes, jusqu'à ce qu'elles soient bien grillées de tous côtés et que la température interne atteigne 165°F (74°C).",
+    "Déposez les brochettes sur un plat. Pressez du jus de citron frais sur la viande chaude et couvrez lâchement de papier aluminium pendant 3 minutes pour emprisonner les jus.",
+    "Réchauffez les pains pita sur le gril pendant 1 minute.",
+    "Servez les brochettes chaudes avec du pita chaud, une généreuse cuillerée de tzatziki frais au concombre et à l'aneth, des tranches de tomate mûre, de l'oignon rouge et des olives Kalamata."
+   ],
+   "tip": "Faites tremper les brochettes en bois dans l'eau pendant 30 minutes avant d'enfiler la viande pour qu'elles ne prennent pas feu sur le gril.",
+   "notes": [
+    "Faites mariner la viande au moins 3 heures ou toute la nuit ; le yaourt et la papaye acide ou les agrumes attendrissent les fibres profondes dans le souvlaki de poulet grec.",
+    "Enfilez la viande sur les brochettes de manière régulière sans trop serrer les morceaux pour que la chaleur circule uniformément de tous côtés.",
+    "Badigeonnez de ghee ou de beurre fondu pendant les 2 dernières minutes de grillade pour emprisonner les jus et former une croûte grillée."
+   ],
+   "mistakes": [
+    "Cuire directement sur des flammes ouvertes rugissantes avant que les braises ne soient cendrées, ce qui brûle l'extérieur tandis que la viande reste crue à l'intérieur.",
+    "Sauter le repos de 5 minutes après la grillade, ce qui fait couler les jus sur le plat."
+   ],
+   "variations": [
+    "Méthode au gril du four : faites griller sur la grille du haut, sur une grille métallique recouverte de papier aluminium, à 240°C avec la porte entrouverte pour un grillé fumé authentique.",
+    "Friteuse à air : cuisez à 200°C pendant 12-14 minutes, en retournant à mi-cuisson et en badigeonnant une fois."
+   ],
+   "storage": "Conservez au réfrigérateur dans un récipient en verre hermétique jusqu'à 3 jours. Réchauffez sur une plaque ou un tawa chaud et sec avec une goutte d'huile pendant 2 minutes pour retrouver le grésillement.",
+   "faq": [
+    [
+     "Quel est le secret pour réussir le meilleur souvlaki de poulet grec ?",
+     "Honnêtement, c'est la patience. Suivez la technique et les temps de repos, utilisez des ingrédients frais et gardez l'équilibre entre le poulet et la marinade tel qu'il est écrit dans la méthode."
+    ],
+    [
+     "Puis-je préparer le souvlaki de poulet grec à l'avance ou congeler les restes ?",
+     "Oui. Les restes se conservent dans un récipient hermétique au réfrigérateur jusqu'à 3 à 4 jours. Réchauffez doucement, à feu doux ou au four, pour que la texture reste bonne."
+    ],
+    [
+     "Puis-je faire une version végétarienne ou plus légère du souvlaki de poulet grec ?",
+     "Oui, vous pouvez remplacer la viande par du tofu ferme, des champignons, du paneer ou des légumes mélangés. Ajustez simplement les temps de cuisson pour que rien ne cuise trop."
+    ],
+    [
+     "Quelle est l'erreur la plus fréquente à éviter quand on cuisine le souvlaki de poulet grec ?",
+     "La précipitation. Soit le feu est trop fort, soit l'étape de repos est sautée. Cuisez-le à la température recommandée et laissez les saveurs bien se marier."
+    ],
+    [
+     "Quels plats ou accompagnements vont le mieux avec le souvlaki de poulet grec ?",
+     "Il va magnifiquement avec les accompagnements régionaux traditionnels, le riz vapeur, les pains plats ou une salade fraîche. Tout ce qui tranche un peu dans la richesse."
+    ],
+    [
+     "Comment réchauffer le souvlaki de poulet grec pour qu'il ne se dessèche pas ?",
+     "Réchauffez-le doucement à feu moyen-doux avec un petit filet d'eau ou de bouillon, couvert d'un couvercle pour que la vapeur ramène l'humidité."
+    ]
+   ]
+  },
+  "ar": {
+   "intro": "السوفلاكي هو الشواء اليوناني البسيط الذي يُتقن جيدًا. تُنقع مكعبات صدور الدجاج في زيت زيتون جيد وعصير ليمون طازج وثوم وأوريغانو مجفف، ثم تُشكّ في أسياخ وتُشوى على جمر ساخن. لفّها في خبز بيتا دافئ مع تزاتزيكي بالثوم محضر منزليًا وشرائح الطماطم والبصل الأحمر.",
+   "ing": [
+    "صدور دجاج أو أفخاذ بدون عظم مقطعة مكعبات 1.5 بوصة 700g",
+    "زيت زيتون يوناني بكر ممتاز 0.25 كوب",
+    "عصير ليمون طازج 3 ملاعق كبيرة",
+    "ثوم طازج مفروم 4 فصوص",
+    "أوريغانو يوناني بري مجفف 1.5 ملعقة كبيرة",
+    "زعتر مجفف 1 ملعقة صغيرة، كزبرة مطحونة 0.5 ملعقة صغيرة",
+    "ملح بحر 1.25 ملعقة صغيرة، فلفل أسود 1 ملعقة صغيرة",
+    "خبز بيتا يوناني دافئ 4",
+    "صلصة تزاتزيكي يونانية كريمية (زبادي مصفى، خيار مبشور، ثوم، شبت) 1 كوب",
+    "شرائح طماطم ناضجة وحلقات بصل أحمر وزيتون كالاماتا للتقديم"
+   ],
+   "steps": [
+    "في وعاء غير تفاعلي، اخفق زيت الزيتون البكر الممتاز وعصير الليمون والثوم المفروم والأوريغانو البري والزعتر والكزبرة والملح والفلفل الأسود لعمل تتبيلة عطرية.",
+    "أضف مكعبات الدجاج وقلّبها جيدًا حتى تتغلف كل قطعة بسخاء. غطِّها وانقعها في الثلاجة لمدة 1 ساعة على الأقل (حتى 6 ساعات).",
+    "إذا كنت تستخدم أسياخ خيزران خشبية، انقعها في الماء لمدة 30 دقيقة حتى لا تحترق.",
+    "شكّ 5 إلى 6 مكعبات دجاج متبلة بإحكام على كل سيخ.",
+    "سخّن شواية خارجية ثقيلة أو مقلاة شواء حديدية مضلعة على نار متوسطة إلى عالية. ادهن الشبك بخفة بزيت الزيتون.",
+    "اشوِ الأسياخ لمدة 10 إلى 12 دقيقة إجمالًا، مع تقليبها كل 3 دقائق، حتى تتحمر بشكل جميل من كل الجهات وتصل الحرارة الداخلية إلى 165°F (74°C).",
+    "انقل الأسياخ إلى طبق. اعصر عصير ليمون طازج فوق اللحم الساخن وغطِّها بورق ألمنيوم بشكل فضفاض لمدة 3 دقائق لحبس العصارة.",
+    "سخّن خبز البيتا على الشواية لمدة 1 دقيقة.",
+    "قدّم الأسياخ الساخنة مع بيتا دافئ وكمية سخية من تزاتزيكي الخيار والشبت البارد وشرائح الطماطم الناضجة والبصل الأحمر وزيتون كالاماتا."
+   ],
+   "tip": "انقع الأسياخ الخشبية في الماء لمدة 30 دقيقة قبل شكّ اللحم حتى لا تشتعل على الشواية.",
+   "notes": [
+    "انقع اللحم لمدة 3 ساعات على الأقل أو طوال الليل؛ فالزبادي والبابايا الحمضية أو الحمضيات تطرّي الألياف العميقة في سوفلاڪي الدجاج اليوناني.",
+    "شكّ اللحم على الأسياخ بالتساوي دون حشر القطع بإحكام شديد حتى تدور الحرارة بشكل منتظم على كل الجهات.",
+    "ادهن بالسمن أو الزبدة الذائبة خلال آخر 2 دقيقة من الشواء لحبس العصارة وتكوين قشرة محمّرة."
+   ],
+   "mistakes": [
+    "الطهي مباشرة على ألسنة لهب مفتوحة هادرة قبل أن يتغطى الجمر بالرماد، مما يحرق الخارج بينما يبقى اللحم نيئًا من الداخل.",
+    "تخطي راحة 5 دقائق بعد الشواء، مما يجعل العصارة تسيل على الطبق."
+   ],
+   "variations": [
+    "طريقة الشواء في الفرن: اشوِ على الرف العلوي فوق شبك سلكي مبطن بورق الألمنيوم عند 240°C مع ترك الباب مواربًا قليلًا لتحمير مدخن أصيل.",
+    "المقلاة الهوائية: اطهِ عند 200°C لمدة 12-14 دقيقة، مع التقليب في المنتصف والدهن مرة واحدة."
+   ],
+   "storage": "احفظه في الثلاجة في وعاء زجاجي محكم الإغلاق لمدة تصل إلى 3 أيام. سخّنه على صاج أو طاوة ساخنة جافة مع قطرة زيت لمدة 2 دقيقة لاستعادة الأزيز.",
+   "faq": [
+    [
+     "ما سر تحضير أفضل سوفلاڪي دجاج يوناني؟",
+     "بصراحة، إنه الصبر. اتبع التقنية وأوقات الراحة، واستخدم مكونات طازجة، وحافظ على التوازن بين الدجاج والتتبيلة كما هو مكتوب في الطريقة."
+    ],
+    [
+     "هل يمكنني تحضير سوفلاڪي الدجاج اليوناني مسبقًا أو تجميد البقايا؟",
+     "نعم. تبقى البقايا في وعاء محكم الإغلاق في الثلاجة لمدة تصل إلى 3 إلى 4 أيام. سخّنها بلطف على نار هادئة أو في الفرن حتى يبقى القوام صحيحًا."
+    ],
+    [
+     "هل يمكنني عمل نسخة نباتية أو أخف من سوفلاڪي الدجاج اليوناني؟",
+     "نعم، يمكنك استبدال اللحم بالتوفو الصلب أو الفطر أو البانير أو خضروات مشكلة. فقط اضبط أوقات الطهي حتى لا يفرط شيء في الطهي."
+    ],
+    [
+     "ما الخطأ الأكثر شيوعًا الذي يجب تجنبه عند طهي سوفلاڪي الدجاج اليوناني؟",
+     "الاستعجال. إما أن تكون النار عالية جدًا أو تُتخطى خطوة الراحة. اطهِ على درجة الحرارة الموصى بها ودع النكهات تتجانس بشكل صحيح."
+    ],
+    [
+     "ما الأطباق أو الأطباق الجانبية التي تناسب سوفلاڪي الدجاج اليوناني؟",
+     "يتناسب بشكل جميل مع الأطباق الجانبية الإقليمية التقليدية أو الأرز المطهو بالبخار أو الخبز المسطح أو سلطة طازجة. أي شيء يخفف الغنى قليلًا."
+    ],
+    [
+     "كيف أعيد تسخين سوفلاڪي الدجاج اليوناني حتى لا يجف؟",
+     "سخّنه بلطف على نار متوسطة إلى هادئة مع رشفة صغيرة من الماء أو المرق، مغطى بغطاء حتى يعيد البخار الرطوبة."
+    ]
+   ]
+  },
+  "pt": {
+   "intro": "Souvlaki é o churrasco grego simples feito do jeito certo. Cubos de peito de frango ficam de molho em bom azeite, suco de limão fresco, alho e orégano seco, depois são espetados e grelhados sobre brasas quentes. Enrole-os em pão pita quente com tzatziki de alho caseiro, tomates fatiados e cebola roxa.",
+   "ing": [
+    "Peito de frango ou coxas sem osso cortados em cubos de 1.5 polegada 700g",
+    "Azeite extravirgem grego 0.25 xícara",
+    "Suco de limão fresco 3 colheres de sopa",
+    "Alho fresco picado 4 dentes",
+    "Orégano silvestre grego seco 1.5 colheres de sopa",
+    "Tomilho seco 1 colher de chá, coentro moído 0.5 colher de chá",
+    "Sal marinho 1.25 colheres de chá, pimenta-do-reino 1 colher de chá",
+    "Pães pita gregos quentes 4",
+    "Molho tzatziki grego cremoso (iogurte escorrido, pepino ralado, alho, endro) 1 xícara",
+    "Tomates maduros fatiados, anéis de cebola roxa e azeitonas Kalamata para servir"
+   ],
+   "steps": [
+    "Em uma tigela não reativa, bata o azeite extravirgem, o suco de limão, o alho picado, o orégano silvestre, o tomilho, o coentro, o sal e a pimenta-do-reino até formar uma marinada aromática.",
+    "Adicione os cubos de frango e misture bem para que cada pedaço fique generosamente coberto. Tampe e marine na geladeira por pelo menos 1 hora (até 6 horas).",
+    "Se estiver usando espetos de bambu de madeira, deixe-os de molho em água por 30 minutos para não queimarem.",
+    "Espete de 5 a 6 cubos de frango marinado bem apertados em cada espeto.",
+    "Aqueça uma grelha externa pesada ou uma frigideira grelha de ferro fundido estriada em fogo médio-alto. Pincele levemente as grades com azeite.",
+    "Grelhe os espetos por 10 a 12 minutos no total, virando a cada 3 minutos, até ficarem bem dourados de todos os lados e a temperatura interna atingir 165°F (74°C).",
+    "Passe os espetos para uma travessa. Esprema suco de limão fresco sobre a carne quente e cubra frouxamente com papel-alumínio por 3 minutos para selar os sucos.",
+    "Aqueça os pães pita na grelha por 1 minuto.",
+    "Sirva os espetos quentes com pita quente, uma generosa colherada de tzatziki frio de pepino e endro, fatias de tomate maduro, cebola roxa e azeitonas Kalamata."
+   ],
+   "tip": "Deixe os espetos de madeira de molho em água por 30 minutos antes de espetar a carne para não pegarem fogo na grelha.",
+   "notes": [
+    "Marine a carne por pelo menos 3 horas ou durante a noite; iogurte e mamão ácido ou frutas cítricas amaciam as fibras mais profundas no souvlaki de frango grego.",
+    "Espete a carne de maneira uniforme sem apertar demais os pedaços para que o calor circule uniformemente por todos os lados.",
+    "Pincele com ghee ou manteiga derretida durante os últimos 2 minutos de grelha para selar os sucos e formar uma crosta dourada."
+   ],
+   "mistakes": [
+    "Cozinhar diretamente sobre chamas abertas rugindo antes de as brasas virarem cinza, o que queima o exterior enquanto a carne permanece crua por dentro.",
+    "Pular o descanso de 5 minutos após grelhar, fazendo os sucos escorrerem na travessa."
+   ],
+   "variations": [
+    "Método de grelhar no forno: gratine na grade superior sobre uma grade de arame forrada com papel-alumínio a 240°C com a porta entreaberta para um dourado defumado autêntico.",
+    "Air fryer: cozinhe a 200°C por 12-14 minutos, virando na metade e pincelando uma vez."
+   ],
+   "storage": "Guarde na geladeira em recipiente de vidro hermético por até 3 dias. Reaqueça em uma chapa ou tawa quente e seca com uma gota de óleo por 2 minutos para recuperar o chiado.",
+   "faq": [
+    [
+     "Qual é o segredo para fazer o melhor souvlaki de frango grego?",
+     "Sinceramente, é a paciência. Siga a técnica e os tempos de descanso, use ingredientes frescos e mantenha o equilíbrio entre o frango e a marinada como está escrito no método."
+    ],
+    [
+     "Posso preparar o souvlaki de frango grego com antecedência ou congelar as sobras?",
+     "Sim. As sobras duram em recipiente hermético na geladeira por até 3 a 4 dias. Reaqueça suavemente, em fogo baixo ou no forno, para a textura ficar certa."
+    ],
+    [
+     "Posso fazer uma versão vegetariana ou mais leve do souvlaki de frango grego?",
+     "Sim, você pode trocar a carne por tofu firme, cogumelos, paneer ou legumes mistos. Só ajuste os tempos de cozimento para nada cozinhar demais."
+    ],
+    [
+     "Qual é o erro mais comum a evitar ao cozinhar souvlaki de frango grego?",
+     "A pressa. Ou o fogo está alto demais ou o passo de descanso é pulado. Cozinhe na temperatura recomendada e deixe os sabores se combinarem direito."
+    ],
+    [
+     "Quais pratos ou acompanhamentos combinam melhor com o souvlaki de frango grego?",
+     "Ele vai lindamente com acompanhamentos regionais tradicionais, arroz cozido no vapor, pães achatados ou uma salada fresca. Qualquer coisa que corte um pouco a riqueza."
+    ],
+    [
+     "Como reaqueço o souvlaki de frango grego para não ressecar?",
+     "Reaqueça suavemente em fogo médio-baixo com um fio de água ou caldo, tampado para o vapor trazer a umidade de volta."
+    ]
+   ]
+  },
+  "rus": {
+   "intro": "Сувлаки — это простая греческая жарка на гриле, сделанная правильно. Кубики куриной грудки маринуются в хорошем оливковом масле, свежем лимонном соке, чесноке и сушёном орегано, затем нанизываются на шампуры и жарятся на горячих углях. Заверните их в тёплый хлеб пита с домашним чесночным дзадзики, нарезанными помидорами и красным луком.",
+   "ing": [
+    "Куриная грудка или бёдра без костей, нарезанные кубиками 1.5 дюйма 700g",
+    "Греческое оливковое масло extra virgin 0.25 стакана",
+    "Свежий лимонный сок 3 ст. л.",
+    "Измельчённый свежий чеснок 4 зубчика",
+    "Сушёный греческий дикий орегано 1.5 ст. л.",
+    "Сушёный тимьян 1 ч. л., молотый кориандр 0.5 ч. л.",
+    "Морская соль 1.25 ч. л., чёрный перец 1 ч. л.",
+    "Тёплые греческие лепёшки пита 4",
+    "Сливочный греческий соус дзадзики (процеженный йогурт, тёртый огурец, чеснок, укроп) 1 стакан",
+    "Нарезанные спелые помидоры, кольца красного лука и оливки каламата для подачи"
+   ],
+   "steps": [
+    "В нереактивной миске взбейте оливковое масло extra virgin, лимонный сок, измельчённый чеснок, дикий орегано, тимьян, кориандр, соль и чёрный перец в ароматный маринад.",
+    "Добавьте кубики курицы и тщательно перемешайте, чтобы каждый кусочек был щедро покрыт. Накройте и маринуйте в холодильнике не менее 1 часа (до 6 часов).",
+    "Если вы используете деревянные бамбуковые шампуры, замочите их в воде на 30 минут, чтобы они не обгорели.",
+    "Нанижите по 5-6 маринованных кубиков курицы плотно на каждый шампур.",
+    "Разогрейте тяжёлый уличный гриль или ребристую чугунную сковороду-гриль на средне-сильном огне. Слегка смажьте решётки оливковым маслом.",
+    "Жарьте шампуры в общей сложности 10-12 минут, переворачивая каждые 3 минуты, пока они красиво не подрумянятся со всех сторон и внутренняя температура не достигнет 165°F (74°C).",
+    "Переложите шампуры на блюдо. Выжмите свежий лимонный сок на горячее мясо и свободно накройте фольгой на 3 минуты, чтобы сохранить соки.",
+    "Подогрейте лепёшки пита на гриле 1 минуту.",
+    "Подавайте горячие шампуры с тёплой питой, щедрой ложкой холодного дзадзики с огурцом и укропом, ломтиками спелых помидоров, красным луком и оливками каламата."
+   ],
+   "tip": "Замочите деревянные шампуры в воде на 30 минут перед нанизыванием мяса, чтобы они не загорелись на гриле.",
+   "notes": [
+    "Маринуйте мясо не менее 3 часов или всю ночь; йогурт и кислая папайя или цитрусовые размягчают глубокие волокна в греческом курином сувлаки.",
+    "Нанизывайте мясо на шампуры равномерно, не набивая кусочки слишком плотно, чтобы тепло равномерно циркулировало со всех сторон.",
+    "Смазывайте растопленным гхи или сливочным маслом в последние 2 минуты жарки, чтобы сохранить соки и получить поджаристую корочку."
+   ],
+   "mistakes": [
+    "Готовить прямо над ревущим открытым пламенем до того, как угли покроются пеплом, из-за чего снаружи подгорает, а мясо внутри остаётся сырым.",
+    "Пропускать 5-минутный отдых после жарки, из-за чего соки вытекают на блюдо."
+   ],
+   "variations": [
+    "Метод запекания в духовке: запекайте на верхней решётке над проволочной решёткой, застеленной фольгой, при 240°C с приоткрытой дверцей для настоящего дымного подрумянивания.",
+    "Аэрогриль: готовьте при 200°C 12-14 минут, перевернув в середине и смазав один раз."
+   ],
+   "storage": "Храните в холодильнике в герметичном стеклянном контейнере до 3 дней. Разогревайте на горячей сухой сковороде или таве с каплей масла 2 минуты, чтобы вернуть шипение.",
+   "faq": [
+    [
+     "В чём секрет лучшего греческого куриного сувлаки?",
+     "Честно говоря, в терпении. Следуйте технике и времени отдыха, используйте свежие ингредиенты и сохраняйте баланс между курицей и маринадом, как написано в методе."
+    ],
+    [
+     "Можно ли приготовить греческий куриный сувлаки заранее или заморозить остатки?",
+     "Да. Остатки хранятся в герметичном контейнере в холодильнике до 3-4 дней. Разогревайте бережно, на слабом огне или в духовке, чтобы текстура осталась правильной."
+    ],
+    [
+     "Можно ли сделать вегетарианскую или более лёгкую версию греческого куриного сувлаки?",
+     "Да, мясо можно заменить плотным тофу, грибами, паниром или овощной смесью. Просто скорректируйте время готовки, чтобы ничего не переготовилось."
+    ],
+    [
+     "Какую самую частую ошибку следует избегать при готовке греческого куриного сувлаки?",
+     "Спешку. Либо огонь слишком сильный, либо шаг отдыха пропускается. Готовьте при рекомендованной температуре и дайте вкусам правильно соединиться."
+    ],
+    [
+     "Какие блюда или гарниры лучше всего сочетаются с греческим куриным сувлаки?",
+     "Он прекрасно сочетается с традиционными региональными гарнирами, рисом на пару, лепёшками или свежим салатом. Подойдёт всё, что немного смягчает насыщенность."
+    ],
+    [
+     "Как разогреть греческий куриный сувлаки, чтобы он не высох?",
+     "Разогревайте бережно на средне-слабом огне с небольшим количеством воды или бульона, под крышкой, чтобы пар вернул влагу."
+    ]
+   ]
+  },
+  "zh": {
+   "intro": "Souvlaki 是做得恰到好处的简单希腊烧烤。鸡胸肉块浸泡在优质橄榄油、新鲜柠檬汁、大蒜和干牛至中，然后串在签子上放在热炭上烤。用温热的皮塔饼包裹，配上自制蒜香 tzatziki、番茄片和红洋葱。",
+   "ing": [
+    "去骨鸡胸肉或鸡腿肉，切成 1.5 英寸方块 700g",
+    "希腊特级初榨橄榄油 0.25 杯",
+    "新鲜柠檬汁 3 汤匙",
+    "切碎的新鲜大蒜 4 瓣",
+    "希腊野生干牛至 1.5 汤匙",
+    "干百里香 1 茶匙，香菜粉 0.5 茶匙",
+    "海盐 1.25 茶匙，黑胡椒 1 茶匙",
+    "温热的希腊皮塔饼 4",
+    "奶油希腊 tzatziki 酱（滤干酸奶、黄瓜碎、大蒜、莳萝）1 杯",
+    "番茄片、红洋葱圈和 Kalamata 橄榄，用于上桌"
+   ],
+   "steps": [
+    "在非反应性碗中，将特级初榨橄榄油、柠檬汁、蒜末、野生牛至、百里香、香菜粉、盐和黑胡椒搅打成芳香的腌料。",
+    "加入鸡肉块充分拌匀，使每一块都裹满腌料。盖好，在冰箱中腌制至少 1 小时（最多 6 小时）。",
+    "如果使用木制竹签，将它们在水中浸泡 30 分钟，以免烧焦。",
+    "将 5 到 6 块腌好的鸡肉块紧紧串在每根签子上。",
+    "用中高火加热沉重的户外烤架或室内条纹铸铁烤盘。在烤网上轻轻刷上橄榄油。",
+    "将肉串总共烤 10 到 12 分钟，每 3 分钟翻一次，直到各面都烤出漂亮的焦痕，内部温度达到 165°F (74°C)。",
+    "将肉串移到盘子上。在热肉上挤新鲜柠檬汁，松松地盖上锡纸 3 分钟，锁住肉汁。",
+    "将皮塔饼在烤架上加热 1 分钟。",
+    "将热肉串与温热的皮塔饼、满满一勺清凉的黄瓜莳萝 tzatziki、番茄片、红洋葱和 Kalamata 橄榄一起上桌。"
+   ],
+   "tip": "串肉之前将木签在水中浸泡 30 分钟，以免在烤架上起火。",
+   "notes": [
+    "将肉腌制至少 3 小时或过夜；酸奶和酸性木瓜或柑橘能使希腊鸡肉 souvlaki 的深层纤维变嫩。",
+    "将肉均匀地串在签子上，不要塞得太紧，以便热量在各面均匀循环。",
+    "在烧烤的最后 2 分钟刷上融化的酥油或黄油，以锁住肉汁并形成焦香外皮。"
+   ],
+   "mistakes": [
+    "在木炭还没化成灰之前直接在熊熊明火上烤，外面烤焦而里面还是生的。",
+    "跳过烤后 5 分钟的静置，导致肉汁流到盘子上。"
+   ],
+   "variations": [
+    "烤箱炙烤法：在铺有锡纸的网架上放在最上层，以 240°C 烤，烤箱门稍开，获得正宗的烟熏焦香。",
+    "空气炸锅：以 200°C 烤 12-14 分钟，中途翻面并刷一次油。"
+   ],
+   "storage": "在密封玻璃容器中冷藏保存 3 天。在热的干烤盘或 tawa 上加一滴油加热 2 分钟，恢复滋滋声。",
+   "faq": [
+    [
+     "做最好的希腊鸡肉 souvlaki 的秘诀是什么？",
+     "老实说，是耐心。遵循技巧和静置时间，使用新鲜食材，并按方法中写的保持鸡肉和腌料之间的平衡。"
+    ],
+    [
+     "我可以提前准备希腊鸡肉 souvlaki 或冷冻剩菜吗？",
+     "可以。剩菜在密封容器中冷藏可保存 3 到 4 天。用小火或烤箱温和加热，以保持口感。"
+    ],
+    [
+     "我可以做素食或更清淡版的希腊鸡肉 souvlaki 吗？",
+     "可以，你可以用老豆腐、蘑菇、paneer 奶酪或混合蔬菜代替肉。只需调整烹饪时间，以免煮过头。"
+    ],
+    [
+     "做希腊鸡肉 souvlaki 时最应避免的常见错误是什么？",
+     "着急。要么火太旺，要么跳过静置步骤。按推荐温度烹饪，让风味恰当融合。"
+    ],
+    [
+     "哪些菜肴或配菜最适合搭配希腊鸡肉 souvlaki？",
+     "它与传统地区配菜、蒸米饭、扁面包或新鲜沙拉搭配极佳。任何能稍微中和浓郁口感的食物都可以。"
+    ],
+    [
+     "我应该如何加热希腊鸡肉 souvlaki 才不会变干？",
+     "用中小火加少许水或高汤温和加热，盖上锅盖让蒸汽带回水分。"
+    ]
+   ]
+  },
+  "ja": {
+   "intro": "スブラキは、シンプルなギリシャのグリルを正しく行ったものです。鶏むね肉の角切りを良質なオリーブオイル、新鮮なレモン汁、にんにく、乾燥オレガノに漬け込み、串に刺して熱い炭火で焼きます。自家製のにんにくザジキ、スライスしたトマト、赤玉ねぎと一緒に、温かいピタパンで包みましょう。",
+   "ing": [
+    "骨なし鶏むね肉またはもも肉、1.5 インチの角切り 700g",
+    "ギリシャ産エクストラバージンオリーブオイル 0.25 カップ",
+    "新鮮なレモン汁 大さじ 3",
+    "みじん切りの新鮮なにんにく 4 片",
+    "乾燥ギリシャ産ワイルドオレガノ 大さじ 1.5",
+    "乾燥タイム 小さじ 1、粉末コリアンダー 小さじ 0.5",
+    "海塩 小さじ 1.25、黒こしょう 小さじ 1",
+    "温かいギリシャのピタパン 4 枚",
+    "クリーミーなギリシャのザジキソース（水切りヨーグルト、すりおろしきゅうり、にんにく、ディル）1 カップ",
+    "スライスした完熟トマト、赤玉ねぎの輪切り、カラマタオリーブ（提供用）"
+   ],
+   "steps": [
+    "非反応性のボウルで、エクストラバージンオリーブオイル、レモン汁、みじん切りにんにく、ワイルドオレガノ、タイム、コリアンダー、塩、黒こしょうを泡立て器で混ぜて香り高いマリネ液を作ります。",
+    "鶏肉の角切りを加え、すべての一切れにたっぷり絡むようによく混ぜます。蓋をして冷蔵庫で少なくとも 1 時間（最大 6 時間）マリネします。",
+    "木製の竹串を使う場合は、焦げないように 30 分水に浸します。",
+    "マリネした鶏肉の角切りを 5〜6 個、各串にしっかり刺します。",
+    "重い屋外グリルまたは溝付き鋳鉄グリルパンを中強火で熱します。網にオリーブオイルを軽く塗ります。",
+    "串を合計 10〜12 分焼き、3 分ごとに返しながら、すべての面が美しく焼き色がつき、内部温度が 165°F (74°C) に達するまで焼きます。",
+    "串を皿に移します。熱い肉に新鮮なレモン汁を絞り、肉汁を閉じ込めるために 3 分間アルミホイルでゆるく覆います。",
+    "ピタパンをグリルで 1 分温めます。",
+    "熱い串を、温かいピタ、冷たいきゅうりとディルのザジキをたっぷり、完熟トマトのスライス、赤玉ねぎ、カラマタオリーブと一緒に提供します。"
+   ],
+   "tip": "肉を刺す前に木串を 30 分水に浸し、グリルで火がつかないようにします。",
+   "notes": [
+    "肉を少なくとも 3 時間または一晩マリネします。ヨーグルトと酸性のパパイヤや柑橘類が、ギリシャチキンスブラキの深い繊維を柔らかくします。",
+    "肉を串に均等に刺し、一切れを詰め込みすぎないようにして、熱がすべての面に均一に回るようにします。",
+    "グリルの最後の 2 分間に溶かしギーまたはバターを塗り、肉汁を閉じ込めて焼き色のついた皮を作ります。"
+   ],
+   "mistakes": [
+    "炭が灰になる前に、燃え盛る直火で直接焼くこと。外側が焦げて肉の中が生のままになります。",
+    "グリル後の 5 分間の休ませる工程を省くこと。肉汁が皿に流れ出てしまいます。"
+   ],
+   "variations": [
+    "オーブンのブロイル方法：本格的なスモーキーな焼き色のために、ドアを少し開けたまま、アルミホイルを敷いたワイヤーラックの上で最上段で 240°C で焼きます。",
+    "エアフライヤー：200°C で 12-14 分、途中で返して一度油を塗りながら焼きます。"
+   ],
+   "storage": "密閉ガラス容器で冷蔵し、3 日まで保存できます。熱い乾いた鉄板やタワで油を一滴垂らして 2 分温め、ジュージューという音を取り戻します。",
+   "faq": [
+    [
+     "最高のギリシャチキンスブラキを作る秘訣は何ですか？",
+     "正直なところ、忍耐です。テクニックと休ませる時間を守り、新鮮な材料を使い、方法に書かれている通りに鶏肉とマリネ液のバランスを保ちましょう。"
+    ],
+    [
+     "ギリシャチキンスブラキを前もって作ったり、残りを冷凍したりできますか？",
+     "はい。残りは密閉容器に入れて冷蔵庫で 3〜4 日保存できます。食感が保たれるよう、弱火かオーブンで優しく温め直してください。"
+    ],
+    [
+     "ギリシャチキンスブラキのベジタリアン版や軽い版は作れますか？",
+     "はい、肉を固めの豆腐、きのこ、パニール、ミックス野菜に置き換えられます。何も煮すぎないよう調理時間を調整してください。"
+    ],
+    [
+     "ギリシャチキンスブラキを作るときに避けるべき最も一般的な失敗は何ですか？",
+     "急ぐことです。火が強すぎるか、休ませる工程が省かれます。推奨温度で調理し、風味が適切にまとまるようにしましょう。"
+    ],
+    [
+     "ギリシャチキンスブラキに最も合う料理や付け合わせは何ですか？",
+     "伝統的な地方の付け合わせ、蒸しご飯、フラットブレッド、新鮮なサラダと美しく合います。濃厚さを少し和らげるものなら何でも。"
+    ],
+    [
+     "ギリシャチキンスブラキを乾燥させずに温め直すにはどうすればいいですか？",
+     "中弱火で、水やスープを少し加え、蒸気が水分を戻すよう蓋をして、優しく温め直してください。"
+    ]
+   ]
+  },
+  "de": {
+   "intro": "Souvlaki ist einfaches griechisches Grillen, richtig gemacht. Hähnchenbrustwürfel ziehen in gutem Olivenöl, frischem Zitronensaft, Knoblauch und getrocknetem Oregano, werden dann auf Spieße gesteckt und über heißer Glut gegrillt. Wickeln Sie sie in warmes Pitabrot mit hausgemachtem Knoblauch-Tzatziki, Tomatenscheiben und roter Zwiebel.",
+   "ing": [
+    "Hähnchenbrust oder -schenkel ohne Knochen, in 1.5-Zoll-Würfel geschnitten 700g",
+    "Griechisches natives Olivenöl extra 0.25 Tasse",
+    "Frischer Zitronensaft 3 EL",
+    "Gehackter frischer Knoblauch 4 Zehen",
+    "Getrockneter griechischer wilder Oregano 1.5 EL",
+    "Getrockneter Thymian 1 TL, gemahlener Koriander 0.5 TL",
+    "Meersalz 1.25 TL, schwarzer Pfeffer 1 TL",
+    "Warme griechische Pita-Fladenbrote 4",
+    "Cremige griechische Tzatziki-Sauce (abgetropfter Joghurt, geriebene Gurke, Knoblauch, Dill) 1 Tasse",
+    "Geschnittene reife Tomaten, rote Zwiebelringe und Kalamata-Oliven zum Servieren"
+   ],
+   "steps": [
+    "Verquirlen Sie in einer nicht reaktiven Schüssel das native Olivenöl extra, den Zitronensaft, den gehackten Knoblauch, den wilden Oregano, den Thymian, den Koriander, das Salz und den schwarzen Pfeffer zu einer aromatischen Marinade.",
+    "Fügen Sie die Hähnchenwürfel hinzu und vermengen Sie alles gründlich, sodass jedes Stück großzügig bedeckt ist. Abdecken und mindestens 1 Stunde (bis zu 6 Stunden) im Kühlschrank marinieren.",
+    "Wenn Sie Bambusspieße aus Holz verwenden, weichen Sie sie 30 Minuten in Wasser ein, damit sie nicht verbrennen.",
+    "Stecken Sie 5 bis 6 marinierte Hähnchenwürfel fest auf jeden Spieß.",
+    "Erhitzen Sie einen schweren Außengrill oder eine geriffelte gusseiserne Grillpfanne bei mittlerer bis starker Hitze. Pinseln Sie die Roste leicht mit Olivenöl ein.",
+    "Grillen Sie die Spieße insgesamt 10 bis 12 Minuten und wenden Sie sie alle 3 Minuten, bis sie auf allen Seiten schön gebräunt sind und die Innentemperatur 165°F (74°C) erreicht.",
+    "Legen Sie die Spieße auf eine Platte. Pressen Sie frischen Zitronensaft über das heiße Fleisch und decken Sie es 3 Minuten locker mit Folie ab, um die Säfte einzuschließen.",
+    "Wärmen Sie die Pita-Fladenbrote 1 Minute auf dem Grill.",
+    "Servieren Sie die heißen Spieße mit warmer Pita, einer großzügigen Portion kühlem Gurken-Dill-Tzatziki, reifen Tomatenscheiben, roter Zwiebel und Kalamata-Oliven."
+   ],
+   "tip": "Weichen Sie Holzspieße 30 Minuten in Wasser ein, bevor Sie das Fleisch aufstecken, damit sie auf dem Grill nicht Feuer fangen.",
+   "notes": [
+    "Marinieren Sie Fleisch mindestens 3 Stunden oder über Nacht; Joghurt und säurehaltige Papaya oder Zitrusfrüchte machen tiefere Fasern im griechischen Hähnchen-Souvlaki zart.",
+    "Stecken Sie das Fleisch gleichmäßig auf die Spieße, ohne die Stücke zu eng zu packen, damit die Hitze gleichmäßig auf allen Seiten zirkuliert.",
+    "Bestreichen Sie es in den letzten 2 Minuten des Grillens mit geschmolzenem Ghee oder Butter, um die Säfte einzuschließen und eine gebräunte Kruste zu entwickeln."
+   ],
+   "mistakes": [
+    "Direkt über lodernden offenen Flammen zu kochen, bevor die Glut verascht ist, wodurch das Äußere verbrennt, während das Fleisch innen roh bleibt.",
+    "Das 5-minütige Ruhen nach dem Grillen zu überspringen, wodurch die Säfte auf der Platte auslaufen."
+   ],
+   "variations": [
+    "Ofen-Grill-Methode: Grillen Sie auf dem obersten Rost über einem mit Folie ausgelegten Drahtgitter bei 240°C mit leicht geöffneter Tür für authentische rauchige Bräunung.",
+    "Heißluftfritteuse: Bei 200°C 12-14 Minuten garen, auf halber Strecke wenden und einmal bestreichen."
+   ],
+   "storage": "Im Kühlschrank in einem luftdichten Glasbehälter bis zu 3 Tage aufbewahren. Auf einer heißen, trockenen Grillplatte oder Tawa mit einem Tropfen Öl 2 Minuten aufwärmen, um das Zischen wiederherzustellen.",
+   "faq": [
+    [
+     "Was ist das Geheimnis für das beste griechische Hähnchen-Souvlaki?",
+     "Ehrlich gesagt, Geduld. Folgen Sie der Technik und den Ruhezeiten, verwenden Sie frische Zutaten und halten Sie die Balance zwischen Hähnchen und Marinade so, wie es in der Methode geschrieben steht."
+    ],
+    [
+     "Kann ich griechisches Hähnchen-Souvlaki im Voraus zubereiten oder Reste einfrieren?",
+     "Ja. Reste halten sich in einem luftdichten Behälter im Kühlschrank bis zu 3 bis 4 Tage. Wärmen Sie sie schonend bei schwacher Hitze oder im Ofen auf, damit die Textur stimmt."
+    ],
+    [
+     "Kann ich eine vegetarische oder leichtere Version von griechischem Hähnchen-Souvlaki machen?",
+     "Ja, Sie können das Fleisch durch festen Tofu, Pilze, Paneer oder gemischtes Gemüse ersetzen. Passen Sie einfach die Garzeiten an, damit nichts zerkocht."
+    ],
+    [
+     "Was ist der häufigste Fehler, den man beim Kochen von griechischem Hähnchen-Souvlaki vermeiden sollte?",
+     "Hetzen. Entweder ist die Hitze zu hoch oder der Ruhe-Schritt wird übersprungen. Garen Sie es bei der empfohlenen Temperatur und lassen Sie die Aromen richtig zusammenkommen."
+    ],
+    [
+     "Welche Gerichte oder Beilagen passen am besten zu griechischem Hähnchen-Souvlaki?",
+     "Es passt wunderbar zu traditionellen regionalen Beilagen, gedämpftem Reis, Fladenbroten oder einem frischen Salat. Alles, was die Reichhaltigkeit ein wenig durchbricht."
+    ],
+    [
+     "Wie wärme ich griechisches Hähnchen-Souvlaki auf, damit es nicht austrocknet?",
+     "Wärmen Sie es schonend bei mittlerer bis schwacher Hitze mit einem kleinen Schuss Wasser oder Brühe auf, mit einem Deckel abgedeckt, damit der Dampf die Feuchtigkeit zurückbringt."
+    ]
+   ]
+  },
+  "tr": {
+   "intro": "Souvlaki, doğru yapılmış basit Yunan ızgarasıdır. Tavuk göğsü küpleri iyi zeytinyağı, taze limon suyu, sarımsak ve kuru kekikte bekletilir, sonra şişlere dizilip sıcak kömürde ızgara yapılır. Ev yapımı sarımsaklı cacık, dilimlenmiş domates ve kırmızı soğanla sıcak pita ekmeğine sarın.",
+   "ing": [
+    "1.5 inç küpler halinde kesilmiş kemiksiz tavuk göğsü veya but 700g",
+    "Yunan sızma zeytinyağı 0.25 su bardağı",
+    "Taze limon suyu 3 yemek kaşığı",
+    "Kıyılmış taze sarımsak 4 diş",
+    "Kuru Yunan yabani kekiği 1.5 yemek kaşığı",
+    "Kuru kekik (thyme) 1 tatlı kaşığı, öğütülmüş kişniş 0.5 tatlı kaşığı",
+    "Deniz tuzu 1.25 tatlı kaşığı, karabiber 1 tatlı kaşığı",
+    "Sıcak Yunan pita ekmekleri 4",
+    "Kremamsı Yunan cacığı (süzme yoğurt, rendelenmiş salatalık, sarımsak, dereotu) 1 su bardağı",
+    "Servis için dilimlenmiş olgun domates, kırmızı soğan halkaları ve Kalamata zeytini"
+   ],
+   "steps": [
+    "Reaktif olmayan bir kapta sızma zeytinyağını, limon suyunu, kıyılmış sarımsağı, yabani kekiği, kekiği, kişnişi, tuzu ve karabiberi çırparak aromatik bir marine hazırlayın.",
+    "Tavuk küplerini ekleyip her parça bolca kaplanacak şekilde iyice karıştırın. Kapatıp buzdolabında en az 1 saat (6 saate kadar) marine edin.",
+    "Ahşap bambu şişler kullanıyorsanız, yanmamaları için 30 dakika suda bekletin.",
+    "Her şişe 5 ila 6 marine edilmiş tavuk küpünü sıkıca dizin.",
+    "Ağır bir dış mekan ızgarasını veya iç mekan oluklu döküm ızgara tavasını orta-yüksek ateşte ısıtın. Izgaraları hafifçe zeytinyağıyla yağlayın.",
+    "Şişleri toplam 10 ila 12 dakika, her 3 dakikada bir çevirerek, her tarafı güzelce kızarana ve iç sıcaklık 165°F (74°C) olana kadar ızgara yapın.",
+    "Şişleri bir tabağa alın. Sıcak etin üzerine taze limon suyu sıkın ve suları hapsetmek için 3 dakika gevşekçe folyoyla örtün.",
+    "Pita ekmeklerini ızgarada 1 dakika ısıtın.",
+    "Sıcak şişleri sıcak pita, bol miktarda soğuk salatalık-dereotu cacığı, olgun domates dilimleri, kırmızı soğan ve Kalamata zeytiniyle servis edin."
+   ],
+   "tip": "Eti dizmeden önce ahşap şişleri 30 dakika suda bekletin, böylece ızgarada alev almazlar.",
+   "notes": [
+    "Eti en az 3 saat veya gece boyunca marine edin; yoğurt ve asidik papaya veya narenciye, Yunan tavuk souvlakisindeki derin lifleri yumuşatır.",
+    "Eti şişlere eşit şekilde dizin, parçaları çok sıkı doldurmayın, böylece ısı her tarafta eşit şekilde dolaşır.",
+    "Suları hapsetmek ve kızarmış bir kabuk oluşturmak için ızgaranın son 2 dakikasında eritilmiş ghee veya tereyağı sürün."
+   ],
+   "mistakes": [
+    "Kömürler kül olmadan önce doğrudan harlı açık alevlerde pişirmek; bu, et içi çiğ kalırken dışını yakar.",
+    "Izgaradan sonra 5 dakikalık dinlendirmeyi atlamak, suların tabağa akmasına neden olur."
+   ],
+   "variations": [
+    "Fırında ızgara yöntemi: Otantik isli kızarma için, folyo kaplı tel ızgara üzerinde en üst rafta, kapak hafif aralıkken 240°C'de ızgara yapın.",
+    "Air fryer: 200°C'de 12-14 dakika, yarıda çevirerek ve bir kez yağ sürerek pişirin."
+   ],
+   "storage": "Hava geçirmez cam kapta buzdolabında 3 güne kadar saklayın. Cızırtıyı geri getirmek için sıcak kuru ızgara veya tavada bir damla yağla 2 dakika ısıtın.",
+   "faq": [
+    [
+     "En iyi Yunan tavuk souvlakisi yapmanın sırrı nedir?",
+     "Dürüst olmak gerekirse, sabır. Tekniği ve dinlendirme sürelerini izleyin, taze malzemeler kullanın ve yöntemde yazıldığı gibi tavuk ile marine arasındaki dengeyi koruyun."
+    ],
+    [
+     "Yunan tavuk souvlakisini önceden hazırlayabilir veya artanları dondurabilir miyim?",
+     "Evet. Artanlar hava geçirmez kapta buzdolabında 3 ila 4 güne kadar dayanır. Dokunun doğru kalması için kısık ateşte veya fırında nazikçe ısıtın."
+    ],
+    [
+     "Yunan tavuk souvlakisinin vejetaryen veya daha hafif bir versiyonunu yapabilir miyim?",
+     "Evet, eti sert tofu, mantar, paneer veya karışık sebzelerle değiştirebilirsiniz. Hiçbir şeyin fazla pişmemesi için pişirme sürelerini ayarlamanız yeterli."
+    ],
+    [
+     "Yunan tavuk souvlakisi pişirirken kaçınılması gereken en yaygın hata nedir?",
+     "Acele etmek. Ya ateş çok yüksektir ya da dinlendirme adımı atlanır. Önerilen sıcaklıkta pişirin ve lezzetlerin düzgünce birleşmesine izin verin."
+    ],
+    [
+     "Yunan tavuk souvlakisiyle en iyi hangi yemekler veya garnitürler gider?",
+     "Geleneksel bölgesel garnitürler, buharda pişmiş pirinç, yassı ekmekler veya taze salatayla harika gider. Zenginliği biraz kesecek her şey."
+    ],
+    [
+     "Yunan tavuk souvlakisini kurumaması için nasıl ısıtmalıyım?",
+     "Orta-kısık ateşte biraz su veya et suyuyla, buhar nemi geri getirsin diye kapakla kapatarak nazikçe ısıtın."
+    ]
+   ]
+  },
+  "bn": {
+   "intro": "সুভলাকি হলো সঠিকভাবে করা সহজ গ্রিক গ্রিলিং। মুরগির বুকের টুকরো ভালো জলপাই তেল, তাজা লেবুর রস, রসুন ও শুকনো ওরেগানোতে ভিজিয়ে রাখা হয়, তারপর শিকে গেঁথে গরম কয়লায় গ্রিল করা হয়। ঘরে তৈরি রসুনের জাজিকি, কাটা টমেটো ও লাল পেঁয়াজসহ গরম পিটা রুটিতে মুড়ে নিন।",
+   "ing": [
+    "হাড়ছাড়া মুরগির বুক বা রান, 1.5-ইঞ্চি টুকরো করে কাটা 700g",
+    "গ্রিক এক্সট্রা ভার্জিন জলপাই তেল 0.25 কাপ",
+    "তাজা লেবুর রস 3 টেবিল চামচ",
+    "কাটা তাজা রসুন 4 কোয়া",
+    "শুকনো গ্রিক বুনো ওরেগানো 1.5 টেবিল চামচ",
+    "শুকনো থাইম 1 চা চামচ, গুঁড়া ধনে 0.5 চা চামচ",
+    "সামুদ্রিক লবণ 1.25 চা চামচ, গোলমরিচ 1 চা চামচ",
+    "গরম গ্রিক পিটা ফ্ল্যাটব্রেড 4",
+    "ক্রিমি গ্রিক জাজিকি সস (ছাঁকা দই, কুচানো শসা, রসুন, ডিল) 1 কাপ",
+    "পরিবেশনের জন্য কাটা পাকা টমেটো, লাল পেঁয়াজের রিং ও কালামাটা জলপাই"
+   ],
+   "steps": [
+    "একটি অ-প্রতিক্রিয়াশীল বাটিতে এক্সট্রা ভার্জিন জলপাই তেল, লেবুর রস, কাটা রসুন, বুনো ওরেগানো, থাইম, ধনে, লবণ ও গোলমরিচ ফেটিয়ে সুগন্ধি ম্যারিনেড বানান।",
+    "মুরগির টুকরো দিয়ে ভালোভাবে মেশান যাতে প্রতিটি টুকরো উদারভাবে মাখানো হয়। ঢেকে ফ্রিজে কমপক্ষে 1 ঘণ্টা (6 ঘণ্টা পর্যন্ত) ম্যারিনেট করুন।",
+    "আপনি যদি কাঠের বাঁশের শিক ব্যবহার করেন, সেগুলো পুড়ে না যাওয়ার জন্য 30 মিনিট পানিতে ভিজিয়ে রাখুন।",
+    "প্রতিটি শিকে 5 থেকে 6টি ম্যারিনেট করা মুরগির টুকরো শক্ত করে গাঁথুন।",
+    "একটি ভারী আউটডোর গ্রিল বা ইনডোর খাঁজকাটা কাস্ট-আয়রন গ্রিল প্যান মাঝারি-তেজ আঁচে গরম করুন। গ্রেটে হালকা জলপাই তেল মাখান।",
+    "শিকগুলো মোট 10 থেকে 12 মিনিট গ্রিল করুন, প্রতি 3 মিনিটে উল্টে দিয়ে, যতক্ষণ না সবদিকে সুন্দরভাবে পোড়া দাগ হয় এবং ভেতরের তাপমাত্রা 165°F (74°C) পৌঁছায়।",
+    "শিকগুলো একটি প্লেটে রাখুন। গরম মাংসের উপর তাজা লেবুর রস চিপে দিন এবং রস আটকে রাখতে 3 মিনিট ঢিলেভাবে ফয়েল দিয়ে ঢেকে রাখুন।",
+    "পিটা ফ্ল্যাটব্রেড গ্রিলে 1 মিনিট গরম করুন।",
+    "গরম শিকগুলো গরম পিটা, উদার পরিমাণে ঠান্ডা শসা-ডিল জাজিকি, পাকা টমেটোর টুকরো, লাল পেঁয়াজ ও কালামাটা জলপাইসহ পরিবেশন করুন।"
+   ],
+   "tip": "মাংস গাঁথার আগে কাঠের শিকগুলো 30 মিনিট পানিতে ভিজিয়ে রাখুন যাতে সেগুলো গ্রিলে আগুন না ধরে।",
+   "notes": [
+    "মাংস কমপক্ষে 3 ঘণ্টা বা সারারাত ম্যারিনেট করুন; দই ও অম্লীয় পেঁপে বা লেবুজাতীয় ফল গ্রিক চিকেন সুভলাকির গভীর আঁশ নরম করে।",
+    "মাংস শিকে সমানভাবে গাঁথুন, টুকরোগুলো বেশি শক্ত করে ভরবেন না যাতে তাপ সবদিকে সমানভাবে ঘোরে।",
+    "গ্রিলিংয়ের শেষ 2 মিনিটে গলানো ঘি বা মাখন মাখান যাতে রস আটকে থাকে ও পোড়া আবরণ তৈরি হয়।"
+   ],
+   "mistakes": [
+    "কয়লা ছাই হওয়ার আগেই সরাসরি জ্বলন্ত খোলা আগুনে রান্না করা, যাতে বাইরেটা পুড়ে যায় অথচ মাংস ভেতরে কাঁচা থাকে।",
+    "গ্রিলিংয়ের পর 5 মিনিটের বিশ্রাম বাদ দেওয়া, যাতে রস প্লেটে গড়িয়ে পড়ে।"
+   ],
+   "variations": [
+    "ওভেন ব্রয়ল পদ্ধতি: খাঁটি ধোঁয়াটে পোড়া দাগের জন্য ফয়েল-লাগানো তারের র্যাকের উপর সবচেয়ে উপরের র্যাকে দরজা সামান্য খোলা রেখে 240°C-এ ব্রয়ল করুন।",
+    "এয়ার ফ্রায়ার: মাঝপথে উল্টে ও একবার তেল মাখিয়ে 200°C-এ 12-14 মিনিট রান্না করুন।"
+   ],
+   "storage": "বায়ুরোধী কাঁচের পাত্রে ফ্রিজে 3 দিন পর্যন্ত রাখুন। সিজল ফিরিয়ে আনতে গরম শুকনো তাওয়ায় এক ফোঁটা তেল দিয়ে 2 মিনিট গরম করুন।",
+   "faq": [
+    [
+     "সেরা গ্রিক চিকেন সুভলাকি বানানোর রহস্য কী?",
+     "সত্যি বলতে, ধৈর্য। কৌশল ও বিশ্রামের সময় অনুসরণ করুন, তাজা উপকরণ ব্যবহার করুন এবং পদ্ধতিতে যেভাবে লেখা আছে সেভাবে মুরগি ও ম্যারিনেডের মধ্যে ভারসাম্য রাখুন।"
+    ],
+    [
+     "আমি কি গ্রিক চিকেন সুভলাকি আগে থেকে বানাতে বা অবশিষ্টাংশ ফ্রিজে রাখতে পারি?",
+     "হ্যাঁ। অবশিষ্টাংশ বায়ুরোধী পাত্রে ফ্রিজে 3 থেকে 4 দিন পর্যন্ত থাকে। গঠন ঠিক রাখতে কম আঁচে বা ওভেনে আলতো করে গরম করুন।"
+    ],
+    [
+     "আমি কি গ্রিক চিকেন সুভলাকির নিরামিষ বা হালকা সংস্করণ বানাতে পারি?",
+     "হ্যাঁ, আপনি মাংসের বদলে শক্ত টোফু, মাশরুম, পনির বা মিশ্র সবজি ব্যবহার করতে পারেন। শুধু রান্নার সময় সামঞ্জস্য করুন যাতে কিছুই বেশি না সেদ্ধ হয়।"
+    ],
+    [
+     "গ্রিক চিকেন সুভলাকি রান্নার সময় সবচেয়ে সাধারণ ভুল কোনটি যা এড়ানো উচিত?",
+     "তাড়াহুড়ো। হয় আঁচ বেশি তেজ হয় নয়তো বিশ্রামের ধাপ বাদ পড়ে। প্রস্তাবিত তাপমাত্রায় রান্না করুন এবং স্বাদগুলো ঠিকভাবে মিশতে দিন।"
+    ],
+    [
+     "গ্রিক চিকেন সুভলাকির সাথে কোন খাবার বা সাইড সবচেয়ে ভালো মানায়?",
+     "এটি ঐতিহ্যবাহী আঞ্চলিক সাইড, ভাপে রান্না ভাত, রুটি বা তাজা সালাদের সাথে চমৎকার মানায়। যা কিছু এর সমৃদ্ধি কিছুটা কমায়।"
+    ],
+    [
+     "গ্রিক চিকেন সুভলাকি কীভাবে গরম করব যাতে শুকিয়ে না যায়?",
+     "মাঝারি-কম আঁচে সামান্য পানি বা ঝোল দিয়ে আলতো করে গরম করুন, ঢাকনা দিয়ে ঢেকে যাতে বাষ্প আর্দ্রতা ফিরিয়ে আনে।"
+    ]
+   ]
+  }
+ },
+ "lang_new": {
+  "es": [
+   "Souvlaki de pollo griego",
+   "Pechuga de pollo en brocheta marinada en aceite de oliva, limón, ajo y orégano silvestre, asada con pita y tzatziki.",
+   "Souvlaki de pollo griego en brocheta asado al carbón con tzatziki de pepino, pita y aceitunas con el logo de ZaikaWorlds"
+  ],
+  "fr": [
+   "Souvlaki de poulet grec",
+   "Blanc de poulet en brochette mariné dans l'huile d'olive, le citron, l'ail et l'origan sauvage, grillé avec pita et tzatziki.",
+   "Souvlaki de poulet grec en brochette grillé au charbon avec tzatziki au concombre, pita et olives avec le logo ZaikaWorlds"
+  ],
+  "ar": [
+   "سوفلاكي دجاج يوناني",
+   "صدور دجاج مشكّلة في أسياخ منقوعة في زيت الزيتون والليمون والثوم والأوريغانو البري، مشوية مع البيتا والتزاتزيكي.",
+   "سوفلاكي دجاج يوناني مشكّل في أسياخ ومشوي على الفحم مع تزاتزيكي الخيار والبيتا والزيتون مع شعار ZaikaWorlds"
+  ],
+  "pt": [
+   "Souvlaki de frango grego",
+   "Peito de frango no espeto marinado em azeite, limão, alho e orégano silvestre, grelhado com pita e tzatziki.",
+   "Souvlaki de frango grego no espeto grelhado na brasa com tzatziki de pepino, pita e azeitonas com o logo ZaikaWorlds"
+  ],
+  "rus": [
+   "Греческий куриный сувлаки",
+   "Куриная грудка на шампурах, маринованная в оливковом масле, лимоне, чесноке и диком орегано, жаренная с питой и дзадзики.",
+   "Греческий куриный сувлаки на шампурах, жаренный на углях, с огуречным дзадзики, питой и оливками с логотипом ZaikaWorlds"
+  ],
+  "zh": [
+   "希腊鸡肉 souvlaki",
+   "鸡胸肉串用橄榄油、柠檬、大蒜和野生牛至腌制，与皮塔饼和 tzatziki 一起烧烤。",
+   "炭烤鸡肉 souvlaki 串配黄瓜 tzatziki、皮塔饼和橄榄，带 ZaikaWorlds 标志"
+  ],
+  "ja": [
+   "ギリシャチキンスブラキ",
+   "オリーブオイル、レモン、にんにく、ワイルドオレガノにマリネした鶏むね肉の串焼き。ピタとザジキと一緒にグリルします。",
+   "ZaikaWorlds ロゴ入り、炭火焼きチキンスブラキ串ときゅうりのザジキ、ピタ、オリーブ"
+  ],
+  "de": [
+   "Griechisches Hähnchen-Souvlaki",
+   "Hähnchenbrust am Spieß, mariniert in Olivenöl, Zitrone, Knoblauch und wildem Oregano, gegrillt mit Pita und Tzatziki.",
+   "Über Holzkohle gegrilltes griechisches Hähnchen-Souvlaki am Spieß mit Gurken-Tzatziki, Pita und Oliven mit ZaikaWorlds-Logo"
+  ],
+  "tr": [
+   "Yunan Tavuk Souvlaki",
+   "Zeytinyağı, limon, sarımsak ve yabani kekikte marine edilmiş şişte tavuk göğsü, pita ve cacıkla ızgara yapılır.",
+   "ZaikaWorlds logolu, kömürde ızgara şişte Yunan tavuk souvlaki, salatalık cacığı, pita ve zeytinle"
+  ],
+  "bn": [
+   "গ্রিক চিকেন সুভলাকি",
+   "জলপাই তেল, লেবু, রসুন ও বুনো ওরেগানোতে ম্যারিনেট করা শিকে গাঁথা মুরগির বুক, পিটা ও জাজিকিসহ গ্রিল করা।",
+   "ZaikaWorlds লোগোসহ কয়লায় গ্রিল করা শিকে গাঁথা গ্রিক চিকেন সুভলাকি, শসার জাজিকি, পিটা ও জলপাইসহ"
+  ]
+ },
+ "lang_data": {
+  "hi": {
+   "name": "यूनानी चिकन सूवलाकी",
+   "catLabel": "ग्रिल और बारबेक्यू",
+   "diff": "आसान",
+   "servings": "4 लोगों के लिए",
+   "desc": "जैतून तेल, नींबू, लहसुन और जंगली ओरिगैनो में मैरिनेट किया सीखों पर लगा चिकन ब्रेस्ट, पीटा और त्ज़ात्ज़िकी के साथ ग्रिल किया गया।",
+   "intro": "सूवलाकी सही तरीके से की गई सरल यूनानी ग्रिलिंग है। चिकन ब्रेस्ट के टुकड़े अच्छे जैतून तेल, ताज़े नींबू के रस, लहसुन और सूखे ओरिगैनो में भिगोए जाते हैं, फिर सीखों पर लगाकर गरम कोयलों पर ग्रिल किए जाते हैं। उन्हें घर की बनी लहसुन त्ज़ात्ज़िकी, कटे टमाटर और लाल प्याज़ के साथ गरम पीटा ब्रेड में लपेटें।",
+   "ing": [
+    "हड्डी रहित चिकन ब्रेस्ट या जांघ, 1.5-इंच के टुकड़ों में कटी हुई 700g",
+    "यूनानी एक्स्ट्रा वर्जिन जैतून तेल 0.25 कप",
+    "ताज़ा नींबू का रस 3 tbsp",
+    "कटा ताज़ा लहसुन 4 कलियाँ",
+    "सूखा यूनानी जंगली ओरिगैनो 1.5 tbsp",
+    "सूखी थाइम 1 tsp, पिसा धनिया 0.5 tsp",
+    "समुद्री नमक 1.25 tsp, काली मिर्च 1 tsp",
+    "गरम यूनानी पीटा फ्लैटब्रेड 4",
+    "क्रीमी यूनानी त्ज़ात्ज़िकी सॉस (छना दही, कसा खीरा, लहसुन, डिल) 1 कप",
+    "परोसने के लिए कटे पके टमाटर, लाल प्याज़ के छल्ले और कलामाटा जैतून"
+   ],
+   "steps": [
+    "एक गैर-प्रतिक्रियाशील कटोरे में एक्स्ट्रा वर्जिन जैतून तेल, नींबू का रस, कटा लहसुन, जंगली ओरिगैनो, थाइम, धनिया, नमक और काली मिर्च फेंटकर खुशबूदार मैरिनेड बनाएँ।",
+    "चिकन के टुकड़े डालकर अच्छी तरह मिलाएँ ताकि हर टुकड़ा उदारता से लिपट जाए। ढककर फ्रिज में कम से कम 1 घंटे (6 घंटे तक) मैरिनेट करें।",
+    "यदि आप लकड़ी की बाँस की सीखें इस्तेमाल कर रहे हैं, तो उन्हें 30 मिनट पानी में भिगोएँ ताकि वे जलें नहीं।",
+    "हर सीख पर 5 से 6 मैरिनेट किए चिकन टुकड़े कसकर लगाएँ।",
+    "एक भारी आउटडोर ग्रिल या इंडोर उभरी हुई कास्ट-आयरन ग्रिल पैन को मध्यम-तेज़ आंच पर गरम करें। ग्रेट्स पर हल्का जैतून तेल लगाएँ।",
+    "सीखों को कुल 10 से 12 मिनट ग्रिल करें, हर 3 मिनट में पलटते हुए, जब तक वे सभी तरफ से खूबसूरती से सिंक न जाएँ और अंदर का तापमान 165°F (74°C) तक न पहुँच जाए।",
+    "सीखों को एक प्लेट में रखें। गरम गोश्त पर ताज़ा नींबू का रस निचोड़ें और रस बंद करने के लिए 3 मिनट ढीले से फॉयल से ढकें।",
+    "पीटा फ्लैटब्रेड को ग्रिल पर 1 मिनट गरम करें।",
+    "गरम सीखों को गरम पीटा, ठंडी खीरा-डिल त्ज़ात्ज़िकी की उदार मात्रा, पके टमाटर के टुकड़े, लाल प्याज़ और कलामाटा जैतून के साथ परोसें।"
+   ],
+   "tip": "मांस लगाने से पहले लकड़ी की सीखों को 30 मिनट पानी में भिगोएँ ताकि वे ग्रिल पर आग न पकड़ें।",
+   "alt": "ZaikaWorlds लोगो के साथ कोयले पर ग्रिल किया सीखों पर लगा यूनानी चिकन सूवलाकी, खीरे की त्ज़ात्ज़िकी, पीटा और जैतून के साथ"
+  },
+  "ru": {
+   "name": "Greek Chicken Souvlaki",
+   "catLabel": "Grill Aur BBQ",
+   "diff": "Aasan",
+   "servings": "4 log",
+   "desc": "Zaitoon ke tel, nimbu, lehsun aur jangli oregano mein marinate kiya seekhon par laga chicken breast, pita aur tzatziki ke saath grill kiya gaya.",
+   "intro": "Souvlaki sahi tareeqe se ki gayi saada Greek grilling hai. Chicken breast ke tukre ache zaitoon ke tel, taze nimbu ke ras, lehsun aur sookhe oregano mein bhigoye jate hain, phir seekhon par laga kar garam koylon par grill kiye jate hain. Inhein ghar ki bani lehsun tzatziki, kate tamatar aur laal pyaaz ke saath garam pita bread mein lapetein.",
+   "ing": [
+    "Haddi ke baghair chicken breast ya raan, 1.5-inch ke tukron mein kati hui 700g",
+    "Greek extra virgin zaitoon ka tel 0.25 cup",
+    "Taza nimbu ka ras 3 tbsp",
+    "Kata taza lehsun 4 kaliyan",
+    "Sookha Greek jangli oregano 1.5 tbsp",
+    "Sookhi thyme 1 tsp, pisa dhaniya 0.5 tsp",
+    "Samandari namak 1.25 tsp, kaali mirch 1 tsp",
+    "Garam Greek pita flatbreads 4",
+    "Creamy Greek Tzatziki sauce (chhana dahi, kasa kheera, lehsun, dill) 1 cup",
+    "Serve karne ke liye kate pake tamatar, laal pyaaz ke challe aur Kalamata zaitoon"
+   ],
+   "steps": [
+    "Ek ghair-reactive piyale mein extra virgin zaitoon ka tel, nimbu ka ras, kata lehsun, jangli oregano, thyme, dhaniya, namak aur kaali mirch phent kar khushbudar marinade banayein.",
+    "Chicken ke tukre daal kar achhi tarah milayein taake har tukra khoob lipat jaye. Dhak kar fridge mein kam az kam 1 ghanta (6 ghante tak) marinate karein.",
+    "Agar aap lakri ki bamboo seekhein istemal kar rahe hain, to unhein 30 minute paani mein bhigoyein taake woh jalein nahi.",
+    "Har seekh par 5 se 6 marinate kiye chicken tukre kas kar lagayein.",
+    "Ek bhaari outdoor grill ya indoor ubhri hui cast-iron grill pan ko darmiyani-tez aanch par garam karein. Grates par halka zaitoon ka tel lagayein.",
+    "Seekhon ko kul 10 se 12 minute grill karein, har 3 minute mein palatte hue, jab tak woh tamam taraf se khoobsurti se sink na jayein aur andar ka darja hararat 165°F (74°C) tak na pohanch jaye.",
+    "Seekhon ko ek plate mein rakhein. Garam gosht par taza nimbu ka ras nichorein aur ras band karne ke liye 3 minute dheele se foil se dhakein.",
+    "Pita flatbreads ko grill par 1 minute garam karein.",
+    "Garam seekhon ko garam pita, thandi kheera-dill tzatziki ki bharpoor miqdar, pake tamatar ke tukre, laal pyaaz aur Kalamata zaitoon ke saath serve karein."
+   ],
+   "tip": "Gosht lagane se pehle lakri ki seekhon ko 30 minute paani mein bhigoyein taake woh grill par aag na pakrein.",
+   "alt": "ZaikaWorlds logo ke saath koylon par grill kiya seekhon par laga Greek chicken souvlaki, kheere ki tzatziki, pita aur zaitoon ke saath"
+  }
+ }
+}

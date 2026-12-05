@@ -1,0 +1,973 @@
+{
+ "id": "traditional-shakshuka",
+ "extra": {
+  "hi": {
+   "intro": "शकशुका एक ही कड़ाही में बनने वाला नाश्ता है, जिसमें अंडे मीठी शिमला मिर्च, पके टमाटर, लहसुन और जीरे की गाढ़ी चटनी में सीधे पोच किए जाते हैं। जब अंडे की सफ़ेदी जम जाए और जर्दी बहती रहे, तो ऊपर से कद्दूकस किया फेटा और ताज़ा पार्सले छिड़कें और कुरकुरी ब्रेड के साथ परोसें।",
+   "ing": [
+    "बड़े ताज़े अंडे 4 से 5 अंडे",
+    "एक्स्ट्रा वर्जिन ऑलिव ऑयल 2 बड़े चम्मच",
+    "पीली प्याज़ बारीक कटी हुई 1 मध्यम",
+    "लाल शिमला मिर्च कटी हुई 1 बड़ी",
+    "ताज़े लहसुन की कलियाँ बारीक कटी हुई 4",
+    "पिसा जीरा 1.5 छोटा चम्मच, स्मोक्ड पेपरिका 1.5 छोटा चम्मच, पिसा धनिया 0.5 छोटा चम्मच",
+    "केयेन मिर्च या चिली फ्लेक्स 0.25 छोटा चम्मच (स्वाद अनुसार)",
+    "कुचले हुए सान मार्ज़ानो टमाटर या पके कटे टमाटर 1 कैन (14 oz / 400g)",
+    "टमाटर पेस्ट 1 बड़ा चम्मच",
+    "कद्दूकस किया ग्रीक फेटा चीज़ 0.5 कप",
+    "गार्निश के लिए ताज़ा कटा हरा धनिया और फ्लैट-लीफ़ पार्सले",
+    "डुबोने के लिए गर्म पीटा फ्लैटब्रेड या कुरकुरी सावरडो ब्रेड"
+   ],
+   "steps": [
+    "एक चौड़ी, भारी कास्ट-आयरन कड़ाही में मध्यम आँच पर ऑलिव ऑयल गर्म करें।",
+    "कटी प्याज़ और लाल शिमला मिर्च डालें और 5 से 7 मिनट तक भूनें, जब तक नरम और हल्की कैरामेलाइज़ न हो जाएँ।",
+    "कटा लहसुन, जीरा, स्मोक्ड पेपरिका, पिसा धनिया, केयेन, नमक और काली मिर्च डालें। मसालों को 1 मिनट तक भूनें, जब तक खुशबू न आने लगे।",
+    "टमाटर पेस्ट और कुचले टमाटर मिलाएँ, उबाल आने दें, फिर आँच धीमी-मध्यम कर दें और बिना ढके 10 मिनट तक पकाएँ, जब तक चटनी गाढ़ी न हो जाए।",
+    "एक बड़े चम्मच के पिछले हिस्से से उबलती टमाटर चटनी में 4 से 5 छोटे गड्ढे बनाएँ।",
+    "हर गड्ढे में सावधानी से एक अंडा तोड़कर डालें।",
+    "कड़ाही को ढक्कन से ढकें और धीमी आँच पर 5 से 7 मिनट तक धीरे-धीरे पकाएँ। सफ़ेदी जमकर अपारदर्शी हो जानी चाहिए, लेकिन जर्दी नरम और बहती रहे।",
+    "कड़ाही को आँच से उतार लें।",
+    "ऊपर से कद्दूकस किया फेटा, ताज़ा कटा हरा धनिया और पार्सले छिड़कें।",
+    "इसे उबलता गर्म, सीधे कड़ाही से, सुनहरी जर्दी में डुबोने के लिए गर्म कुरकुरी सावरडो या पीटा ब्रेड के साथ परोसें।"
+   ],
+   "tip": "चम्मच के पिछले हिस्से से उबलती टमाटर चटनी में छोटे गड्ढे बनाएँ और हर अंडा सीधे एक गड्ढे में तोड़ें। पैन को धीमी आँच पर ढककर रखें जब तक सफ़ेदी बस जम न जाए।",
+   "notes": [
+    "पारंपरिक मध्य पूर्वी शकशुका के सबसे सच्चे स्वाद के लिए सबसे ताज़ी सब्ज़ियाँ और असली क्षेत्रीय मसाले इस्तेमाल करें।",
+    "अंत में सारा नमक और मसाले डालने के बजाय पकाने के हर चरण में सोच-समझकर परतों में मसाला डालें।",
+    "पके प्रोटीन को काटने से पहले साफ़ कटिंग बोर्ड पर 5-10 मिनट तक रखें ताकि रस फिर से फैल जाए।"
+   ],
+   "mistakes": [
+    "कड़ाही या बेकिंग ट्रे को ज़्यादा भर देना, जिससे तेज़ आँच पर भूनने के बजाय भाप में पकने लगता है।",
+    "ताज़े साबुत मसालों को पीसने या गर्म तेल में भूनने के बजाय पहले से पिसे हुए फीके मसाले इस्तेमाल करना।"
+   ],
+   "variations": [
+    "वैकल्पिक प्रोटीन या शाकाहारी विकल्प: पनीर, टोफू या मौसमी सब्ज़ियों के साथ बनाएँ, पकाने का समय कम रखें।",
+    "हल्का विकल्प: मूल मसाला संतुलन बिगाड़े बिना खाना पकाने का तेल या मक्खन एक तिहाई कम कर दें।"
+   ],
+   "storage": "बचे हुए खाने को एयरटाइट कंटेनर में फ्रिज में 3 दिनों तक रखें। ढकी हुई कड़ाही या ओवन में धीरे-धीरे गर्म करें जब तक पूरी तरह गर्म न हो जाए।",
+   "faq": [
+    [
+     "सबसे अच्छी पारंपरिक मध्य पूर्वी शकशुका बनाने का रहस्य क्या है?",
+     "सच कहूँ तो यह तकनीक और आराम के समय पर टिके रहने के बारे में है। ताज़ी सामग्री इस्तेमाल करें, सब कुछ संतुलित रखें और चरण-दर-चरण विधि का पालन करें जैसा लिखा है।"
+    ],
+    [
+     "क्या पारंपरिक मध्य पूर्वी शकशुका पहले से बनाई जा सकती है या बचा हुआ खाना फ्रीज़ किया जा सकता है?",
+     "हाँ। बचा हुआ खाना एयरटाइट कंटेनर में फ्रिज में 3 से 4 दिनों तक रहता है। धीमी आँच पर या ओवन में धीरे-धीरे गर्म करें ताकि बनावट सही रहे।"
+    ],
+    [
+     "क्या पारंपरिक मध्य पूर्वी शकशुका में प्रोटीन जोड़ा जा सकता है या सब्ज़ियाँ बदली जा सकती हैं?",
+     "बिल्कुल। यह एक बहुमुखी रेसिपी है, इसलिए टोफू, पनीर, छोले या मौसमी सब्ज़ियाँ डाली जा सकती हैं और फिर भी असली मसाला आधार बरकरार रखा जा सकता है।"
+    ],
+    [
+     "पारंपरिक मध्य पूर्वी शकशुका बनाते समय सबसे आम गलती क्या है जिससे बचना चाहिए?",
+     "जल्दबाज़ी। या तो आँच बहुत तेज़ होती है या आराम का चरण छूट जाता है। सुझाए गए तापमान पर पकाएँ और स्वादों को ठीक से मिलने दें।"
+    ],
+    [
+     "पारंपरिक मध्य पूर्वी शकशुका के साथ कौन से व्यंजन या साइड सबसे अच्छे लगते हैं?",
+     "यह पारंपरिक क्षेत्रीय साइड्स, भाप में पके चावल, फ्लैटब्रेड या ताज़ा सलाद के साथ बहुत अच्छा लगता है। कुछ भी जो समृद्धि को थोड़ा संतुलित करे।"
+    ],
+    [
+     "पारंपरिक मध्य पूर्वी शकशुका को सूखने से बचाने के लिए कैसे गर्म किया जाए?",
+     "इसे मध्यम-धीमी आँच पर थोड़े से पानी या शोरबे के साथ धीरे-धीरे गर्म करें, ढक्कन से ढककर ताकि भाप नमी वापस ले आए।"
+    ]
+   ]
+  },
+  "ru": {
+   "intro": "Shakshuka ek hi karahi mein bannay wala nashta hai jismein anday meethi shimla mirch, pakay tamatar, lehsun aur zeere ki garhi sauce mein seedha poach kiye jatay hain. Jab anday ki safedi jam jaye aur zardi behti rahe, to oopar se crumbled feta aur taza parsley chhirkein aur kurkuri bread ke saath serve karein.",
+   "ing": [
+    "Baray taza anday 4 se 5 anday",
+    "Extra virgin olive oil 2 tbsp",
+    "Peeli pyaaz bareek kati hui 1 darmiyani",
+    "Laal shimla mirch kati hui 1 bari",
+    "Taza lehsun ki kaliyan bareek kati hui 4",
+    "Pisa zeera 1.5 tsp, smoked paprika 1.5 tsp, pisa dhania 0.5 tsp",
+    "Cayenne mirch ya chili flakes 0.25 tsp (swad ke mutabiq)",
+    "Kuchlay hue San Marzano tamatar ya pakay katay tamatar 1 can (14 oz / 400g)",
+    "Tamatar paste 1 tbsp",
+    "Crumbled Greek feta cheese 0.5 cup",
+    "Garnish ke liye taza kata hara dhania aur flat-leaf parsley",
+    "Dubo kar khanay ke liye garam pita flatbreads ya kurkuri sourdough"
+   ],
+   "steps": [
+    "Ek chauri, bhaari cast-iron karahi mein darmiyani aanch par olive oil garam karein.",
+    "Kati pyaaz aur laal shimla mirch daalein aur 5 se 7 minute tak bhunein, jab tak naram aur halki caramelized na ho jayein.",
+    "Kata lehsun, zeera, smoked paprika, pisa dhania, cayenne, namak aur kaali mirch daalein. Masalon ko 1 minute tak bhunein, jab tak khushbu na aanay lagay.",
+    "Tamatar paste aur kuchlay tamatar milayein, ubal aanay dein, phir aanch halki-darmiyani kar dein aur baghair dhakay 10 minute tak pakayein, jab tak sauce garhi na ho jaye.",
+    "Ek baray chammach ke pichlay hissay se ubalti tamatar sauce mein 4 se 5 chhotay garhay banayein.",
+    "Har garhay mein ehtiyat se ek anda tor kar daalein.",
+    "Karahi ko dhakkan se dhakein aur halki aanch par 5 se 7 minute tak ahista pakayein. Safedi jam kar opaque ho jani chahiye, lekin zardi naram aur behti rahe.",
+    "Karahi ko aanch se utaar lein.",
+    "Oopar se crumbled feta, taza kata hara dhania aur parsley chhirkein.",
+    "Isay ubalta garam, seedha karahi se, sunehri zardi mein dubo kar khanay ke liye garam kurkuri sourdough ya pita bread ke saath serve karein."
+   ],
+   "tip": "Chammach ke pichlay hissay se ubalti tamatar sauce mein chhotay garhay banayein aur har anda seedha ek garhay mein torein. Pan ko halki aanch par dhak kar rakhein jab tak safedi bas jam na jaye.",
+   "notes": [
+    "Riwayati Middle Eastern Shakshuka ke sab se sachay swad ke liye sab se taza sabziyan aur asli ilaqai masalay istemal karein.",
+    "Aakhir mein saara namak aur masalay daalnay ke bajaye pakanay ke har marhalay mein soch samajh kar teh dar teh masala daalein.",
+    "Pakay protein ko kaatnay se pehlay saaf cutting board par 5-10 minute tak rakhein taake ras dobara phail jaye."
+   ],
+   "mistakes": [
+    "Karahi ya baking tray ko zyada bhar dena, jis se tez aanch par bhunnay ke bajaye bhaap mein paknay lagta hai.",
+    "Taza sabut masalon ko peesnay ya garam tel mein bhunnay ke bajaye pehlay se pisay hue pheekay masalay istemal karna."
+   ],
+   "variations": [
+    "Mutabadil protein ya sabzi wala option: paneer, tofu ya mausami sabziyon ke saath banayein, pakanay ka waqt kam rakhein.",
+    "Halka touch: asal masala tawazun bigaray baghair pakanay ka tel ya makkhan ek tihaai kam kar dein."
+   ],
+   "storage": "Bachay hue khanay ko airtight container mein fridge mein 3 din tak rakhein. Dhaki hui karahi ya oven mein ahista garam karein jab tak poori tarah garam na ho jaye.",
+   "faq": [
+    [
+     "Sab se achhi Riwayati Middle Eastern Shakshuka bananay ka raaz kya hai?",
+     "Sach kahun to yeh technique aur rest ke waqt par tikay rehnay ke baray mein hai. Taza ajza istemal karein, sab kuch mutawazin rakhein aur step-by-step tareeqay ki pairvi karein jaisa likha hai."
+    ],
+    [
+     "Kya main Riwayati Middle Eastern Shakshuka pehlay se bana sakta hoon ya bacha hua khana freeze kar sakta hoon?",
+     "Ji haan. Bacha hua khana airtight container mein fridge mein 3 se 4 din tak rehta hai. Halki aanch par ya oven mein ahista garam karein taake texture theek rahe."
+    ],
+    [
+     "Kya main Riwayati Middle Eastern Shakshuka mein protein shamil kar sakta hoon ya sabziyan badal sakta hoon?",
+     "Bilkul. Yeh ek versatile recipe hai, is liye aap tofu, paneer, cholay ya mausami sabziyan daal saktay hain aur phir bhi asli masala base barqarar rakh saktay hain."
+    ],
+    [
+     "Riwayati Middle Eastern Shakshuka banatay waqt sab se aam ghalti kya hai jis se bachna chahiye?",
+     "Jaldbazi. Ya to aanch bohat tez hoti hai ya rest ka step reh jata hai. Tajweez karda temperature par pakayein aur zaiqon ko theek se milnay dein."
+    ],
+    [
+     "Riwayati Middle Eastern Shakshuka ke saath kon se khane ya sides sab se achhay lagtay hain?",
+     "Yeh riwayati ilaqai sides, bhaap mein pakay chawal, flatbreads ya tazay salad ke saath bohat achha lagta hai. Kuch bhi jo is ki richness ko thora mutawazin karay."
+    ],
+    [
+     "Riwayati Middle Eastern Shakshuka ko sookhnay se bachanay ke liye dobara kaisay garam karun?",
+     "Isay darmiyani-halki aanch par thoray se pani ya shorbay ke saath ahista garam karein, dhakkan se dhak kar taake bhaap nami wapas le aaye."
+    ]
+   ]
+  }
+ },
+ "extra_new": {
+  "es": {
+   "intro": "La shakshuka es un desayuno en una sola sartén de huevos pochados directamente en una salsa espesa de pimientos dulces, tomates maduros, ajo y comino. Cuando las claras cuajen y las yemas queden líquidas, esparce feta desmenuzado y perejil fresco por encima y sirve con pan crujiente.",
+   "ing": [
+    "Huevos frescos grandes 4 a 5 huevos",
+    "Aceite de oliva virgen extra 2 cucharadas",
+    "Cebolla amarilla finamente picada 1 mediana",
+    "Pimiento rojo picado 1 grande",
+    "Dientes de ajo fresco picados 4",
+    "Comino molido 1.5 cucharaditas, pimentón ahumado 1.5 cucharaditas, cilantro molido 0.5 cucharaditas",
+    "Pimienta de cayena o hojuelas de chile 0.25 cucharaditas (al gusto)",
+    "Tomates San Marzano triturados o tomates maduros picados 1 lata (14 oz / 400g)",
+    "Pasta de tomate 1 cucharada",
+    "Queso feta griego desmenuzado 0.5 taza",
+    "Cilantro fresco picado y perejil de hoja plana para decorar",
+    "Panes pita calientes o pan de masa madre crujiente para mojar"
+   ],
+   "steps": [
+    "Calienta el aceite de oliva en una sartén amplia y pesada de hierro fundido a fuego medio.",
+    "Añade la cebolla picada y el pimiento rojo y sofríe de 5 a 7 minutos, hasta que estén tiernos y ligeramente caramelizados.",
+    "Añade el ajo picado, el comino, el pimentón ahumado, el cilantro molido, la cayena, la sal y la pimienta negra. Tuesta las especias 1 minuto, hasta que desprendan aroma.",
+    "Incorpora la pasta de tomate y los tomates triturados, lleva a hervor suave, luego baja el fuego a medio-bajo y cocina sin tapar 10 minutos, hasta que la salsa espese.",
+    "Usa el dorso de una cuchara grande para hacer de 4 a 5 pequeños huecos en la salsa de tomate que hierve a fuego lento.",
+    "Rompe con cuidado un huevo en cada hueco.",
+    "Tapa la sartén y cocina suavemente a fuego bajo de 5 a 7 minutos. Las claras deben cuajar y volverse opacas, pero las yemas quedan suaves y líquidas.",
+    "Retira la sartén del fuego.",
+    "Espolvorea por encima el feta desmenuzado, el cilantro fresco picado y el perejil.",
+    "Sírvelo burbujeante y caliente, directamente de la sartén, con pan de masa madre crujiente caliente o pan pita para mojar en las yemas doradas."
+   ],
+   "tip": "Haz pequeños huecos en la salsa de tomate que hierve a fuego lento con el dorso de una cuchara y rompe cada huevo justo en un hueco. Tapa la sartén a fuego bajo hasta que las claras apenas cuajen.",
+   "notes": [
+    "Usa los productos más frescos y los condimentos regionales auténticos para la expresión más fiel de la Shakshuka Tradicional de Oriente Medio.",
+    "Sazona en capas cuidadosas durante cada fase de cocción en lugar de echar toda la sal y las especias al final.",
+    "Deja reposar las proteínas cocidas sobre una tabla de cortar limpia de 5-10 minutos antes de cortarlas para que los jugos se redistribuyan."
+   ],
+   "mistakes": [
+    "Llenar demasiado la sartén o la bandeja de horno, lo que hace que los alimentos se cuezan al vapor en lugar de dorarse a fuego alto.",
+    "Usar especias molidas sin aroma en lugar de moler o tostar especias enteras frescas en aceite caliente."
+   ],
+   "variations": [
+    "Proteína alternativa u opción vegetariana: adáptala con paneer, tofu o verduras de temporada con un tiempo de cocción más corto.",
+    "Toque ligero: reduce el aceite de cocina o la mantequilla en un tercio sin comprometer el equilibrio básico de condimentos."
+   ],
+   "storage": "Guarda las sobras en un recipiente hermético en el refrigerador hasta 3 días. Recalienta suavemente en una sartén tapada o en el horno hasta que esté bien caliente.",
+   "faq": [
+    [
+     "¿Cuál es el secreto para hacer la mejor Shakshuka Tradicional de Oriente Medio?",
+     "Sinceramente, se trata de seguir la técnica y los tiempos de reposo. Usa ingredientes frescos, mantén todo equilibrado y sigue el método paso a paso tal como está escrito."
+    ],
+    [
+     "¿Puedo preparar la Shakshuka Tradicional de Oriente Medio con anticipación o congelar las sobras?",
+     "Sí. Las sobras se conservan en un recipiente hermético en el refrigerador hasta 3 a 4 días. Recalienta suavemente a fuego bajo o en el horno para que la textura se mantenga bien."
+    ],
+    [
+     "¿Puedo añadir proteína o personalizar las verduras en la Shakshuka Tradicional de Oriente Medio?",
+     "Por supuesto. Es una receta versátil, así que puedes añadir tofu, paneer, garbanzos o verduras de temporada y aun así mantener intacta la base auténtica de especias."
+    ],
+    [
+     "¿Cuál es el error más común que hay que evitar al cocinar la Shakshuka Tradicional de Oriente Medio?",
+     "Las prisas. O el fuego está demasiado alto o se salta el paso de reposo. Cocina a la temperatura recomendada y deja que los sabores se integren bien."
+    ],
+    [
+     "¿Qué platos o acompañamientos combinan mejor con la Shakshuka Tradicional de Oriente Medio?",
+     "Combina de maravilla con acompañamientos regionales tradicionales, arroz al vapor, panes planos o una ensalada fresca. Cualquier cosa que equilibre un poco la riqueza."
+    ],
+    [
+     "¿Cómo debo recalentar la Shakshuka Tradicional de Oriente Medio para que no se seque?",
+     "Recaliéntala suavemente a fuego medio-bajo con un chorrito de agua o caldo, tapada con una tapa para que el vapor devuelva la humedad."
+    ]
+   ]
+  },
+  "fr": {
+   "intro": "La shakshuka est un petit-déjeuner à la poêle unique, avec des œufs pochés directement dans une sauce épaisse de poivrons doux, de tomates mûres, d'ail et de cumin. Une fois les blancs pris et les jaunes encore coulants, parsemez de feta émiettée et de persil frais et servez avec du pain croustillant.",
+   "ing": [
+    "Gros œufs frais 4 à 5 œufs",
+    "Huile d'olive extra vierge 2 cuillères à soupe",
+    "Oignon jaune finement haché 1 moyen",
+    "Poivron rouge haché 1 gros",
+    "Gousses d'ail frais émincées 4",
+    "Cumin moulu 1.5 cuillère à café, paprika fumé 1.5 cuillère à café, coriandre moulue 0.5 cuillère à café",
+    "Piment de Cayenne ou flocons de piment 0.25 cuillère à café (au goût)",
+    "Tomates San Marzano concassées ou tomates mûres en dés 1 boîte (14 oz / 400g)",
+    "Concentré de tomate 1 cuillère à soupe",
+    "Feta grecque émiettée 0.5 tasse",
+    "Coriandre fraîche hachée et persil plat pour la garniture",
+    "Pains pita chauds ou pain au levain croustillant pour tremper"
+   ],
+   "steps": [
+    "Faites chauffer l'huile d'olive dans une grande poêle lourde en fonte à feu moyen.",
+    "Ajoutez l'oignon haché et le poivron rouge et faites revenir 5 à 7 minutes, jusqu'à ce qu'ils soient tendres et légèrement caramélisés.",
+    "Ajoutez l'ail émincé, le cumin, le paprika fumé, la coriandre moulue, le cayenne, le sel et le poivre noir. Faites griller les épices 1 minute, jusqu'à ce qu'elles parfument.",
+    "Incorporez le concentré de tomate et les tomates concassées, portez à frémissement, puis baissez le feu à moyen-doux et laissez cuire à découvert 10 minutes, jusqu'à ce que la sauce épaississe.",
+    "Avec le dos d'une grande cuillère, creusez 4 à 5 petits puits dans la sauce tomate qui mijote.",
+    "Cassez délicatement un œuf dans chaque puits.",
+    "Couvrez la poêle d'un couvercle et laissez cuire doucement à feu doux 5 à 7 minutes. Les blancs doivent être pris et opaques, mais les jaunes restent mous et coulants.",
+    "Retirez la poêle du feu.",
+    "Parsemez le dessus de feta émiettée, de coriandre fraîche hachée et de persil.",
+    "Servez bouillant, directement dans la poêle, avec du pain au levain croustillant chaud ou du pain pita pour tremper dans les jaunes dorés."
+   ],
+   "tip": "Creusez de petits puits dans la sauce tomate qui mijote avec le dos d'une cuillère et cassez chaque œuf directement dans un puits. Couvrez la poêle à feu doux jusqu'à ce que les blancs soient juste pris.",
+   "notes": [
+    "Utilisez les produits les plus frais et des assaisonnements régionaux authentiques pour l'expression la plus fidèle de la Shakshuka Traditionnelle du Moyen-Orient.",
+    "Assaisonnez en couches réfléchies à chaque phase de cuisson plutôt que de tout mettre, sel et épices, à la fin.",
+    "Laissez reposer les protéines cuites sur une planche à découper propre 5-10 minutes avant de les trancher pour permettre aux jus de se redistribuer."
+   ],
+   "mistakes": [
+    "Surcharger la poêle ou la plaque de cuisson, ce qui fait cuire à la vapeur plutôt que dorer à feu vif.",
+    "Utiliser des épices moulues fades au lieu de moudre ou de faire revenir des épices entières fraîches dans l'huile chaude."
+   ],
+   "variations": [
+    "Protéine alternative ou option végétarienne : adaptez avec du paneer, du tofu ou des légumes de saison avec un temps de cuisson plus court.",
+    "Touche légère : réduisez l'huile de cuisson ou le beurre d'un tiers sans compromettre l'équilibre de base des assaisonnements."
+   ],
+   "storage": "Conservez les restes dans un récipient hermétique au réfrigérateur jusqu'à 3 jours. Réchauffez doucement dans une poêle couverte ou au four jusqu'à ce que ce soit bien chaud.",
+   "faq": [
+    [
+     "Quel est le secret pour réussir la meilleure Shakshuka Traditionnelle du Moyen-Orient ?",
+     "Honnêtement, il s'agit de respecter la technique et les temps de repos. Utilisez des ingrédients frais, gardez tout équilibré et suivez la méthode étape par étape telle qu'elle est écrite."
+    ],
+    [
+     "Puis-je préparer la Shakshuka Traditionnelle du Moyen-Orient à l'avance ou congeler les restes ?",
+     "Oui. Les restes se conservent dans un récipient hermétique au réfrigérateur jusqu'à 3 à 4 jours. Réchauffez doucement à feu doux ou au four pour que la texture reste bonne."
+    ],
+    [
+     "Puis-je ajouter des protéines ou personnaliser les légumes dans la Shakshuka Traditionnelle du Moyen-Orient ?",
+     "Absolument. C'est une recette polyvalente, vous pouvez donc ajouter du tofu, du paneer, des pois chiches ou des légumes de saison tout en gardant la base d'épices authentique intacte."
+    ],
+    [
+     "Quelle est l'erreur la plus courante à éviter en cuisinant la Shakshuka Traditionnelle du Moyen-Orient ?",
+     "La précipitation. Soit le feu est trop vif, soit l'étape de repos est sautée. Cuisez à la température recommandée et laissez les saveurs bien se marier."
+    ],
+    [
+     "Quels plats ou accompagnements vont le mieux avec la Shakshuka Traditionnelle du Moyen-Orient ?",
+     "Elle s'accorde à merveille avec des accompagnements régionaux traditionnels, du riz vapeur, des pains plats ou une salade fraîche. Tout ce qui équilibre un peu la richesse."
+    ],
+    [
+     "Comment réchauffer la Shakshuka Traditionnelle du Moyen-Orient pour qu'elle ne se dessèche pas ?",
+     "Réchauffez-la doucement à feu moyen-doux avec un petit filet d'eau ou de bouillon, couverte d'un couvercle pour que la vapeur ramène l'humidité."
+    ]
+   ]
+  },
+  "ar": {
+   "intro": "الشكشوكة هي فطور يُطهى في مقلاة واحدة، حيث يُسلق البيض مباشرة في صلصة كثيفة من الفلفل الحلو والطماطم الناضجة والثوم والكمون. وبمجرد أن يتماسك بياض البيض ويبقى الصفار سائلاً، انثر جبن الفيتا المفتت والبقدونس الطازج فوقها وقدّمها مع خبز مقرمش.",
+   "ing": [
+    "بيض طازج كبير 4 إلى 5 بيضات",
+    "زيت زيتون بكر ممتاز 2 ملعقة كبيرة",
+    "بصل أصفر مفروم ناعماً 1 متوسطة",
+    "فلفل أحمر حلو مقطع 1 كبيرة",
+    "فصوص ثوم طازج مفرومة 4",
+    "كمون مطحون 1.5 ملعقة صغيرة، بابريكا مدخنة 1.5 ملعقة صغيرة، كزبرة مطحونة 0.5 ملعقة صغيرة",
+    "فلفل كايين أو رقائق فلفل حار 0.25 ملعقة صغيرة (حسب الذوق)",
+    "طماطم سان مارزانو مهروسة أو طماطم ناضجة مقطعة 1 علبة (14 oz / 400g)",
+    "معجون طماطم 1 ملعقة كبيرة",
+    "جبن فيتا يوناني مفتت 0.5 كوب",
+    "كزبرة طازجة مفرومة وبقدونس مسطح الأوراق للتزيين",
+    "خبز بيتا دافئ أو خبز عجين مخمر مقرمش للتغميس"
+   ],
+   "steps": [
+    "سخّن زيت الزيتون في مقلاة واسعة ثقيلة من الحديد الزهر على نار متوسطة.",
+    "أضف البصل المقطع والفلفل الأحمر وقلّبهما من 5 إلى 7 دقائق حتى يطرى ويتكرمل قليلاً.",
+    "أضف الثوم المفروم والكمون والبابريكا المدخنة والكزبرة المطحونة والكايين والملح والفلفل الأسود. حمّص البهارات لمدة 1 دقيقة حتى تفوح رائحتها.",
+    "قلّب معجون الطماطم والطماطم المهروسة، واتركها حتى تغلي برفق، ثم خفّف النار إلى متوسطة منخفضة واطبخ دون غطاء لمدة 10 دقائق حتى تتكاثف الصلصة.",
+    "استخدم ظهر ملعقة كبيرة لعمل 4 إلى 5 حفر صغيرة في صلصة الطماطم التي تغلي برفق.",
+    "اكسر بيضة واحدة بحذر في كل حفرة.",
+    "غطِّ المقلاة بغطاء واطبخ برفق على نار هادئة من 5 إلى 7 دقائق. يجب أن يتماسك البياض ويصبح معتماً، بينما يبقى الصفار طرياً وسائلاً.",
+    "ارفع المقلاة عن النار.",
+    "رش الفيتا المفتتة والكزبرة الطازجة المفرومة والبقدونس على الوجه.",
+    "قدّمها ساخنة وهي تغلي، مباشرة من المقلاة، مع خبز عجين مخمر مقرمش دافئ أو خبز بيتا لتغميسه في الصفار الذهبي."
+   ],
+   "tip": "اصنع حفراً صغيرة في صلصة الطماطم التي تغلي برفق بظهر ملعقة واكسر كل بيضة مباشرة في حفرة. غطِّ المقلاة على نار هادئة حتى يتماسك البياض بالكاد.",
+   "notes": [
+    "استخدم أطزج الخضار والتوابل الإقليمية الأصلية للحصول على أصدق تعبير عن الشكشوكة الشرق أوسطية التقليدية.",
+    "تبّل على طبقات مدروسة خلال كل مرحلة من مراحل الطهي بدلاً من وضع كل الملح والبهارات في النهاية.",
+    "اترك البروتينات المطهوة ترتاح على لوح تقطيع نظيف لمدة 5-10 دقائق قبل تقطيعها للسماح للعصارة بإعادة التوزيع."
+   ],
+   "mistakes": [
+    "ازدحام المقلاة أو صينية الخبز، مما يؤدي إلى الطهي بالبخار بدلاً من التحمير على نار عالية.",
+    "استخدام بهارات مطحونة مسبقاً باهتة بدلاً من طحن البهارات الكاملة الطازجة أو تحميصها في الزيت الساخن."
+   ],
+   "variations": [
+    "بروتين بديل أو خيار نباتي: كيّفها مع البانير أو التوفو أو خضروات موسمية مع تقصير وقت الطهي.",
+    "لمسة أخف: قلّل زيت الطهي أو الزبدة بمقدار الثلث دون المساس بتوازن التوابل الأساسي."
+   ],
+   "storage": "احتفظ بالبقايا في وعاء محكم الإغلاق في الثلاجة لمدة تصل إلى 3 أيام. أعد تسخينها برفق في مقلاة مغطاة أو في الفرن حتى تسخن تماماً.",
+   "faq": [
+    [
+     "ما سر صنع أفضل شكشوكة شرق أوسطية تقليدية؟",
+     "بصراحة، الأمر يتعلق بالالتزام بالتقنية وأوقات الراحة. استخدم مكونات طازجة، وحافظ على توازن كل شيء، واتبع الطريقة خطوة بخطوة كما هي مكتوبة."
+    ],
+    [
+     "هل يمكنني تحضير الشكشوكة الشرق أوسطية التقليدية مسبقاً أو تجميد البقايا؟",
+     "نعم. تبقى البقايا في وعاء محكم الإغلاق في الثلاجة لمدة تصل إلى 3 إلى 4 أيام. أعد تسخينها برفق على نار هادئة أو في الفرن حتى يبقى القوام جيداً."
+    ],
+    [
+     "هل يمكنني إضافة بروتين أو تخصيص الخضروات في الشكشوكة الشرق أوسطية التقليدية؟",
+     "بالتأكيد. إنها وصفة متعددة الاستخدامات، لذا يمكنك إضافة التوفو أو البانير أو الحمص أو الخضروات الموسمية مع الحفاظ على قاعدة البهارات الأصلية سليمة."
+    ],
+    [
+     "ما الخطأ الأكثر شيوعاً الذي يجب تجنبه عند طهي الشكشوكة الشرق أوسطية التقليدية؟",
+     "التسرع. إما أن تكون النار عالية جداً أو يتم تخطي خطوة الراحة. اطبخ على درجة الحرارة الموصى بها ودع النكهات تتجانس بشكل صحيح."
+    ],
+    [
+     "ما الأطباق أو الأطباق الجانبية التي تناسب الشكشوكة الشرق أوسطية التقليدية؟",
+     "تناسب بشكل رائع الأطباق الجانبية الإقليمية التقليدية أو الأرز المطهو على البخار أو الخبز المسطح أو سلطة طازجة. أي شيء يوازن الغنى قليلاً."
+    ],
+    [
+     "كيف أعيد تسخين الشكشوكة الشرق أوسطية التقليدية حتى لا تجف؟",
+     "أعد تسخينها برفق على نار متوسطة منخفضة مع رشة صغيرة من الماء أو المرق، مغطاة بغطاء حتى يعيد البخار الرطوبة."
+    ]
+   ]
+  },
+  "pt": {
+   "intro": "A shakshuka é um pequeno-almoço de uma só frigideira, com ovos escalfados diretamente num molho espesso de pimentos doces, tomates maduros, alho e cominhos. Quando as claras firmarem e as gemas ficarem líquidas, espalhe feta esfarelado e salsa fresca por cima e sirva com pão crocante.",
+   "ing": [
+    "Ovos frescos grandes 4 a 5 ovos",
+    "Azeite virgem extra 2 colheres de sopa",
+    "Cebola amarela finamente picada 1 média",
+    "Pimento vermelho picado 1 grande",
+    "Dentes de alho fresco picados 4",
+    "Cominhos moídos 1.5 colher de chá, paprika fumada 1.5 colher de chá, coentros moídos 0.5 colher de chá",
+    "Pimenta caiena ou flocos de malagueta 0.25 colher de chá (a gosto)",
+    "Tomates San Marzano triturados ou tomates maduros picados 1 lata (14 oz / 400g)",
+    "Pasta de tomate 1 colher de sopa",
+    "Queijo feta grego esfarelado 0.5 chávena",
+    "Coentros frescos picados e salsa de folha lisa para guarnecer",
+    "Pães pita quentes ou pão de massa lêveda crocante para mergulhar"
+   ],
+   "steps": [
+    "Aqueça o azeite numa frigideira larga e pesada de ferro fundido em lume médio.",
+    "Adicione a cebola picada e o pimento vermelho e salteie 5 a 7 minutos, até ficarem macios e ligeiramente caramelizados.",
+    "Adicione o alho picado, os cominhos, a paprika fumada, os coentros moídos, a caiena, o sal e a pimenta preta. Torre as especiarias 1 minuto, até ficarem aromáticas.",
+    "Junte a pasta de tomate e os tomates triturados, deixe levantar fervura suave, depois baixe o lume para médio-baixo e cozinhe destapado 10 minutos, até o molho engrossar.",
+    "Use as costas de uma colher grande para fazer 4 a 5 pequenos buracos no molho de tomate a ferver suavemente.",
+    "Parta cuidadosamente um ovo em cada buraco.",
+    "Tape a frigideira com uma tampa e cozinhe suavemente em lume brando 5 a 7 minutos. As claras devem ficar firmes e opacas, mas as gemas ficam moles e líquidas.",
+    "Retire a frigideira do lume.",
+    "Polvilhe por cima o feta esfarelado, os coentros frescos picados e a salsa.",
+    "Sirva a borbulhar quente, diretamente da frigideira, com pão de massa lêveda crocante quente ou pão pita para mergulhar nas gemas douradas."
+   ],
+   "tip": "Faça pequenos buracos no molho de tomate a ferver suavemente com as costas de uma colher e parta cada ovo diretamente num buraco. Tape a frigideira em lume brando até as claras ficarem apenas firmes.",
+   "notes": [
+    "Use os produtos mais frescos e temperos regionais autênticos para a expressão mais fiel da Shakshuka Tradicional do Médio Oriente.",
+    "Tempere em camadas ponderadas durante cada fase da cozedura, em vez de deitar todo o sal e as especiarias no fim.",
+    "Deixe repousar as proteínas cozinhadas numa tábua de corte limpa 5-10 minutos antes de cortar, para os sucos se redistribuírem."
+   ],
+   "mistakes": [
+    "Encher demasiado a frigideira ou o tabuleiro, o que faz os alimentos cozinharem a vapor em vez de dourarem em lume alto.",
+    "Usar especiarias moídas sem aroma em vez de moer ou torrar especiarias inteiras frescas em óleo quente."
+   ],
+   "variations": [
+    "Proteína alternativa ou opção vegetariana: adapte com paneer, tofu ou legumes da época com tempo de cozedura mais curto.",
+    "Toque leve: reduza o óleo de cozinha ou a manteiga em um terço sem comprometer o equilíbrio básico de temperos."
+   ],
+   "storage": "Guarde as sobras num recipiente hermético no frigorífico até 3 dias. Reaqueça suavemente numa frigideira tapada ou no forno até ficar bem quente.",
+   "faq": [
+    [
+     "Qual é o segredo para fazer a melhor Shakshuka Tradicional do Médio Oriente?",
+     "Sinceramente, trata-se de seguir a técnica e os tempos de repouso. Use ingredientes frescos, mantenha tudo equilibrado e siga o método passo a passo tal como está escrito."
+    ],
+    [
+     "Posso preparar a Shakshuka Tradicional do Médio Oriente com antecedência ou congelar as sobras?",
+     "Sim. As sobras conservam-se num recipiente hermético no frigorífico até 3 a 4 dias. Reaqueça suavemente em lume brando ou no forno para a textura ficar boa."
+    ],
+    [
+     "Posso adicionar proteína ou personalizar os legumes na Shakshuka Tradicional do Médio Oriente?",
+     "Claro. É uma receita versátil, por isso pode adicionar tofu, paneer, grão-de-bico ou legumes da época e manter a base autêntica de especiarias intacta."
+    ],
+    [
+     "Qual é o erro mais comum a evitar ao cozinhar a Shakshuka Tradicional do Médio Oriente?",
+     "A pressa. Ou o lume está demasiado alto ou o passo de repouso é saltado. Cozinhe à temperatura recomendada e deixe os sabores ligarem-se bem."
+    ],
+    [
+     "Que pratos ou acompanhamentos combinam melhor com a Shakshuka Tradicional do Médio Oriente?",
+     "Combina lindamente com acompanhamentos regionais tradicionais, arroz a vapor, pães achatados ou uma salada fresca. Qualquer coisa que equilibre um pouco a riqueza."
+    ],
+    [
+     "Como devo reaquecer a Shakshuka Tradicional do Médio Oriente para não secar?",
+     "Reaqueça-a suavemente em lume médio-baixo com um fio de água ou caldo, tapada com uma tampa para o vapor devolver a humidade."
+    ]
+   ]
+  },
+  "rus": {
+   "intro": "Шакшука — это завтрак в одной сковороде: яйца пашот готовятся прямо в густом соусе из сладкого болгарского перца, спелых помидоров, чеснока и зиры. Когда белки схватятся, а желтки останутся жидкими, посыпьте сверху раскрошенной фетой и свежей петрушкой и подавайте с хрустящим хлебом.",
+   "ing": [
+    "Крупные свежие яйца 4–5 яиц",
+    "Оливковое масло первого отжима 2 ст. ложки",
+    "Жёлтый лук мелко нарезанный 1 средний",
+    "Красный болгарский перец нарезанный 1 крупный",
+    "Свежие зубчики чеснока измельчённые 4",
+    "Молотая зира 1.5 ч. ложки, копчёная паприка 1.5 ч. ложки, молотый кориандр 0.5 ч. ложки",
+    "Кайенский перец или хлопья чили 0.25 ч. ложки (по вкусу)",
+    "Измельчённые помидоры Сан-Марцано или спелые нарезанные помидоры 1 банка (14 oz / 400g)",
+    "Томатная паста 1 ст. ложка",
+    "Раскрошенная греческая фета 0.5 стакана",
+    "Свежая нарезанная кинза и петрушка для украшения",
+    "Тёплые лепёшки пита или хрустящий хлеб на закваске для макания"
+   ],
+   "steps": [
+    "Разогрейте оливковое масло в широкой тяжёлой чугунной сковороде на среднем огне.",
+    "Добавьте нарезанный лук и красный перец и обжаривайте 5–7 минут, пока не станут мягкими и слегка карамелизованными.",
+    "Добавьте измельчённый чеснок, зиру, копчёную паприку, молотый кориандр, кайенский перец, соль и чёрный перец. Прогрейте специи 1 минуту, пока не появится аромат.",
+    "Вмешайте томатную пасту и измельчённые помидоры, доведите до лёгкого кипения, затем убавьте огонь до средне-слабого и готовьте без крышки 10 минут, пока соус не загустеет.",
+    "Обратной стороной большой ложки сделайте 4–5 небольших углублений в кипящем томатном соусе.",
+    "Аккуратно разбейте по одному яйцу в каждое углубление.",
+    "Накройте сковороду крышкой и готовьте на слабом огне 5–7 минут. Белки должны схватиться и стать непрозрачными, а желтки остаться мягкими и жидкими.",
+    "Снимите сковороду с огня.",
+    "Посыпьте сверху раскрошенной фетой, свежей нарезанной кинзой и петрушкой.",
+    "Подавайте горячим, прямо в сковороде, с тёплым хрустящим хлебом на закваске или питой, чтобы макать в золотистые желтки."
+   ],
+   "tip": "Сделайте небольшие углубления в кипящем томатном соусе обратной стороной ложки и разбейте каждое яйцо прямо в углубление. Накройте сковороду и держите на слабом огне, пока белки только схватятся.",
+   "notes": [
+    "Используйте самые свежие продукты и подлинные региональные приправы для самого верного вкуса традиционной ближневосточной шакшуки.",
+    "Приправляйте продуманными слоями на каждом этапе приготовления, а не добавляйте всю соль и специи в конце.",
+    "Дайте готовым белкам отдохнуть на чистой разделочной доске 5-10 минут перед нарезкой, чтобы соки перераспределились."
+   ],
+   "mistakes": [
+    "Переполнение сковороды или противня, из-за чего продукты готовятся на пару вместо подрумянивания на сильном огне.",
+    "Использование заранее молотых тусклых специй вместо измельчения или прогревания свежих цельных специй в горячем масле."
+   ],
+   "variations": [
+    "Альтернативный белок или вегетарианский вариант: приготовьте с паниром, тофу или сезонными овощами с более коротким временем приготовления.",
+    "Лёгкий вариант: уменьшите количество масла или сливочного масла на треть, не нарушая базовый баланс приправ."
+   ],
+   "storage": "Храните остатки в герметичном контейнере в холодильнике до 3 дней. Разогревайте осторожно в сковороде под крышкой или в духовке, пока полностью не прогреется.",
+   "faq": [
+    [
+     "В чём секрет лучшей традиционной ближневосточной шакшуки?",
+     "Честно говоря, дело в соблюдении техники и времени отдыха. Используйте свежие ингредиенты, сохраняйте баланс и следуйте пошаговому методу, как написано."
+    ],
+    [
+     "Можно ли приготовить традиционную ближневосточную шакшуку заранее или заморозить остатки?",
+     "Да. Остатки хранятся в герметичном контейнере в холодильнике до 3–4 дней. Разогревайте осторожно на слабом огне или в духовке, чтобы текстура осталась правильной."
+    ],
+    [
+     "Можно ли добавить белок или изменить овощи в традиционной ближневосточной шакшуке?",
+     "Конечно. Это универсальный рецепт, поэтому можно добавить тофу, панир, нут или сезонные овощи и при этом сохранить подлинную основу из специй."
+    ],
+    [
+     "Какая самая распространённая ошибка при приготовлении традиционной ближневосточной шакшуки?",
+     "Спешка. Либо огонь слишком сильный, либо пропускается этап отдыха. Готовьте при рекомендованной температуре и дайте вкусам правильно соединиться."
+    ],
+    [
+     "Какие блюда или гарниры лучше всего сочетаются с традиционной ближневосточной шакшукой?",
+     "Она прекрасно сочетается с традиционными региональными гарнирами, рисом на пару, лепёшками или свежим салатом. Всем, что немного уравновешивает насыщенность."
+    ],
+    [
+     "Как разогреть традиционную ближневосточную шакшуку, чтобы она не пересохла?",
+     "Разогревайте осторожно на средне-слабом огне с небольшим количеством воды или бульона, под крышкой, чтобы пар вернул влагу."
+    ]
+   ]
+  },
+  "zh": {
+   "intro": "沙克舒卡是一道一锅式早餐，将鸡蛋直接水煮在由甜椒、成熟番茄、大蒜和孜然制成的浓稠酱汁中。当蛋白凝固而蛋黄仍呈流心状时，在上面撒上碎菲达奶酪和新鲜欧芹，配脆面包食用。",
+   "ing": [
+    "大个新鲜鸡蛋 4 到 5 个",
+    "特级初榨橄榄油 2 汤匙",
+    "黄洋葱切细丁 1 个中等大小",
+    "红甜椒切丁 1 个大",
+    "新鲜大蒜瓣切碎 4 瓣",
+    "孜然粉 1.5 茶匙，烟熏辣椒粉 1.5 茶匙，香菜粉 0.5 茶匙",
+    "卡宴辣椒粉或辣椒碎 0.25 茶匙（按口味）",
+    "压碎的圣马扎诺番茄或成熟番茄丁 1 罐 (14 oz / 400g)",
+    "番茄膏 1 汤匙",
+    "碎希腊菲达奶酪 0.5 杯",
+    "新鲜切碎的香菜和平叶欧芹，用于装饰",
+    "温热的皮塔饼或脆酸面包，用于蘸食"
+   ],
+   "steps": [
+    "在宽大厚重的铸铁煎锅中用中火加热橄榄油。",
+    "加入洋葱丁和红甜椒，翻炒 5 到 7 分钟，直到变软并轻微焦糖化。",
+    "加入蒜末、孜然、烟熏辣椒粉、香菜粉、卡宴辣椒、盐和黑胡椒。将香料烘烤 1 分钟，直到散发香气。",
+    "拌入番茄膏和压碎的番茄，煮至微沸，然后转中小火，不加盖煮 10 分钟，直到酱汁变稠。",
+    "用大勺的背面在微沸的番茄酱中压出 4 到 5 个小凹坑。",
+    "小心地将一个鸡蛋打入每个凹坑。",
+    "盖上锅盖，用小火轻轻煮 5 到 7 分钟。蛋白应凝固并呈不透明状，但蛋黄保持柔软流心。",
+    "将煎锅从火上移开。",
+    "在上面撒上碎菲达奶酪、新鲜切碎的香菜和欧芹。",
+    "趁热冒泡时直接从锅中上桌，配温热的脆酸面包或皮塔饼蘸金黄的蛋黄吃。"
+   ],
+   "tip": "用勺子背面在微沸的番茄酱中压出小凹坑，将每个鸡蛋直接打入凹坑。盖上锅盖用小火煮，直到蛋白刚刚凝固。",
+   "notes": [
+    "使用最新鲜的食材和正宗的地区调味料，呈现最真实的传统中东沙克舒卡风味。",
+    "在每个烹饪阶段分层调味，而不是在最后一次性加入所有盐和香料。",
+    "将煮熟的蛋白质放在干净的砧板上静置 5-10 分钟再切，让肉汁重新分布。"
+   ],
+   "mistakes": [
+    "煎锅或烤盘装得太满，导致食物蒸煮而不是高温煎香。",
+    "使用预先磨好的无味香料，而不是将新鲜整粒香料研磨或在热油中爆香。"
+   ],
+   "variations": [
+    "替代蛋白质或素食选项：用印度奶酪、豆腐或时令蔬菜制作，缩短烹饪时间。",
+    "清淡版：在不影响核心调味平衡的前提下，将烹饪油或黄油减少三分之一。"
+   ],
+   "storage": "将剩余食物放入密封容器中冷藏保存最多 3 天。在加盖的煎锅或烤箱中轻轻加热至热透。",
+   "faq": [
+    [
+     "制作最美味的传统中东沙克舒卡的秘诀是什么？",
+     "说实话，关键在于坚持技巧和静置时间。使用新鲜食材，保持一切平衡，并按照所写的方法一步一步操作。"
+    ],
+    [
+     "我可以提前制作传统中东沙克舒卡或冷冻剩余食物吗？",
+     "可以。剩余食物放在密封容器中冷藏可保存 3 到 4 天。用小火或在烤箱中轻轻加热，保持口感良好。"
+    ],
+    [
+     "我可以在传统中东沙克舒卡中添加蛋白质或更换蔬菜吗？",
+     "当然可以。这是一道多用途的食谱，你可以加入豆腐、印度奶酪、鹰嘴豆或时令蔬菜，同时保持正宗的香料基底不变。"
+    ],
+    [
+     "烹饪传统中东沙克舒卡时最常见的错误是什么？",
+     "匆忙。要么火太大，要么跳过静置步骤。按推荐温度烹饪，让味道充分融合。"
+    ],
+    [
+     "哪些菜肴或配菜最适合搭配传统中东沙克舒卡？",
+     "它与传统地区配菜、蒸米饭、扁面包或新鲜沙拉搭配都很美味。任何能稍微平衡浓郁口感的食物都可以。"
+    ],
+    [
+     "如何加热传统中东沙克舒卡才不会变干？",
+     "用中小火加少量水或高汤轻轻加热，盖上盖子，让蒸汽恢复水分。"
+    ]
+   ]
+  },
+  "ja": {
+   "intro": "シャクシュカは、甘いパプリカ、完熟トマト、にんにく、クミンの濃厚なソースの中で卵を直接ポーチする、フライパンひとつで作る朝食です。白身が固まり黄身がとろりとしたら、砕いたフェタと新鮮なパセリを散らし、香ばしいパンと一緒にどうぞ。",
+   "ing": [
+    "大きな新鮮な卵 4～5個",
+    "エキストラバージンオリーブオイル 大さじ2",
+    "黄玉ねぎのみじん切り 中1個",
+    "赤パプリカの角切り 大1個",
+    "新鮮なにんにくのみじん切り 4片",
+    "クミンパウダー 小さじ1.5、スモークパプリカ 小さじ1.5、コリアンダーパウダー 小さじ0.5",
+    "カイエンペッパーまたは唐辛子フレーク 小さじ0.25（お好みで）",
+    "つぶしたサンマルツァーノトマトまたは完熟トマトの角切り 1缶 (14 oz / 400g)",
+    "トマトペースト 大さじ1",
+    "砕いたギリシャ産フェタチーズ 0.5カップ",
+    "飾り用の新鮮な刻みコリアンダーとイタリアンパセリ",
+    "温かいピタパンまたは香ばしいサワードウ（つけて食べる用）"
+   ],
+   "steps": [
+    "幅広で重い鋳鉄のフライパンにオリーブオイルを入れ、中火で熱します。",
+    "角切りの玉ねぎと赤パプリカを加え、柔らかくなり軽くキャラメリゼするまで5～7分炒めます。",
+    "みじん切りのにんにく、クミン、スモークパプリカ、コリアンダーパウダー、カイエン、塩、黒こしょうを加えます。香りが出るまでスパイスを1分炒ります。",
+    "トマトペーストとつぶしたトマトを混ぜ入れ、煮立たせたら弱めの中火に落とし、蓋をせずにソースがとろみつくまで10分煮ます。",
+    "大きなスプーンの背で、煮えているトマトソースに4～5個の小さなくぼみを作ります。",
+    "各くぼみに卵をひとつずつ慎重に割り入れます。",
+    "フライパンに蓋をし、弱火で5～7分ゆっくり加熱します。白身は固まって不透明になり、黄身は柔らかくとろりとした状態を保ちます。",
+    "フライパンを火から下ろします。",
+    "砕いたフェタ、新鮮な刻みコリアンダー、パセリを上に散らします。",
+    "熱々で泡立った状態のままフライパンから直接、温かい香ばしいサワードウやピタパンを黄金色の黄身につけてどうぞ。"
+   ],
+   "tip": "スプーンの背で煮えているトマトソースに小さなくぼみを作り、各卵をくぼみに直接割り入れます。白身がちょうど固まるまで、弱火で蓋をして加熱します。",
+   "notes": [
+    "伝統的な中東風シャクシュカの最も忠実な味わいのため、最も新鮮な食材と本場の地域の調味料を使いましょう。",
+    "最後に塩とスパイスをすべて入れるのではなく、調理の各段階で考えながら層状に味付けしましょう。",
+    "調理したたんぱく質は、切る前に清潔なまな板の上で5-10分休ませ、肉汁を再分配させましょう。"
+   ],
+   "mistakes": [
+    "フライパンや天板に詰め込みすぎると、高温で焼き色がつく代わりに蒸し煮になってしまいます。",
+    "新鮮なホールスパイスを挽いたり熱い油で香りを出したりせず、風味の落ちた粉末スパイスを使うこと。"
+   ],
+   "variations": [
+    "代替たんぱく質またはベジタリアン版：パニール、豆腐、旬の野菜で、調理時間を短くしてアレンジできます。",
+    "軽めのアレンジ：基本の味付けバランスを損なわずに、調理油やバターを3分の1減らします。"
+   ],
+   "storage": "残りは密閉容器に入れて冷蔵庫で最大3日保存できます。蓋をしたフライパンやオーブンで、温まるまで優しく再加熱してください。",
+   "faq": [
+    [
+     "最高の伝統的な中東風シャクシュカを作る秘訣は何ですか？",
+     "正直なところ、テクニックと休ませる時間を守ることです。新鮮な材料を使い、すべてバランスよく保ち、書かれた通りの手順に従ってください。"
+    ],
+    [
+     "伝統的な中東風シャクシュカを事前に作ったり、残りを冷凍したりできますか？",
+     "はい。残りは密閉容器に入れて冷蔵庫で3～4日保存できます。食感を保つため、弱火またはオーブンで優しく再加熱してください。"
+    ],
+    [
+     "伝統的な中東風シャクシュカにたんぱく質を加えたり、野菜を変えたりできますか？",
+     "もちろんです。汎用性の高いレシピなので、豆腐、パニール、ひよこ豆、旬の野菜を加えても、本場のスパイスベースはそのまま保てます。"
+    ],
+    [
+     "伝統的な中東風シャクシュカを作るときに最もよくある失敗は何ですか？",
+     "急ぐことです。火が強すぎるか、休ませる工程を省いてしまいます。推奨温度で調理し、風味をしっかりなじませてください。"
+    ],
+    [
+     "伝統的な中東風シャクシュカに合う料理や付け合わせは何ですか？",
+     "伝統的な地域の付け合わせ、蒸しご飯、フラットブレッド、新鮮なサラダとよく合います。濃厚さを少し和らげるものなら何でも構いません。"
+    ],
+    [
+     "伝統的な中東風シャクシュカを乾燥させずに再加熱するにはどうすればよいですか？",
+     "少量の水やスープを加え、蓋をして蒸気で水分を戻しながら、弱めの中火で優しく再加熱してください。"
+    ]
+   ]
+  },
+  "de": {
+   "intro": "Shakshuka ist ein Frühstück aus einer einzigen Pfanne: Eier werden direkt in einer dicken Sauce aus süßer Paprika, reifen Tomaten, Knoblauch und Kreuzkümmel pochiert. Sobald das Eiweiß gestockt ist und die Eigelbe noch flüssig sind, zerbröselten Feta und frische Petersilie darüberstreuen und mit knusprigem Brot servieren.",
+   "ing": [
+    "Große frische Eier 4 bis 5 Eier",
+    "Natives Olivenöl extra 2 EL",
+    "Gelbe Zwiebel fein gewürfelt 1 mittelgroße",
+    "Rote Paprika gewürfelt 1 große",
+    "Frische Knoblauchzehen gehackt 4",
+    "Gemahlener Kreuzkümmel 1.5 TL, geräuchertes Paprikapulver 1.5 TL, gemahlener Koriander 0.5 TL",
+    "Cayennepfeffer oder Chiliflocken 0.25 TL (nach Geschmack)",
+    "Zerdrückte San-Marzano-Tomaten oder reife gewürfelte Tomaten 1 Dose (14 oz / 400g)",
+    "Tomatenmark 1 EL",
+    "Zerbröselter griechischer Feta 0.5 Tasse",
+    "Frischer gehackter Koriander und glatte Petersilie zum Garnieren",
+    "Warme Pita-Fladenbrote oder knuspriges Sauerteigbrot zum Dippen"
+   ],
+   "steps": [
+    "Das Olivenöl in einer breiten, schweren gusseisernen Pfanne bei mittlerer Hitze erhitzen.",
+    "Die gewürfelte Zwiebel und die rote Paprika hinzufügen und 5 bis 7 Minuten anbraten, bis sie weich und leicht karamellisiert sind.",
+    "Den gehackten Knoblauch, Kreuzkümmel, geräuchertes Paprikapulver, gemahlenen Koriander, Cayenne, Salz und schwarzen Pfeffer hinzufügen. Die Gewürze 1 Minute rösten, bis sie duften.",
+    "Tomatenmark und zerdrückte Tomaten einrühren, zum Köcheln bringen, dann die Hitze auf niedrig-mittel reduzieren und ohne Deckel 10 Minuten kochen, bis die Sauce eindickt.",
+    "Mit dem Rücken eines großen Löffels 4 bis 5 kleine Mulden in die köchelnde Tomatensauce drücken.",
+    "Vorsichtig je ein Ei in jede Mulde schlagen.",
+    "Die Pfanne mit einem Deckel abdecken und bei niedriger Hitze 5 bis 7 Minuten sanft garen. Das Eiweiß sollte gestockt und undurchsichtig sein, die Eigelbe bleiben weich und flüssig.",
+    "Die Pfanne vom Herd nehmen.",
+    "Zerbröselten Feta, frisch gehackten Koriander und Petersilie darüberstreuen.",
+    "Blubbernd heiß direkt aus der Pfanne servieren, mit warmem knusprigem Sauerteigbrot oder Pita zum Tunken in die goldenen Eigelbe."
+   ],
+   "tip": "Mit dem Rücken eines Löffels kleine Mulden in die köchelnde Tomatensauce drücken und jedes Ei direkt in eine Mulde schlagen. Die Pfanne bei niedriger Hitze abdecken, bis das Eiweiß gerade gestockt ist.",
+   "notes": [
+    "Verwenden Sie die frischesten Produkte und authentische regionale Gewürze für den wahrhaftigsten Ausdruck der Traditionellen Nahöstlichen Shakshuka.",
+    "Würzen Sie in durchdachten Schichten während jeder Kochphase, statt am Ende alles Salz und alle Gewürze auf einmal hineinzukippen.",
+    "Lassen Sie gegarte Proteine vor dem Aufschneiden 5-10 Minuten auf einem sauberen Schneidebrett ruhen, damit sich die Säfte neu verteilen."
+   ],
+   "mistakes": [
+    "Die Pfanne oder das Backblech zu überfüllen, was eher zum Dämpfen als zum Bräunen bei hoher Hitze führt.",
+    "Vorgemahlene fade Gewürze zu verwenden, statt frische ganze Gewürze zu mahlen oder in heißem Öl zu rösten."
+   ],
+   "variations": [
+    "Alternative Protein- oder vegetarische Option: mit Paneer, Tofu oder saisonalem Gemüse bei kürzerer Garzeit anpassen.",
+    "Leichtere Variante: Speiseöl oder Butter um ein Drittel reduzieren, ohne die grundlegende Gewürzbalance zu beeinträchtigen."
+   ],
+   "storage": "Reste in einem luftdichten Behälter im Kühlschrank bis zu 3 Tage aufbewahren. Vorsichtig in einer abgedeckten Pfanne oder im Ofen erhitzen, bis alles durchgewärmt ist.",
+   "faq": [
+    [
+     "Was ist das Geheimnis der besten Traditionellen Nahöstlichen Shakshuka?",
+     "Ehrlich gesagt geht es darum, sich an die Technik und die Ruhezeiten zu halten. Verwenden Sie frische Zutaten, halten Sie alles ausgewogen und folgen Sie der Schritt-für-Schritt-Methode wie geschrieben."
+    ],
+    [
+     "Kann ich Traditionelle Nahöstliche Shakshuka im Voraus zubereiten oder Reste einfrieren?",
+     "Ja. Reste halten sich in einem luftdichten Behälter im Kühlschrank bis zu 3 bis 4 Tage. Vorsichtig bei niedriger Hitze oder im Ofen aufwärmen, damit die Konsistenz stimmt."
+    ],
+    [
+     "Kann ich bei Traditioneller Nahöstlicher Shakshuka Protein hinzufügen oder das Gemüse anpassen?",
+     "Absolut. Es ist ein vielseitiges Rezept, also können Sie Tofu, Paneer, Kichererbsen oder saisonales Gemüse hinzufügen und die authentische Gewürzbasis trotzdem intakt lassen."
+    ],
+    [
+     "Was ist der häufigste Fehler, den man beim Kochen von Traditioneller Nahöstlicher Shakshuka vermeiden sollte?",
+     "Hast. Entweder ist die Hitze zu hoch oder der Ruheschritt wird übersprungen. Kochen Sie bei der empfohlenen Temperatur und lassen Sie die Aromen richtig zusammenkommen."
+    ],
+    [
+     "Welche Gerichte oder Beilagen passen am besten zu Traditioneller Nahöstlicher Shakshuka?",
+     "Sie passt wunderbar zu traditionellen regionalen Beilagen, gedämpftem Reis, Fladenbroten oder einem frischen Salat. Alles, was die Reichhaltigkeit etwas ausgleicht."
+    ],
+    [
+     "Wie sollte ich Traditionelle Nahöstliche Shakshuka aufwärmen, damit sie nicht austrocknet?",
+     "Wärmen Sie sie vorsichtig bei mittel-niedriger Hitze mit einem kleinen Schuss Wasser oder Brühe auf, mit einem Deckel abgedeckt, damit der Dampf die Feuchtigkeit zurückbringt."
+    ]
+   ]
+  },
+  "tr": {
+   "intro": "Şakşuka, yumurtaların doğrudan tatlı biber, olgun domates, sarımsak ve kimyondan oluşan koyu bir sosun içinde poşe edildiği, tek tavada hazırlanan bir kahvaltılıktır. Yumurta akları katılaşıp sarıları akışkan kaldığında, üzerine ufalanmış feta ve taze maydanoz serpin ve çıtır ekmekle servis edin.",
+   "ing": [
+    "Büyük taze yumurta 4 ila 5 yumurta",
+    "Sızma zeytinyağı 2 yemek kaşığı",
+    "İnce doğranmış sarı soğan 1 orta boy",
+    "Doğranmış kırmızı biber 1 büyük",
+    "Kıyılmış taze sarımsak dişleri 4",
+    "Öğütülmüş kimyon 1.5 çay kaşığı, tütsülenmiş paprika 1.5 çay kaşığı, öğütülmüş kişniş 0.5 çay kaşığı",
+    "Acı kırmızı biber veya pul biber 0.25 çay kaşığı (damak tadına göre)",
+    "Ezilmiş San Marzano domatesi veya olgun doğranmış domates 1 kutu (14 oz / 400g)",
+    "Domates salçası 1 yemek kaşığı",
+    "Ufalanmış Yunan feta peyniri 0.5 su bardağı",
+    "Süslemek için taze doğranmış kişniş ve düz yapraklı maydanoz",
+    "Bandırmak için ılık pita ekmekleri veya çıtır ekşi mayalı ekmek"
+   ],
+   "steps": [
+    "Zeytinyağını geniş, ağır bir döküm tavada orta ateşte ısıtın.",
+    "Doğranmış soğanı ve kırmızı biberi ekleyip yumuşayıp hafif karamelize olana kadar 5 ila 7 dakika soteleyin.",
+    "Kıyılmış sarımsağı, kimyonu, tütsülenmiş paprikayı, öğütülmüş kişnişi, acı biberi, tuzu ve karabiberi ekleyin. Baharatları kokusu çıkana kadar 1 dakika kavurun.",
+    "Domates salçasını ve ezilmiş domatesleri karıştırın, kaynama noktasına getirin, ardından ateşi kısık-orta seviyeye düşürüp sos koyulaşana kadar kapağı açık 10 dakika pişirin.",
+    "Büyük bir kaşığın arkasıyla kaynayan domates sosunda 4 ila 5 küçük çukur açın.",
+    "Her çukura dikkatlice bir yumurta kırın.",
+    "Tavayı kapakla kapatın ve kısık ateşte 5 ila 7 dakika yavaşça pişirin. Aklar katılaşıp opak olmalı, sarılar yumuşak ve akışkan kalmalıdır.",
+    "Tavayı ateşten alın.",
+    "Üzerine ufalanmış feta, taze doğranmış kişniş ve maydanoz serpin.",
+    "Altın sarılara bandırmak için ılık çıtır ekşi mayalı ekmek veya pita ile, kaynarken sıcak şekilde doğrudan tavadan servis edin."
+   ],
+   "tip": "Kaşığın arkasıyla kaynayan domates sosunda küçük çukurlar açın ve her yumurtayı doğrudan bir çukura kırın. Aklar tam katılaşana kadar tavayı kısık ateşte kapaklı tutun.",
+   "notes": [
+    "Geleneksel Orta Doğu Şakşukası'nın en gerçek ifadesi için en taze ürünleri ve otantik bölgesel baharatları kullanın.",
+    "Tüm tuzu ve baharatları sonda dökmek yerine, her pişirme aşamasında düşünceli katmanlar halinde baharatlayın.",
+    "Pişmiş proteinleri dilimlemeden önce temiz bir kesme tahtasında 5-10 dakika dinlendirin, böylece suları yeniden dağılır."
+   ],
+   "mistakes": [
+    "Tavayı veya fırın tepsisini aşırı doldurmak; bu, yüksek ateşte kızartmak yerine buharda pişirmeye yol açar.",
+    "Taze bütün baharatları öğütmek veya sıcak yağda kavurmak yerine önceden öğütülmüş bayat baharatlar kullanmak."
+   ],
+   "variations": [
+    "Alternatif protein veya vejetaryen seçenek: daha kısa pişirme süresiyle paneer, tofu veya mevsim sebzeleriyle uyarlayın.",
+    "Hafif dokunuş: temel baharat dengesini bozmadan pişirme yağını veya tereyağını üçte bir oranında azaltın."
+   ],
+   "storage": "Artıkları hava geçirmez bir kapta buzdolabında 3 güne kadar saklayın. Kapaklı bir tavada veya fırında, iyice ısınana kadar yavaşça ısıtın.",
+   "faq": [
+    [
+     "En iyi Geleneksel Orta Doğu Şakşukası'nı yapmanın sırrı nedir?",
+     "Dürüst olmak gerekirse, tekniğe ve dinlendirme sürelerine sadık kalmakla ilgilidir. Taze malzemeler kullanın, her şeyi dengeli tutun ve adım adım yöntemi yazıldığı gibi izleyin."
+    ],
+    [
+     "Geleneksel Orta Doğu Şakşukası'nı önceden hazırlayabilir veya artıkları dondurabilir miyim?",
+     "Evet. Artıklar hava geçirmez bir kapta buzdolabında 3 ila 4 güne kadar dayanır. Dokunun doğru kalması için kısık ateşte veya fırında yavaşça ısıtın."
+    ],
+    [
+     "Geleneksel Orta Doğu Şakşukası'na protein ekleyebilir veya sebzeleri özelleştirebilir miyim?",
+     "Kesinlikle. Çok yönlü bir tarif, bu yüzden tofu, paneer, nohut veya mevsim sebzeleri ekleyip otantik baharat temelini yine de koruyabilirsiniz."
+    ],
+    [
+     "Geleneksel Orta Doğu Şakşukası pişirirken kaçınılması gereken en yaygın hata nedir?",
+     "Acele etmek. Ya ateş çok yüksek ya da dinlendirme adımı atlanıyor. Önerilen sıcaklıkta pişirin ve lezzetlerin düzgünce birleşmesine izin verin."
+    ],
+    [
+     "Geleneksel Orta Doğu Şakşukası ile hangi yemekler veya garnitürler en iyi gider?",
+     "Geleneksel bölgesel garnitürler, buharda pişmiş pirinç, yufka ekmekler veya taze bir salata ile harika gider. Zenginliği biraz dengeleyen her şey."
+    ],
+    [
+     "Geleneksel Orta Doğu Şakşukası'nı kurumaması için nasıl ısıtmalıyım?",
+     "Az miktarda su veya et suyu ile orta-kısık ateşte, buharın nemi geri getirmesi için kapakla kapatarak yavaşça ısıtın."
+    ]
+   ]
+  },
+  "bn": {
+   "intro": "শাকশুকা হলো এক প্যানে তৈরি সকালের নাশতা, যেখানে মিষ্টি বেল পেপার, পাকা টমেটো, রসুন ও জিরার ঘন সসে সরাসরি ডিম পোচ করা হয়। ডিমের সাদা অংশ জমে গেলে ও কুসুম তরল থাকলে, ওপরে গুঁড়ো ফেটা ও তাজা পার্সলে ছড়িয়ে মুচমুচে রুটির সঙ্গে পরিবেশন করুন।",
+   "ing": [
+    "বড় তাজা ডিম 4 থেকে 5টি ডিম",
+    "এক্সট্রা ভার্জিন অলিভ অয়েল 2 টেবিল চামচ",
+    "হলুদ পেঁয়াজ মিহি কুচি করা 1টি মাঝারি",
+    "লাল বেল পেপার কুচি করা 1টি বড়",
+    "তাজা রসুনের কোয়া কুচি করা 4টি",
+    "গুঁড়ো জিরা 1.5 চা চামচ, স্মোকড পাপরিকা 1.5 চা চামচ, গুঁড়ো ধনে 0.5 চা চামচ",
+    "কায়েন মরিচ বা চিলি ফ্লেক্স 0.25 চা চামচ (স্বাদ অনুযায়ী)",
+    "থেঁতো করা সান মারজানো টমেটো বা পাকা কুচি টমেটো 1 ক্যান (14 oz / 400g)",
+    "টমেটো পেস্ট 1 টেবিল চামচ",
+    "গুঁড়ো করা গ্রিক ফেটা পনির 0.5 কাপ",
+    "সাজানোর জন্য তাজা কুচি ধনে পাতা ও ফ্ল্যাট-লিফ পার্সলে",
+    "ডুবিয়ে খাওয়ার জন্য গরম পিটা ফ্ল্যাটব্রেড বা মুচমুচে সাওয়ারডো"
+   ],
+   "steps": [
+    "একটি চওড়া, ভারী ঢালাই লোহার কড়াইয়ে মাঝারি আঁচে অলিভ অয়েল গরম করুন।",
+    "কুচি পেঁয়াজ ও লাল বেল পেপার দিয়ে নরম ও হালকা ক্যারামেলাইজ না হওয়া পর্যন্ত 5 থেকে 7 মিনিট ভাজুন।",
+    "কুচি রসুন, জিরা, স্মোকড পাপরিকা, গুঁড়ো ধনে, কায়েন, লবণ ও কালো মরিচ দিন। সুগন্ধ না আসা পর্যন্ত মসলা 1 মিনিট ভাজুন।",
+    "টমেটো পেস্ট ও থেঁতো টমেটো মিশিয়ে ফুটতে দিন, তারপর আঁচ কমিয়ে মাঝারি-কম করে ঢাকনা ছাড়া 10 মিনিট রান্না করুন, যতক্ষণ না সস ঘন হয়।",
+    "একটি বড় চামচের পেছন দিয়ে ফুটন্ত টমেটো সসে 4 থেকে 5টি ছোট গর্ত করুন।",
+    "প্রতিটি গর্তে সাবধানে একটি করে ডিম ভেঙে দিন।",
+    "কড়াই ঢাকনা দিয়ে ঢেকে কম আঁচে 5 থেকে 7 মিনিট ধীরে রান্না করুন। সাদা অংশ জমে অস্বচ্ছ হবে, কিন্তু কুসুম নরম ও তরল থাকবে।",
+    "কড়াইটি আঁচ থেকে নামিয়ে নিন।",
+    "ওপরে গুঁড়ো ফেটা, তাজা কুচি ধনে পাতা ও পার্সলে ছড়িয়ে দিন।",
+    "সোনালি কুসুমে ডুবিয়ে খাওয়ার জন্য গরম মুচমুচে সাওয়ারডো বা পিটা রুটির সঙ্গে, ফুটন্ত গরম অবস্থায় সরাসরি কড়াই থেকে পরিবেশন করুন।"
+   ],
+   "tip": "চামচের পেছন দিয়ে ফুটন্ত টমেটো সসে ছোট গর্ত করুন এবং প্রতিটি ডিম সরাসরি একটি গর্তে ভাঙুন। সাদা অংশ ঠিক জমে না যাওয়া পর্যন্ত কম আঁচে প্যান ঢেকে রাখুন।",
+   "notes": [
+    "ঐতিহ্যবাহী মধ্যপ্রাচ্যের শাকশুকার সবচেয়ে খাঁটি স্বাদের জন্য সবচেয়ে তাজা উপকরণ ও আসল আঞ্চলিক মসলা ব্যবহার করুন।",
+    "শেষে সব লবণ ও মসলা ঢেলে দেওয়ার বদলে রান্নার প্রতিটি ধাপে ভেবেচিন্তে স্তরে স্তরে মসলা দিন।",
+    "রান্না করা প্রোটিন কাটার আগে পরিষ্কার কাটিং বোর্ডে 5-10 মিনিট রেখে দিন, যাতে রস আবার ছড়িয়ে যায়।"
+   ],
+   "mistakes": [
+    "কড়াই বা বেকিং ট্রে অতিরিক্ত ভরে ফেলা, যার ফলে উচ্চ তাপে ভাজার বদলে ভাপে সেদ্ধ হয়।",
+    "তাজা গোটা মসলা গুঁড়ো করা বা গরম তেলে ভাজার বদলে আগে থেকে গুঁড়ো করা ম্লান মসলা ব্যবহার করা।"
+   ],
+   "variations": [
+    "বিকল্প প্রোটিন বা নিরামিষ বিকল্প: কম রান্নার সময়ে পনির, তোফু বা মৌসুমি সবজি দিয়ে তৈরি করুন।",
+    "হালকা ছোঁয়া: মূল মসলা ভারসাম্য নষ্ট না করে রান্নার তেল বা মাখন এক-তৃতীয়াংশ কমিয়ে দিন।"
+   ],
+   "storage": "অবশিষ্ট খাবার বায়ুরোধী পাত্রে ফ্রিজে 3 দিন পর্যন্ত রাখুন। ঢাকা কড়াই বা ওভেনে পুরোপুরি গরম না হওয়া পর্যন্ত ধীরে গরম করুন।",
+   "faq": [
+    [
+     "সেরা ঐতিহ্যবাহী মধ্যপ্রাচ্যের শাকশুকা তৈরির রহস্য কী?",
+     "সত্যি বলতে, এটি কৌশল ও বিশ্রামের সময় মেনে চলার বিষয়। তাজা উপকরণ ব্যবহার করুন, সবকিছু ভারসাম্যপূর্ণ রাখুন এবং ধাপে ধাপে পদ্ধতিটি যেভাবে লেখা আছে সেভাবে অনুসরণ করুন।"
+    ],
+    [
+     "আমি কি ঐতিহ্যবাহী মধ্যপ্রাচ্যের শাকশুকা আগে থেকে তৈরি করতে বা অবশিষ্ট খাবার ফ্রিজ করতে পারি?",
+     "হ্যাঁ। অবশিষ্ট খাবার বায়ুরোধী পাত্রে ফ্রিজে 3 থেকে 4 দিন পর্যন্ত থাকে। গঠন ঠিক রাখতে কম আঁচে বা ওভেনে ধীরে গরম করুন।"
+    ],
+    [
+     "আমি কি ঐতিহ্যবাহী মধ্যপ্রাচ্যের শাকশুকায় প্রোটিন যোগ করতে বা সবজি বদলাতে পারি?",
+     "অবশ্যই। এটি একটি বহুমুখী রেসিপি, তাই আপনি তোফু, পনির, ছোলা বা মৌসুমি সবজি যোগ করেও আসল মসলা ভিত্তি অক্ষুণ্ণ রাখতে পারেন।"
+    ],
+    [
+     "ঐতিহ্যবাহী মধ্যপ্রাচ্যের শাকশুকা রান্নার সময় সবচেয়ে সাধারণ ভুল কোনটি যা এড়ানো উচিত?",
+     "তাড়াহুড়ো। হয় আঁচ খুব বেশি থাকে নয়তো বিশ্রামের ধাপ বাদ পড়ে। প্রস্তাবিত তাপমাত্রায় রান্না করুন এবং স্বাদগুলো ঠিকমতো মিশতে দিন।"
+    ],
+    [
+     "ঐতিহ্যবাহী মধ্যপ্রাচ্যের শাকশুকার সঙ্গে কোন খাবার বা সাইড সবচেয়ে ভালো মানায়?",
+     "এটি ঐতিহ্যবাহী আঞ্চলিক সাইড, ভাপে রান্না ভাত, ফ্ল্যাটব্রেড বা তাজা সালাদের সঙ্গে চমৎকার মানায়। যা কিছু সমৃদ্ধিকে একটু ভারসাম্য দেয়।"
+    ],
+    [
+     "ঐতিহ্যবাহী মধ্যপ্রাচ্যের শাকশুকা শুকিয়ে না যাওয়ার জন্য কীভাবে আবার গরম করব?",
+     "অল্প পানি বা ঝোল দিয়ে মাঝারি-কম আঁচে ধীরে গরম করুন, ঢাকনা দিয়ে ঢেকে যাতে ভাপ আর্দ্রতা ফিরিয়ে আনে।"
+    ]
+   ]
+  }
+ },
+ "lang_new": {
+  "es": [
+   "Shakshuka Tradicional de Oriente Medio",
+   "Huevos pochados suavemente en una salsa especiada de sartén de tomates, pimientos, ajo, comino y pimentón con queso feta.",
+   "Sartén de shakshuka de tomate especiada burbujeante con huevos pochados blandos con yema líquida, feta y cilantro con el logotipo de ZaikaWorlds"
+  ],
+  "fr": [
+   "Shakshuka Traditionnelle du Moyen-Orient",
+   "Œufs pochés doucement dans une sauce épicée à la poêle de tomates, poivrons, ail, cumin et paprika avec de la feta.",
+   "Poêle de shakshuka de tomate épicée bouillonnante avec des œufs pochés mous aux jaunes coulants, de la feta et de la coriandre avec le logo ZaikaWorlds"
+  ],
+  "ar": [
+   "شكشوكة شرق أوسطية تقليدية",
+   "بيض مسلوق برفق في صلصة مقلاة متبلة من الطماطم والفلفل الحلو والثوم والكمون والبابريكا مع جبن الفيتا.",
+   "مقلاة شكشوكة طماطم متبلة تغلي مع بيض مسلوق طري بصفار سائل وفيتا وكزبرة مع شعار ZaikaWorlds"
+  ],
+  "pt": [
+   "Shakshuka Tradicional do Médio Oriente",
+   "Ovos escalfados suavemente num molho de frigideira temperado de tomate, pimentos, alho, cominhos e paprika com queijo feta.",
+   "Frigideira de shakshuka de tomate temperada a borbulhar com ovos escalfados macios de gema líquida, feta e coentros com o logótipo ZaikaWorlds"
+  ],
+  "rus": [
+   "Традиционная ближневосточная шакшука",
+   "Яйца, осторожно приготовленные пашот в пряном соусе из помидоров, болгарского перца, чеснока, зиры и паприки с сыром фета.",
+   "Сковорода с кипящей пряной томатной шакшукой с мягкими яйцами пашот с жидким желтком, фетой и кинзой с логотипом ZaikaWorlds"
+  ],
+  "zh": [
+   "传统中东沙克舒卡",
+   "在由番茄、甜椒、大蒜、孜然和辣椒粉制成的香辣锅酱中轻轻水煮的鸡蛋，配菲达奶酪。",
+   "一锅冒泡的香辣番茄沙克舒卡，配流心水煮蛋、菲达奶酪和香菜，带有 ZaikaWorlds 标志"
+  ],
+  "ja": [
+   "伝統的な中東風シャクシュカ",
+   "トマト、パプリカ、にんにく、クミン、パプリカのスパイシーなフライパンソースでフェタチーズと一緒に優しくポーチした卵。",
+   "柔らかいポーチドエッグとフェタ、コリアンダーをのせた、泡立つスパイシートマトシャクシュカのフライパン、ZaikaWorldsロゴ付き"
+  ],
+  "de": [
+   "Traditionelle Nahöstliche Shakshuka",
+   "Eier, sanft pochiert in einer gewürzten Pfannensauce aus Tomaten, Paprika, Knoblauch, Kreuzkümmel und Paprika mit Feta-Käse.",
+   "Pfanne mit blubbernder gewürzter Tomaten-Shakshuka mit weich pochierten Eiern mit flüssigem Eigelb, Feta und Koriander mit ZaikaWorlds-Logo"
+  ],
+  "tr": [
+   "Geleneksel Orta Doğu Şakşukası",
+   "Domates, biber, sarımsak, kimyon ve paprikadan oluşan baharatlı tava sosunda feta peyniri ile yavaşça poşe edilmiş yumurtalar.",
+   "Yumuşak poşe edilmiş akışkan yumurtalar, feta ve kişniş ile kaynayan baharatlı domates şakşukası tavası, ZaikaWorlds logosu ile"
+  ],
+  "bn": [
+   "ঐতিহ্যবাহী মধ্যপ্রাচ্যের শাকশুকা",
+   "টমেটো, বেল পেপার, রসুন, জিরা ও পাপরিকার মসলাদার কড়াই সসে ফেটা পনিরসহ ধীরে পোচ করা ডিম।",
+   "নরম পোচ করা তরল কুসুমের ডিম, ফেটা ও ধনে পাতাসহ ফুটন্ত মসলাদার টমেটো শাকশুকার কড়াই, ZaikaWorlds লোগোসহ"
+  ]
+ },
+ "lang_data": {
+  "hi": {
+   "name": "पारंपरिक मध्य पूर्वी शकशुका",
+   "catLabel": "नाश्ता",
+   "diff": "आसान",
+   "servings": "4 लोगों के लिए",
+   "desc": "टमाटर, शिमला मिर्च, लहसुन, जीरा और पेपरिका की मसालेदार कड़ाही चटनी में फेटा चीज़ के साथ धीरे-धीरे पोच किए गए अंडे।",
+   "intro": "शकशुका एक ही कड़ाही में बनने वाला नाश्ता है, जिसमें अंडे मीठी शिमला मिर्च, पके टमाटर, लहसुन और जीरे की गाढ़ी चटनी में सीधे पोच किए जाते हैं। जब अंडे की सफ़ेदी जम जाए और जर्दी बहती रहे, तो ऊपर से कद्दूकस किया फेटा और ताज़ा पार्सले छिड़कें और कुरकुरी ब्रेड के साथ परोसें।",
+   "ing": [
+    "बड़े ताज़े अंडे 4 से 5 अंडे",
+    "एक्स्ट्रा वर्जिन ऑलिव ऑयल 2 बड़े चम्मच",
+    "पीली प्याज़ बारीक कटी हुई 1 मध्यम",
+    "लाल शिमला मिर्च कटी हुई 1 बड़ी",
+    "ताज़े लहसुन की कलियाँ बारीक कटी हुई 4",
+    "पिसा जीरा 1.5 छोटा चम्मच, स्मोक्ड पेपरिका 1.5 छोटा चम्मच, पिसा धनिया 0.5 छोटा चम्मच",
+    "केयेन मिर्च या चिली फ्लेक्स 0.25 छोटा चम्मच (स्वाद अनुसार)",
+    "कुचले हुए सान मार्ज़ानो टमाटर या पके कटे टमाटर 1 कैन (14 oz / 400g)",
+    "टमाटर पेस्ट 1 बड़ा चम्मच",
+    "कद्दूकस किया ग्रीक फेटा चीज़ 0.5 कप",
+    "गार्निश के लिए ताज़ा कटा हरा धनिया और फ्लैट-लीफ़ पार्सले",
+    "डुबोने के लिए गर्म पीटा फ्लैटब्रेड या कुरकुरी सावरडो ब्रेड"
+   ],
+   "steps": [
+    "एक चौड़ी, भारी कास्ट-आयरन कड़ाही में मध्यम आँच पर ऑलिव ऑयल गर्म करें।",
+    "कटी प्याज़ और लाल शिमला मिर्च डालें और 5 से 7 मिनट तक भूनें, जब तक नरम और हल्की कैरामेलाइज़ न हो जाएँ।",
+    "कटा लहसुन, जीरा, स्मोक्ड पेपरिका, पिसा धनिया, केयेन, नमक और काली मिर्च डालें। मसालों को 1 मिनट तक भूनें, जब तक खुशबू न आने लगे।",
+    "टमाटर पेस्ट और कुचले टमाटर मिलाएँ, उबाल आने दें, फिर आँच धीमी-मध्यम कर दें और बिना ढके 10 मिनट तक पकाएँ, जब तक चटनी गाढ़ी न हो जाए।",
+    "एक बड़े चम्मच के पिछले हिस्से से उबलती टमाटर चटनी में 4 से 5 छोटे गड्ढे बनाएँ।",
+    "हर गड्ढे में सावधानी से एक अंडा तोड़कर डालें।",
+    "कड़ाही को ढक्कन से ढकें और धीमी आँच पर 5 से 7 मिनट तक धीरे-धीरे पकाएँ। सफ़ेदी जमकर अपारदर्शी हो जानी चाहिए, लेकिन जर्दी नरम और बहती रहे।",
+    "कड़ाही को आँच से उतार लें।",
+    "ऊपर से कद्दूकस किया फेटा, ताज़ा कटा हरा धनिया और पार्सले छिड़कें।",
+    "इसे उबलता गर्म, सीधे कड़ाही से, सुनहरी जर्दी में डुबोने के लिए गर्म कुरकुरी सावरडो या पीटा ब्रेड के साथ परोसें।"
+   ],
+   "tip": "चम्मच के पिछले हिस्से से उबलती टमाटर चटनी में छोटे गड्ढे बनाएँ और हर अंडा सीधे एक गड्ढे में तोड़ें। पैन को धीमी आँच पर ढककर रखें जब तक सफ़ेदी बस जम न जाए।",
+   "alt": "उबलती मसालेदार टमाटर शकशुका की कड़ाही जिसमें नरम पोच किए बहते अंडे, फेटा और हरा धनिया है, ZaikaWorlds लोगो के साथ"
+  },
+  "ru": {
+   "name": "Riwayati Middle Eastern Shakshuka",
+   "catLabel": "Nashta",
+   "diff": "Aasan",
+   "servings": "4 log",
+   "desc": "Tamatar, shimla mirch, lehsun, zeera aur paprika ki masaledar karahi sauce mein feta cheese ke saath ahista poach kiye gaye anday.",
+   "intro": "Shakshuka ek hi karahi mein bannay wala nashta hai jismein anday meethi shimla mirch, pakay tamatar, lehsun aur zeere ki garhi sauce mein seedha poach kiye jatay hain. Jab anday ki safedi jam jaye aur zardi behti rahe, to oopar se crumbled feta aur taza parsley chhirkein aur kurkuri bread ke saath serve karein.",
+   "ing": [
+    "Baray taza anday 4 se 5 anday",
+    "Extra virgin olive oil 2 tbsp",
+    "Peeli pyaaz bareek kati hui 1 darmiyani",
+    "Laal shimla mirch kati hui 1 bari",
+    "Taza lehsun ki kaliyan bareek kati hui 4",
+    "Pisa zeera 1.5 tsp, smoked paprika 1.5 tsp, pisa dhania 0.5 tsp",
+    "Cayenne mirch ya chili flakes 0.25 tsp (swad ke mutabiq)",
+    "Kuchlay hue San Marzano tamatar ya pakay katay tamatar 1 can (14 oz / 400g)",
+    "Tamatar paste 1 tbsp",
+    "Crumbled Greek feta cheese 0.5 cup",
+    "Garnish ke liye taza kata hara dhania aur flat-leaf parsley",
+    "Dubo kar khanay ke liye garam pita flatbreads ya kurkuri sourdough"
+   ],
+   "steps": [
+    "Ek chauri, bhaari cast-iron karahi mein darmiyani aanch par olive oil garam karein.",
+    "Kati pyaaz aur laal shimla mirch daalein aur 5 se 7 minute tak bhunein, jab tak naram aur halki caramelized na ho jayein.",
+    "Kata lehsun, zeera, smoked paprika, pisa dhania, cayenne, namak aur kaali mirch daalein. Masalon ko 1 minute tak bhunein, jab tak khushbu na aanay lagay.",
+    "Tamatar paste aur kuchlay tamatar milayein, ubal aanay dein, phir aanch halki-darmiyani kar dein aur baghair dhakay 10 minute tak pakayein, jab tak sauce garhi na ho jaye.",
+    "Ek baray chammach ke pichlay hissay se ubalti tamatar sauce mein 4 se 5 chhotay garhay banayein.",
+    "Har garhay mein ehtiyat se ek anda tor kar daalein.",
+    "Karahi ko dhakkan se dhakein aur halki aanch par 5 se 7 minute tak ahista pakayein. Safedi jam kar opaque ho jani chahiye, lekin zardi naram aur behti rahe.",
+    "Karahi ko aanch se utaar lein.",
+    "Oopar se crumbled feta, taza kata hara dhania aur parsley chhirkein.",
+    "Isay ubalta garam, seedha karahi se, sunehri zardi mein dubo kar khanay ke liye garam kurkuri sourdough ya pita bread ke saath serve karein."
+   ],
+   "tip": "Chammach ke pichlay hissay se ubalti tamatar sauce mein chhotay garhay banayein aur har anda seedha ek garhay mein torein. Pan ko halki aanch par dhak kar rakhein jab tak safedi bas jam na jaye.",
+   "alt": "Ubalti masaledar tamatar shakshuka ki karahi jismein naram poach kiye behtay anday, feta aur hara dhania hai, ZaikaWorlds logo ke saath"
+  }
+ }
+}

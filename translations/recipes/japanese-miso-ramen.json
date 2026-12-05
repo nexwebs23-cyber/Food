@@ -1,0 +1,875 @@
+{
+ "id": "japanese-miso-ramen",
+ "extra": {
+  "hi": {
+   "intro": "घर पर असली जापानी मिसो रेमेन की तलब हो रही है? यह असली सप्पोरो-शैली का घर का बना रेमेन गहरे स्वाद वाला, उमामी से भरपूर पोर्क और चिकन दाशी शोरबा है, जिसे लाल और सफ़ेद किण्वित सोयाबीन मिसो पेस्ट, भुने तिल तेल और लहसुन के साथ फेंटा गया है। इसमें लचीले ताज़े रेमेन नूडल्स और पारंपरिक टॉपिंग्स हैं, जिनमें मुँह में घुलने वाला चाशू पोर्क बेली, जैमी सोया-मैरिनेटेड अंडे (अजित्सुके तमागो), कुरकुरे मेंमा बाँस के अंकुर और मीठा मक्खन वाला मकई शामिल हैं। असली टोक्यो रेमेन दुकान की गुणवत्ता, सीधे आपकी मेज़ पर।",
+   "ing": [
+    "ताज़े रेमेन नूडल्स (घुँघराले चिजिरे-मेन) 4 सर्विंग (600g)",
+    "भरपूर चिकन और पोर्क हड्डी का स्टॉक (या दाशी शोरबा) 6 कप (1.5 लीटर)",
+    "जापानी लाल (अकामिसो) और सफ़ेद (शिरोमिसो) किण्वित मिसो पेस्ट मिलाया हुआ 0.5 कप (120g)",
+    "पिसा पोर्क या बारीक कटा नरम चाशू पोर्क बेली 300g (10 oz)",
+    "भुना तिल तेल 2 tbsp, जापानी मिरिन 2 tbsp, सोया सॉस (शोयू) 1.5 tbsp",
+    "कटा लहसुन 4 कलियाँ, कसा ताज़ा अदरक 1 tbsp",
+    "भुने सफ़ेद तिल पिसे हुए 2 tbsp",
+    "टॉपिंग्स: 4 आधे कटे नरम उबले रेमेन अंडे (अजित्सुके तमागो), मक्खन के साथ मीठे मकई के दाने 0.5 कप",
+    "सजावट: कुरकुरे मेंमा (किण्वित बाँस के अंकुर), ताज़े अंकुरित मूँग, भुनी नोरी समुद्री शैवाल शीट, बारीक कटा हरा प्याज़, मिर्च तेल (रायू)"
+   ],
+   "steps": [
+    "एक भारी सूप पॉट में मध्यम आंच पर 2 tbsp भुना तिल तेल गरम करें। कटा लहसुन, कसा अदरक और पिसा पोर्क 4 मिनट भूनें, जब तक मांस अच्छी तरह भूरा न हो जाए।",
+    "मिलाया लाल और सफ़ेद मिसो पेस्ट, मिरिन, सोया सॉस और पिसे तिल डालें। धीमी आंच पर लगातार चलाते हुए 2 मिनट भूनें, ताकि मिसो बेस खुशबूदार तारे में कैरामेलाइज़ हो जाए।",
+    "गरम चिकन और दाशी शोरबा डालें, मिसो पेस्ट को पूरी तरह घोलने के लिए अच्छी तरह फेंटें। सभी उमामी स्वादों के मिलने के लिए 15 मिनट हल्का उबाल लाएँ।",
+    "तेज़ उबलते पानी के अलग पॉट में, ताज़े रेमेन नूडल्स पैकेज निर्देशों के अनुसार पकाएँ (सख्त अल डेंटे बनावट के लिए लगभग 90 सेकंड से 2 मिनट)। अच्छी तरह छान लें।",
+    "उबलता मिसो शोरबा 4 गहरे रेमेन कटोरों में बराबर बाँटें, फिर पके लचीले नूडल्स हल्के से मिलाएँ।",
+    "टॉपिंग्स सजाएँ: नरम चाशू स्लाइस, आधा कटा कस्टर्डी रेमेन अंडा, मक्खन वाला मीठा मकई, कुरकुरे मेंमा, ताज़े अंकुरित मूँग और कटा हरा प्याज़। किनारे पर एक चौकोर नोरी शीट लगाएँ और रायू मिर्च तेल छिड़कें।"
+   ],
+   "tip": "मिसो पेस्ट डालने के बाद मिसो शोरबे को कभी तेज़ उबलने न दें। उबालने से किण्वित जापानी मिसो के नाज़ुक खुशबूदार प्रोबायोटिक्स और सूक्ष्म उमामी स्वाद नष्ट हो जाते हैं।",
+   "notes": [
+    "साफ़, अत्यधिक जेली जैसा शोरबा पाने के लिए हड्डियों और सुगंधित सामग्री को तेज़ उबाले बिना धीमी आंच पर पकाएँ।",
+    "ताज़े नूडल्स को सादे उबलते पानी में अलग पकाएँ और गरम मसालेदार शोरबे में डालने से पहले अच्छी तरह छान लें।",
+    "परोसने के कटोरों को गरम पानी से गरम करें ताकि उबलता सूप आखिरी चम्मच तक गरम रहे।"
+   ],
+   "mistakes": [
+    "नूडल्स को सीधे सूप शोरबे में पकाना; अतिरिक्त स्टार्च शोरबे को धुंधला और भारी बना देता है।",
+    "पके नूडल्स को परोसने के इंतज़ार में शोरबे में छोड़ देना, जिससे वे फूलकर गीले हो जाते हैं।"
+   ],
+   "variations": [
+    "मसालेदार मिर्च का झटका: मेज़ पर कटोरे पर मसालेदार लहसुन-मिर्च तेल या रायू छिड़कें।",
+    "शाकाहारी शोरबा: भरपूर शाकाहारी विकल्प के लिए भुने प्याज़, अदरक, सूखे शीटाके मशरूम और कोंबू उबालें।"
+   ],
+   "storage": "छना शोरबा और पके नूडल्स हमेशा फ्रिज में अलग डिब्बों में 3 दिन तक रखें। शोरबे को तेज़ उबाल लाएँ और ताज़ा गरम नूडल्स पर डालें।",
+   "faq": [
+    [
+     "क्या मैं ताज़े नूडल्स की जगह दुकान से खरीदे रेमेन नूडल्स इस्तेमाल कर सकता हूँ?",
+     "हाँ! अच्छे सूखे जापानी रेमेन नूडल्स या जमे हुए ताज़े रेमेन नूडल्स अच्छे रहते हैं। यदि आप असली बनावट चाहते हैं तो बस इंस्टेंट लहरदार तले हुए ब्रिक नूडल्स से बचें।"
+    ],
+    [
+     "रेमेन के लिए लाल और सफ़ेद मिसो में क्या अंतर है?",
+     "सफ़ेद मिसो (शिरोमिसो) हल्का, थोड़ा मीठा और क्रीमी होता है। लाल मिसो (अकामिसो) ज़्यादा समय तक किण्वित होता है, इसलिए यह नमकीन और तीखा होता है। दोनों को मिलाने से आपको सबसे अच्छी गहराई मिलती है।"
+    ],
+    [
+     "क्या मैं शाकाहारी या वीगन मिसो रेमेन बना सकता हूँ?",
+     "आसानी से! चिकन/पोर्क शोरबे की जगह भरपूर कोंबू समुद्री शैवाल और सूखे शीटाके मशरूम दाशी स्टॉक लें, और ऊपर तवे पर सिंका सख्त टोफ़ू और किंग ऑयस्टर मशरूम डालें।"
+    ],
+    [
+     "जैमी रेमेन अंडा (अजित्सुके तमागो) कैसे बनाऊँ?",
+     "बड़े अंडों को सीधे फ्रिज से निकालकर ठीक 6 मिनट 30 सेकंड उबालें। उन्हें बर्फ़ के पानी में डालें, हल्के से छीलें, और सोया सॉस, मिरिन और पानी के मिश्रण में 4 से 12 घंटे मैरिनेट करें।"
+    ],
+    [
+     "मिसो पेस्ट डालने के बाद मुझे मिसो सूप क्यों नहीं उबालना चाहिए?",
+     "उबालने से किण्वित मिसो पेस्ट के नाज़ुक प्रोबायोटिक एंजाइम जल जाते हैं, और शोरबा अलग हो जाता है। आप वह मखमली मुँह का एहसास और ताज़ा खुशबू खो देते हैं।"
+    ],
+    [
+     "घर का बना रेमेन शोरबा कितने समय तक ताज़ा रहता है?",
+     "छना शोरबा हवा-बंद डिब्बे में फ्रिज में 4 दिन तक, या जमाया हुआ 3 महीने तक, स्वाद खोए बिना रहता है।"
+    ]
+   ]
+  },
+  "ru": {
+   "intro": "Ghar par asli Japanese miso ramen ki talab ho rahi hai? Yeh asli Sapporo-style ghar ka bana ramen gehre zaiqe wala, umami se bharpoor pork aur chicken dashi shorba hai, jise laal aur safed fermented soyabean miso paste, bhune til ke tel aur lehsun ke saath phenta gaya hai. Is mein lachkeele taze ramen noodles aur riwayati toppings hain, jin mein munh mein ghulne wala chashu pork belly, jammy soya-marinated anday (ajitsuke tamago), kurkure menma baans ke ankur aur meetha makkhan wala makai shamil hain. Asli Tokyo ramen shop ki quality, seedha aap ki table par.",
+   "ing": [
+    "Taze ramen noodles (ghunghrale chijire-men) 4 servings (600g)",
+    "Bharpoor chicken aur pork haddi ka stock (ya dashi shorba) 6 cup (1.5 liter)",
+    "Japanese laal (Akamiso) aur safed (Shiromiso) fermented miso paste milaya hua 0.5 cup (120g)",
+    "Pisa pork ya bareek kata narm chashu pork belly 300g (10 oz)",
+    "Bhuna til ka tel 2 tbsp, Japanese mirin 2 tbsp, soya sauce (shoyu) 1.5 tbsp",
+    "Kata lehsun 4 kaliyan, kasa taza adrak 1 tbsp",
+    "Bhune safed til pise hue 2 tbsp",
+    "Toppings: 4 aadhe kate narm uble ramen anday (ajitsuke tamago), makkhan ke saath meethe makai ke daane 0.5 cup",
+    "Sajawat: Kurkure menma (fermented baans ke ankur), taze ankurit moong, bhuni nori seaweed sheets, bareek kata hara pyaaz, mirch ka tel (rayu)"
+   ],
+   "steps": [
+    "Ek bhaari soup pot mein darmiyani aanch par 2 tbsp bhuna til ka tel garam karein. Kata lehsun, kasa adrak aur pisa pork 4 minute bhoonein, jab tak gosht achhi tarah bhoora na ho jaye.",
+    "Milaya laal aur safed miso paste, mirin, soya sauce aur pise til daalein. Dheemi aanch par musalsal chalate hue 2 minute bhoonein, taake miso base khushbudar tare mein caramelize ho jaye.",
+    "Garam chicken aur dashi shorba daalein, miso paste ko mukammal ghulne ke liye achhi tarah phentein. Tamam umami zaiqon ke milne ke liye 15 minute halka ubaal layein.",
+    "Tez ubalte paani ke alag pot mein, taze ramen noodles package ki hidayat ke mutabiq pakayein (sakht al dente banawat ke liye taqreeban 90 second se 2 minute). Achhi tarah chhan lein.",
+    "Ubalta miso shorba 4 gehre ramen piyalon mein barabar baantein, phir pake lachkeele noodles halke se milayein.",
+    "Toppings sajayein: narm chashu slices, aadha kata custardy ramen anda, makkhan wala meetha makai, kurkure menma, taze ankurit moong aur kata hara pyaaz. Kinare par ek chokor nori sheet lagayein aur rayu mirch ka tel chhirkein."
+   ],
+   "tip": "Miso paste dalne ke baad miso shorbe ko kabhi tez ubalne na dein. Ubaalne se fermented Japanese miso ke nazuk khushbudar probiotics aur bareek umami zaiqe tabah ho jate hain.",
+   "notes": [
+    "Saaf, intehai jelly jaisa shorba paane ke liye haddiyon aur khushbudar ajza ko tez ubaale baghair dheemi aanch par pakayein.",
+    "Taze noodles ko saade ubalte paani mein alag pakayein aur garam masaledar shorbe mein dalne se pehle achhi tarah chhan lein.",
+    "Serve karne ke piyalon ko garam paani se garam karein taake ubalta soup aakhri chamach tak garam rahe."
+   ],
+   "mistakes": [
+    "Noodles ko seedha soup shorbe mein pakana; zyada starch shorbe ko dhundla aur bhaari bana deta hai.",
+    "Pake noodles ko serve karne ke intezar mein shorbe mein chhor dena, jis se woh phool kar geele ho jate hain."
+   ],
+   "variations": [
+    "Masaledar mirch ka jhatka: table par piyale par masaledar lehsun-mirch ka tel ya rayu chhirkein.",
+    "Vegetarian shorba: bharpoor vegetarian alternative ke liye bhune pyaaz, adrak, sookhe shiitake mushrooms aur kombu ubaalein."
+   ],
+   "storage": "Chhana shorba aur pake noodles hamesha fridge mein alag dabbon mein 3 din tak rakhein. Shorbe ko tez ubaal layein aur taza garam noodles par daalein.",
+   "faq": [
+    [
+     "Kya mein taze noodles ki jagah store se khareede ramen noodles istemal kar sakta hoon?",
+     "Haan! Ache sookhe Japanese ramen noodles ya jame hue taze ramen noodles ache rehte hain. Agar aap asli banawat chahte hain to bas instant leherdar tale hue brick noodles se bachein."
+    ],
+    [
+     "Ramen ke liye laal aur safed miso mein kya farq hai?",
+     "Safed miso (Shiromiso) halka, thoda meetha aur creamy hota hai. Laal miso (Akamiso) zyada waqt tak ferment hota hai, is liye yeh namkeen aur teekha hota hai. Dono ko milane se aap ko sab se achi gehrai milti hai."
+    ],
+    [
+     "Kya mein vegetarian ya vegan miso ramen bana sakta hoon?",
+     "Aasani se! Chicken/pork shorbe ki jagah bharpoor kombu seaweed aur sookhe shiitake mushroom dashi stock lein, aur oopar tawe par sinka sakht tofu aur king oyster mushrooms daalein."
+    ],
+    [
+     "Jammy ramen anda (ajitsuke tamago) kaise banayein?",
+     "Bare andon ko seedha fridge se nikaal kar theek 6 minute 30 second ubaalein. Unhein barf ke paani mein daalein, halke se chheelein, aur soya sauce, mirin aur paani ke mixture mein 4 se 12 ghante marinate karein."
+    ],
+    [
+     "Miso paste dalne ke baad mujhe miso soup kyun nahi ubaalna chahiye?",
+     "Ubaalne se fermented miso paste ke nazuk probiotic enzymes jal jate hain, aur shorba alag ho jata hai. Aap woh makhmali munh ka ehsaas aur taza khushbu kho dete hain."
+    ],
+    [
+     "Ghar ka bana ramen shorba kitne waqt tak taza rehta hai?",
+     "Chhana shorba airtight dabbe mein fridge mein 4 din tak, ya jamaya hua 3 mahine tak, zaiqa khoye baghair rehta hai."
+    ]
+   ]
+  }
+ },
+ "extra_new": {
+  "es": {
+   "intro": "¿Se te antoja un auténtico ramen de miso japonés hecho desde cero? Este ramen casero auténtico estilo Sapporo tiene un caldo dashi de cerdo y pollo profundamente sabroso, rico en umami, batido con pasta de miso de soja fermentada roja y blanca, aceite de sésamo tostado y ajo. Está cargado de fideos ramen frescos y elásticos y coberturas tradicionales, incluyendo panceta de cerdo chashu que se derrite en la boca, huevos marinados en soja con yema cremosa (ajitsuke tamago), brotes de bambú menma crujientes y maíz dulce con mantequilla. Calidad real de tienda de ramen de Tokio, directo a tu mesa.",
+   "ing": [
+    "Fideos ramen frescos (rizados chijire-men) 4 porciones (600g)",
+    "Caldo rico de huesos de pollo y cerdo (o caldo dashi) 6 tazas (1.5 litros)",
+    "Pasta de miso fermentada japonesa roja (Akamiso) y blanca (Shiromiso) mezclada 0.5 taza (120g)",
+    "Cerdo molido o panceta de cerdo chashu tierna finamente rebanada 300g (10 oz)",
+    "Aceite de sésamo tostado 2 cucharadas, mirin japonés 2 cucharadas, salsa de soja (shoyu) 1.5 cucharadas",
+    "Ajo picado 4 dientes, jengibre fresco rallado 1 cucharada",
+    "Semillas de sésamo blanco tostadas y molidas 2 cucharadas",
+    "Coberturas: 4 huevos ramen pasados por agua (ajitsuke tamago) por la mitad, granos de maíz dulce 0.5 taza con mantequilla",
+    "Guarnición: menma crujiente (brotes de bambú fermentados), brotes de soja frescos, láminas de alga nori tostada, cebolleta finamente rebanada, aceite de chile (rayu)"
+   ],
+   "steps": [
+    "Calienta 2 cucharadas de aceite de sésamo tostado en una olla pesada para sopa a fuego medio. Saltea el ajo picado, el jengibre rallado y el cerdo molido durante 4 minutos, hasta que la carne esté bien dorada.",
+    "Agrega la pasta de miso roja y blanca mezclada, el mirin, la salsa de soja y las semillas de sésamo molidas. Saltea constantemente a fuego bajo durante 2 minutos, para que la base de miso se caramelice en un tare fragante.",
+    "Vierte el caldo caliente de pollo y dashi, batiendo bien para disolver por completo la pasta de miso. Lleva a un hervor suave durante 15 minutos, para que todas las notas umami se unan.",
+    "En una olla separada con agua hirviendo rápidamente, cocina los fideos ramen frescos según las instrucciones del paquete (unos 90 segundos a 2 minutos para una textura firme al dente). Escurre enérgicamente.",
+    "Divide el caldo de miso bien caliente en partes iguales entre 4 cuencos profundos de ramen, luego incorpora suavemente los fideos elásticos cocidos.",
+    "Coloca las coberturas: rebanadas tiernas de chashu, huevo ramen cremoso por la mitad, maíz dulce con mantequilla, menma crujiente, brotes de soja frescos y cebolleta rebanada. Coloca una lámina cuadrada de nori en el borde y rocía con aceite de chile rayu."
+   ],
+   "tip": "Nunca dejes que el caldo de miso hierva fuerte después de agregar la pasta de miso. Hervir destruye los delicados probióticos aromáticos y los matizados sabores umami del miso japonés fermentado.",
+   "notes": [
+    "Cocina los huesos y los aromáticos a fuego lento sin hervir fuerte para lograr un caldo claro e intensamente gelatinoso.",
+    "Hierve los fideos frescos por separado en agua hirviendo simple y escúrrelos bien antes de agregarlos al caldo caliente sazonado.",
+    "Calienta los cuencos para servir con agua caliente antes de armar, para que la sopa bien caliente se mantenga caliente hasta la última cucharada."
+   ],
+   "mistakes": [
+    "Cocinar los fideos directamente en el caldo de la sopa; el exceso de almidón vuelve el caldo turbio y pesado.",
+    "Dejar los fideos cocidos en el caldo esperando para servirse, lo que hace que se hinchen y se pongan blandos."
+   ],
+   "variations": [
+    "Toque picante de chile: rocía aceite de ajo y chile sazonado o rayu sobre el cuenco en la mesa.",
+    "Caldo vegetariano: hierve cebollas tostadas, jengibre, champiñones shiitake secos y kombu para una rica alternativa vegetariana."
+   ],
+   "storage": "Guarda siempre el caldo colado y los fideos cocidos en recipientes separados en el refrigerador hasta por 3 días. Lleva el caldo a un hervor fuerte y viértelo sobre los fideos recién calentados.",
+   "faq": [
+    [
+     "¿Puedo usar fideos ramen comprados en la tienda en lugar de fideos frescos?",
+     "¡Sí! Los buenos fideos ramen japoneses secos o los fideos ramen frescos congelados funcionan bien. Solo evita los fideos instantáneos ondulados fritos en bloque si quieres una textura auténtica."
+    ],
+    [
+     "¿Cuál es la diferencia entre el miso rojo y el blanco para el ramen?",
+     "El miso blanco (Shiromiso) es suave, ligeramente dulce y cremoso. El miso rojo (Akamiso) se fermenta más tiempo, así que es salado y pungente. Mezclar ambos te da la mejor profundidad de sabor."
+    ],
+    [
+     "¿Puedo hacer ramen de miso vegetariano o vegano?",
+     "¡Fácilmente! Cambia el caldo de pollo/cerdo por un rico caldo dashi de alga kombu y champiñones shiitake secos, y cúbrelo con tofu firme sellado en sartén y champiñones ostra rey."
+    ],
+    [
+     "¿Cómo hago el huevo ramen con yema cremosa (ajitsuke tamago)?",
+     "Hierve huevos grandes directamente del refrigerador durante exactamente 6 minutos y 30 segundos. Sumérgelos en agua con hielo, pélalos suavemente y marínalos en una mezcla de salsa de soja, mirin y agua durante 4 a 12 horas."
+    ],
+    [
+     "¿Por qué no debería hervir la sopa de miso después de agregar la pasta de miso?",
+     "Hervir quema las delicadas enzimas probióticas de la pasta de miso fermentada, y el caldo se separa. Pierdes esa sensación aterciopelada en boca y el aroma fresco."
+    ],
+    [
+     "¿Cuánto tiempo se mantiene fresco el caldo de ramen casero?",
+     "El caldo colado se conserva en un recipiente hermético en el refrigerador hasta por 4 días, o congelado hasta por 3 meses, sin pérdida de sabor."
+    ]
+   ]
+  },
+  "fr": {
+   "intro": "Envie d'un vrai ramen miso japonais fait maison ? Ce ramen maison authentique style Sapporo a un bouillon dashi de porc et de poulet profondément savoureux, riche en umami, fouetté avec de la pâte de miso de soja fermentée rouge et blanche, de l'huile de sésame grillée et de l'ail. Il est chargé de nouilles ramen fraîches et élastiques et de garnitures traditionnelles, dont du chashu de poitrine de porc fondant en bouche, des œufs marinés au soja au jaune crémeux (ajitsuke tamago), des pousses de bambou menma croquantes et du maïs doux au beurre. La vraie qualité d'un restaurant de ramen de Tokyo, directement à votre table.",
+   "ing": [
+    "Nouilles ramen fraîches (frisées chijire-men) 4 portions (600g)",
+    "Bouillon riche d'os de poulet et de porc (ou bouillon dashi) 6 tasses (1.5 litres)",
+    "Pâte de miso fermentée japonaise rouge (Akamiso) et blanche (Shiromiso) mélangée 0.5 tasse (120g)",
+    "Porc haché ou poitrine de porc chashu tendre finement tranchée 300g (10 oz)",
+    "Huile de sésame grillée 2 cuillères à soupe, mirin japonais 2 cuillères à soupe, sauce soja (shoyu) 1.5 cuillères à soupe",
+    "Ail émincé 4 gousses, gingembre frais râpé 1 cuillère à soupe",
+    "Graines de sésame blanc grillées et moulues 2 cuillères à soupe",
+    "Garnitures : 4 œufs ramen mollets (ajitsuke tamago) coupés en deux, grains de maïs doux 0.5 tasse avec du beurre",
+    "Décoration : menma croquant (pousses de bambou fermentées), germes de soja frais, feuilles d'algue nori grillée, oignons verts finement tranchés, huile de piment (rayu)"
+   ],
+   "steps": [
+    "Faites chauffer 2 cuillères à soupe d'huile de sésame grillée dans une marmite lourde à feu moyen. Faites revenir l'ail émincé, le gingembre râpé et le porc haché pendant 4 minutes, jusqu'à ce que la viande soit bien dorée.",
+    "Ajoutez la pâte de miso rouge et blanche mélangée, le mirin, la sauce soja et les graines de sésame moulues. Faites revenir constamment à feu doux pendant 2 minutes, pour que la base de miso caramélise en un tare parfumé.",
+    "Versez le bouillon chaud de poulet et de dashi en fouettant bien pour dissoudre complètement la pâte de miso. Portez à frémissement doux pendant 15 minutes, pour que toutes les notes umami se marient.",
+    "Dans une casserole séparée d'eau bouillante à gros bouillons, cuisez les nouilles ramen fraîches selon les instructions du paquet (environ 90 secondes à 2 minutes pour une texture ferme al dente). Égouttez énergiquement.",
+    "Répartissez le bouillon de miso bien chaud à parts égales dans 4 bols à ramen profonds, puis incorporez délicatement les nouilles élastiques cuites.",
+    "Disposez les garnitures : tranches de chashu tendre, œuf ramen crémeux coupé en deux, maïs doux au beurre, menma croquant, germes de soja frais et oignons verts tranchés. Glissez une feuille de nori carrée sur le bord et arrosez d'huile de piment rayu."
+   ],
+   "tip": "Ne laissez jamais le bouillon de miso bouillir fort après l'ajout de la pâte de miso. L'ébullition détruit les délicats probiotiques aromatiques et les saveurs umami nuancées du miso japonais fermenté.",
+   "notes": [
+    "Laissez mijoter les os et les aromates doucement sans bouillir fort pour obtenir un bouillon clair et intensément gélatineux.",
+    "Faites bouillir les nouilles fraîches séparément dans de l'eau bouillante simple et égouttez-les soigneusement avant de les ajouter au bouillon chaud assaisonné.",
+    "Réchauffez vos bols de service avec de l'eau chaude avant l'assemblage pour que la soupe bien chaude reste chaude jusqu'à la dernière cuillerée."
+   ],
+   "mistakes": [
+    "Cuire les nouilles directement dans le bouillon de la soupe ; l'excès d'amidon rend le bouillon trouble et lourd.",
+    "Laisser les nouilles cuites dans le bouillon en attendant d'être servies, ce qui les fait gonfler et ramollir."
+   ],
+   "variations": [
+    "Touche pimentée : arrosez le bol à table d'huile d'ail et de piment assaisonnée ou de rayu.",
+    "Bouillon végétarien : faites mijoter des oignons grillés, du gingembre, des champignons shiitake séchés et du kombu pour une riche alternative végétarienne."
+   ],
+   "storage": "Conservez toujours le bouillon filtré et les nouilles cuites dans des récipients séparés au réfrigérateur jusqu'à 3 jours. Portez le bouillon à ébullition franche et versez-le sur les nouilles fraîchement réchauffées.",
+   "faq": [
+    [
+     "Puis-je utiliser des nouilles ramen du commerce au lieu de nouilles fraîches ?",
+     "Oui ! De bonnes nouilles ramen japonaises séchées ou des nouilles ramen fraîches surgelées conviennent bien. Évitez simplement les nouilles instantanées ondulées frites en bloc si vous voulez une texture authentique."
+    ],
+    [
+     "Quelle est la différence entre le miso rouge et le miso blanc pour le ramen ?",
+     "Le miso blanc (Shiromiso) est doux, légèrement sucré et crémeux. Le miso rouge (Akamiso) est fermenté plus longtemps, il est donc salé et piquant. Mélanger les deux donne la meilleure profondeur de saveur."
+    ],
+    [
+     "Puis-je faire un ramen miso végétarien ou végan ?",
+     "Facilement ! Remplacez le bouillon de poulet/porc par un riche bouillon dashi d'algue kombu et de champignons shiitake séchés, et garnissez de tofu ferme poêlé et de champignons pleurotes royaux."
+    ],
+    [
+     "Comment faire l'œuf ramen au jaune crémeux (ajitsuke tamago) ?",
+     "Faites bouillir de gros œufs sortant directement du réfrigérateur pendant exactement 6 minutes et 30 secondes. Plongez-les dans de l'eau glacée, écalez-les délicatement et faites-les mariner dans un mélange de sauce soja, de mirin et d'eau pendant 4 à 12 heures."
+    ],
+    [
+     "Pourquoi ne devrais-je pas faire bouillir la soupe miso après avoir ajouté la pâte de miso ?",
+     "L'ébullition brûle les délicates enzymes probiotiques de la pâte de miso fermentée, et le bouillon se sépare. Vous perdez cette sensation veloutée en bouche et l'arôme frais."
+    ],
+    [
+     "Combien de temps le bouillon de ramen maison reste-t-il frais ?",
+     "Le bouillon filtré se conserve dans un récipient hermétique au réfrigérateur jusqu'à 4 jours, ou congelé jusqu'à 3 mois, sans perte de saveur."
+    ]
+   ]
+  },
+  "ar": {
+   "intro": "هل تشتهي رامن ميسو ياباني أصيل مصنوع من الصفر؟ هذا الرامن المنزلي الأصيل على طريقة سابورو له مرق داشي لحم خنزير ودجاج غني بالنكهة والأومامي، يُخفق مع معجون ميسو فول الصويا المخمر الأحمر والأبيض وزيت السمسم المحمص والثوم. إنه محمّل بنودلز رامن طازجة مطاطية وإضافات تقليدية، تشمل بطن لحم الخنزير تشاشو الذائب في الفم، وبيضًا متبلًا بالصويا بقوام كريمي (أجيتسوكي تاماغو)، وبراعم خيزران مينما المقرمشة، وذرة حلوة بالزبدة. جودة متجر رامن طوكيو الحقيقية، مباشرة إلى مائدتك.",
+   "ing": [
+    "نودلز رامن طازجة (مجعدة تشيجيري-مين) 4 حصص (600g)",
+    "مرق عظام دجاج ولحم خنزير غني (أو مرق داشي) 6 أكواب (1.5 لتر)",
+    "معجون ميسو ياباني مخمر أحمر (أكاميسو) وأبيض (شيروميسو) ممزوج 0.5 كوب (120g)",
+    "لحم خنزير مفروم أو بطن لحم خنزير تشاشو طري مقطع شرائح رفيعة 300g (10 oz)",
+    "زيت سمسم محمص 2 ملعقة كبيرة، ميرين ياباني 2 ملعقة كبيرة، صلصة صويا (شويو) 1.5 ملعقة كبيرة",
+    "ثوم مفروم 4 فصوص، زنجبيل طازج مبشور 1 ملعقة كبيرة",
+    "بذور سمسم أبيض محمصة مطحونة 2 ملعقة كبيرة",
+    "الإضافات: 4 بيضات رامن مسلوقة طرية (أجيتسوكي تاماغو) مقطعة أنصافًا، حبوب ذرة حلوة 0.5 كوب مع زبدة",
+    "للتزيين: مينما مقرمش (براعم خيزران مخمرة)، براعم فاصوليا طازجة، رقائق أعشاب نوري محمصة، بصل أخضر مقطع رفيعًا، زيت فلفل حار (رايو)"
+   ],
+   "steps": [
+    "سخّن 2 ملعقة كبيرة من زيت السمسم المحمص في قدر حساء ثقيل على نار متوسطة. قلّب الثوم المفروم والزنجبيل المبشور ولحم الخنزير المفروم لمدة 4 دقائق حتى يتحمر اللحم جيدًا.",
+    "أضف معجون الميسو الأحمر والأبيض الممزوج والميرين وصلصة الصويا وبذور السمسم المطحونة. قلّب باستمرار على نار هادئة لمدة 2 دقيقة حتى تتكرمل قاعدة الميسو إلى تاري عطري.",
+    "اسكب مرق الدجاج والداشي الدافئ مع الخفق جيدًا لإذابة معجون الميسو تمامًا. اتركه يغلي بهدوء لمدة 15 دقيقة حتى تتجانس كل نكهات الأومامي.",
+    "في قدر منفصل من الماء المغلي بسرعة، اطهِ نودلز الرامن الطازجة حسب تعليمات العبوة (حوالي 90 ثانية إلى 2 دقيقة لقوام متماسك ألدينتي). صفِّها بقوة.",
+    "قسّم مرق الميسو الساخن جدًا بالتساوي بين 4 أوعية رامن عميقة، ثم أضف النودلز المطاطية المطهوة بلطف.",
+    "رتّب الإضافات: شرائح تشاشو الطرية، بيضة رامن كريمية مقطعة نصفين، ذرة حلوة بالزبدة، مينما مقرمش، براعم فاصوليا طازجة وبصل أخضر مقطع. ضع رقاقة نوري مربعة على الحافة ورشّ زيت الفلفل رايو."
+   ],
+   "tip": "لا تدع مرق الميسو يغلي بقوة أبدًا بعد إضافة معجون الميسو. فالغليان يدمر البروبيوتيك العطرية الرقيقة ونكهات الأومامي الدقيقة للميسو الياباني المخمر.",
+   "notes": [
+    "اطهِ العظام والعطريات على نار هادئة دون غليان قوي للحصول على مرق صافٍ جيلاتيني مكثف.",
+    "اسلق النودلز الطازجة بشكل منفصل في ماء مغلي بسيط وصفِّها جيدًا قبل إضافتها إلى المرق المتبل الساخن.",
+    "سخّن أوعية التقديم بالماء الساخن قبل التجميع حتى يبقى الحساء الساخن جدًا ساخنًا حتى آخر ملعقة."
+   ],
+   "mistakes": [
+    "طهي النودلز مباشرة في مرق الحساء؛ فالنشا الزائد يجعل المرق عكرًا وثقيلًا.",
+    "ترك النودلز المطهوة في المرق بانتظار التقديم، مما يجعلها تنتفخ وتصبح طرية جدًا."
+   ],
+   "variations": [
+    "نكهة فلفل حار: رشّ زيت الثوم والفلفل المتبل أو الرايو فوق الوعاء على المائدة.",
+    "مرق نباتي: اسلق البصل المحمّر والزنجبيل وفطر شيتاكي المجفف والكومبو لبديل نباتي غني."
+   ],
+   "storage": "احفظ دائمًا المرق المصفى والنودلز المطهوة في أوعية منفصلة في الثلاجة لمدة تصل إلى 3 أيام. أعد المرق إلى غليان قوي واسكبه فوق النودلز المسخنة حديثًا.",
+   "faq": [
+    [
+     "هل يمكنني استخدام نودلز رامن جاهزة من المتجر بدلًا من النودلز الطازجة؟",
+     "نعم! نودلز الرامن اليابانية المجففة الجيدة أو نودلز الرامن الطازجة المجمدة تعمل جيدًا. فقط تجنب نودلز القالب المموجة المقلية الفورية إذا كنت تريد قوامًا أصيلًا."
+    ],
+    [
+     "ما الفرق بين الميسو الأحمر والأبيض للرامن؟",
+     "الميسو الأبيض (شيروميسو) خفيف وحلو قليلًا وكريمي. الميسو الأحمر (أكاميسو) يُخمّر لفترة أطول، لذا فهو مالح ولاذع. مزج الاثنين يمنحك أفضل عمق نكهة."
+    ],
+    [
+     "هل يمكنني عمل رامن ميسو نباتي أو نباتي صرف؟",
+     "بسهولة! استبدل مرق الدجاج/لحم الخنزير بمرق داشي غني من أعشاب كومبو وفطر شيتاكي المجفف، وضع فوقه توفو صلب محمّر في المقلاة وفطر المحار الملكي."
+    ],
+    [
+     "كيف أصنع بيضة الرامن ذات القوام الكريمي (أجيتسوكي تاماغو)؟",
+     "اسلق البيض الكبير مباشرة من الثلاجة لمدة 6 دقائق و30 ثانية بالضبط. اغمره في ماء مثلج، وقشّره بلطف، وانقعه في خليط من صلصة الصويا والميرين والماء لمدة 4 إلى 12 ساعة."
+    ],
+    [
+     "لماذا لا ينبغي أن أغلي حساء الميسو بعد إضافة معجون الميسو؟",
+     "الغليان يحرق الإنزيمات البروبيوتيك الرقيقة في معجون الميسو المخمر، وينفصل المرق. تخسر ذلك الإحساس المخملي في الفم والرائحة الطازجة."
+    ],
+    [
+     "كم يبقى مرق الرامن المنزلي طازجًا؟",
+     "يبقى المرق المصفى في وعاء محكم الإغلاق في الثلاجة لمدة تصل إلى 4 أيام، أو مجمدًا لمدة تصل إلى 3 أشهر، دون فقدان النكهة."
+    ]
+   ]
+  },
+  "pt": {
+   "intro": "Com vontade de um ramen de miso japonês de verdade feito do zero? Este ramen caseiro autêntico estilo Sapporo tem um caldo dashi de porco e frango profundamente saboroso, rico em umami, batido com pasta de miso de soja fermentada vermelha e branca, óleo de gergelim torrado e alho. É carregado de macarrão ramen fresco e elástico e coberturas tradicionais, incluindo panceta de porco chashu que derrete na boca, ovos marinados em shoyu com gema cremosa (ajitsuke tamago), brotos de bambu menma crocantes e milho doce amanteigado. Qualidade real de loja de ramen de Tóquio, direto para sua mesa.",
+   "ing": [
+    "Macarrão ramen fresco (ondulado chijire-men) 4 porções (600g)",
+    "Caldo rico de ossos de frango e porco (ou caldo dashi) 6 xícaras (1.5 litros)",
+    "Pasta de miso fermentada japonesa vermelha (Akamiso) e branca (Shiromiso) misturada 0.5 xícara (120g)",
+    "Porco moído ou panceta de porco chashu macia fatiada fina 300g (10 oz)",
+    "Óleo de gergelim torrado 2 colheres de sopa, mirin japonês 2 colheres de sopa, molho de soja (shoyu) 1.5 colheres de sopa",
+    "Alho picado 4 dentes, gengibre fresco ralado 1 colher de sopa",
+    "Sementes de gergelim branco torradas e moídas 2 colheres de sopa",
+    "Coberturas: 4 ovos de ramen cozidos moles (ajitsuke tamago) cortados ao meio, grãos de milho doce 0.5 xícara com manteiga",
+    "Guarnição: menma crocante (brotos de bambu fermentados), brotos de feijão frescos, folhas de alga nori torrada, cebolinha fatiada fina, óleo de pimenta (rayu)"
+   ],
+   "steps": [
+    "Aqueça 2 colheres de sopa de óleo de gergelim torrado em uma panela pesada de sopa em fogo médio. Refogue o alho picado, o gengibre ralado e o porco moído por 4 minutos, até a carne dourar bem.",
+    "Adicione a pasta de miso vermelha e branca misturada, o mirin, o molho de soja e as sementes de gergelim moídas. Refogue constantemente em fogo baixo por 2 minutos, para a base de miso caramelizar em um tare perfumado.",
+    "Despeje o caldo quente de frango e dashi, batendo bem para dissolver completamente a pasta de miso. Leve a uma fervura suave por 15 minutos, para todas as notas umami se juntarem.",
+    "Em uma panela separada de água fervendo rapidamente, cozinhe o macarrão ramen fresco conforme as instruções da embalagem (cerca de 90 segundos a 2 minutos para uma textura firme al dente). Escorra vigorosamente.",
+    "Divida o caldo de miso fervendo igualmente entre 4 tigelas fundas de ramen, depois dobre suavemente o macarrão elástico cozido.",
+    "Arrume as coberturas: fatias macias de chashu, ovo de ramen cremoso cortado ao meio, milho doce amanteigado, menma crocante, brotos de feijão frescos e cebolinha fatiada. Coloque uma folha quadrada de nori na borda e regue com óleo de pimenta rayu."
+   ],
+   "tip": "Nunca deixe o caldo de miso ferver forte depois que a pasta de miso entrar. Ferver destrói os delicados probióticos aromáticos e os sabores umami sutis do miso japonês fermentado.",
+   "notes": [
+    "Cozinhe ossos e aromáticos em fogo baixo e lento sem ferver forte para obter um caldo claro e intensamente gelatinoso.",
+    "Ferva o macarrão fresco separadamente em água fervente simples e escorra bem antes de adicionar ao caldo quente temperado.",
+    "Aqueça suas tigelas de servir com água quente antes de montar para que a sopa fervendo fique quente até a última colherada."
+   ],
+   "mistakes": [
+    "Cozinhar o macarrão diretamente no caldo da sopa; o excesso de amido deixa o caldo turvo e pesado.",
+    "Deixar o macarrão cozido no caldo esperando para ser servido, fazendo-o inchar e ficar encharcado."
+   ],
+   "variations": [
+    "Toque picante de pimenta: regue óleo de alho e pimenta temperado ou rayu sobre a tigela à mesa.",
+    "Caldo vegetariano: ferva cebolas tostadas, gengibre, cogumelos shiitake secos e kombu para uma rica alternativa vegetariana."
+   ],
+   "storage": "Guarde sempre o caldo coado e o macarrão cozido em recipientes separados na geladeira por até 3 dias. Leve o caldo a uma fervura forte e despeje sobre o macarrão recém-aquecido.",
+   "faq": [
+    [
+     "Posso usar macarrão ramen comprado pronto em vez de macarrão fresco?",
+     "Sim! Bons macarrões ramen japoneses secos ou macarrões ramen frescos congelados funcionam bem. Só evite os macarrões instantâneos ondulados fritos em bloco se quiser textura autêntica."
+    ],
+    [
+     "Qual é a diferença entre miso vermelho e branco para ramen?",
+     "O miso branco (Shiromiso) é suave, levemente doce e cremoso. O miso vermelho (Akamiso) é fermentado por mais tempo, então é salgado e pungente. Misturar os dois dá a melhor profundidade de sabor."
+    ],
+    [
+     "Posso fazer ramen de miso vegetariano ou vegano?",
+     "Facilmente! Troque o caldo de frango/porco por um rico caldo dashi de alga kombu e cogumelos shiitake secos, e cubra com tofu firme selado na frigideira e cogumelos ostra-rei."
+    ],
+    [
+     "Como faço o ovo de ramen com gema cremosa (ajitsuke tamago)?",
+     "Ferva ovos grandes direto da geladeira por exatamente 6 minutos e 30 segundos. Mergulhe-os em água gelada, descasque suavemente e marine em uma mistura de molho de soja, mirin e água por 4 a 12 horas."
+    ],
+    [
+     "Por que não devo ferver a sopa de miso depois de adicionar a pasta de miso?",
+     "Ferver queima as delicadas enzimas probióticas da pasta de miso fermentada, e o caldo se separa. Você perde aquela sensação aveludada na boca e o aroma fresco."
+    ],
+    [
+     "Quanto tempo o caldo de ramen caseiro fica fresco?",
+     "O caldo coado dura em recipiente hermético na geladeira por até 4 dias, ou congelado por até 3 meses, sem perda de sabor."
+    ]
+   ]
+  },
+  "rus": {
+   "intro": "Хочется настоящего японского мисо-рамэна, приготовленного с нуля? Этот аутентичный домашний рамэн в стиле Саппоро имеет глубокий по вкусу, богатый умами бульон даси из свинины и курицы, взбитый с красной и белой ферментированной соевой пастой мисо, поджаренным кунжутным маслом и чесноком. Он наполнен упругой свежей лапшой рамэн и традиционными топпингами, включая тающую во рту свиную грудинку тясю, яйца адзицукэ тамаго с кремовым желтком, маринованные в соевом соусе, хрустящие побеги бамбука мэмма и сладкую кукурузу со сливочным маслом. Настоящее качество токийского рамэн-ресторана — прямо к вашему столу.",
+   "ing": [
+    "Свежая лапша рамэн (кудрявая тидзирэ-мэн) 4 порции (600g)",
+    "Насыщенный бульон из куриных и свиных костей (или бульон даси) 6 стаканов (1.5 литра)",
+    "Японская красная (акамисо) и белая (сиромисо) ферментированная паста мисо, смешанная 0.5 стакана (120g)",
+    "Свиной фарш или тонко нарезанная нежная свиная грудинка тясю 300g (10 oz)",
+    "Поджаренное кунжутное масло 2 ст. л., японский мирин 2 ст. л., соевый соус (сёю) 1.5 ст. л.",
+    "Измельчённый чеснок 4 зубчика, тёртый свежий имбирь 1 ст. л.",
+    "Молотые поджаренные семена белого кунжута 2 ст. л.",
+    "Топпинги: 4 яйца рамэн всмятку (адзицукэ тамаго), разрезанные пополам, зёрна сладкой кукурузы 0.5 стакана со сливочным маслом",
+    "Украшение: хрустящая мэмма (ферментированные побеги бамбука), свежие ростки фасоли, листы поджаренных водорослей нори, тонко нарезанный зелёный лук, масло чили (раю)"
+   ],
+   "steps": [
+    "Разогрейте 2 ст. л. поджаренного кунжутного масла в тяжёлой кастрюле на среднем огне. Обжаривайте измельчённый чеснок, тёртый имбирь и свиной фарш 4 минуты, пока мясо хорошо не подрумянится.",
+    "Добавьте смешанную красную и белую пасту мисо, мирин, соевый соус и молотый кунжут. Постоянно помешивая, обжаривайте на слабом огне 2 минуты, чтобы основа мисо карамелизовалась в ароматный тарэ.",
+    "Влейте тёплый куриный бульон и даси, хорошо взбивая, чтобы полностью растворить пасту мисо. Доведите до лёгкого кипения на 15 минут, чтобы все ноты умами соединились.",
+    "В отдельной кастрюле с быстро кипящей водой отварите свежую лапшу рамэн по инструкции на упаковке (около 90 секунд до 2 минут для плотной текстуры аль денте). Энергично откиньте на дуршлаг.",
+    "Разделите кипящий бульон мисо поровну между 4 глубокими чашами для рамэна, затем аккуратно добавьте отваренную упругую лапшу.",
+    "Разложите топпинги: нежные ломтики тясю, разрезанное пополам кремовое яйцо рамэн, сладкую кукурузу со сливочным маслом, хрустящую мэмму, свежие ростки фасоли и нарезанный зелёный лук. Положите квадратный лист нори на край и сбрызните маслом чили раю."
+   ],
+   "tip": "Никогда не давайте бульону мисо сильно кипеть после добавления пасты мисо. Кипячение разрушает нежные ароматные пробиотики и тонкие вкусы умами ферментированного японского мисо.",
+   "notes": [
+    "Томите кости и ароматические ингредиенты на слабом огне без сильного кипения, чтобы получить прозрачный, интенсивно желеобразный бульон.",
+    "Отваривайте свежую лапшу отдельно в обычной кипящей воде и тщательно откидывайте на дуршлаг перед добавлением в горячий приправленный бульон.",
+    "Согрейте сервировочные чаши горячей водой перед сборкой, чтобы кипящий суп оставался горячим до последней ложки."
+   ],
+   "mistakes": [
+    "Готовить лапшу прямо в бульоне супа; избыток крахмала делает бульон мутным и тяжёлым.",
+    "Оставлять отваренную лапшу в бульоне в ожидании подачи, из-за чего она разбухает и становится мягкой."
+   ],
+   "variations": [
+    "Острый акцент чили: сбрызните чашу за столом приправленным маслом с чесноком и чили или раю.",
+    "Вегетарианский бульон: отварите поджаренный лук, имбирь, сушёные грибы шиитаке и комбу для насыщенной вегетарианской альтернативы."
+   ],
+   "storage": "Всегда храните процеженный бульон и отваренную лапшу в отдельных контейнерах в холодильнике до 3 дней. Доведите бульон до сильного кипения и залейте им свежеподогретую лапшу.",
+   "faq": [
+    [
+     "Можно ли использовать покупную лапшу рамэн вместо свежей?",
+     "Да! Хорошая сушёная японская лапша рамэн или замороженная свежая лапша рамэн отлично подходят. Просто избегайте лапши быстрого приготовления волнистыми жареными брикетами, если хотите аутентичную текстуру."
+    ],
+    [
+     "В чём разница между красным и белым мисо для рамэна?",
+     "Белое мисо (сиромисо) мягкое, слегка сладкое и сливочное. Красное мисо (акамисо) ферментируется дольше, поэтому оно солёное и резкое. Смешивание обоих даёт лучшую глубину вкуса."
+    ],
+    [
+     "Можно ли сделать вегетарианский или веганский мисо-рамэн?",
+     "Легко! Замените куриный/свиной бульон насыщенным бульоном даси из водорослей комбу и сушёных грибов шиитаке и украсьте обжаренным плотным тофу и королевскими вёшенками."
+    ],
+    [
+     "Как сделать яйцо рамэн с кремовым желтком (адзицукэ тамаго)?",
+     "Варите крупные яйца прямо из холодильника ровно 6 минут и 30 секунд. Опустите их в ледяную воду, аккуратно очистите и маринуйте в смеси соевого соуса, мирина и воды 4-12 часов."
+    ],
+    [
+     "Почему нельзя кипятить суп мисо после добавления пасты мисо?",
+     "Кипячение сжигает нежные пробиотические ферменты в ферментированной пасте мисо, и бульон расслаивается. Вы теряете бархатистое ощущение во рту и свежий аромат."
+    ],
+    [
+     "Как долго домашний бульон рамэн остаётся свежим?",
+     "Процеженный бульон хранится в герметичном контейнере в холодильнике до 4 дней или в замороженном виде до 3 месяцев без потери вкуса."
+    ]
+   ]
+  },
+  "zh": {
+   "intro": "想吃从零开始做的正宗日式味噌拉面吗？这款正宗的札幌风味自制拉面拥有风味深邃、鲜味浓郁的猪肉鸡肉高汤，加入红白发酵大豆味噌酱、烤芝麻油和大蒜搅打而成。里面有弹牙的新鲜拉面和传统配料，包括入口即化的叉烧五花肉、流心酱油腌蛋（味付玉子）、脆嫩的发酵竹笋（menma）和香甜的黄油玉米。真正的东京拉面店品质，直达您的餐桌。",
+   "ing": [
+    "新鲜拉面（卷曲的 chijire-men）4 份 (600g)",
+    "浓郁的鸡骨猪骨高汤（或 dashi 高汤）6 杯 (1.5 升)",
+    "日式红味噌（Akamiso）和白味噌（Shiromiso）发酵味噌酱混合 0.5 杯 (120g)",
+    "猪肉末或切薄片的嫩叉烧五花肉 300g (10 oz)",
+    "烤芝麻油 2 汤匙，日式味醂 2 汤匙，酱油（shoyu）1.5 汤匙",
+    "蒜末 4 瓣，新鲜姜蓉 1 汤匙",
+    "烤白芝麻磨碎 2 汤匙",
+    "配料：4 个切半的半熟拉面蛋（味付玉子），甜玉米粒 0.5 杯配黄油",
+    "装饰：脆嫩的 menma（发酵竹笋）、新鲜豆芽、烤海苔片、切细的葱花、辣椒油（rayu）"
+   ],
+   "steps": [
+    "在厚底汤锅中用中火加热 2 汤匙烤芝麻油。将蒜末、姜蓉和猪肉末炒 4 分钟，直到肉漂亮地上色。",
+    "加入混合的红白味噌酱、味醂、酱油和芝麻碎。在小火上不断翻炒 2 分钟，使味噌底料焦糖化成芳香的 tare。",
+    "倒入温热的鸡肉 dashi 高汤，充分搅打使味噌酱完全溶解。保持微沸 15 分钟，让所有鲜味融合。",
+    "在另一锅快速沸腾的水中，按包装说明煮新鲜拉面（约 90 秒到 2 分钟，达到筋道 al dente 的口感）。用力沥干。",
+    "将滚烫的味噌汤平均分入 4 个深拉面碗中，然后轻轻放入煮好的弹牙面条。",
+    "摆放配料：嫩叉烧片、切半的流心拉面蛋、黄油甜玉米、脆嫩 menma、新鲜豆芽和葱花。在碗边放一片方形海苔，淋上 rayu 辣椒油。"
+   ],
+   "tip": "加入味噌酱后，切勿让味噌汤大火沸腾。沸腾会破坏发酵日式味噌中细腻的芳香益生菌和细腻的鲜味。",
+   "notes": [
+    "用小火慢炖骨头和香料，不要大火沸腾，以获得清澈、胶质浓郁的高汤。",
+    "将新鲜面条在清水中单独煮，加入热的调味汤之前彻底沥干。",
+    "组装前用热水温热上桌碗，使滚烫的汤保持热度直到最后一勺。"
+   ],
+   "mistakes": [
+    "直接在汤里煮面条；多余的淀粉使汤变浑浊浓稠。",
+    "让煮好的面条在汤里等着上桌，导致它们膨胀变软。"
+   ],
+   "variations": [
+    "香辣刺激：在餐桌上往碗里淋调味蒜蓉辣椒油或 rayu。",
+    "素食高汤：煮烤洋葱、姜、干香菇和昆布，制作浓郁的素食替代品。"
+   ],
+   "storage": "始终将滤好的高汤和煮好的面条分开放在冰箱的容器中保存 3 天。将高汤煮至大沸，浇在刚加热的面条上。",
+   "faq": [
+    [
+     "我可以用商店买的拉面代替新鲜面条吗？",
+     "可以！优质的干日式拉面或冷冻新鲜拉面都很好。如果你想要正宗口感，只需避免方便面那种油炸的波浪面饼。"
+    ],
+    [
+     "拉面用的红味噌和白味噌有什么区别？",
+     "白味噌（Shiromiso）温和、微甜、奶香浓郁。红味噌（Akamiso）发酵时间更长，所以咸而辛辣。两者混合能给你最好的风味深度。"
+    ],
+    [
+     "我可以做素食或纯素味噌拉面吗？",
+     "很容易！用浓郁的昆布和干香菇 dashi 高汤代替鸡肉/猪肉高汤，上面放煎过的老豆腐和杏鲍菇。"
+    ],
+    [
+     "我怎么做流心拉面蛋（味付玉子）？",
+     "将大鸡蛋直接从冰箱取出煮恰好 6 分钟 30 秒。放入冰水中，轻轻剥壳，在酱油、味醂和水的混合物中腌制 4 到 12 小时。"
+    ],
+    [
+     "为什么加入味噌酱后不应该煮味噌汤？",
+     "沸腾会烧焦发酵味噌酱中细腻的益生菌酶，高汤会分离。你会失去那种天鹅绒般的口感和新鲜香气。"
+    ],
+    [
+     "自制拉面高汤能保鲜多久？",
+     "滤好的高汤在密封容器中冷藏可保存 4 天，或冷冻保存 3 个月，风味不减。"
+    ]
+   ]
+  },
+  "ja": {
+   "intro": "一から作る本格的な日本の味噌ラーメンが食べたいですか？この本格的な札幌スタイルの手作りラーメンは、深い味わいでうま味たっぷりの豚と鶏のだしスープに、赤と白の発酵大豆味噌ペースト、炒りごま油、にんにくを混ぜ合わせたものです。プリプリの生ラーメン麺と伝統的なトッピングがたっぷりで、口の中でとろけるチャーシュー豚バラ、半熟の醤油漬け卵（味付け玉子）、シャキシャキのメンマ、甘いバターコーンが入っています。本物の東京のラーメン店の味を、あなたの食卓に。",
+   "ing": [
+    "生ラーメン麺（ちぢれ麺）4 人前 (600g)",
+    "濃厚な鶏と豚の骨スープ（またはだし汁）6 カップ (1.5 リットル)",
+    "日本の赤味噌（赤味噌）と白味噌（白味噌）の発酵味噌ペーストを混ぜたもの 0.5 カップ (120g)",
+    "豚ひき肉または薄切りの柔らかいチャーシュー豚バラ 300g (10 oz)",
+    "炒りごま油 大さじ 2、日本のみりん 大さじ 2、醤油 大さじ 1.5",
+    "みじん切りにんにく 4 片、すりおろし生姜 大さじ 1",
+    "炒り白ごまをすりつぶしたもの 大さじ 2",
+    "トッピング：半分に切った半熟ラーメン卵（味付け玉子）4 個、バターをのせたスイートコーン粒 0.5 カップ",
+    "飾り：シャキシャキのメンマ（発酵竹の子）、新鮮なもやし、焼き海苔、細切り青ねぎ、ラー油"
+   ],
+   "steps": [
+    "重いスープ鍋で中火で炒りごま油大さじ 2 を熱します。みじん切りにんにく、すりおろし生姜、豚ひき肉を 4 分炒め、肉にしっかり焼き色がつくまで炒めます。",
+    "混ぜた赤と白の味噌ペースト、みりん、醤油、すりごまを加えます。弱火で絶えず炒めながら 2 分炒め、味噌ベースを香り高いタレにキャラメル化させます。",
+    "温かい鶏とだしのスープを注ぎ、味噌ペーストが完全に溶けるようによく混ぜます。すべてのうま味がまとまるよう 15 分弱火で煮ます。",
+    "別鍋の勢いよく沸騰したお湯で、生ラーメン麺をパッケージの指示通りに茹でます（しっかりしたアルデンテ食感で約 90 秒〜2 分）。しっかり水気を切ります。",
+    "熱々の味噌スープを 4 つの深いラーメン鉢に均等に分け、茹でたプリプリの麺をそっと入れます。",
+    "トッピングを盛り付けます：柔らかいチャーシューのスライス、半分に切った半熟ラーメン卵、バターコーン、シャキシャキのメンマ、新鮮なもやし、青ねぎ。縁に四角い海苔を差し込み、ラー油をかけます。"
+   ],
+   "tip": "味噌ペーストを入れた後、味噌スープを決して強く沸騰させないでください。沸騰させると、発酵した日本の味噌の繊細な芳香プロバイオティクスと繊細なうま味が壊れてしまいます。",
+   "notes": [
+    "骨と香味野菜を強く沸騰させずに弱火でじっくり煮込み、澄んでいて濃厚にゼラチン質のスープを作ります。",
+    "生麺は普通の沸騰したお湯で別々に茹で、熱い味付けスープに入れる前にしっかり水気を切ります。",
+    "盛り付ける前に器をお湯で温め、熱々のスープが最後の一口まで熱いままになるようにします。"
+   ],
+   "mistakes": [
+    "麺をスープの中で直接茹でること。余分なでんぷんでスープが濁って重くなります。",
+    "茹でた麺をスープに入れたまま提供を待たせること。麺が膨らんで柔らかくなってしまいます。"
+   ],
+   "variations": [
+    "辛いチリのアクセント：食卓で鉢に味付けにんにくチリオイルやラー油をかけます。",
+    "ベジタリアンスープ：焼き玉ねぎ、生姜、乾燥しいたけ、昆布を煮込んで、濃厚なベジタリアン代替品を作ります。"
+   ],
+   "storage": "濾したスープと茹でた麺は常に別々の容器に入れて冷蔵庫で 3 日まで保存します。スープを沸騰させて、温め直した麺に注ぎます。",
+   "faq": [
+    [
+     "生麺の代わりに市販のラーメン麺を使えますか？",
+     "はい！良質な乾燥日本のラーメン麺や冷凍の生ラーメン麺がよく合います。本格的な食感が欲しい場合は、インスタントの波打つ揚げ麺ブロックだけ避けてください。"
+    ],
+    [
+     "ラーメン用の赤味噌と白味噌の違いは何ですか？",
+     "白味噌はマイルドで、少し甘く、クリーミーです。赤味噌は長く発酵しているので、塩辛くて刺激的です。両方を混ぜると最高の味の深みが得られます。"
+    ],
+    [
+     "ベジタリアンやヴィーガンの味噌ラーメンは作れますか？",
+     "簡単です！鶏/豚スープを濃厚な昆布と乾燥しいたけのだしスープに替え、焼いた固めの豆腐とエリンギをのせます。"
+    ],
+    [
+     "半熟のラーメン卵（味付け玉子）はどう作りますか？",
+     "大きな卵を冷蔵庫から直接出して、ちょうど 6 分 30 秒茹でます。氷水に入れ、優しく殻をむき、醤油、みりん、水の混合液に 4〜12 時間漬け込みます。"
+    ],
+    [
+     "味噌ペーストを加えた後、味噌汁を沸騰させてはいけないのはなぜですか？",
+     "沸騰させると発酵味噌ペーストの繊細なプロバイオティクス酵素が焦げて、スープが分離します。あのベルベットのような口当たりと新鮮な香りを失います。"
+    ],
+    [
+     "手作りラーメンスープはどれくらい新鮮さを保ちますか？",
+     "濾したスープは密閉容器に入れて冷蔵庫で 4 日まで、または冷凍で 3 か月まで、味を損なわずに保てます。"
+    ]
+   ]
+  },
+  "de": {
+   "intro": "Lust auf ein richtiges japanisches Miso-Ramen von Grund auf? Dieses authentische hausgemachte Ramen im Sapporo-Stil hat eine tief aromatische, umamireiche Dashi-Brühe aus Schwein und Hähnchen, verquirlt mit roter und weißer fermentierter Sojabohnen-Misopaste, geröstetem Sesamöl und Knoblauch. Es ist beladen mit federnden frischen Ramen-Nudeln und traditionellen Toppings, darunter im Mund zergehender Chashu-Schweinebauch, cremig weiche sojamarinierte Eier (Ajitsuke Tamago), knackige Menma-Bambussprossen und süßer Buttermais. Echte Qualität wie im Tokioter Ramen-Laden, direkt an Ihren Tisch.",
+   "ing": [
+    "Frische Ramen-Nudeln (gewellte Chijire-Men) 4 Portionen (600g)",
+    "Reiche Hähnchen- und Schweineknochenbrühe (oder Dashi-Brühe) 6 Tassen (1.5 Liter)",
+    "Japanische rote (Akamiso) und weiße (Shiromiso) fermentierte Misopaste, gemischt 0.5 Tasse (120g)",
+    "Schweinehack oder fein geschnittener zarter Chashu-Schweinebauch 300g (10 oz)",
+    "Geröstetes Sesamöl 2 EL, japanischer Mirin 2 EL, Sojasauce (Shoyu) 1.5 EL",
+    "Gehackter Knoblauch 4 Zehen, geriebener frischer Ingwer 1 EL",
+    "Geröstete weiße Sesamsamen, gemahlen 2 EL",
+    "Toppings: 4 halbierte weich gekochte Ramen-Eier (Ajitsuke Tamago), süße Maiskörner 0.5 Tasse mit Butter",
+    "Garnitur: knackige Menma (fermentierte Bambussprossen), frische Sojasprossen, geröstete Nori-Algenblätter, fein geschnittene Frühlingszwiebeln, Chiliöl (Rayu)"
+   ],
+   "steps": [
+    "Erhitzen Sie 2 EL geröstetes Sesamöl in einem schweren Suppentopf bei mittlerer Hitze. Braten Sie den gehackten Knoblauch, den geriebenen Ingwer und das Schweinehack 4 Minuten an, bis das Fleisch schön gebräunt ist.",
+    "Fügen Sie die gemischte rote und weiße Misopaste, den Mirin, die Sojasauce und die gemahlenen Sesamsamen hinzu. Braten Sie alles ständig rührend bei schwacher Hitze 2 Minuten an, damit die Misobasis zu einem duftenden Tare karamellisiert.",
+    "Gießen Sie die warme Hähnchen- und Dashi-Brühe hinzu und verquirlen Sie gut, um die Misopaste vollständig aufzulösen. Lassen Sie es 15 Minuten sanft köcheln, damit sich alle Umami-Noten verbinden.",
+    "Kochen Sie die frischen Ramen-Nudeln in einem separaten Topf mit schnell kochendem Wasser nach Packungsanweisung (etwa 90 Sekunden bis 2 Minuten für eine feste Al-dente-Textur). Kräftig abgießen.",
+    "Verteilen Sie die dampfend heiße Misobrühe gleichmäßig auf 4 tiefe Ramen-Schalen und legen Sie dann vorsichtig die gekochten federnden Nudeln hinein.",
+    "Ordnen Sie die Toppings an: zarte Chashu-Scheiben, halbiertes cremiges Ramen-Ei, süßen Buttermais, knackige Menma, frische Sojasprossen und geschnittene Frühlingszwiebeln. Stecken Sie ein quadratisches Nori-Blatt an den Rand und beträufeln Sie es mit Rayu-Chiliöl."
+   ],
+   "tip": "Lassen Sie die Misobrühe nach Zugabe der Misopaste nie stark kochen. Kochen zerstört die empfindlichen aromatischen Probiotika und die nuancierten Umami-Aromen des fermentierten japanischen Miso.",
+   "notes": [
+    "Lassen Sie Knochen und Aromaten langsam bei schwacher Hitze köcheln, ohne stark zu kochen, um eine klare, intensiv gelatineartige Brühe zu erhalten.",
+    "Kochen Sie frische Nudeln separat in einfachem kochendem Wasser und gießen Sie sie gründlich ab, bevor Sie sie in die heiße gewürzte Brühe geben.",
+    "Wärmen Sie Ihre Servierschalen vor dem Anrichten mit heißem Wasser, damit die dampfend heiße Suppe bis zum letzten Löffel heiß bleibt."
+   ],
+   "mistakes": [
+    "Nudeln direkt in der Suppenbrühe zu kochen; überschüssige Stärke macht die Brühe trüb und schwer.",
+    "Gekochte Nudeln in der Brühe auf das Servieren warten zu lassen, wodurch sie aufquellen und matschig werden."
+   ],
+   "variations": [
+    "Scharfer Chili-Kick: Beträufeln Sie die Schale am Tisch mit gewürztem Knoblauch-Chili-Öl oder Rayu.",
+    "Vegetarische Brühe: Kochen Sie geröstete Zwiebeln, Ingwer, getrocknete Shiitake-Pilze und Kombu für eine reiche vegetarische Alternative."
+   ],
+   "storage": "Bewahren Sie abgeseihte Brühe und gekochte Nudeln immer in separaten Behältern im Kühlschrank bis zu 3 Tage auf. Bringen Sie die Brühe zum sprudelnden Kochen und gießen Sie sie über frisch aufgewärmte Nudeln.",
+   "faq": [
+    [
+     "Kann ich gekaufte Ramen-Nudeln statt frischer Nudeln verwenden?",
+     "Ja! Gute getrocknete japanische Ramen-Nudeln oder gefrorene frische Ramen-Nudeln funktionieren gut. Vermeiden Sie nur die instant gewellten frittierten Blocknudeln, wenn Sie authentische Textur möchten."
+    ],
+    [
+     "Was ist der Unterschied zwischen rotem und weißem Miso für Ramen?",
+     "Weißes Miso (Shiromiso) ist mild, leicht süß und cremig. Rotes Miso (Akamiso) wird länger fermentiert, also ist es salzig und scharf. Das Mischen beider gibt die beste Geschmackstiefe."
+    ],
+    [
+     "Kann ich vegetarisches oder veganes Miso-Ramen machen?",
+     "Leicht! Tauschen Sie die Hähnchen-/Schweinebrühe gegen eine reiche Dashi-Brühe aus Kombu-Algen und getrockneten Shiitake-Pilzen und belegen Sie es mit angebratenem festem Tofu und Kräuterseitlingen."
+    ],
+    [
+     "Wie mache ich das cremig weiche Ramen-Ei (Ajitsuke Tamago)?",
+     "Kochen Sie große Eier direkt aus dem Kühlschrank genau 6 Minuten und 30 Sekunden. Tauchen Sie sie in Eiswasser, schälen Sie sie vorsichtig und marinieren Sie sie in einer Mischung aus Sojasauce, Mirin und Wasser 4 bis 12 Stunden."
+    ],
+    [
+     "Warum sollte ich die Misosuppe nach Zugabe der Misopaste nicht kochen?",
+     "Kochen verbrennt die empfindlichen probiotischen Enzyme in der fermentierten Misopaste, und die Brühe trennt sich. Sie verlieren dieses samtige Mundgefühl und das frische Aroma."
+    ],
+    [
+     "Wie lange bleibt hausgemachte Ramen-Brühe frisch?",
+     "Die abgeseihte Brühe hält sich in einem luftdichten Behälter im Kühlschrank bis zu 4 Tage oder gefroren bis zu 3 Monate ohne Geschmacksverlust."
+    ]
+   ]
+  },
+  "tr": {
+   "intro": "Sıfırdan yapılmış düzgün bir Japon miso ramenine canınız mı çekti? Bu otantik Sapporo tarzı ev yapımı ramen, kırmızı ve beyaz fermente soya fasulyesi miso ezmesi, kavrulmuş susam yağı ve sarımsakla çırpılmış, derin lezzetli, umami açısından zengin domuz ve tavuk dashi et suyuna sahiptir. Yay gibi taze ramen erişteleri ve ağızda eriyen chashu domuz göbeği, jölemsi soya marine yumurtaları (ajitsuke tamago), çıtır menma bambu filizleri ve tatlı tereyağlı mısır gibi geleneksel garnitürlerle doludur. Gerçek Tokyo ramen dükkanı kalitesi, doğrudan sofranıza.",
+   "ing": [
+    "Taze ramen erişteleri (kıvırcık chijire-men) 4 porsiyon (600g)",
+    "Zengin tavuk ve domuz kemiği suyu (veya dashi et suyu) 6 su bardağı (1.5 litre)",
+    "Japon kırmızı (Akamiso) ve beyaz (Shiromiso) fermente miso ezmesi karışımı 0.5 su bardağı (120g)",
+    "Kıyma domuz eti veya ince dilimlenmiş yumuşak chashu domuz göbeği 300g (10 oz)",
+    "Kavrulmuş susam yağı 2 yemek kaşığı, Japon mirini 2 yemek kaşığı, soya sosu (shoyu) 1.5 yemek kaşığı",
+    "Kıyılmış sarımsak 4 diş, rendelenmiş taze zencefil 1 yemek kaşığı",
+    "Öğütülmüş kavrulmuş beyaz susam 2 yemek kaşığı",
+    "Garnitürler: 4 yarıya bölünmüş yumuşak haşlanmış ramen yumurtası (ajitsuke tamago), tereyağlı tatlı mısır taneleri 0.5 su bardağı",
+    "Süsleme: Çıtır menma (fermente bambu filizleri), taze fasulye filizleri, kavrulmuş nori yosun yaprakları, ince dilimlenmiş taze soğan, biber yağı (rayu)"
+   ],
+   "steps": [
+    "Ağır bir çorba tenceresinde orta ateşte 2 yemek kaşığı kavrulmuş susam yağını ısıtın. Kıyılmış sarımsağı, rendelenmiş zencefili ve kıyma domuz etini, et güzelce kızarana kadar 4 dakika kavurun.",
+    "Karışık kırmızı ve beyaz miso ezmesini, mirini, soya sosunu ve öğütülmüş susamı ekleyin. Miso tabanının kokulu bir tareye karamelize olması için kısık ateşte sürekli karıştırarak 2 dakika kavurun.",
+    "Ilık tavuk ve dashi et suyunu dökün, miso ezmesini tamamen çözmek için iyice çırpın. Tüm umami notalarının birleşmesi için 15 dakika hafifçe kaynatın.",
+    "Ayrı bir tencerede hızla kaynayan suda, taze ramen eriştelerini paket talimatlarına göre pişirin (sert al dente doku için yaklaşık 90 saniye ila 2 dakika). Güçlüce süzün.",
+    "Kaynar miso et suyunu 4 derin ramen kasesine eşit şekilde bölün, sonra pişmiş yay gibi erişteleri nazikçe ekleyin.",
+    "Garnitürleri düzenleyin: yumuşak chashu dilimleri, yarıya bölünmüş jölemsi ramen yumurtası, tereyağlı tatlı mısır, çıtır menma, taze fasulye filizleri ve dilimlenmiş taze soğan. Kenara kare bir nori yaprağı yerleştirin ve rayu biber yağı gezdirin."
+   ],
+   "tip": "Miso ezmesi girdikten sonra miso et suyunu asla harlı kaynatmayın. Kaynatmak, fermente Japon misosunun hassas aromatik probiyotiklerini ve nüanslı umami lezzetlerini yok eder.",
+   "notes": [
+    "Berrak, yoğun jelatinimsi bir et suyu elde etmek için kemikleri ve aromatikleri harlı kaynatmadan kısık ateşte yavaşça pişirin.",
+    "Taze erişteleri sade kaynar suda ayrı haşlayın ve sıcak baharatlı et suyuna eklemeden önce iyice süzün.",
+    "Kaynar çorbanın son kaşığa kadar sıcak kalması için servis kaselerinizi birleştirmeden önce sıcak suyla ısıtın."
+   ],
+   "mistakes": [
+    "Erişteleri doğrudan çorba et suyunda pişirmek; fazla nişasta et suyunu bulanık ve ağır yapar.",
+    "Pişmiş erişteleri servis edilmeyi beklerken et suyunda bırakmak, şişmelerine ve hamurlaşmalarına neden olur."
+   ],
+   "variations": [
+    "Baharatlı biber dokunuşu: Sofrada kasenin üzerine baharatlı sarımsak-biber yağı veya rayu gezdirin.",
+    "Vejetaryen et suyu: Zengin bir vejetaryen alternatif için közlenmiş soğan, zencefil, kuru shiitake mantarı ve kombu kaynatın."
+   ],
+   "storage": "Süzülmüş et suyunu ve pişmiş erişteleri her zaman buzdolabında ayrı kaplarda 3 güne kadar saklayın. Et suyunu harlı kaynatın ve taze ısıtılmış eriştelerin üzerine dökün.",
+   "faq": [
+    [
+     "Taze erişte yerine marketten alınan ramen eriştelerini kullanabilir miyim?",
+     "Evet! İyi kuru Japon ramen erişteleri veya dondurulmuş taze ramen erişteleri işe yarar. Otantik doku istiyorsanız, sadece hazır dalgalı kızarmış blok eriştelerden kaçının."
+    ],
+    [
+     "Ramen için kırmızı ve beyaz miso arasındaki fark nedir?",
+     "Beyaz miso (Shiromiso) yumuşak, hafif tatlı ve kremamsıdır. Kırmızı miso (Akamiso) daha uzun fermente edilir, bu yüzden tuzlu ve keskindir. İkisini karıştırmak size en iyi lezzet derinliğini verir."
+    ],
+    [
+     "Vejetaryen veya vegan miso ramen yapabilir miyim?",
+     "Kolayca! Tavuk/domuz et suyunu zengin kombu yosunu ve kuru shiitake mantarı dashi et suyuyla değiştirin ve üzerine tavada kızartılmış sert tofu ve kral istiridye mantarı koyun."
+    ],
+    [
+     "Jölemsi ramen yumurtasını (ajitsuke tamago) nasıl yaparım?",
+     "Büyük yumurtaları doğrudan buzdolabından tam 6 dakika 30 saniye haşlayın. Buzlu suya daldırın, nazikçe soyun ve soya sosu, mirin ve su karışımında 4 ila 12 saat marine edin."
+    ],
+    [
+     "Miso ezmesini ekledikten sonra miso çorbasını neden kaynatmamalıyım?",
+     "Kaynatmak, fermente miso ezmesindeki hassas probiyotik enzimleri yakar ve et suyu ayrılır. O kadifemsi ağız hissini ve taze aromayı kaybedersiniz."
+    ],
+    [
+     "Ev yapımı ramen et suyu ne kadar süre taze kalır?",
+     "Süzülmüş et suyu, hava geçirmez kapta buzdolabında 4 güne kadar veya dondurulmuş olarak 3 aya kadar lezzet kaybı olmadan dayanır."
+    ]
+   ]
+  },
+  "bn": {
+   "intro": "শূন্য থেকে তৈরি সঠিক জাপানি মিসো রামেনের জন্য মন চাইছে? এই খাঁটি সাপ্পোরো-স্টাইল ঘরে তৈরি রামেনে আছে গভীর স্বাদের, উমামি-সমৃদ্ধ শূকর ও মুরগির দাশি ঝোল, যা লাল ও সাদা গাঁজানো সয়াবিন মিসো পেস্ট, ভাজা তিলের তেল ও রসুন দিয়ে ফেটানো। এতে আছে নমনীয় তাজা রামেন নুডলস ও ঐতিহ্যবাহী টপিংস, যার মধ্যে মুখে গলে যাওয়া চাশু শূকরের পেট, জেলির মতো সয়া-ম্যারিনেট করা ডিম (আজিৎসুকে তামাগো), মুচমুচে মেনমা বাঁশের অঙ্কুর ও মিষ্টি মাখন ভুট্টা রয়েছে। আসল টোকিও রামেন দোকানের মান, সরাসরি আপনার টেবিলে।",
+   "ing": [
+    "তাজা রামেন নুডলস (কোঁকড়া চিজিরে-মেন) 4 পরিবেশন (600g)",
+    "সমৃদ্ধ মুরগি ও শূকরের হাড়ের স্টক (বা দাশি ঝোল) 6 কাপ (1.5 লিটার)",
+    "জাপানি লাল (আকামিসো) ও সাদা (শিরোমিসো) গাঁজানো মিসো পেস্ট মেশানো 0.5 কাপ (120g)",
+    "কিমা শূকরের মাংস বা পাতলা করে কাটা নরম চাশু শূকরের পেট 300g (10 oz)",
+    "ভাজা তিলের তেল 2 টেবিল চামচ, জাপানি মিরিন 2 টেবিল চামচ, সয়া সস (শোইউ) 1.5 টেবিল চামচ",
+    "কাটা রসুন 4 কোয়া, কুচানো তাজা আদা 1 টেবিল চামচ",
+    "ভাজা সাদা তিল গুঁড়া 2 টেবিল চামচ",
+    "টপিংস: 4টি অর্ধেক কাটা নরম সেদ্ধ রামেন ডিম (আজিৎসুকে তামাগো), মাখনসহ মিষ্টি ভুট্টার দানা 0.5 কাপ",
+    "সাজানো: মুচমুচে মেনমা (গাঁজানো বাঁশের অঙ্কুর), তাজা শিমের অঙ্কুর, ভাজা নোরি শৈবাল পাতা, পাতলা করে কাটা সবুজ পেঁয়াজ, মরিচের তেল (রাইউ)"
+   ],
+   "steps": [
+    "একটি ভারী স্যুপের হাঁড়িতে মাঝারি আঁচে 2 টেবিল চামচ ভাজা তিলের তেল গরম করুন। কাটা রসুন, কুচানো আদা ও কিমা শূকরের মাংস 4 মিনিট ভাজুন, যতক্ষণ না মাংস সুন্দরভাবে বাদামি হয়।",
+    "মেশানো লাল ও সাদা মিসো পেস্ট, মিরিন, সয়া সস ও গুঁড়া তিল দিন। মিসো বেস সুগন্ধি তারে ক্যারামেলাইজ হওয়ার জন্য কম আঁচে ক্রমাগত নেড়ে 2 মিনিট ভাজুন।",
+    "গরম মুরগি ও দাশি ঝোল ঢালুন, মিসো পেস্ট সম্পূর্ণ গলাতে ভালোভাবে ফেটান। সব উমামি স্বাদ মিশে যাওয়ার জন্য 15 মিনিট হালকা ফোটান।",
+    "দ্রুত ফুটন্ত পানির আলাদা হাঁড়িতে, প্যাকেজের নির্দেশ অনুযায়ী তাজা রামেন নুডলস রান্না করুন (শক্ত আল দেন্তে গঠনের জন্য প্রায় 90 সেকেন্ড থেকে 2 মিনিট)। ভালোভাবে ছেঁকে নিন।",
+    "ফুটন্ত মিসো ঝোল 4টি গভীর রামেন বাটিতে সমানভাবে ভাগ করুন, তারপর রান্না নমনীয় নুডলস আলতো করে মেশান।",
+    "টপিংস সাজান: নরম চাশু স্লাইস, অর্ধেক কাটা জেলির মতো রামেন ডিম, মাখন মিষ্টি ভুট্টা, মুচমুচে মেনমা, তাজা শিমের অঙ্কুর ও কাটা সবুজ পেঁয়াজ। কিনারায় একটি চৌকো নোরি পাতা গুঁজে রাইউ মরিচের তেল ছিটিয়ে দিন।"
+   ],
+   "tip": "মিসো পেস্ট দেওয়ার পর মিসো ঝোল কখনো জোরে ফোটাবেন না। ফোটালে গাঁজানো জাপানি মিসোর সূক্ষ্ম সুগন্ধি প্রোবায়োটিক ও সূক্ষ্ম উমামি স্বাদ নষ্ট হয়ে যায়।",
+   "notes": [
+    "পরিষ্কার, অত্যন্ত জেলির মতো ঝোল পেতে হাড় ও সুগন্ধি উপকরণ জোরে না ফুটিয়ে কম আঁচে ধীরে রান্না করুন।",
+    "তাজা নুডলস সাধারণ ফুটন্ত পানিতে আলাদা সেদ্ধ করুন এবং গরম মসলাদার ঝোলে দেওয়ার আগে ভালোভাবে ছেঁকে নিন।",
+    "সাজানোর আগে পরিবেশনের বাটি গরম পানি দিয়ে গরম করুন যাতে ফুটন্ত স্যুপ শেষ চামচ পর্যন্ত গরম থাকে।"
+   ],
+   "mistakes": [
+    "নুডলস সরাসরি স্যুপের ঝোলে রান্না করা; অতিরিক্ত স্টার্চ ঝোলকে ঘোলা ও ভারী করে দেয়।",
+    "রান্না নুডলস পরিবেশনের অপেক্ষায় ঝোলে রেখে দেওয়া, যাতে সেগুলো ফুলে নরম হয়ে যায়।"
+   ],
+   "variations": [
+    "মসলাদার মরিচের ঝাঁঝ: টেবিলে বাটির উপর মসলাদার রসুন-মরিচের তেল বা রাইউ ছিটিয়ে দিন।",
+    "নিরামিষ ঝোল: সমৃদ্ধ নিরামিষ বিকল্পের জন্য ভাজা পেঁয়াজ, আদা, শুকনো শিটাকে মাশরুম ও কম্বু ফোটান।"
+   ],
+   "storage": "ছাঁকা ঝোল ও রান্না নুডলস সবসময় ফ্রিজে আলাদা পাত্রে 3 দিন পর্যন্ত রাখুন। ঝোল জোরে ফুটিয়ে তাজা গরম নুডলসের উপর ঢালুন।",
+   "faq": [
+    [
+     "আমি কি তাজা নুডলসের বদলে দোকান থেকে কেনা রামেন নুডলস ব্যবহার করতে পারি?",
+     "হ্যাঁ! ভালো শুকনো জাপানি রামেন নুডলস বা জমাট তাজা রামেন নুডলস ভালো কাজ করে। খাঁটি গঠন চাইলে শুধু ইনস্ট্যান্ট ঢেউখেলানো ভাজা ব্রিক নুডলস এড়িয়ে চলুন।"
+    ],
+    [
+     "রামেনের জন্য লাল ও সাদা মিসোর মধ্যে পার্থক্য কী?",
+     "সাদা মিসো (শিরোমিসো) হালকা, সামান্য মিষ্টি ও ক্রিমি। লাল মিসো (আকামিসো) বেশি সময় ধরে গাঁজানো হয়, তাই এটি নোনতা ও ঝাঁঝালো। দুটো মেশালে সেরা স্বাদের গভীরতা পাওয়া যায়।"
+    ],
+    [
+     "আমি কি নিরামিষ বা ভেগান মিসো রামেন বানাতে পারি?",
+     "সহজেই! মুরগি/শূকরের ঝোলের বদলে সমৃদ্ধ কম্বু শৈবাল ও শুকনো শিটাকে মাশরুম দাশি স্টক নিন, উপরে তাওয়ায় ভাজা শক্ত টোফু ও কিং অয়েস্টার মাশরুম দিন।"
+    ],
+    [
+     "জেলির মতো রামেন ডিম (আজিৎসুকে তামাগো) কীভাবে বানাব?",
+     "বড় ডিম সরাসরি ফ্রিজ থেকে নিয়ে ঠিক 6 মিনিট 30 সেকেন্ড সেদ্ধ করুন। বরফ পানিতে ডুবান, আলতো করে খোসা ছাড়ান, এবং সয়া সস, মিরিন ও পানির মিশ্রণে 4 থেকে 12 ঘণ্টা ম্যারিনেট করুন।"
+    ],
+    [
+     "মিসো পেস্ট দেওয়ার পর কেন মিসো স্যুপ ফোটানো উচিত নয়?",
+     "ফোটালে গাঁজানো মিসো পেস্টের সূক্ষ্ম প্রোবায়োটিক এনজাইম পুড়ে যায়, এবং ঝোল আলাদা হয়ে যায়। আপনি সেই মখমলি মুখের অনুভূতি ও তাজা সুগন্ধ হারান।"
+    ],
+    [
+     "ঘরে তৈরি রামেন ঝোল কতদিন তাজা থাকে?",
+     "ছাঁকা ঝোল বায়ুরোধী পাত্রে ফ্রিজে 4 দিন পর্যন্ত, বা জমাট অবস্থায় 3 মাস পর্যন্ত, স্বাদ না হারিয়ে থাকে।"
+    ]
+   ]
+  }
+ },
+ "lang_new": {
+  "es": [
+   "Ramen de miso japonés auténtico",
+   "Ramen de miso estilo Hokkaido rico y sabroso con fideos elásticos, panceta de cerdo chashu tierna, huevo ajitsuke tamago cremoso, maíz dulce y aceite de chile y sésamo aromático.",
+   "Cuenco de ramen de miso japonés auténtico con cerdo chashu, huevo ajitsuke tamago, maíz dulce y nori"
+  ],
+  "fr": [
+   "Ramen miso japonais authentique",
+   "Ramen miso style Hokkaido riche et savoureux avec nouilles élastiques, chashu de poitrine de porc tendre, œuf ajitsuke tamago crémeux, maïs doux et huile de piment au sésame aromatique.",
+   "Bol de ramen miso japonais authentique avec porc chashu, œuf ajitsuke tamago, maïs doux et nori"
+  ],
+  "ar": [
+   "رامن ميسو ياباني أصيل",
+   "رامن ميسو غني ولذيذ على طريقة هوكايدو مع نودلز مطاطية وبطن لحم خنزير تشاشو طري وبيض أجيتسوكي تاماغو كريمي وذرة حلوة وزيت فلفل بالسمسم العطري.",
+   "وعاء رامن ميسو ياباني أصيل مع لحم خنزير تشاشو وبيض أجيتسوكي تاماغو وذرة حلوة ونوري"
+  ],
+  "pt": [
+   "Ramen de miso japonês autêntico",
+   "Ramen de miso estilo Hokkaido rico e saboroso com macarrão elástico, panceta de porco chashu macia, ovo ajitsuke tamago cremoso, milho doce e óleo de pimenta com gergelim aromático.",
+   "Tigela de ramen de miso japonês autêntico com porco chashu, ovo ajitsuke tamago, milho doce e nori"
+  ],
+  "rus": [
+   "Аутентичный японский мисо-рамэн",
+   "Насыщенный вкусный мисо-рамэн в стиле Хоккайдо с упругой лапшой, нежной свиной грудинкой тясю, кремовым яйцом адзицукэ тамаго, сладкой кукурузой и ароматным кунжутным маслом чили.",
+   "Чаша аутентичного японского мисо-рамэна со свининой тясю, яйцом адзицукэ тамаго, сладкой кукурузой и нори"
+  ],
+  "zh": [
+   "正宗日式味噌拉面",
+   "浓郁鲜美的北海道风味味噌拉面，配弹牙面条、嫩叉烧五花肉、流心味付玉子蛋、甜玉米和芳香芝麻辣椒油。",
+   "正宗日式味噌拉面碗，配叉烧猪肉、味付玉子蛋、甜玉米和海苔"
+  ],
+  "ja": [
+   "本格日本の味噌ラーメン",
+   "プリプリ麺、柔らかいチャーシュー豚バラ、半熟の味付け玉子、スイートコーン、香り高いごまチリオイルを使った、濃厚で美味しい北海道スタイルの味噌ラーメン。",
+   "チャーシュー豚、味付け玉子、スイートコーン、海苔を使った本格日本の味噌ラーメン鉢"
+  ],
+  "de": [
+   "Authentisches japanisches Miso-Ramen",
+   "Reiches, herzhaftes Miso-Ramen im Hokkaido-Stil mit federnden Nudeln, zartem Chashu-Schweinebauch, cremigem Ajitsuke-Tamago-Ei, süßem Mais und aromatischem Sesam-Chili-Öl.",
+   "Schale authentisches japanisches Miso-Ramen mit Chashu-Schwein, Ajitsuke-Tamago-Ei, süßem Mais und Nori"
+  ],
+  "tr": [
+   "Otantik Japon Miso Ramen",
+   "Yay gibi erişteler, yumuşak chashu domuz göbeği, jölemsi ajitsuke tamago yumurtası, tatlı mısır ve aromatik susam biber yağıyla zengin lezzetli Hokkaido tarzı miso ramen.",
+   "Chashu domuz eti, ajitsuke tamago yumurtası, tatlı mısır ve nori ile otantik Japon miso ramen kasesi"
+  ],
+  "bn": [
+   "খাঁটি জাপানি মিসো রামেন",
+   "নমনীয় নুডলস, নরম শূকরের পেট চাশু, জেলির মতো আজিৎসুকে তামাগো ডিম, মিষ্টি ভুট্টা ও সুগন্ধি তিল মরিচের তেলসহ সমৃদ্ধ সুস্বাদু হোক্কাইডো-স্টাইল মিসো রামেন।",
+   "চাশু শূকর, আজিৎসুকে তামাগো ডিম, মিষ্টি ভুট্টা ও নোরিসহ খাঁটি জাপানি মিসো রামেনের বাটি"
+  ]
+ },
+ "lang_data": {
+  "hi": {
+   "name": "असली जापानी मिसो रेमेन",
+   "catLabel": "वर्ल्ड फूड",
+   "diff": "मध्यम",
+   "servings": "4 लोगों के लिए",
+   "desc": "लचीले नूडल्स, नरम पोर्क बेली चाशू, कस्टर्डी अजित्सुके तमागो अंडा, मीठा मकई और खुशबूदार तिल मिर्च तेल के साथ भरपूर स्वादिष्ट होक्काइडो-शैली मिसो रेमेन।",
+   "intro": "घर पर असली जापानी मिसो रेमेन की तलब हो रही है? यह असली सप्पोरो-शैली का घर का बना रेमेन गहरे स्वाद वाला, उमामी से भरपूर पोर्क और चिकन दाशी शोरबा है, जिसे लाल और सफ़ेद किण्वित सोयाबीन मिसो पेस्ट, भुने तिल तेल और लहसुन के साथ फेंटा गया है। इसमें लचीले ताज़े रेमेन नूडल्स और पारंपरिक टॉपिंग्स हैं, जिनमें मुँह में घुलने वाला चाशू पोर्क बेली, जैमी सोया-मैरिनेटेड अंडे (अजित्सुके तमागो), कुरकुरे मेंमा बाँस के अंकुर और मीठा मक्खन वाला मकई शामिल हैं। असली टोक्यो रेमेन दुकान की गुणवत्ता, सीधे आपकी मेज़ पर।",
+   "ing": [
+    "ताज़े रेमेन नूडल्स (घुँघराले चिजिरे-मेन) 4 सर्विंग (600g)",
+    "भरपूर चिकन और पोर्क हड्डी का स्टॉक (या दाशी शोरबा) 6 कप (1.5 लीटर)",
+    "जापानी लाल (अकामिसो) और सफ़ेद (शिरोमिसो) किण्वित मिसो पेस्ट मिलाया हुआ 0.5 कप (120g)",
+    "पिसा पोर्क या बारीक कटा नरम चाशू पोर्क बेली 300g (10 oz)",
+    "भुना तिल तेल 2 tbsp, जापानी मिरिन 2 tbsp, सोया सॉस (शोयू) 1.5 tbsp",
+    "कटा लहसुन 4 कलियाँ, कसा ताज़ा अदरक 1 tbsp",
+    "भुने सफ़ेद तिल पिसे हुए 2 tbsp",
+    "टॉपिंग्स: 4 आधे कटे नरम उबले रेमेन अंडे (अजित्सुके तमागो), मक्खन के साथ मीठे मकई के दाने 0.5 कप",
+    "सजावट: कुरकुरे मेंमा (किण्वित बाँस के अंकुर), ताज़े अंकुरित मूँग, भुनी नोरी समुद्री शैवाल शीट, बारीक कटा हरा प्याज़, मिर्च तेल (रायू)"
+   ],
+   "steps": [
+    "एक भारी सूप पॉट में मध्यम आंच पर 2 tbsp भुना तिल तेल गरम करें। कटा लहसुन, कसा अदरक और पिसा पोर्क 4 मिनट भूनें, जब तक मांस अच्छी तरह भूरा न हो जाए।",
+    "मिलाया लाल और सफ़ेद मिसो पेस्ट, मिरिन, सोया सॉस और पिसे तिल डालें। धीमी आंच पर लगातार चलाते हुए 2 मिनट भूनें, ताकि मिसो बेस खुशबूदार तारे में कैरामेलाइज़ हो जाए।",
+    "गरम चिकन और दाशी शोरबा डालें, मिसो पेस्ट को पूरी तरह घोलने के लिए अच्छी तरह फेंटें। सभी उमामी स्वादों के मिलने के लिए 15 मिनट हल्का उबाल लाएँ।",
+    "तेज़ उबलते पानी के अलग पॉट में, ताज़े रेमेन नूडल्स पैकेज निर्देशों के अनुसार पकाएँ (सख्त अल डेंटे बनावट के लिए लगभग 90 सेकंड से 2 मिनट)। अच्छी तरह छान लें।",
+    "उबलता मिसो शोरबा 4 गहरे रेमेन कटोरों में बराबर बाँटें, फिर पके लचीले नूडल्स हल्के से मिलाएँ।",
+    "टॉपिंग्स सजाएँ: नरम चाशू स्लाइस, आधा कटा कस्टर्डी रेमेन अंडा, मक्खन वाला मीठा मकई, कुरकुरे मेंमा, ताज़े अंकुरित मूँग और कटा हरा प्याज़। किनारे पर एक चौकोर नोरी शीट लगाएँ और रायू मिर्च तेल छिड़कें।"
+   ],
+   "tip": "मिसो पेस्ट डालने के बाद मिसो शोरबे को कभी तेज़ उबलने न दें। उबालने से किण्वित जापानी मिसो के नाज़ुक खुशबूदार प्रोबायोटिक्स और सूक्ष्म उमामी स्वाद नष्ट हो जाते हैं।",
+   "alt": "चाशू पोर्क, अजित्सुके तमागो अंडा, मीठा मकई और नोरी के साथ असली जापानी मिसो रेमेन का कटोरा"
+  },
+  "ru": {
+   "name": "Authentic Japanese Miso Ramen",
+   "catLabel": "World Food",
+   "diff": "Darmiyana",
+   "servings": "4 log",
+   "desc": "Lachkeele noodles, narm pork belly chashu, custardy ajitsuke tamago anda, meetha makai aur khushbudar til mirch tel ke saath bharpoor zaiqedar Hokkaido-style miso ramen.",
+   "intro": "Ghar par asli Japanese miso ramen ki talab ho rahi hai? Yeh asli Sapporo-style ghar ka bana ramen gehre zaiqe wala, umami se bharpoor pork aur chicken dashi shorba hai, jise laal aur safed fermented soyabean miso paste, bhune til ke tel aur lehsun ke saath phenta gaya hai. Is mein lachkeele taze ramen noodles aur riwayati toppings hain, jin mein munh mein ghulne wala chashu pork belly, jammy soya-marinated anday (ajitsuke tamago), kurkure menma baans ke ankur aur meetha makkhan wala makai shamil hain. Asli Tokyo ramen shop ki quality, seedha aap ki table par.",
+   "ing": [
+    "Taze ramen noodles (ghunghrale chijire-men) 4 servings (600g)",
+    "Bharpoor chicken aur pork haddi ka stock (ya dashi shorba) 6 cup (1.5 liter)",
+    "Japanese laal (Akamiso) aur safed (Shiromiso) fermented miso paste milaya hua 0.5 cup (120g)",
+    "Pisa pork ya bareek kata narm chashu pork belly 300g (10 oz)",
+    "Bhuna til ka tel 2 tbsp, Japanese mirin 2 tbsp, soya sauce (shoyu) 1.5 tbsp",
+    "Kata lehsun 4 kaliyan, kasa taza adrak 1 tbsp",
+    "Bhune safed til pise hue 2 tbsp",
+    "Toppings: 4 aadhe kate narm uble ramen anday (ajitsuke tamago), makkhan ke saath meethe makai ke daane 0.5 cup",
+    "Sajawat: Kurkure menma (fermented baans ke ankur), taze ankurit moong, bhuni nori seaweed sheets, bareek kata hara pyaaz, mirch ka tel (rayu)"
+   ],
+   "steps": [
+    "Ek bhaari soup pot mein darmiyani aanch par 2 tbsp bhuna til ka tel garam karein. Kata lehsun, kasa adrak aur pisa pork 4 minute bhoonein, jab tak gosht achhi tarah bhoora na ho jaye.",
+    "Milaya laal aur safed miso paste, mirin, soya sauce aur pise til daalein. Dheemi aanch par musalsal chalate hue 2 minute bhoonein, taake miso base khushbudar tare mein caramelize ho jaye.",
+    "Garam chicken aur dashi shorba daalein, miso paste ko mukammal ghulne ke liye achhi tarah phentein. Tamam umami zaiqon ke milne ke liye 15 minute halka ubaal layein.",
+    "Tez ubalte paani ke alag pot mein, taze ramen noodles package ki hidayat ke mutabiq pakayein (sakht al dente banawat ke liye taqreeban 90 second se 2 minute). Achhi tarah chhan lein.",
+    "Ubalta miso shorba 4 gehre ramen piyalon mein barabar baantein, phir pake lachkeele noodles halke se milayein.",
+    "Toppings sajayein: narm chashu slices, aadha kata custardy ramen anda, makkhan wala meetha makai, kurkure menma, taze ankurit moong aur kata hara pyaaz. Kinare par ek chokor nori sheet lagayein aur rayu mirch ka tel chhirkein."
+   ],
+   "tip": "Miso paste dalne ke baad miso shorbe ko kabhi tez ubalne na dein. Ubaalne se fermented Japanese miso ke nazuk khushbudar probiotics aur bareek umami zaiqe tabah ho jate hain.",
+   "alt": "Chashu pork, ajitsuke tamago anda, meetha makai aur nori ke saath asli Japanese miso ramen ka piyala"
+  }
+ }
+}
