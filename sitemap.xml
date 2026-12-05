@@ -655,16 +655,28 @@
     <loc>https://www.zaikaworlds.com/roman-urdu/recipe/crispy-roast-potatoes</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/roman-urdu/recipe/candied-sweet-potatoes</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/roman-urdu/recipe/white-chocolate-fudge</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/roman-urdu/recipe/christmas-fruitcake</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/roman-urdu/recipe/traditional-christmas-roast-turkey</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/roman-urdu/recipe/classic-gingerbread-cookies</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/roman-urdu/recipe/italian-panettone</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/roman-urdu/recipe/german-christmas-stollen</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/roman-urdu/recipe/french-buche-de-noel</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/roman-urdu/recipe/glazed-christmas-ham</loc>
@@ -865,7 +877,13 @@
     <loc>https://www.zaikaworlds.com/roman-urdu/recipe/chicken-malai-boti</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/roman-urdu/recipe/mutton-shinwari-karahi</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/roman-urdu/recipe/fish-tikka</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/roman-urdu/recipe/achari-gosht</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/roman-urdu/recipe/shahi-kulfi-falooda</loc>
@@ -898,22 +916,49 @@
     <loc>https://www.zaikaworlds.com/roman-urdu/recipe/mutton-kunna</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/roman-urdu/recipe/peshawari-namkeen-gosht</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/roman-urdu/recipe/shahi-sheermal</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/roman-urdu/recipe/rasmalai-tres-leches</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/roman-urdu/recipe/kashmiri-rogan-josh</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/roman-urdu/recipe/lahori-mutton-paya</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/roman-urdu/recipe/chicken-dopiaza</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/roman-urdu/recipe/malai-kofta-curry</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/roman-urdu/recipe/peshawari-dum-pukht</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/roman-urdu/recipe/chicken-jalfrezi</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/roman-urdu/recipe/paneer-butter-masala</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/roman-urdu/recipe/lahori-chargha</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/roman-urdu/recipe/hyderabadi-khatti-dal</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/roman-urdu/recipe/beef-kofta-curry</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/roman-urdu/recipe/dum-ka-keema</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/roman-urdu/recipe/chicken-reshmi-handi</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/roman-urdu/recipe/lahori-fried-chanay</loc>
@@ -931,6 +976,12 @@
     <loc>https://www.zaikaworlds.com/roman-urdu/recipe/turkish-adana-kebab</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/roman-urdu/recipe/thai-green-curry</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/roman-urdu/recipe/japanese-chicken-teriyaki</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/roman-urdu/recipe/mexican-beef-tacos</loc>
   </url>
   <url>
@@ -938,6 +989,9 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/roman-urdu/recipe/balochi-sajji</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/roman-urdu/recipe/chicken-tikka-masala</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/roman-urdu/recipe/palak-paneer</loc>
@@ -1123,16 +1177,28 @@
     <loc>https://www.zaikaworlds.com/hi/recipe/crispy-roast-potatoes</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/hi/recipe/candied-sweet-potatoes</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/hi/recipe/white-chocolate-fudge</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/hi/recipe/christmas-fruitcake</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/hi/recipe/traditional-christmas-roast-turkey</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/hi/recipe/classic-gingerbread-cookies</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/hi/recipe/italian-panettone</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/hi/recipe/german-christmas-stollen</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/hi/recipe/french-buche-de-noel</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/hi/recipe/glazed-christmas-ham</loc>
@@ -1333,7 +1399,13 @@
     <loc>https://www.zaikaworlds.com/hi/recipe/chicken-malai-boti</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/hi/recipe/mutton-shinwari-karahi</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/hi/recipe/fish-tikka</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/hi/recipe/achari-gosht</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/hi/recipe/shahi-kulfi-falooda</loc>
@@ -1366,22 +1438,49 @@
     <loc>https://www.zaikaworlds.com/hi/recipe/mutton-kunna</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/hi/recipe/peshawari-namkeen-gosht</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/hi/recipe/shahi-sheermal</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/hi/recipe/rasmalai-tres-leches</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/hi/recipe/kashmiri-rogan-josh</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/hi/recipe/lahori-mutton-paya</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/hi/recipe/chicken-dopiaza</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/hi/recipe/malai-kofta-curry</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/hi/recipe/peshawari-dum-pukht</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/hi/recipe/chicken-jalfrezi</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/hi/recipe/paneer-butter-masala</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/hi/recipe/lahori-chargha</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/hi/recipe/hyderabadi-khatti-dal</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/hi/recipe/beef-kofta-curry</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/hi/recipe/dum-ka-keema</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/hi/recipe/chicken-reshmi-handi</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/hi/recipe/lahori-fried-chanay</loc>
@@ -1399,6 +1498,12 @@
     <loc>https://www.zaikaworlds.com/hi/recipe/turkish-adana-kebab</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/hi/recipe/thai-green-curry</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/hi/recipe/japanese-chicken-teriyaki</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/hi/recipe/mexican-beef-tacos</loc>
   </url>
   <url>
@@ -1406,6 +1511,9 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/hi/recipe/balochi-sajji</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/hi/recipe/chicken-tikka-masala</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/hi/recipe/palak-paneer</loc>
@@ -1591,16 +1699,28 @@
     <loc>https://www.zaikaworlds.com/es/recipe/crispy-roast-potatoes</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/es/recipe/candied-sweet-potatoes</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/es/recipe/white-chocolate-fudge</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/es/recipe/christmas-fruitcake</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/es/recipe/traditional-christmas-roast-turkey</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/es/recipe/classic-gingerbread-cookies</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/es/recipe/italian-panettone</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/es/recipe/german-christmas-stollen</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/es/recipe/french-buche-de-noel</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/es/recipe/glazed-christmas-ham</loc>
@@ -1801,7 +1921,13 @@
     <loc>https://www.zaikaworlds.com/es/recipe/chicken-malai-boti</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/es/recipe/mutton-shinwari-karahi</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/es/recipe/fish-tikka</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/es/recipe/achari-gosht</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/es/recipe/shahi-kulfi-falooda</loc>
@@ -1834,22 +1960,49 @@
     <loc>https://www.zaikaworlds.com/es/recipe/mutton-kunna</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/es/recipe/peshawari-namkeen-gosht</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/es/recipe/shahi-sheermal</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/es/recipe/rasmalai-tres-leches</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/es/recipe/kashmiri-rogan-josh</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/es/recipe/lahori-mutton-paya</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/es/recipe/chicken-dopiaza</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/es/recipe/malai-kofta-curry</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/es/recipe/peshawari-dum-pukht</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/es/recipe/chicken-jalfrezi</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/es/recipe/paneer-butter-masala</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/es/recipe/lahori-chargha</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/es/recipe/hyderabadi-khatti-dal</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/es/recipe/beef-kofta-curry</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/es/recipe/dum-ka-keema</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/es/recipe/chicken-reshmi-handi</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/es/recipe/lahori-fried-chanay</loc>
@@ -1867,6 +2020,12 @@
     <loc>https://www.zaikaworlds.com/es/recipe/turkish-adana-kebab</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/es/recipe/thai-green-curry</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/es/recipe/japanese-chicken-teriyaki</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/es/recipe/mexican-beef-tacos</loc>
   </url>
   <url>
@@ -1874,6 +2033,9 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/es/recipe/balochi-sajji</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/es/recipe/chicken-tikka-masala</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/es/recipe/palak-paneer</loc>
@@ -2059,16 +2221,28 @@
     <loc>https://www.zaikaworlds.com/fr/recipe/crispy-roast-potatoes</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/fr/recipe/candied-sweet-potatoes</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/fr/recipe/white-chocolate-fudge</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/fr/recipe/christmas-fruitcake</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/fr/recipe/traditional-christmas-roast-turkey</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/fr/recipe/classic-gingerbread-cookies</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/fr/recipe/italian-panettone</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/fr/recipe/german-christmas-stollen</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/fr/recipe/french-buche-de-noel</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/fr/recipe/glazed-christmas-ham</loc>
@@ -2269,7 +2443,13 @@
     <loc>https://www.zaikaworlds.com/fr/recipe/chicken-malai-boti</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/fr/recipe/mutton-shinwari-karahi</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/fr/recipe/fish-tikka</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/fr/recipe/achari-gosht</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/fr/recipe/shahi-kulfi-falooda</loc>
@@ -2302,22 +2482,49 @@
     <loc>https://www.zaikaworlds.com/fr/recipe/mutton-kunna</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/fr/recipe/peshawari-namkeen-gosht</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/fr/recipe/shahi-sheermal</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/fr/recipe/rasmalai-tres-leches</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/fr/recipe/kashmiri-rogan-josh</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/fr/recipe/lahori-mutton-paya</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/fr/recipe/chicken-dopiaza</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/fr/recipe/malai-kofta-curry</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/fr/recipe/peshawari-dum-pukht</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/fr/recipe/chicken-jalfrezi</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/fr/recipe/paneer-butter-masala</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/fr/recipe/lahori-chargha</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/fr/recipe/hyderabadi-khatti-dal</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/fr/recipe/beef-kofta-curry</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/fr/recipe/dum-ka-keema</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/fr/recipe/chicken-reshmi-handi</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/fr/recipe/lahori-fried-chanay</loc>
@@ -2335,6 +2542,12 @@
     <loc>https://www.zaikaworlds.com/fr/recipe/turkish-adana-kebab</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/fr/recipe/thai-green-curry</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/fr/recipe/japanese-chicken-teriyaki</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/fr/recipe/mexican-beef-tacos</loc>
   </url>
   <url>
@@ -2342,6 +2555,9 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/fr/recipe/balochi-sajji</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/fr/recipe/chicken-tikka-masala</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/fr/recipe/palak-paneer</loc>
@@ -2527,16 +2743,28 @@
     <loc>https://www.zaikaworlds.com/ar/recipe/crispy-roast-potatoes</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/ar/recipe/candied-sweet-potatoes</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/ar/recipe/white-chocolate-fudge</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/ar/recipe/christmas-fruitcake</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/ar/recipe/traditional-christmas-roast-turkey</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ar/recipe/classic-gingerbread-cookies</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ar/recipe/italian-panettone</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ar/recipe/german-christmas-stollen</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ar/recipe/french-buche-de-noel</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ar/recipe/glazed-christmas-ham</loc>
@@ -2737,7 +2965,13 @@
     <loc>https://www.zaikaworlds.com/ar/recipe/chicken-malai-boti</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/ar/recipe/mutton-shinwari-karahi</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/ar/recipe/fish-tikka</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ar/recipe/achari-gosht</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ar/recipe/shahi-kulfi-falooda</loc>
@@ -2770,22 +3004,49 @@
     <loc>https://www.zaikaworlds.com/ar/recipe/mutton-kunna</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/ar/recipe/peshawari-namkeen-gosht</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/ar/recipe/shahi-sheermal</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ar/recipe/rasmalai-tres-leches</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/ar/recipe/kashmiri-rogan-josh</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/ar/recipe/lahori-mutton-paya</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/ar/recipe/chicken-dopiaza</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ar/recipe/malai-kofta-curry</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/ar/recipe/peshawari-dum-pukht</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ar/recipe/chicken-jalfrezi</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ar/recipe/paneer-butter-masala</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ar/recipe/lahori-chargha</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ar/recipe/hyderabadi-khatti-dal</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ar/recipe/beef-kofta-curry</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ar/recipe/dum-ka-keema</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ar/recipe/chicken-reshmi-handi</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ar/recipe/lahori-fried-chanay</loc>
@@ -2803,6 +3064,12 @@
     <loc>https://www.zaikaworlds.com/ar/recipe/turkish-adana-kebab</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/ar/recipe/thai-green-curry</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ar/recipe/japanese-chicken-teriyaki</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/ar/recipe/mexican-beef-tacos</loc>
   </url>
   <url>
@@ -2810,6 +3077,9 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ar/recipe/balochi-sajji</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ar/recipe/chicken-tikka-masala</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ar/recipe/palak-paneer</loc>
@@ -2995,16 +3265,28 @@
     <loc>https://www.zaikaworlds.com/pt/recipe/crispy-roast-potatoes</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/pt/recipe/candied-sweet-potatoes</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/pt/recipe/white-chocolate-fudge</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/pt/recipe/christmas-fruitcake</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/pt/recipe/traditional-christmas-roast-turkey</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/pt/recipe/classic-gingerbread-cookies</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/pt/recipe/italian-panettone</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/pt/recipe/german-christmas-stollen</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/pt/recipe/french-buche-de-noel</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/pt/recipe/glazed-christmas-ham</loc>
@@ -3205,7 +3487,13 @@
     <loc>https://www.zaikaworlds.com/pt/recipe/chicken-malai-boti</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/pt/recipe/mutton-shinwari-karahi</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/pt/recipe/fish-tikka</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/pt/recipe/achari-gosht</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/pt/recipe/shahi-kulfi-falooda</loc>
@@ -3238,22 +3526,49 @@
     <loc>https://www.zaikaworlds.com/pt/recipe/mutton-kunna</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/pt/recipe/peshawari-namkeen-gosht</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/pt/recipe/shahi-sheermal</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/pt/recipe/rasmalai-tres-leches</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/pt/recipe/kashmiri-rogan-josh</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/pt/recipe/lahori-mutton-paya</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/pt/recipe/chicken-dopiaza</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/pt/recipe/malai-kofta-curry</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/pt/recipe/peshawari-dum-pukht</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/pt/recipe/chicken-jalfrezi</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/pt/recipe/paneer-butter-masala</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/pt/recipe/lahori-chargha</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/pt/recipe/hyderabadi-khatti-dal</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/pt/recipe/beef-kofta-curry</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/pt/recipe/dum-ka-keema</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/pt/recipe/chicken-reshmi-handi</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/pt/recipe/lahori-fried-chanay</loc>
@@ -3271,6 +3586,12 @@
     <loc>https://www.zaikaworlds.com/pt/recipe/turkish-adana-kebab</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/pt/recipe/thai-green-curry</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/pt/recipe/japanese-chicken-teriyaki</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/pt/recipe/mexican-beef-tacos</loc>
   </url>
   <url>
@@ -3278,6 +3599,9 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/pt/recipe/balochi-sajji</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/pt/recipe/chicken-tikka-masala</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/pt/recipe/palak-paneer</loc>
@@ -3463,16 +3787,28 @@
     <loc>https://www.zaikaworlds.com/ru/recipe/crispy-roast-potatoes</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/ru/recipe/candied-sweet-potatoes</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/ru/recipe/white-chocolate-fudge</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/ru/recipe/christmas-fruitcake</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/ru/recipe/traditional-christmas-roast-turkey</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ru/recipe/classic-gingerbread-cookies</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ru/recipe/italian-panettone</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ru/recipe/german-christmas-stollen</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ru/recipe/french-buche-de-noel</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ru/recipe/glazed-christmas-ham</loc>
@@ -3673,7 +4009,13 @@
     <loc>https://www.zaikaworlds.com/ru/recipe/chicken-malai-boti</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/ru/recipe/mutton-shinwari-karahi</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/ru/recipe/fish-tikka</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ru/recipe/achari-gosht</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ru/recipe/shahi-kulfi-falooda</loc>
@@ -3706,22 +4048,49 @@
     <loc>https://www.zaikaworlds.com/ru/recipe/mutton-kunna</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/ru/recipe/peshawari-namkeen-gosht</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/ru/recipe/shahi-sheermal</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ru/recipe/rasmalai-tres-leches</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/ru/recipe/kashmiri-rogan-josh</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/ru/recipe/lahori-mutton-paya</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/ru/recipe/chicken-dopiaza</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ru/recipe/malai-kofta-curry</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/ru/recipe/peshawari-dum-pukht</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ru/recipe/chicken-jalfrezi</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ru/recipe/paneer-butter-masala</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ru/recipe/lahori-chargha</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ru/recipe/hyderabadi-khatti-dal</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ru/recipe/beef-kofta-curry</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ru/recipe/dum-ka-keema</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ru/recipe/chicken-reshmi-handi</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ru/recipe/lahori-fried-chanay</loc>
@@ -3739,6 +4108,12 @@
     <loc>https://www.zaikaworlds.com/ru/recipe/turkish-adana-kebab</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/ru/recipe/thai-green-curry</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ru/recipe/japanese-chicken-teriyaki</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/ru/recipe/mexican-beef-tacos</loc>
   </url>
   <url>
@@ -3746,6 +4121,9 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ru/recipe/balochi-sajji</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ru/recipe/chicken-tikka-masala</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ru/recipe/palak-paneer</loc>
@@ -3931,16 +4309,28 @@
     <loc>https://www.zaikaworlds.com/zh/recipe/crispy-roast-potatoes</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/zh/recipe/candied-sweet-potatoes</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/zh/recipe/white-chocolate-fudge</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/zh/recipe/christmas-fruitcake</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/zh/recipe/traditional-christmas-roast-turkey</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/zh/recipe/classic-gingerbread-cookies</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/zh/recipe/italian-panettone</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/zh/recipe/german-christmas-stollen</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/zh/recipe/french-buche-de-noel</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/zh/recipe/glazed-christmas-ham</loc>
@@ -4141,7 +4531,13 @@
     <loc>https://www.zaikaworlds.com/zh/recipe/chicken-malai-boti</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/zh/recipe/mutton-shinwari-karahi</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/zh/recipe/fish-tikka</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/zh/recipe/achari-gosht</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/zh/recipe/shahi-kulfi-falooda</loc>
@@ -4174,22 +4570,49 @@
     <loc>https://www.zaikaworlds.com/zh/recipe/mutton-kunna</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/zh/recipe/peshawari-namkeen-gosht</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/zh/recipe/shahi-sheermal</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/zh/recipe/rasmalai-tres-leches</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/zh/recipe/kashmiri-rogan-josh</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/zh/recipe/lahori-mutton-paya</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/zh/recipe/chicken-dopiaza</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/zh/recipe/malai-kofta-curry</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/zh/recipe/peshawari-dum-pukht</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/zh/recipe/chicken-jalfrezi</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/zh/recipe/paneer-butter-masala</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/zh/recipe/lahori-chargha</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/zh/recipe/hyderabadi-khatti-dal</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/zh/recipe/beef-kofta-curry</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/zh/recipe/dum-ka-keema</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/zh/recipe/chicken-reshmi-handi</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/zh/recipe/lahori-fried-chanay</loc>
@@ -4207,6 +4630,12 @@
     <loc>https://www.zaikaworlds.com/zh/recipe/turkish-adana-kebab</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/zh/recipe/thai-green-curry</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/zh/recipe/japanese-chicken-teriyaki</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/zh/recipe/mexican-beef-tacos</loc>
   </url>
   <url>
@@ -4214,6 +4643,9 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/zh/recipe/balochi-sajji</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/zh/recipe/chicken-tikka-masala</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/zh/recipe/palak-paneer</loc>
@@ -4399,16 +4831,28 @@
     <loc>https://www.zaikaworlds.com/ja/recipe/crispy-roast-potatoes</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/ja/recipe/candied-sweet-potatoes</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/ja/recipe/white-chocolate-fudge</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/ja/recipe/christmas-fruitcake</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/ja/recipe/traditional-christmas-roast-turkey</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ja/recipe/classic-gingerbread-cookies</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ja/recipe/italian-panettone</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ja/recipe/german-christmas-stollen</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ja/recipe/french-buche-de-noel</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ja/recipe/glazed-christmas-ham</loc>
@@ -4609,7 +5053,13 @@
     <loc>https://www.zaikaworlds.com/ja/recipe/chicken-malai-boti</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/ja/recipe/mutton-shinwari-karahi</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/ja/recipe/fish-tikka</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ja/recipe/achari-gosht</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ja/recipe/shahi-kulfi-falooda</loc>
@@ -4642,22 +5092,49 @@
     <loc>https://www.zaikaworlds.com/ja/recipe/mutton-kunna</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/ja/recipe/peshawari-namkeen-gosht</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/ja/recipe/shahi-sheermal</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ja/recipe/rasmalai-tres-leches</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/ja/recipe/kashmiri-rogan-josh</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/ja/recipe/lahori-mutton-paya</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/ja/recipe/chicken-dopiaza</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ja/recipe/malai-kofta-curry</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/ja/recipe/peshawari-dum-pukht</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ja/recipe/chicken-jalfrezi</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ja/recipe/paneer-butter-masala</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ja/recipe/lahori-chargha</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ja/recipe/hyderabadi-khatti-dal</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ja/recipe/beef-kofta-curry</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ja/recipe/dum-ka-keema</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ja/recipe/chicken-reshmi-handi</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ja/recipe/lahori-fried-chanay</loc>
@@ -4675,6 +5152,12 @@
     <loc>https://www.zaikaworlds.com/ja/recipe/turkish-adana-kebab</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/ja/recipe/thai-green-curry</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ja/recipe/japanese-chicken-teriyaki</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/ja/recipe/mexican-beef-tacos</loc>
   </url>
   <url>
@@ -4682,6 +5165,9 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ja/recipe/balochi-sajji</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ja/recipe/chicken-tikka-masala</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ja/recipe/palak-paneer</loc>
@@ -4867,16 +5353,28 @@
     <loc>https://www.zaikaworlds.com/de/recipe/crispy-roast-potatoes</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/de/recipe/candied-sweet-potatoes</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/de/recipe/white-chocolate-fudge</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/de/recipe/christmas-fruitcake</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/de/recipe/traditional-christmas-roast-turkey</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/de/recipe/classic-gingerbread-cookies</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/de/recipe/italian-panettone</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/de/recipe/german-christmas-stollen</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/de/recipe/french-buche-de-noel</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/de/recipe/glazed-christmas-ham</loc>
@@ -5077,7 +5575,13 @@
     <loc>https://www.zaikaworlds.com/de/recipe/chicken-malai-boti</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/de/recipe/mutton-shinwari-karahi</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/de/recipe/fish-tikka</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/de/recipe/achari-gosht</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/de/recipe/shahi-kulfi-falooda</loc>
@@ -5110,22 +5614,49 @@
     <loc>https://www.zaikaworlds.com/de/recipe/mutton-kunna</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/de/recipe/peshawari-namkeen-gosht</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/de/recipe/shahi-sheermal</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/de/recipe/rasmalai-tres-leches</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/de/recipe/kashmiri-rogan-josh</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/de/recipe/lahori-mutton-paya</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/de/recipe/chicken-dopiaza</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/de/recipe/malai-kofta-curry</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/de/recipe/peshawari-dum-pukht</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/de/recipe/chicken-jalfrezi</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/de/recipe/paneer-butter-masala</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/de/recipe/lahori-chargha</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/de/recipe/hyderabadi-khatti-dal</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/de/recipe/beef-kofta-curry</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/de/recipe/dum-ka-keema</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/de/recipe/chicken-reshmi-handi</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/de/recipe/lahori-fried-chanay</loc>
@@ -5143,6 +5674,12 @@
     <loc>https://www.zaikaworlds.com/de/recipe/turkish-adana-kebab</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/de/recipe/thai-green-curry</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/de/recipe/japanese-chicken-teriyaki</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/de/recipe/mexican-beef-tacos</loc>
   </url>
   <url>
@@ -5150,6 +5687,9 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/de/recipe/balochi-sajji</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/de/recipe/chicken-tikka-masala</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/de/recipe/palak-paneer</loc>
@@ -5335,16 +5875,28 @@
     <loc>https://www.zaikaworlds.com/tr/recipe/crispy-roast-potatoes</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/tr/recipe/candied-sweet-potatoes</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/tr/recipe/white-chocolate-fudge</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/tr/recipe/christmas-fruitcake</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/tr/recipe/traditional-christmas-roast-turkey</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/tr/recipe/classic-gingerbread-cookies</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/tr/recipe/italian-panettone</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/tr/recipe/german-christmas-stollen</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/tr/recipe/french-buche-de-noel</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/tr/recipe/glazed-christmas-ham</loc>
@@ -5545,7 +6097,13 @@
     <loc>https://www.zaikaworlds.com/tr/recipe/chicken-malai-boti</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/tr/recipe/mutton-shinwari-karahi</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/tr/recipe/fish-tikka</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/tr/recipe/achari-gosht</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/tr/recipe/shahi-kulfi-falooda</loc>
@@ -5578,22 +6136,49 @@
     <loc>https://www.zaikaworlds.com/tr/recipe/mutton-kunna</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/tr/recipe/peshawari-namkeen-gosht</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/tr/recipe/shahi-sheermal</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/tr/recipe/rasmalai-tres-leches</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/tr/recipe/kashmiri-rogan-josh</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/tr/recipe/lahori-mutton-paya</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/tr/recipe/chicken-dopiaza</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/tr/recipe/malai-kofta-curry</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/tr/recipe/peshawari-dum-pukht</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/tr/recipe/chicken-jalfrezi</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/tr/recipe/paneer-butter-masala</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/tr/recipe/lahori-chargha</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/tr/recipe/hyderabadi-khatti-dal</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/tr/recipe/beef-kofta-curry</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/tr/recipe/dum-ka-keema</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/tr/recipe/chicken-reshmi-handi</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/tr/recipe/lahori-fried-chanay</loc>
@@ -5611,6 +6196,12 @@
     <loc>https://www.zaikaworlds.com/tr/recipe/turkish-adana-kebab</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/tr/recipe/thai-green-curry</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/tr/recipe/japanese-chicken-teriyaki</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/tr/recipe/mexican-beef-tacos</loc>
   </url>
   <url>
@@ -5618,6 +6209,9 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/tr/recipe/balochi-sajji</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/tr/recipe/chicken-tikka-masala</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/tr/recipe/palak-paneer</loc>
@@ -5803,16 +6397,28 @@
     <loc>https://www.zaikaworlds.com/bn/recipe/crispy-roast-potatoes</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/bn/recipe/candied-sweet-potatoes</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/bn/recipe/white-chocolate-fudge</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/bn/recipe/christmas-fruitcake</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/bn/recipe/traditional-christmas-roast-turkey</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/bn/recipe/classic-gingerbread-cookies</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/bn/recipe/italian-panettone</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/bn/recipe/german-christmas-stollen</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/bn/recipe/french-buche-de-noel</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/bn/recipe/glazed-christmas-ham</loc>
@@ -6013,7 +6619,13 @@
     <loc>https://www.zaikaworlds.com/bn/recipe/chicken-malai-boti</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/bn/recipe/mutton-shinwari-karahi</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/bn/recipe/fish-tikka</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/bn/recipe/achari-gosht</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/bn/recipe/shahi-kulfi-falooda</loc>
@@ -6046,22 +6658,49 @@
     <loc>https://www.zaikaworlds.com/bn/recipe/mutton-kunna</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/bn/recipe/peshawari-namkeen-gosht</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/bn/recipe/shahi-sheermal</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/bn/recipe/rasmalai-tres-leches</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/bn/recipe/kashmiri-rogan-josh</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/bn/recipe/lahori-mutton-paya</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/bn/recipe/chicken-dopiaza</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/bn/recipe/malai-kofta-curry</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/bn/recipe/peshawari-dum-pukht</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/bn/recipe/chicken-jalfrezi</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/bn/recipe/paneer-butter-masala</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/bn/recipe/lahori-chargha</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/bn/recipe/hyderabadi-khatti-dal</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/bn/recipe/beef-kofta-curry</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/bn/recipe/dum-ka-keema</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/bn/recipe/chicken-reshmi-handi</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/bn/recipe/lahori-fried-chanay</loc>
@@ -6079,6 +6718,12 @@
     <loc>https://www.zaikaworlds.com/bn/recipe/turkish-adana-kebab</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/bn/recipe/thai-green-curry</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/bn/recipe/japanese-chicken-teriyaki</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/bn/recipe/mexican-beef-tacos</loc>
   </url>
   <url>
@@ -6086,6 +6731,9 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/bn/recipe/balochi-sajji</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/bn/recipe/chicken-tikka-masala</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/bn/recipe/palak-paneer</loc>

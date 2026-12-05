@@ -1,0 +1,889 @@
+{
+ "id": "chicken-jalfrezi",
+ "extra": {
+  "hi": {
+   "intro": "चिकन जालफ़्रेज़ी औपनिवेशिक कलकत्ता से शुरू हुई और अब हर जगह पाकिस्तानी रेस्टोरेंटों में पसंद की जाती है। यह तेज़, ऊँची आँच पर भूनने वाला व्यंजन है। बिना हड्डी की चिकन की रसीली पट्टियाँ कुरकुरी शिमला मिर्च, प्याज़ और जीरे के साथ चटपटे, गाढ़े टमाटर सॉस में उछाली जाती हैं।",
+   "ing": [
+    "पट्टियों में कटी बिना हड्डी की चिकन ब्रेस्ट 500g",
+    "चौकोर कटी हरी और लाल शिमला मिर्च 2",
+    "चौकोर कटी प्याज़ 1 बड़ी",
+    "टमाटर केचप 3 बड़े चम्मच",
+    "सोया सॉस 1 बड़ा चम्मच",
+    "चिली गार्लिक सॉस 1.5 बड़े चम्मच",
+    "अदरक लहसुन पेस्ट 1 बड़ा चम्मच",
+    "जीरा पाउडर 1 छोटा चम्मच",
+    "ताज़ा कुटी काली मिर्च 1 छोटा चम्मच",
+    "तेल 3 बड़े चम्मच",
+    "सजावट के लिए तले अंडे की पट्टियाँ या उबले अंडे के टुकड़े"
+   ],
+   "steps": [
+    "कड़ाही में 2 बड़े चम्मच तेल गर्म करें। अदरक-लहसुन पेस्ट और बिना हड्डी की चिकन पट्टियाँ ऊँची आँच पर 6 मिनट भूनें, पूरी तरह पकने तक।",
+    "टमाटर केचप, सोया सॉस, चिली गार्लिक सॉस, जीरा पाउडर और काली मिर्च डालें। ऊँची आँच पर तेज़ी से उछालें।",
+    "चौकोर शिमला मिर्च, प्याज़ और ताज़ा टमाटर डालें। सब्ज़ियों को कुरकुरा और रंगीन रखते हुए 3 मिनट ज़ोर से भूनें।",
+    "ऊपर भुने या कटे अंडे की पट्टियाँ और कटी हरी मिर्च डालें।",
+    "उबले बासमती चावल या गर्म पराठे के साथ गर्म परोसें।"
+   ],
+   "faq": [
+    [
+     "रेस्टोरेंट स्टाइल चिकन जालफ़्रेज़ी बनाने का राज़ क्या है?",
+     "तकनीक और आराम के समय का ठीक से पालन करें, और ध्यान दें कि सामग्री ताज़ा और सही संतुलन में हो। यही पूरा राज़ है।"
+    ],
+    [
+     "क्या मैं रेस्टोरेंट स्टाइल चिकन जालफ़्रेज़ी पहले से बना सकता हूँ या बचा हुआ खाना फ्रीज़ कर सकता हूँ?",
+     "हाँ। बचा हुआ खाना हवा-बंद डिब्बे में फ्रिज में 3 से 4 दिन तक रहता है। बनावट बनाए रखने के लिए धीमी आँच पर या ओवन में हल्के से गर्म करें।"
+    ],
+    [
+     "क्या मैं रेस्टोरेंट स्टाइल चिकन जालफ़्रेज़ी का शाकाहारी या हल्का संस्करण बना सकता हूँ?",
+     "हाँ, आप मांस की जगह सख़्त टोफू, मशरूम, पनीर या मिली-जुली सब्ज़ियाँ ले सकते हैं, बस पकने का समय इस हिसाब से रखें कि वे ज़्यादा न पकें।"
+    ],
+    [
+     "रेस्टोरेंट स्टाइल चिकन जालफ़्रेज़ी बनाते समय सबसे आम गलती कौन सी है जिससे बचना चाहिए?",
+     "आँच में जल्दबाज़ी करना, या आराम का समय छोड़ देना। सुझाए गए तापमान पर पकाने से स्वाद ठीक से घुल-मिल जाते हैं।"
+    ],
+    [
+     "रेस्टोरेंट स्टाइल चिकन जालफ़्रेज़ी के साथ कौन से व्यंजन या साइड सबसे अच्छे लगते हैं?",
+     "यह पारंपरिक क्षेत्रीय साइड, उबले चावल, रोटियों या ताज़ा सलाद के साथ बहुत अच्छा लगता है। जो कुछ भी इसके समृद्ध स्वाद को पूरक करे।"
+    ],
+    [
+     "रेस्टोरेंट स्टाइल चिकन जालफ़्रेज़ी को दोबारा कैसे गर्म करूँ ताकि यह सूखे नहीं?",
+     "थोड़ा पानी या शोरबा डालकर मध्यम-धीमी आँच पर हल्के से गर्म करें, भाप रोकने और नमी लौटाने के लिए ढक्कन से ढक दें।"
+    ]
+   ],
+   "notes": [
+    "प्याज़ को धीरे-धीरे समान रूप से सुनहरा भूरा होने तक भूनें; असमान रूप से जली प्याज़ करी की ग्रेवी को कड़वा बना देती है।",
+    "भुनाई (मसाले को तेल अलग होने तक भूनना) वह ज़रूरी चरण है जो असली गहराई देता है और कच्चे मसालों की तीखापन को कम करता है।",
+    "ग्रेवी के लिए हड्डी वाले मांस के टुकड़े इस्तेमाल करें, क्योंकि गूदा और जिलेटिन गाढ़ा, मखमली शरीर देते हैं जो बिना हड्डी वाले मांस में नहीं होता।"
+   ],
+   "mistakes": [
+    "उबलती करी में ठंडा नल का पानी डालना; पकने का तापमान स्थिर रखने के लिए हमेशा गर्म या उबलता पानी इस्तेमाल करें।",
+    "अंत में नाज़ुक पके मांस को ज़्यादा चलाना, जिससे पके टुकड़े सॉस में बिखर जाते हैं।"
+   ],
+   "variations": [
+    "और मखमली: उबलने के अंतिम 5 मिनट में ग्रेवी में 2 बड़े चम्मच भारी क्रीम या काजू का पेस्ट मिलाएँ।",
+    "तीखापन बदलें: तेज़ जलन बढ़ाए बिना खुशबू के लिए साबुत हरी मिर्चें चीर कर डालें।"
+   ],
+   "storage": "करी अगले दिन और भी स्वादिष्ट लगती है क्योंकि मसाले ग्रेवी में घुल जाते हैं। हवा-बंद डिब्बे में 4 दिन तक फ्रिज में रखें। ढके बर्तन में मध्यम-धीमी आँच पर थोड़ा गर्म पानी डालकर धीरे-धीरे गर्म करें।",
+   "tip": "पूरे समय आँच ऊँची रखें। सब्ज़ियाँ कुरकुरी और चमकदार रहनी चाहिए, गीली या उबली हुई नहीं।"
+  },
+  "ru": {
+   "intro": "Chicken Jalfrezi nawabiyati Calcutta se shuru hui aur ab har jagah Pakistani restaurants mein pasand ki jati hai. Yeh tez, oonchi aanch par bhoonnay wala khana hai. Baghair haddi ki chicken ki raseeli pattiyan kurkuri shimla mirch, pyaaz aur zeere ke saath chatpatay, gharay tamatar sauce mein uchhali jati hain.",
+   "ing": [
+    "Pattiyon mein kati baghair haddi ki chicken breast 500g",
+    "Chaukor kati hari aur lal shimla mirch 2",
+    "Chaukor kati pyaaz 1 bari",
+    "Tamatar ketchup 3 tbsp",
+    "Soy sauce 1 tbsp",
+    "Chili garlic sauce 1.5 tbsp",
+    "Adrak lehsun paste 1 tbsp",
+    "Zeera powder 1 tsp",
+    "Taza kuti kali mirch 1 tsp",
+    "Tel 3 tbsp",
+    "Sajawat ke liye talay anday ki pattiyan ya ublay anday ke tukray"
+   ],
+   "steps": [
+    "Karahi mein 2 tbsp tel garam karen. Adrak-lehsun paste aur baghair haddi ki chicken pattiyan oonchi aanch par 6 minute bhoonen, poori tarah paknay tak.",
+    "Tamatar ketchup, soy sauce, chili garlic sauce, zeera powder aur kali mirch dalen. Oonchi aanch par tezi se uchhalen.",
+    "Chaukor shimla mirch, pyaaz aur taza tamatar dalen. Sabziyon ko kurkura aur rangeen rakhtay huay 3 minute zor se bhoonen.",
+    "Oopar bhunay ya katay anday ki pattiyan aur kati hari mirch dalen.",
+    "Ublay basmati chawal ya garam parathay ke saath garam parosen."
+   ],
+   "faq": [
+    [
+     "Restaurant Style Chicken Jalfrezi bananay ka raaz kya hai?",
+     "Technique aur aaram ke waqt ki theek se pairwi karen, aur dhayan den ke ajza taza aur sahi tawazun mein hon. Yahi poora raaz hai."
+    ],
+    [
+     "Kya main Restaurant Style Chicken Jalfrezi pehlay se bana sakta hoon ya bacha hua khana freeze kar sakta hoon?",
+     "Ji haan. Bacha hua khana hawa-band dabay mein fridge mein 3 se 4 din tak rehta hai. Banawat barqarar rakhnay ke liye halki aanch par ya oven mein narmi se garam karen."
+    ],
+    [
+     "Kya main Restaurant Style Chicken Jalfrezi ka sabzi wala ya halka version bana sakta hoon?",
+     "Ji haan, aap gosht ki jagah sakht tofu, mushroom, paneer ya mili-juli sabziyan le saktay hain, bas paknay ka waqt is hisab se rakhen ke woh zyada na paken."
+    ],
+    [
+     "Restaurant Style Chicken Jalfrezi banatay waqt sab se aam ghalti konsi hai jis se bachna chahiye?",
+     "Aanch mein jaldbaazi karna, ya aaram ka waqt chor dena. Tajweez karda darja-e-hararat par pakaanay se zaiqay theek se ghul-mil jatay hain."
+    ],
+    [
+     "Restaurant Style Chicken Jalfrezi ke saath konsay khanay ya sides sab se achay lagtay hain?",
+     "Yeh riwayati ilaqai sides, ublay chawal, rotiyon ya taza salad ke saath bohat acha lagta hai. Jo kuch bhi is ke bharpoor zaiqay ko mukammal karay."
+    ],
+    [
+     "Restaurant Style Chicken Jalfrezi ko dobara kaisay garam karoon taake yeh sookhay nahi?",
+     "Thora pani ya shorba daal kar darmiyani-halki aanch par narmi se garam karen, bhaap roknay aur nami loutanay ke liye dhakkan se dhak den."
+    ]
+   ],
+   "notes": [
+    "Pyaaz ko aahista aahista barabar sunahra bhoora honay tak bhoonen; ghair barabar jali pyaaz curry ki gravy ko karwa bana deti hai.",
+    "Bhunai (masalay ko tel alag honay tak bhoonna) woh lazmi marhala hai jo asli gehraai deta hai aur kachay masalon ki teekhapan ko kam karta hai.",
+    "Gravy ke liye haddi walay gosht ke tukray istemal karen, kyunke gooda aur gelatin ghara, makhmali jism detay hain jo baghair haddi walay gosht mein nahi hota."
+   ],
+   "mistakes": [
+    "Ubalti curry mein thanda nal ka pani dalna; paknay ka darja-e-hararat mustaqil rakhnay ke liye hamesha garam ya ubalta pani istemal karen.",
+    "Aakhir mein nazuk pakay gosht ko zyada chalana, jis se pakay tukray sauce mein bikhar jatay hain."
+   ],
+   "variations": [
+    "Aur makhmali: ubalnay ke aakhri 5 minute mein gravy mein 2 tbsp heavy cream ya kaju ka paste milayen.",
+    "Teekhapan badlen: tez jalan barhaye baghair khushbu ke liye sabit hari mirchen cheer kar dalen."
+   ],
+   "storage": "Curry aglay din aur bhi mazaydar lagti hai kyunke masalay gravy mein ghul jatay hain. Hawa-band dabay mein 4 din tak fridge mein rakhen. Dhakay bartan mein darmiyani-halki aanch par thora garam pani dal kar aahista aahista garam karen.",
+   "tip": "Pooray waqt aanch oonchi rakhen. Sabziyan kurkuri aur chamakdar rehni chahiye, geeli ya ubli hui nahi."
+  }
+ },
+ "extra_new": {
+  "es": {
+   "intro": "El Chicken Jalfrezi nació en la Calcuta colonial y hoy es adorado en restaurantes pakistaníes de todas partes. Es un salteado rápido a fuego alto. Jugosas tiras de pollo deshuesado se mezclan con pimientos crujientes, cebollas y comino en una salsa de tomate espesa y ácida.",
+   "ing": [
+    "Pechuga de pollo deshuesada cortada en tiras 500g",
+    "Pimientos verdes y rojos cortados en cuadrados 2",
+    "Cebolla cortada en cuadrados 1 grande",
+    "Ketchup de tomate 3 cucharadas",
+    "Salsa de soja 1 cucharada",
+    "Salsa de chile y ajo 1.5 cucharadas",
+    "Pasta de jengibre y ajo 1 cucharada",
+    "Comino en polvo 1 cucharadita",
+    "Pimienta negra recién molida 1 cucharadita",
+    "Aceite 3 cucharadas",
+    "Tiras de huevo frito o cuartos de huevo cocido para decorar"
+   ],
+   "steps": [
+    "Calienta 2 cucharadas de aceite en un wok. Fríe la pasta de jengibre y ajo y las tiras de pollo deshuesado a fuego alto durante 6 minutos, hasta que estén cocidas.",
+    "Añade el ketchup de tomate, la salsa de soja, la salsa de chile y ajo, el comino en polvo y la pimienta negra. Saltea rápidamente a fuego alto.",
+    "Añade los pimientos en cuadrados, las cebollas y los tomates frescos. Saltea vigorosamente 3 minutos, manteniendo las verduras crujientes y coloridas.",
+    "Corona con tiras de huevo revuelto o en rodajas y chiles verdes picados.",
+    "Sirve caliente con arroz basmati al vapor o una paratha caliente."
+   ],
+   "faq": [
+    [
+     "¿Cuál es el secreto para hacer el mejor Pollo Jalfrezi estilo restaurante?",
+     "Sigue la técnica y los tiempos de reposo al pie de la letra, y asegúrate de que los ingredientes estén frescos y bien equilibrados. Ese es todo el secreto."
+    ],
+    [
+     "¿Puedo preparar Pollo Jalfrezi estilo restaurante con antelación o congelar las sobras?",
+     "Sí. Las sobras se conservan en un recipiente hermético en la nevera hasta 3 o 4 días. Recalienta suavemente a fuego bajo o en el horno para conservar la textura."
+    ],
+    [
+     "¿Puedo hacer una versión vegetariana o más ligera de Pollo Jalfrezi estilo restaurante?",
+     "Sí, puedes sustituir la carne por tofu firme, champiñones, paneer o verduras mixtas, ajustando los tiempos de cocción para que no se pasen."
+    ],
+    [
+     "¿Cuál es el error más común que hay que evitar al cocinar Pollo Jalfrezi estilo restaurante?",
+     "Apresurar el fuego o saltarse el reposo. Cocinar a la temperatura recomendada permite que los sabores se armonicen bien."
+    ],
+    [
+     "¿Qué platos o acompañamientos combinan mejor con Pollo Jalfrezi estilo restaurante?",
+     "Combina maravillosamente con acompañamientos regionales tradicionales, arroz al vapor, panes planos o ensaladas frescas. Cualquier cosa que complemente su perfil rico."
+    ],
+    [
+     "¿Cómo recaliento Pollo Jalfrezi estilo restaurante para que no se seque?",
+     "Recalienta suavemente a fuego medio-bajo con un chorrito de agua o caldo, tapado con una tapa para atrapar el vapor y devolver la humedad."
+    ]
+   ],
+   "notes": [
+    "Dora las cebollas lentamente hasta que estén uniformemente doradas color avellana; las cebollas quemadas de forma desigual amargan la salsa del curry.",
+    "El bhunai (sofreír el masala hasta que el aceite se separa) es el paso innegociable que desarrolla la verdadera profundidad y suaviza el picante crudo de las especias.",
+    "Usa trozos de carne con hueso para las salsas, ya que el tuétano y la gelatina dan un cuerpo rico y sedoso que la carne deshuesada no tiene."
+   ],
+   "mistakes": [
+    "Añadir agua fría del grifo a un curry que hierve a fuego lento; usa siempre agua tibia o hirviendo para mantener estable la temperatura de cocción.",
+    "Remover demasiado la carne tierna guisada hacia el final, lo que deshace los trozos cocidos en la salsa."
+   ],
+   "variations": [
+    "Extra aterciopelado: bate 2 cucharadas de nata espesa o pasta de anacardo en la salsa durante los últimos 5 minutos de cocción a fuego lento.",
+    "Ajusta el picante: abre chiles verdes enteros para un aroma fragante sin aumentar el picor intenso."
+   ],
+   "storage": "Los currys saben aún mejor al día siguiente, cuando las especias se infusionan en la salsa. Refrigera en un recipiente hermético hasta 4 días. Recalienta lentamente en una olla tapada a fuego medio-bajo con un chorrito de agua caliente.",
+   "tip": "Mantén el fuego alto todo el tiempo. Las verduras deben quedar crujientes y brillantes, no blandas ni hervidas."
+  },
+  "fr": {
+   "intro": "Le Chicken Jalfrezi est né dans la Calcutta coloniale et est aujourd'hui adoré dans les restaurants pakistanais partout. C'est un sauté rapide à feu vif. Des lanières juteuses de poulet désossé sont mélangées à des poivrons croquants, des oignons et du cumin dans une sauce tomate épaisse et acidulée.",
+   "ing": [
+    "Blanc de poulet désossé coupé en lanières 500g",
+    "Poivrons verts et rouges coupés en carrés 2",
+    "Oignon coupé en carrés 1 gros",
+    "Ketchup de tomate 3 cuillères à soupe",
+    "Sauce soja 1 cuillère à soupe",
+    "Sauce chili-ail 1.5 cuillère à soupe",
+    "Pâte de gingembre et d'ail 1 cuillère à soupe",
+    "Cumin en poudre 1 cuillère à café",
+    "Poivre noir fraîchement concassé 1 cuillère à café",
+    "Huile 3 cuillères à soupe",
+    "Lanières d'œuf frit ou quartiers d'œuf dur pour la garniture"
+   ],
+   "steps": [
+    "Chauffez 2 cuillères à soupe d'huile dans un wok. Faites revenir la pâte de gingembre et d'ail et les lanières de poulet désossé à feu vif pendant 6 minutes, jusqu'à cuisson complète.",
+    "Ajoutez le ketchup de tomate, la sauce soja, la sauce chili-ail, le cumin en poudre et le poivre noir. Mélangez rapidement à feu vif.",
+    "Ajoutez les poivrons en carrés, les oignons et les tomates fraîches. Faites sauter vigoureusement 3 minutes, en gardant les légumes croquants et colorés.",
+    "Garnissez de lanières d'œuf brouillé ou tranché et de piments verts hachés.",
+    "Servez chaud avec du riz basmati vapeur ou une paratha chaude."
+   ],
+   "faq": [
+    [
+     "Quel est le secret pour réussir le meilleur Poulet Jalfrezi style restaurant ?",
+     "Suivez la technique et les temps de repos de près, et veillez à ce que les ingrédients soient frais et bien équilibrés. C'est tout le secret."
+    ],
+    [
+     "Puis-je préparer Poulet Jalfrezi style restaurant à l'avance ou congeler les restes ?",
+     "Oui. Les restes se conservent dans un récipient hermétique au réfrigérateur jusqu'à 3 à 4 jours. Réchauffez doucement à feu doux ou au four pour préserver la texture."
+    ],
+    [
+     "Puis-je faire une version végétarienne ou plus légère de Poulet Jalfrezi style restaurant ?",
+     "Oui, vous pouvez remplacer la viande par du tofu ferme, des champignons, du paneer ou des légumes mélangés, en ajustant les temps de cuisson pour ne pas trop les cuire."
+    ],
+    [
+     "Quelle est l'erreur la plus courante à éviter en cuisinant Poulet Jalfrezi style restaurant ?",
+     "Précipiter le feu ou sauter le repos. Cuire à la température recommandée permet aux saveurs de bien s'harmoniser."
+    ],
+    [
+     "Quels plats ou accompagnements se marient le mieux avec Poulet Jalfrezi style restaurant ?",
+     "Il se marie merveilleusement avec des accompagnements régionaux traditionnels, du riz vapeur, des pains plats ou des salades fraîches. Tout ce qui complète son profil riche."
+    ],
+    [
+     "Comment réchauffer Poulet Jalfrezi style restaurant pour qu'il ne sèche pas ?",
+     "Réchauffez doucement à feu moyen-doux avec un filet d'eau ou de bouillon, couvert d'un couvercle pour piéger la vapeur et restaurer l'humidité."
+    ]
+   ],
+   "notes": [
+    "Faites dorer les oignons lentement jusqu'à une couleur noisette uniforme ; des oignons brûlés de façon inégale rendent la sauce du curry amère.",
+    "Le bhunai (faire revenir le masala jusqu'à ce que l'huile se sépare) est l'étape incontournable qui développe la vraie profondeur et adoucit le piquant brut des épices.",
+    "Utilisez des morceaux de viande avec os pour les sauces, car la moelle et la gélatine donnent un corps riche et soyeux que la viande désossée n'a pas."
+   ],
+   "mistakes": [
+    "Ajouter de l'eau froide du robinet à un curry qui mijote ; utilisez toujours de l'eau chaude ou bouillante pour garder une température de cuisson stable.",
+    "Trop remuer la viande braisée tendre vers la fin, ce qui effiloche les morceaux cuits dans la sauce."
+   ],
+   "variations": [
+    "Extra velouté : fouettez 2 cuillères à soupe de crème épaisse ou de pâte de cajou dans la sauce pendant les 5 dernières minutes de mijotage.",
+    "Ajustez le piquant : fendez des piments verts entiers pour un arôme parfumé sans augmenter la chaleur brûlante."
+   ],
+   "storage": "Les currys sont encore meilleurs le lendemain, lorsque les épices infusent dans la sauce. Réfrigérez hermétiquement jusqu'à 4 jours. Réchauffez lentement dans une casserole couverte à feu moyen-doux avec un filet d'eau chaude.",
+   "tip": "Gardez le feu vif tout le temps. Les légumes doivent rester croquants et éclatants, pas détrempés ni bouillis."
+  },
+  "ar": {
+   "intro": "بدأ دجاج جالفريزي في كلكتا الاستعمارية وأصبح الآن محبوبًا في المطاعم الباكستانية في كل مكان. إنه قلي سريع على نار عالية. تُقلّب شرائح عصارية من الدجاج بدون عظم مع الفلفل الحلو المقرمش والبصل والكمون في صلصة طماطم كثيفة حامضة.",
+   "ing": [
+    "صدر دجاج بدون عظم مقطع شرائح 500g",
+    "فلفل حلو أخضر وأحمر مقطع مربعات 2",
+    "بصل مقطع مربعات 1 كبير",
+    "كاتشب الطماطم 3 ملاعق كبيرة",
+    "صلصة الصويا 1 ملعقة كبيرة",
+    "صلصة الفلفل والثوم 1.5 ملعقة كبيرة",
+    "معجون الزنجبيل والثوم 1 ملعقة كبيرة",
+    "مسحوق الكمون 1 ملعقة صغيرة",
+    "فلفل أسود مجروش طازج 1 ملعقة صغيرة",
+    "زيت 3 ملاعق كبيرة",
+    "شرائح بيض مقلي أو أرباع بيض مسلوق للتزيين"
+   ],
+   "steps": [
+    "سخّن 2 ملعقة كبيرة زيت في مقلاة ووك. اقلِ معجون الزنجبيل والثوم وشرائح الدجاج بدون عظم على نار عالية 6 دقائق حتى تنضج تمامًا.",
+    "أضف كاتشب الطماطم وصلصة الصويا وصلصة الفلفل والثوم ومسحوق الكمون والفلفل الأسود. قلّب بسرعة على نار عالية.",
+    "أضف الفلفل الحلو المربع والبصل والطماطم الطازجة. اقلِ بقوة 3 دقائق مع الحفاظ على الخضار مقرمشة وملونة.",
+    "ضع فوقها شرائح بيض مخفوق أو مقطع وفلفل أخضر مفروم.",
+    "قدّمها ساخنة مع أرز بسمتي مطهو على البخار أو باراثا ساخنة."
+   ],
+   "faq": [
+    [
+     "ما سر صنع أفضل دجاج جالفريزي على طريقة المطاعم؟",
+     "اتبع التقنية وأوقات الراحة بدقة، وتأكد من أن المكونات طازجة ومتوازنة جيدًا. هذا هو السر كله."
+    ],
+    [
+     "هل يمكنني تحضير دجاج جالفريزي على طريقة المطاعم مسبقًا أو تجميد البقايا؟",
+     "نعم. تبقى البقايا في وعاء محكم في الثلاجة حتى 3 إلى 4 أيام. أعد التسخين بلطف على نار هادئة أو في الفرن للحفاظ على القوام."
+    ],
+    [
+     "هل يمكنني صنع نسخة نباتية أو أخف من دجاج جالفريزي على طريقة المطاعم؟",
+     "نعم، يمكنك استبدال اللحم بالتوفو الصلب أو الفطر أو البانير أو الخضار المشكلة، مع تعديل أوقات الطهي حتى لا تفرط في نضجها."
+    ],
+    [
+     "ما الخطأ الأكثر شيوعًا الذي يجب تجنبه عند طهي دجاج جالفريزي على طريقة المطاعم؟",
+     "التعجل في الحرارة أو تخطي الراحة. الطهي على درجة الحرارة الموصى بها يسمح للنكهات بالانسجام بشكل صحيح."
+    ],
+    [
+     "ما الأطباق أو الجوانب التي تناسب دجاج جالفريزي على طريقة المطاعم أفضل؟",
+     "يناسبه بشكل رائع الجوانب الإقليمية التقليدية أو الأرز المطهو على البخار أو الخبز المسطح أو السلطات الطازجة. أي شيء يكمل طابعه الغني."
+    ],
+    [
+     "كيف أعيد تسخين دجاج جالفريزي على طريقة المطاعم حتى لا يجف؟",
+     "أعد التسخين بلطف على نار متوسطة منخفضة مع رشة صغيرة من الماء أو المرق، مغطى بغطاء لحبس البخار واستعادة الرطوبة."
+    ]
+   ],
+   "notes": [
+    "حمّر البصل ببطء حتى يصبح ذهبيًا بلون البندق بشكل متساوٍ؛ فالبصل المحروق بشكل غير متساوٍ يجعل مرق الكاري مرًا.",
+    "البوناي (قلي الماسالا حتى ينفصل الزيت) هو الخطوة التي لا غنى عنها والتي تمنح العمق الحقيقي وتخفف حدة التوابل النيئة.",
+    "استخدم قطع اللحم بالعظم للمرق، فالنخاع والجيلاتين يمنحان قوامًا غنيًا وحريريًا يفتقده اللحم بدون عظم."
+   ],
+   "mistakes": [
+    "إضافة ماء الصنبور البارد إلى الكاري الذي يغلي ببطء؛ استخدم دائمًا ماءً دافئًا أو مغليًا للحفاظ على حرارة الطهي ثابتة.",
+    "الإفراط في تقليب اللحم المطهو الطري في النهاية، مما يفتت القطع المطهية في الصلصة."
+   ],
+   "variations": [
+    "مخملي أكثر: اخفق 2 ملعقة كبيرة من الكريمة الثقيلة أو معجون الكاجو في المرق خلال آخر 5 دقائق من الغليان البطيء.",
+    "عدّل الحرارة: اشقق الفلفل الأخضر الكامل لرائحة عطرة دون رفع الحرارة الحارقة."
+   ],
+   "storage": "يكون طعم الكاري أفضل في اليوم التالي إذ تنقع التوابل في المرق. احفظه محكمًا في الثلاجة حتى 4 أيام. أعد تسخينه ببطء في قدر مغطى على نار متوسطة منخفضة مع رشة ماء ساخن.",
+   "tip": "حافظ على النار عالية طوال الوقت. يجب أن تبقى الخضار مقرمشة ومشرقة، لا طرية ولا مسلوقة."
+  },
+  "pt": {
+   "intro": "O Chicken Jalfrezi nasceu na Calcutá colonial e hoje é adorado em restaurantes paquistaneses por todo o lado. É um salteado rápido em fogo alto. Tiras suculentas de frango desossado são misturadas com pimentos crocantes, cebolas e cominhos num molho de tomate espesso e ácido.",
+   "ing": [
+    "Peito de frango desossado cortado em tiras 500g",
+    "Pimentos verdes e vermelhos cortados em quadrados 2",
+    "Cebola cortada em quadrados 1 grande",
+    "Ketchup de tomate 3 colheres de sopa",
+    "Molho de soja 1 colher de sopa",
+    "Molho de malagueta e alho 1.5 colheres de sopa",
+    "Pasta de gengibre e alho 1 colher de sopa",
+    "Cominhos em pó 1 colher de chá",
+    "Pimenta preta acabada de moer 1 colher de chá",
+    "Óleo 3 colheres de sopa",
+    "Tiras de ovo frito ou quartos de ovo cozido para guarnecer"
+   ],
+   "steps": [
+    "Aqueça 2 colheres de sopa de óleo num wok. Frite a pasta de gengibre e alho e as tiras de frango desossado em fogo alto durante 6 minutos, até estarem cozidas.",
+    "Junte o ketchup de tomate, o molho de soja, o molho de malagueta e alho, os cominhos em pó e a pimenta preta. Salteie rapidamente em fogo alto.",
+    "Junte os pimentos em quadrados, as cebolas e os tomates frescos. Salteie vigorosamente 3 minutos, mantendo os legumes crocantes e coloridos.",
+    "Cubra com tiras de ovo mexido ou fatiado e malaguetas verdes picadas.",
+    "Sirva quente com arroz basmati a vapor ou uma paratha quente."
+   ],
+   "faq": [
+    [
+     "Qual é o segredo para fazer o melhor Frango Jalfrezi estilo restaurante?",
+     "Siga a técnica e os tempos de descanso de perto, e certifique-se de que os ingredientes estão frescos e bem equilibrados. É esse todo o segredo."
+    ],
+    [
+     "Posso preparar Frango Jalfrezi estilo restaurante com antecedência ou congelar as sobras?",
+     "Sim. As sobras conservam-se num recipiente hermético no frigorífico até 3 a 4 dias. Reaqueça suavemente em fogo baixo ou no forno para preservar a textura."
+    ],
+    [
+     "Posso fazer uma versão vegetariana ou mais leve de Frango Jalfrezi estilo restaurante?",
+     "Sim, pode substituir a carne por tofu firme, cogumelos, paneer ou legumes mistos, ajustando os tempos de cozimento para não cozinharem demais."
+    ],
+    [
+     "Qual é o erro mais comum a evitar ao cozinhar Frango Jalfrezi estilo restaurante?",
+     "Apressar o fogo ou saltar o descanso. Cozinhar à temperatura recomendada permite que os sabores se harmonizem bem."
+    ],
+    [
+     "Que pratos ou acompanhamentos combinam melhor com Frango Jalfrezi estilo restaurante?",
+     "Combina maravilhosamente com acompanhamentos regionais tradicionais, arroz a vapor, pães achatados ou saladas frescas. Qualquer coisa que complemente o seu perfil rico."
+    ],
+    [
+     "Como reaqueço Frango Jalfrezi estilo restaurante para não secar?",
+     "Reaqueça suavemente em fogo médio-baixo com um fio de água ou caldo, tapado com uma tampa para prender o vapor e devolver a humidade."
+    ]
+   ],
+   "notes": [
+    "Doure as cebolas lentamente até ficarem uniformemente douradas cor de avelã; cebolas queimadas de forma desigual deixam o molho do caril amargo.",
+    "O bhunai (refogar o masala até o óleo se separar) é o passo inegociável que desenvolve a verdadeira profundidade e suaviza a pungência crua das especiarias.",
+    "Use pedaços de carne com osso para os molhos, pois o tutano e a gelatina dão um corpo rico e sedoso que a carne desossada não tem."
+   ],
+   "mistakes": [
+    "Adicionar água fria da torneira a um caril que ferve em fogo brando; use sempre água morna ou fervente para manter a temperatura de cozimento estável.",
+    "Mexer demais a carne tenra guisada no final, o que desfia os pedaços cozidos no molho."
+   ],
+   "variations": [
+    "Extra aveludado: bata 2 colheres de sopa de natas espessas ou pasta de caju no molho durante os últimos 5 minutos de fervura branda.",
+    "Ajuste o picante: abra malaguetas verdes inteiras para um aroma perfumado sem aumentar o ardor intenso."
+   ],
+   "storage": "Os caris ficam ainda melhores no dia seguinte, à medida que as especiarias se infundem no molho. Refrigere hermeticamente até 4 dias. Reaqueça lentamente numa panela tapada em fogo médio-baixo com um fio de água quente.",
+   "tip": "Mantenha o fogo alto todo o tempo. Os legumes devem ficar crocantes e brilhantes, não moles nem cozidos."
+  },
+  "rus": {
+   "intro": "Курица Джальфрези появилась в колониальной Калькутте и теперь любима в пакистанских ресторанах повсюду. Это быстрый стир-фрай на сильном огне. Сочные полоски курицы без кости обжариваются с хрустящим болгарским перцем, луком и зирой в кислом густом томатном соусе.",
+   "ing": [
+    "Куриная грудка без кости, нарезанная полосками 500g",
+    "Зелёный и красный болгарский перец, нарезанный квадратами 2",
+    "Лук, нарезанный квадратами 1 крупный",
+    "Томатный кетчуп 3 ст. ложки",
+    "Соевый соус 1 ст. ложка",
+    "Соус чили с чесноком 1.5 ст. ложки",
+    "Паста из имбиря и чеснока 1 ст. ложка",
+    "Молотая зира 1 ч. ложка",
+    "Свежемолотый чёрный перец 1 ч. ложка",
+    "Масло 3 ст. ложки",
+    "Полоски жареного яйца или четвертинки варёного яйца для украшения"
+   ],
+   "steps": [
+    "Разогрейте 2 ст. ложки масла в воке. Обжарьте пасту из имбиря и чеснока и полоски курицы без кости на сильном огне 6 минут до готовности.",
+    "Добавьте томатный кетчуп, соевый соус, соус чили с чесноком, молотую зиру и чёрный перец. Быстро перемешайте на сильном огне.",
+    "Добавьте болгарский перец квадратами, лук и свежие томаты. Энергично обжаривайте 3 минуты, сохраняя овощи хрустящими и яркими.",
+    "Сверху выложите полоски омлета или нарезанного яйца и рубленый зелёный чили.",
+    "Подавайте горячим с рисом басмати на пару или горячей паратхой."
+   ],
+   "faq": [
+    [
+     "В чём секрет приготовления лучшего Курица Джальфрези в ресторанном стиле?",
+     "Строго следуйте технике и времени отдыха и следите, чтобы ингредиенты были свежими и правильно сбалансированными. В этом весь секрет."
+    ],
+    [
+     "Можно ли приготовить Курица Джальфрези в ресторанном стиле заранее или заморозить остатки?",
+     "Да. Остатки хранятся в герметичном контейнере в холодильнике от 3 до 4 дней. Разогревайте бережно на слабом огне или в духовке, чтобы сохранить текстуру."
+    ],
+    [
+     "Можно ли сделать вегетарианскую или более лёгкую версию Курица Джальфрези в ресторанном стиле?",
+     "Да, мясо можно заменить плотным тофу, грибами, паниром или смешанными овощами, скорректировав время готовки, чтобы они не переварились."
+    ],
+    [
+     "Какую самую частую ошибку следует избегать при приготовлении Курица Джальфрези в ресторанном стиле?",
+     "Спешка с огнём или пропуск отдыха. Приготовление при рекомендованной температуре позволяет вкусам правильно гармонировать."
+    ],
+    [
+     "Какие блюда или гарниры лучше всего сочетаются с Курица Джальфрези в ресторанном стиле?",
+     "Оно прекрасно сочетается с традиционными региональными гарнирами, рисом на пару, лепёшками или свежими салатами. Всем, что дополняет его насыщенный профиль."
+    ],
+    [
+     "Как разогреть Курица Джальфрези в ресторанном стиле, чтобы оно не высохло?",
+     "Разогревайте бережно на средне-слабом огне с небольшим количеством воды или бульона, накрыв крышкой, чтобы удержать пар и вернуть влажность."
+    ]
+   ],
+   "notes": [
+    "Обжаривайте лук медленно до равномерного орехово-золотистого цвета; неравномерно подгоревший лук делает соус карри горьким.",
+    "Бхунай (обжаривание масалы до отделения масла) — обязательный шаг, который даёт настоящую глубину и смягчает резкость сырых специй.",
+    "Используйте для соусов куски мяса на кости, так как костный мозг и желатин дают богатое, шёлковистое тело, которого нет у мяса без кости."
+   ],
+   "mistakes": [
+    "Добавление холодной воды из-под крана в кипящее карри; всегда используйте тёплую или кипящую воду, чтобы температура готовки оставалась стабильной.",
+    "Слишком активное помешивание нежного тушёного мяса в конце, из-за чего приготовленные куски разваливаются в соусе."
+   ],
+   "variations": [
+    "Ещё бархатнее: вмешайте 2 ст. ложки густых сливок или пасты из кешью в соус в последние 5 минут кипения на медленном огне.",
+    "Регулируйте остроту: надрежьте целые зелёные чили для ароматного запаха без усиления жгучей остроты."
+   ],
+   "storage": "Карри на следующий день становится ещё вкуснее, так как специи пропитывают соус. Храните герметично в холодильнике до 4 дней. Разогревайте медленно в закрытой кастрюле на средне-слабом огне с небольшим количеством горячей воды.",
+   "tip": "Держите огонь сильным всё время. Овощи должны оставаться хрустящими и яркими, а не мягкими или варёными."
+  },
+  "zh": {
+   "intro": "鸡肉贾弗雷兹起源于殖民时期的加尔各答，如今深受各地巴基斯坦餐厅喜爱。这是一道快速高温爆炒菜。多汁的无骨鸡肉条与脆甜椒、洋葱和孜然一起，在酸味浓郁的浓稠番茄酱中翻炒。",
+   "ing": [
+    "切成条的无骨鸡胸肉 500g",
+    "切成方块的青椒和红椒 2个",
+    "切成方块的洋葱 1个大",
+    "番茄酱 3汤匙",
+    "酱油 1汤匙",
+    "辣椒蒜蓉酱 1.5汤匙",
+    "姜蒜酱 1汤匙",
+    "孜然粉 1茶匙",
+    "现磨黑胡椒 1茶匙",
+    "油 3汤匙",
+    "煎蛋条或水煮蛋四分之一块（作装饰）"
+   ],
+   "steps": [
+    "在炒锅中加热2汤匙油。将姜蒜酱和无骨鸡肉条用大火炒6分钟，直至熟透。",
+    "加入番茄酱、酱油、辣椒蒜蓉酱、孜然粉和黑胡椒。用大火快速翻炒。",
+    "加入方块甜椒、洋葱和新鲜番茄。大力翻炒3分钟，保持蔬菜脆嫩色彩鲜艳。",
+    "上面放炒蛋或切片蛋条和切碎的青辣椒。",
+    "趁热配蒸巴斯马蒂米饭或热帕拉塔食用。"
+   ],
+   "faq": [
+    [
+     "制作最美味的餐厅风味鸡肉贾弗雷兹的秘诀是什么？",
+     "严格遵循技巧和静置时间，并确保食材新鲜且配比均衡。这就是全部秘诀。"
+    ],
+    [
+     "我可以提前准备餐厅风味鸡肉贾弗雷兹或冷冻剩菜吗？",
+     "可以。剩菜放在密封容器中冷藏可保存3到4天。用小火或烤箱轻轻加热，以保持口感。"
+    ],
+    [
+     "我可以制作餐厅风味鸡肉贾弗雷兹的素食或清淡版本吗？",
+     "可以，您可以用硬豆腐、蘑菇、奶酪或混合蔬菜代替肉，并调整烹饪时间以免煮过头。"
+    ],
+    [
+     "烹饪餐厅风味鸡肉贾弗雷兹时最常见要避免的错误是什么？",
+     "火候太急，或跳过静置。以推荐温度烹饪能让风味更好地融合。"
+    ],
+    [
+     "哪些菜肴或配菜与餐厅风味鸡肉贾弗雷兹最搭？",
+     "它与传统地方配菜、蒸米饭、扁面包或新鲜沙拉都非常搭配。任何能衬托其浓郁风味的食物都可以。"
+    ],
+    [
+     "我应该如何加热餐厅风味鸡肉贾弗雷兹才不会变干？",
+     "用中小火加少量水或高汤轻轻加热，盖上锅盖以锁住蒸汽并恢复水分。"
+    ]
+   ],
+   "notes": [
+    "将洋葱慢慢炒至均匀的榛子金黄色；炒得不均匀发焦的洋葱会让咖喱酱汁发苦。",
+    "Bhunai（将香料炒至出油）是不可省略的步骤，它能带来真正的深度，并缓和生香料的辛辣。",
+    "酱汁要用带骨肉块，因为骨髓和明胶能带来丰富的丝滑质地，这是去骨肉所缺乏的。"
+   ],
+   "mistakes": [
+    "往炖煮的咖喱里加冷自来水；务必使用温水或开水，以保持烹饪温度稳定。",
+    "在最后阶段过度搅拌嫩炖肉，会使煮熟的肉块在酱汁中散开。"
+   ],
+   "variations": [
+    "更加丝滑：在最后5分钟炖煮时，将2汤匙浓奶油或腰果酱搅入酱汁。",
+    "调整辣度：将整根青辣椒划开，带来芳香而不增加尖锐的辣味。"
+   ],
+   "storage": "咖喱隔夜更好吃，因为香料会融入酱汁。密封冷藏可保存4天。在盖盖的锅中以中小火慢慢加热，并加一点热水。",
+   "tip": "全程保持大火。蔬菜应保持脆嫩鲜亮，不要软烂或煮过头。"
+  },
+  "ja": {
+   "intro": "チキンジャルフレジは植民地時代のカルカッタで始まり、今では世界中のパキスタンレストランで愛されています。高温で素早く炒める料理です。ジューシーな骨なしチキンの細切りを、シャキシャキのパプリカ、玉ねぎ、クミンと一緒に、酸味のある濃厚なトマトソースで炒めます。",
+   "ing": [
+    "細切りにした骨なし鶏むね肉 500g",
+    "四角に切った緑と赤のパプリカ 2個",
+    "四角に切った玉ねぎ 大1個",
+    "トマトケチャップ 大さじ3",
+    "醤油 大さじ1",
+    "チリガーリックソース 大さじ1.5",
+    "生姜にんにくペースト 大さじ1",
+    "クミンパウダー 小さじ1",
+    "挽きたて黒胡椒 小さじ1",
+    "油 大さじ3",
+    "飾り用の焼き卵の細切りまたは茹で卵の四つ割り"
+   ],
+   "steps": [
+    "中華鍋に油大さじ2を熱します。生姜にんにくペーストと骨なしチキンの細切りを強火で6分間、火が通るまで炒めます。",
+    "トマトケチャップ、醤油、チリガーリックソース、クミンパウダー、黒胡椒を加えます。強火で素早く炒め合わせます。",
+    "四角のパプリカ、玉ねぎ、新鮮なトマトを加えます。野菜のシャキシャキ感と彩りを保ちながら3分間しっかり炒めます。",
+    "スクランブルまたはスライスした卵の細切りと刻んだ青唐辛子をのせます。",
+    "蒸したバスマティライスまたは温かいパラタと一緒に熱々で提供します。"
+   ],
+   "faq": [
+    [
+     "最高のレストラン風チキンジャルフレジを作る秘訣は何ですか？",
+     "テクニックと休ませる時間をしっかり守り、材料が新鮮で適切にバランスが取れていることを確認してください。それが秘訣のすべてです。"
+    ],
+    [
+     "レストラン風チキンジャルフレジを事前に作ったり、残りを冷凍したりできますか？",
+     "はい。残りは密閉容器に入れて冷蔵庫で3〜4日保存できます。食感を保つため、弱火かオーブンで優しく温め直してください。"
+    ],
+    [
+     "レストラン風チキンジャルフレジのベジタリアン版や軽い版を作れますか？",
+     "はい、肉を固い豆腐、マッシュルーム、パニール、ミックス野菜に替えることができます。煮すぎないよう調理時間を調整してください。"
+    ],
+    [
+     "レストラン風チキンジャルフレジを作るときに避けるべき最も一般的な間違いは何ですか？",
+     "火加減を急ぐこと、または休ませる時間を省略することです。推奨温度で調理すると風味がうまく調和します。"
+    ],
+    [
+     "レストラン風チキンジャルフレジに最も合う料理やサイドは何ですか？",
+     "伝統的な地域のサイド、蒸しご飯、フラットブレッド、新鮮なサラダと素晴らしく合います。その豊かな味わいを引き立てるものなら何でも。"
+    ],
+    [
+     "レストラン風チキンジャルフレジを乾燥させずに温め直すにはどうすればよいですか？",
+     "少量の水かブロスを加え、中弱火で優しく温め直し、蒸気を閉じ込めて水分を戻すために蓋をしてください。"
+    ]
+   ],
+   "notes": [
+    "玉ねぎをゆっくりと均一なヘーゼルナッツ色に炒めてください。焦げ方が不均一な玉ねぎはカレーのグレービーを苦くします。",
+    "ブーナイ（油が分離するまでマサラを炒めること）は、本当の深みを生み、生のスパイスの辛みを和らげる欠かせない工程です。",
+    "グレービーには骨付き肉を使ってください。骨髄とゼラチンが、骨なし肉にはない豊かでシルキーなコクを与えます。"
+   ],
+   "mistakes": [
+    "煮込んでいるカレーに冷たい水道水を加えること。調理温度を安定させるため、常に温水か熱湯を使ってください。",
+    "最後に柔らかく煮込んだ肉をかき混ぜすぎること。煮えた肉がソースの中で崩れてしまいます。"
+   ],
+   "variations": [
+    "さらにベルベットのように：生クリームまたはカシューナッツペースト大さじ2を、煮込みの最後の5分間にグレービーに混ぜてください。",
+    "辛さを調整：青唐辛子を丸ごと切れ目を入れると、鋭い辛さを増さずに香りが楽しめます。"
+   ],
+   "storage": "カレーは翌日さらに美味しくなります。スパイスがグレービーに染み込むからです。密閉して冷蔵で4日まで保存できます。蓋をした鍋で中弱火で、熱湯を少し加えてゆっくり温め直してください。",
+   "tip": "ずっと強火を保ってください。野菜はシャキシャキで鮮やかなままにし、べちゃっとしたり茹ですぎたりしないように。"
+  },
+  "de": {
+   "intro": "Chicken Jalfrezi entstand im kolonialen Kalkutta und ist heute in pakistanischen Restaurants überall beliebt. Es ist ein schnelles Pfannengericht bei hoher Hitze. Saftige Streifen von Hähnchen ohne Knochen werden mit knackigen Paprika, Zwiebeln und Kreuzkümmel in einer säuerlichen, dicken Tomatensauce geschwenkt.",
+   "ing": [
+    "Hähnchenbrust ohne Knochen, in Streifen geschnitten 500g",
+    "Grüne und rote Paprika, in Quadrate geschnitten 2",
+    "Zwiebel, in Quadrate geschnitten 1 große",
+    "Tomatenketchup 3 EL",
+    "Sojasauce 1 EL",
+    "Chili-Knoblauch-Sauce 1.5 EL",
+    "Ingwer-Knoblauch-Paste 1 EL",
+    "Kreuzkümmelpulver 1 TL",
+    "Frisch zerstoßener schwarzer Pfeffer 1 TL",
+    "Öl 3 EL",
+    "Gebratene Eistreifen oder geviertelte gekochte Eier zum Garnieren"
+   ],
+   "steps": [
+    "2 EL Öl in einem Wok erhitzen. Die Ingwer-Knoblauch-Paste und die Hähnchenstreifen ohne Knochen bei hoher Hitze 6 Minuten braten, bis sie gar sind.",
+    "Tomatenketchup, Sojasauce, Chili-Knoblauch-Sauce, Kreuzkümmelpulver und schwarzen Pfeffer hinzufügen. Bei hoher Hitze schnell schwenken.",
+    "Die quadratischen Paprika, Zwiebeln und frischen Tomaten hinzufügen. 3 Minuten kräftig pfannenrühren, dabei das Gemüse knackig und farbenfroh halten.",
+    "Mit Rührei- oder geschnittenen Eistreifen und gehackten grünen Chilis garnieren.",
+    "Heiß mit gedämpftem Basmatireis oder einer heißen Paratha servieren."
+   ],
+   "faq": [
+    [
+     "Was ist das Geheimnis für das beste Chicken Jalfrezi im Restaurantstil?",
+     "Befolgen Sie die Technik und die Ruhezeiten genau und achten Sie darauf, dass die Zutaten frisch und richtig ausbalanciert sind. Das ist das ganze Geheimnis."
+    ],
+    [
+     "Kann ich Chicken Jalfrezi im Restaurantstil im Voraus zubereiten oder Reste einfrieren?",
+     "Ja. Reste halten sich in einem luftdichten Behälter im Kühlschrank bis zu 3 bis 4 Tage. Erwärmen Sie sie schonend bei niedriger Hitze oder im Ofen, um die Textur zu erhalten."
+    ],
+    [
+     "Kann ich eine vegetarische oder leichtere Version von Chicken Jalfrezi im Restaurantstil machen?",
+     "Ja, Sie können das Fleisch durch festen Tofu, Pilze, Paneer oder gemischtes Gemüse ersetzen und die Garzeiten anpassen, damit sie nicht überkochen."
+    ],
+    [
+     "Was ist der häufigste Fehler, den man beim Kochen von Chicken Jalfrezi im Restaurantstil vermeiden sollte?",
+     "Die Hitze zu überstürzen oder das Ruhen auszulassen. Das Kochen bei der empfohlenen Temperatur lässt die Aromen richtig harmonieren."
+    ],
+    [
+     "Welche Gerichte oder Beilagen passen am besten zu Chicken Jalfrezi im Restaurantstil?",
+     "Es passt wunderbar zu traditionellen regionalen Beilagen, gedämpftem Reis, Fladenbroten oder frischen Salaten. Alles, was sein reichhaltiges Profil ergänzt."
+    ],
+    [
+     "Wie wärme ich Chicken Jalfrezi im Restaurantstil auf, damit es nicht austrocknet?",
+     "Erwärmen Sie es schonend bei mittlerer bis niedriger Hitze mit einem kleinen Schuss Wasser oder Brühe, mit einem Deckel abgedeckt, um Dampf einzuschließen und Feuchtigkeit wiederherzustellen."
+    ]
+   ],
+   "notes": [
+    "Braten Sie die Zwiebeln langsam, bis sie gleichmäßig haselnussgolden sind; ungleichmäßig verbrannte Zwiebeln machen die Currysauce bitter.",
+    "Bhunai (das Masala anbraten, bis sich das Öl trennt) ist der unverzichtbare Schritt, der echte Tiefe entwickelt und die Schärfe roher Gewürze mildert.",
+    "Verwenden Sie für Saucen Fleischstücke mit Knochen, da Mark und Gelatine einen reichen, seidigen Körper geben, den knochenloses Fleisch nicht hat."
+   ],
+   "mistakes": [
+    "Kaltes Leitungswasser in köchelndes Curry geben; verwenden Sie immer warmes oder kochendes Wasser, um die Gartemperatur stabil zu halten.",
+    "Zartes geschmortes Fleisch gegen Ende zu viel umrühren, wodurch gekochte Stücke in der Sauce zerfallen."
+   ],
+   "variations": [
+    "Extra samtig: Rühren Sie 2 EL Sahne oder Cashewpaste in den letzten 5 Minuten des Köchelns in die Sauce.",
+    "Schärfe anpassen: Schlitzen Sie ganze grüne Chilis auf für duftendes Aroma, ohne die scharfe Hitze zu erhöhen."
+   ],
+   "storage": "Currys schmecken am nächsten Tag noch besser, wenn die Gewürze in die Sauce ziehen. Luftdicht bis zu 4 Tage im Kühlschrank aufbewahren. Langsam in einem abgedeckten Topf bei mittlerer bis niedriger Hitze mit einem Schuss heißem Wasser aufwärmen.",
+   "tip": "Halten Sie die Flamme die ganze Zeit hoch. Das Gemüse sollte knackig und leuchtend bleiben, nicht matschig oder gekocht."
+  },
+  "tr": {
+   "intro": "Tavuk Jalfrezi, sömürge dönemi Kalküta'sında başladı ve şimdi her yerdeki Pakistan restoranlarında seviliyor. Hızlı, yüksek ateşte bir sotedir. Sulu kemiksiz tavuk şeritleri, çıtır biberler, soğan ve kimyonla ekşimsi, koyu bir domates sosunda çevrilir.",
+   "ing": [
+    "Şeritler halinde kesilmiş kemiksiz tavuk göğsü 500g",
+    "Kare kesilmiş yeşil ve kırmızı biberler 2",
+    "Kare kesilmiş soğan 1 büyük",
+    "Domates ketçabı 3 yemek kaşığı",
+    "Soya sosu 1 yemek kaşığı",
+    "Biber sarımsak sosu 1.5 yemek kaşığı",
+    "Zencefil sarımsak ezmesi 1 yemek kaşığı",
+    "Kimyon tozu 1 çay kaşığı",
+    "Taze çekilmiş karabiber 1 çay kaşığı",
+    "Yağ 3 yemek kaşığı",
+    "Süsleme için kızarmış yumurta şeritleri veya haşlanmış yumurta çeyrekleri"
+   ],
+   "steps": [
+    "Bir wokta 2 yemek kaşığı yağı ısıtın. Zencefil-sarımsak ezmesini ve kemiksiz tavuk şeritlerini yüksek ateşte 6 dakika, pişene kadar kızartın.",
+    "Domates ketçabı, soya sosu, biber sarımsak sosu, kimyon tozu ve karabiberi ekleyin. Yüksek ateşte hızla çevirin.",
+    "Kare biberleri, soğanları ve taze domatesleri ekleyin. Sebzeleri çıtır ve renkli tutarak 3 dakika kuvvetlice soteleyin.",
+    "Üzerine çırpılmış veya dilimlenmiş yumurta şeritleri ve doğranmış yeşil biberler koyun.",
+    "Buharda pişmiş basmati pirinci veya sıcak paratha ile sıcak servis edin."
+   ],
+   "faq": [
+    [
+     "En iyi Restoran Usulü Tavuk Jalfrezi yapmanın sırrı nedir?",
+     "Tekniği ve dinlendirme sürelerini yakından takip edin ve malzemelerin taze ve düzgün dengeli olduğundan emin olun. Tüm sır bu."
+    ],
+    [
+     "Restoran Usulü Tavuk Jalfrezi önceden hazırlayabilir veya artanları dondurabilir miyim?",
+     "Evet. Artanlar hava geçirmez bir kapta buzdolabında 3 ila 4 gün saklanır. Dokuyu korumak için düşük ateşte veya fırında nazikçe ısıtın."
+    ],
+    [
+     "Restoran Usulü Tavuk Jalfrezi vejetaryen veya daha hafif bir versiyonunu yapabilir miyim?",
+     "Evet, eti sert tofu, mantar, paneer veya karışık sebzelerle değiştirebilir, fazla pişmemeleri için pişirme sürelerini ayarlayabilirsiniz."
+    ],
+    [
+     "Restoran Usulü Tavuk Jalfrezi pişirirken kaçınılması gereken en yaygın hata nedir?",
+     "Ateşi aceleye getirmek veya dinlendirmeyi atlamak. Önerilen sıcaklıkta pişirmek lezzetlerin düzgün şekilde uyum sağlamasına izin verir."
+    ],
+    [
+     "Restoran Usulü Tavuk Jalfrezi ile en iyi hangi yemekler veya yan ürünler eşleşir?",
+     "Geleneksel bölgesel yan ürünler, buharda pişmiş pirinç, yassı ekmekler veya taze salatalarla harika eşleşir. Zengin profilini tamamlayan her şey."
+    ],
+    [
+     "Restoran Usulü Tavuk Jalfrezi kurumaması için nasıl yeniden ısıtmalıyım?",
+     "Az miktarda su veya et suyu ile orta-düşük ateşte nazikçe ısıtın, buharı hapsetmek ve nemi geri kazandırmak için kapakla kapatın."
+    ]
+   ],
+   "notes": [
+    "Soğanları yavaşça eşit fındık altın rengine gelene kadar kavurun; eşit olmayan şekilde yanmış soğanlar köri sosunu acılaştırır.",
+    "Bhunai (masalayı yağ ayrılana kadar kavurmak), gerçek derinliği geliştiren ve çiğ baharatların keskinliğini yumuşatan vazgeçilmez adımdır.",
+    "Soslar için kemikli et parçaları kullanın; ilik ve jelatin, kemiksiz etin sahip olmadığı zengin, ipeksi bir kıvam verir."
+   ],
+   "mistakes": [
+    "Kaynayan köriye soğuk musluk suyu eklemek; pişirme sıcaklığını sabit tutmak için her zaman ılık veya kaynar su kullanın.",
+    "Sona doğru yumuşak haşlanmış eti fazla karıştırmak, pişmiş parçaları sosun içinde dağıtır."
+   ],
+   "variations": [
+    "Ekstra kadifemsi: 2 yemek kaşığı krema veya kaju ezmesini kaynamanın son 5 dakikasında sosa çırpın.",
+    "Acıyı ayarlayın: Keskin yakıcılığı artırmadan hoş koku için bütün yeşil biberleri yarın."
+   ],
+   "storage": "Köriler ertesi gün daha da lezzetli olur, çünkü baharatlar sosa işler. Hava geçirmez kapta buzdolabında 4 güne kadar saklayın. Kapaklı bir tencerede orta-düşük ateşte bir miktar sıcak su ile yavaşça ısıtın.",
+   "tip": "Ateşi tüm süre yüksek tutun. Sebzeler çıtır ve parlak kalmalı, yumuşak veya haşlanmış olmamalı."
+  },
+  "bn": {
+   "intro": "চিকেন জালফ্রেজি ঔপনিবেশিক কলকাতায় শুরু হয়েছিল এবং এখন সর্বত্র পাকিস্তানি রেস্টুরেন্টে প্রিয়। এটি একটি দ্রুত, উচ্চ আঁচে ভাজা খাবার। হাড়ছাড়া চিকেনের রসালো ফালি মুচমুচে ক্যাপসিকাম, পেঁয়াজ ও জিরার সঙ্গে টক, ঘন টমেটো সসে নাড়াচাড়া করা হয়।",
+   "ing": [
+    "ফালি করে কাটা হাড়ছাড়া চিকেন ব্রেস্ট 500g",
+    "চৌকো করে কাটা সবুজ ও লাল ক্যাপসিকাম 2",
+    "চৌকো করে কাটা পেঁয়াজ 1 বড়",
+    "টমেটো কেচাপ 3 টেবিল চামচ",
+    "সয়া সস 1 টেবিল চামচ",
+    "চিলি গার্লিক সস 1.5 টেবিল চামচ",
+    "আদা রসুন পেস্ট 1 টেবিল চামচ",
+    "জিরা গুঁড়া 1 চা চামচ",
+    "তাজা গুঁড়া করা কালো মরিচ 1 চা চামচ",
+    "তেল 3 টেবিল চামচ",
+    "সাজানোর জন্য ভাজা ডিমের ফালি বা সেদ্ধ ডিমের টুকরো"
+   ],
+   "steps": [
+    "কড়াইতে 2 টেবিল চামচ তেল গরম করুন। আদা-রসুন পেস্ট ও হাড়ছাড়া চিকেনের ফালি উচ্চ আঁচে 6 মিনিট ভাজুন, পুরোপুরি সেদ্ধ হওয়া পর্যন্ত।",
+    "টমেটো কেচাপ, সয়া সস, চিলি গার্লিক সস, জিরা গুঁড়া ও কালো মরিচ দিন। উচ্চ আঁচে দ্রুত নাড়ুন।",
+    "চৌকো ক্যাপসিকাম, পেঁয়াজ ও তাজা টমেটো দিন। সবজি মুচমুচে ও রঙিন রেখে 3 মিনিট জোরে ভাজুন।",
+    "ওপরে ভাজা বা কাটা ডিমের ফালি ও কাটা কাঁচা মরিচ দিন।",
+    "ভাপে রান্না করা বাসমতী ভাত বা গরম পরোটার সঙ্গে গরম পরিবেশন করুন।"
+   ],
+   "faq": [
+    [
+     "সেরা রেস্টুরেন্ট স্টাইল চিকেন জালফ্রেজি তৈরির রহস্য কী?",
+     "কৌশল ও বিশ্রামের সময় ঠিকমতো অনুসরণ করুন এবং নিশ্চিত করুন উপকরণ তাজা ও সঠিক ভারসাম্যে আছে। এটাই পুরো রহস্য।"
+    ],
+    [
+     "আমি কি রেস্টুরেন্ট স্টাইল চিকেন জালফ্রেজি আগেই তৈরি করতে পারি বা বাকি খাবার ফ্রিজ করতে পারি?",
+     "হ্যাঁ। বাকি খাবার বায়ুরোধী পাত্রে ফ্রিজে 3 থেকে 4 দিন পর্যন্ত থাকে। গঠন বজায় রাখতে কম আঁচে বা ওভেনে আলতো করে গরম করুন।"
+    ],
+    [
+     "আমি কি রেস্টুরেন্ট স্টাইল চিকেন জালফ্রেজি-এর নিরামিষ বা হালকা সংস্করণ তৈরি করতে পারি?",
+     "হ্যাঁ, আপনি মাংসের বদলে শক্ত টোফু, মাশরুম, পনির বা মিশ্র সবজি নিতে পারেন, রান্নার সময় এমনভাবে ঠিক করুন যাতে বেশি সেদ্ধ না হয়।"
+    ],
+    [
+     "রেস্টুরেন্ট স্টাইল চিকেন জালফ্রেজি রান্না করার সময় সবচেয়ে সাধারণ ভুল কোনটি যা এড়ানো উচিত?",
+     "আঁচে তাড়াহুড়ো করা, বা বিশ্রাম বাদ দেওয়া। প্রস্তাবিত তাপমাত্রায় রান্না করলে স্বাদ ঠিকমতো মিশে যায়।"
+    ],
+    [
+     "রেস্টুরেন্ট স্টাইল চিকেন জালফ্রেজি-এর সঙ্গে কোন খাবার বা সাইড সবচেয়ে ভালো মানায়?",
+     "এটি ঐতিহ্যবাহী আঞ্চলিক সাইড, ভাপে রান্না করা ভাত, রুটি বা তাজা সালাদের সঙ্গে চমৎকার মানায়। যা কিছু এর সমৃদ্ধ স্বাদকে পরিপূর্ণ করে।"
+    ],
+    [
+     "রেস্টুরেন্ট স্টাইল চিকেন জালফ্রেজি যাতে শুকিয়ে না যায় সেভাবে কীভাবে আবার গরম করব?",
+     "অল্প পানি বা ঝোল দিয়ে মাঝারি-কম আঁচে আলতো করে গরম করুন, বাষ্প আটকে আর্দ্রতা ফিরিয়ে আনতে ঢাকনা দিয়ে ঢেকে দিন।"
+    ]
+   ],
+   "notes": [
+    "পেঁয়াজ ধীরে ধীরে সমানভাবে হ্যাজেলনাট সোনালি হওয়া পর্যন্ত ভাজুন; অসমানভাবে পোড়া পেঁয়াজ কারির গ্রেভিকে তেতো করে তোলে।",
+    "ভুনাই (তেল আলাদা না হওয়া পর্যন্ত মসলা ভাজা) হলো সেই অপরিহার্য ধাপ যা আসল গভীরতা তৈরি করে এবং কাঁচা মসলার ঝাঁঝ কমায়।",
+    "গ্রেভির জন্য হাড়সহ মাংসের টুকরো ব্যবহার করুন, কারণ মজ্জা ও জেলাটিন সমৃদ্ধ, রেশমি ঘনত্ব দেয় যা হাড়ছাড়া মাংসে থাকে না।"
+   ],
+   "mistakes": [
+    "ফুটন্ত কারিতে ঠান্ডা কলের পানি দেওয়া; রান্নার তাপমাত্রা স্থির রাখতে সবসময় গরম বা ফুটন্ত পানি ব্যবহার করুন।",
+    "শেষের দিকে নরম সেদ্ধ মাংস অতিরিক্ত নাড়াচাড়া করা, যাতে রান্না করা টুকরোগুলো সসে ভেঙে যায়।"
+   ],
+   "variations": [
+    "আরও মখমলি: 2 টেবিল চামচ ভারী ক্রিম বা কাজু পেস্ট ফুটানোর শেষ 5 মিনিটে গ্রেভিতে মেশান।",
+    "ঝাল ঠিক করুন: তীব্র ঝাঁঝ না বাড়িয়ে সুগন্ধের জন্য গোটা কাঁচা মরিচ চিরে দিন।"
+   ],
+   "storage": "কারি পরের দিন আরও সুস্বাদু লাগে, কারণ মসলা গ্রেভিতে মিশে যায়। বায়ুরোধী পাত্রে ফ্রিজে 4 দিন পর্যন্ত রাখুন। ঢাকা পাত্রে মাঝারি-কম আঁচে একটু গরম পানি দিয়ে ধীরে ধীরে গরম করুন।",
+   "tip": "পুরো সময় আঁচ উঁচু রাখুন। সবজি মুচমুচে ও উজ্জ্বল থাকা উচিত, নরম বা সেদ্ধ নয়।"
+  }
+ },
+ "lang_new": {
+  "es": [
+   "Pollo Jalfrezi estilo restaurante",
+   "Pollo deshuesado salteado, vibrante y ácido, con pimientos crujientes, cebollas, tomates y huevo en una salsa de tomate dulce y picante.",
+   "Salteado de Chicken Jalfrezi ácido y picante con pimientos, cebollas y huevo revuelto con el logo de ZaikaWorlds"
+  ],
+  "fr": [
+   "Poulet Jalfrezi style restaurant",
+   "Poulet désossé sauté, vibrant et acidulé, avec poivrons croquants, oignons, tomates et œuf dans une sauce tomate douce et épicée.",
+   "Sauté de Chicken Jalfrezi acidulé et épicé avec poivrons, oignons et œuf brouillé avec le logo ZaikaWorlds"
+  ],
+  "ar": [
+   "دجاج جالفريزي على طريقة المطاعم",
+   "دجاج بدون عظم مقلي نابض وحامض مع فلفل حلو مقرمش وبصل وطماطم وبيض في صلصة طماطم حلوة حارة.",
+   "قلي دجاج جالفريزي الحامض الحار مع الفلفل الحلو والبصل والبيض المخفوق مع شعار ZaikaWorlds"
+  ],
+  "pt": [
+   "Frango Jalfrezi estilo restaurante",
+   "Frango desossado salteado, vibrante e ácido, com pimentos crocantes, cebolas, tomates e ovo num molho de tomate doce e picante.",
+   "Salteado de Chicken Jalfrezi ácido e picante com pimentos, cebolas e ovo mexido com o logótipo ZaikaWorlds"
+  ],
+  "rus": [
+   "Курица Джальфрези в ресторанном стиле",
+   "Яркая кисло-острая обжаренная курица без кости с хрустящим болгарским перцем, луком, томатами и яйцом в сладко-остром томатном соусе.",
+   "Кисло-острый стир-фрай Chicken Jalfrezi с болгарским перцем, луком и омлетом с логотипом ZaikaWorlds"
+  ],
+  "zh": [
+   "餐厅风味鸡肉贾弗雷兹",
+   "鲜活酸辣的炒无骨鸡肉，配脆甜椒、洋葱、番茄和鸡蛋，裹在甜辣番茄酱中。",
+   "酸辣鸡肉贾弗雷兹炒菜，配甜椒、洋葱和炒鸡蛋，带ZaikaWorlds标志"
+  ],
+  "ja": [
+   "レストラン風チキンジャルフレジ",
+   "甘辛いトマトソースに、シャキシャキのパプリカ、玉ねぎ、トマト、卵を合わせた、鮮やかで酸味のある骨なしチキンの炒め物。",
+   "パプリカ、玉ねぎ、スクランブルエッグ入りの酸っぱ辛いチキンジャルフレジ炒め、ZaikaWorldsロゴ付き"
+  ],
+  "de": [
+   "Chicken Jalfrezi im Restaurantstil",
+   "Lebendiges, säuerlich gebratenes Hähnchen ohne Knochen mit knackigen Paprika, Zwiebeln, Tomaten und Ei in einer süß-scharfen Tomatensauce.",
+   "Säuerlich-scharfes Chicken Jalfrezi Pfannengericht mit Paprika, Zwiebeln und Rührei mit ZaikaWorlds-Logo"
+  ],
+  "tr": [
+   "Restoran Usulü Tavuk Jalfrezi",
+   "Tatlı-acı domates sosunda çıtır biberler, soğan, domates ve yumurta ile canlı ve ekşimsi sotelenmiş kemiksiz tavuk.",
+   "Biber, soğan ve çırpılmış yumurta ile ekşi acı Tavuk Jalfrezi sote, ZaikaWorlds logosu ile"
+  ],
+  "bn": [
+   "রেস্টুরেন্ট স্টাইল চিকেন জালফ্রেজি",
+   "মিষ্টি-ঝাল টমেটো সসে মুচমুচে ক্যাপসিকাম, পেঁয়াজ, টমেটো ও ডিমসহ প্রাণবন্ত ও টক-ঝাল ভাজা হাড়ছাড়া চিকেন।",
+   "ক্যাপসিকাম, পেঁয়াজ ও ভাজা ডিমসহ টক-ঝাল চিকেন জালফ্রেজি স্টির-ফ্রাই, ZaikaWorlds লোগোসহ"
+  ]
+ },
+ "lang_data": {
+  "hi": {
+   "name": "रेस्टोरेंट स्टाइल चिकन जालफ़्रेज़ी",
+   "catLabel": "देसी व्यंजन",
+   "diff": "आसान",
+   "servings": "4 लोगों के लिए",
+   "desc": "मीठे-तीखे टमाटर सॉस में कुरकुरी शिमला मिर्च, प्याज़, टमाटर और अंडे के साथ जीवंत और चटपटी भुनी हुई बिना हड्डी की चिकन।",
+   "intro": "चिकन जालफ़्रेज़ी औपनिवेशिक कलकत्ता से शुरू हुई और अब हर जगह पाकिस्तानी रेस्टोरेंटों में पसंद की जाती है। यह तेज़, ऊँची आँच पर भूनने वाला व्यंजन है। बिना हड्डी की चिकन की रसीली पट्टियाँ कुरकुरी शिमला मिर्च, प्याज़ और जीरे के साथ चटपटे, गाढ़े टमाटर सॉस में उछाली जाती हैं।",
+   "ing": [
+    "पट्टियों में कटी बिना हड्डी की चिकन ब्रेस्ट 500g",
+    "चौकोर कटी हरी और लाल शिमला मिर्च 2",
+    "चौकोर कटी प्याज़ 1 बड़ी",
+    "टमाटर केचप 3 बड़े चम्मच",
+    "सोया सॉस 1 बड़ा चम्मच",
+    "चिली गार्लिक सॉस 1.5 बड़े चम्मच",
+    "अदरक लहसुन पेस्ट 1 बड़ा चम्मच",
+    "जीरा पाउडर 1 छोटा चम्मच",
+    "ताज़ा कुटी काली मिर्च 1 छोटा चम्मच",
+    "तेल 3 बड़े चम्मच",
+    "सजावट के लिए तले अंडे की पट्टियाँ या उबले अंडे के टुकड़े"
+   ],
+   "steps": [
+    "कड़ाही में 2 बड़े चम्मच तेल गर्म करें। अदरक-लहसुन पेस्ट और बिना हड्डी की चिकन पट्टियाँ ऊँची आँच पर 6 मिनट भूनें, पूरी तरह पकने तक।",
+    "टमाटर केचप, सोया सॉस, चिली गार्लिक सॉस, जीरा पाउडर और काली मिर्च डालें। ऊँची आँच पर तेज़ी से उछालें।",
+    "चौकोर शिमला मिर्च, प्याज़ और ताज़ा टमाटर डालें। सब्ज़ियों को कुरकुरा और रंगीन रखते हुए 3 मिनट ज़ोर से भूनें।",
+    "ऊपर भुने या कटे अंडे की पट्टियाँ और कटी हरी मिर्च डालें।",
+    "उबले बासमती चावल या गर्म पराठे के साथ गर्म परोसें।"
+   ],
+   "tip": "पूरे समय आँच ऊँची रखें। सब्ज़ियाँ कुरकुरी और चमकदार रहनी चाहिए, गीली या उबली हुई नहीं।",
+   "alt": "शिमला मिर्च, प्याज़ और भुने अंडे के साथ चटपटी तीखी चिकन जालफ़्रेज़ी स्टिर-फ्राई, ZaikaWorlds लोगो के साथ"
+  },
+  "ru": {
+   "name": "Restaurant Style Chicken Jalfrezi",
+   "catLabel": "Desi Dishes",
+   "diff": "Aasan",
+   "servings": "4 log",
+   "desc": "Meethay-teekhay tamatar sauce mein kurkuri shimla mirch, pyaaz, tamatar aur anday ke saath jeevant aur chatpati bhuni hui baghair haddi ki chicken.",
+   "intro": "Chicken Jalfrezi nawabiyati Calcutta se shuru hui aur ab har jagah Pakistani restaurants mein pasand ki jati hai. Yeh tez, oonchi aanch par bhoonnay wala khana hai. Baghair haddi ki chicken ki raseeli pattiyan kurkuri shimla mirch, pyaaz aur zeere ke saath chatpatay, gharay tamatar sauce mein uchhali jati hain.",
+   "ing": [
+    "Pattiyon mein kati baghair haddi ki chicken breast 500g",
+    "Chaukor kati hari aur lal shimla mirch 2",
+    "Chaukor kati pyaaz 1 bari",
+    "Tamatar ketchup 3 tbsp",
+    "Soy sauce 1 tbsp",
+    "Chili garlic sauce 1.5 tbsp",
+    "Adrak lehsun paste 1 tbsp",
+    "Zeera powder 1 tsp",
+    "Taza kuti kali mirch 1 tsp",
+    "Tel 3 tbsp",
+    "Sajawat ke liye talay anday ki pattiyan ya ublay anday ke tukray"
+   ],
+   "steps": [
+    "Karahi mein 2 tbsp tel garam karen. Adrak-lehsun paste aur baghair haddi ki chicken pattiyan oonchi aanch par 6 minute bhoonen, poori tarah paknay tak.",
+    "Tamatar ketchup, soy sauce, chili garlic sauce, zeera powder aur kali mirch dalen. Oonchi aanch par tezi se uchhalen.",
+    "Chaukor shimla mirch, pyaaz aur taza tamatar dalen. Sabziyon ko kurkura aur rangeen rakhtay huay 3 minute zor se bhoonen.",
+    "Oopar bhunay ya katay anday ki pattiyan aur kati hari mirch dalen.",
+    "Ublay basmati chawal ya garam parathay ke saath garam parosen."
+   ],
+   "tip": "Pooray waqt aanch oonchi rakhen. Sabziyan kurkuri aur chamakdar rehni chahiye, geeli ya ubli hui nahi.",
+   "alt": "Shimla mirch, pyaaz aur bhunay anday ke saath chatpati teekhi Chicken Jalfrezi stir-fry, ZaikaWorlds logo ke saath"
+  }
+ }
+}
