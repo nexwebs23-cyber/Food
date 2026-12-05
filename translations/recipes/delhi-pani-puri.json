@@ -1,0 +1,861 @@
+{
+ "id": "delhi-pani-puri",
+ "extra": {
+  "hi": {
+   "intro": "पानी पूरी, जिसे गोलगप्पा और पुचका के नाम से भी प्यार किया जाता है, भारत का सबसे मशहूर स्ट्रीट फ़ूड है। एक बाइट में आपको कुरकुरी कुरकुराहट, बर्फ़ जैसी ठंडी खट्टी-तीखी पुदीने का पानी, सुकून देने वाली मीठी इमली की चटनी और भरपूर मसालेदार आलू, सब एक साथ मिलते हैं।",
+   "ing": [
+    "तलने के लिए तैयार या बाज़ार से खरीदी कुरकुरी खोखली पूरियाँ 30 से 40 पूरियाँ",
+    "उबले आलू छिले और कटे हुए 2 बड़े",
+    "उबले काले चने (काला चना) या पीली मटर 1 कप",
+    "ताज़े पुदीने के पत्ते 1.5 कप, ताज़ा धनिया पत्ते 1 कप",
+    "हरी मिर्च 3 से 4, ताज़ा अदरक 1 इंच का टुकड़ा",
+    "पानी पूरी मसाला पाउडर 2 बड़े चम्मच, काला नमक 1.5 छोटा चम्मच, भुना जीरा पाउडर 1.5 छोटा चम्मच, चाट मसाला 1 छोटा चम्मच",
+    "हींग एक चुटकी, नींबू का रस 3 बड़े चम्मच",
+    "बर्फ़ जैसा ठंडा फ़िल्टर किया पानी 4 कप",
+    "मीठी इमली-खजूर की चटनी 0.75 कप",
+    "कुरकुरी नमकीन बूंदी 0.5 कप (मसालेदार पानी में तैराने के लिए)"
+   ],
+   "steps": [
+    "तीखे पानी के लिए: ताज़ा पुदीना, धनिया, हरी मिर्च और अदरक को 0.5 कप ठंडे पानी के साथ ब्लेंड करके चिकनी हरी प्यूरी बना लें।",
+    "प्यूरी को छलनी से एक बड़े जग में छान लें। उसमें 4 कप बर्फ़ जैसा ठंडा पानी, काला नमक, भुना जीरा पाउडर, पानी पूरी मसाला, चाट मसाला, हींग और ताज़ा नींबू का रस मिलाएँ। अच्छी तरह मिलाएँ, ऊपर कुछ कुरकुरी बूंदी तैराएँ और ठंडा करें।",
+    "आलू की भराई के लिए: उबले आलू और काले चनों को एक कटोरे में चाट मसाला, भुना जीरा, लाल मिर्च पाउडर, नमक और कटा धनिया के साथ मोटा-मोटा मैश करें।",
+    "जोड़ने और परोसने के लिए: कुरकुरी पूरी के बीच में अंगूठे से छेद करें, एक चम्मच आलू की भराई डालें, मीठी इमली की चटनी टपकाएँ, पूरी को बर्फ़ीले तीखे हरे पानी में डुबोएँ और एक शानदार कौर में खा लें!"
+   ],
+   "faq": [
+    [
+     "दिल्ली के पानी पूरी के पानी को उसका खास स्ट्रीट-स्टाइल खट्टापन क्या देता है?",
+     "काला नमक, भुना जीरा पाउडर, ताज़ा पुदीने की प्यूरी और अमचूर या ताज़ा नींबू का रस। ये सब मिलकर वह मशहूर ताज़गी भरा खट्टापन बनाते हैं।"
+    ],
+    [
+     "मैं पूरियों को कुरकुरी और क्रंची कैसे रखूँ?",
+     "पूरियों को पेपर टॉवल के साथ एयरटाइट डिब्बे में रखें। अगर नमी से वे नरम हो जाएँ, तो पहले से गरम ओवन में 300°F (150°C) पर 3 से 5 मिनट गरम करके कुरकुरापन वापस लाएँ।"
+    ],
+    [
+     "क्या मैं स्वाद वाला पानी पहले से बना सकती हूँ?",
+     "हाँ! तीखा हरा पानी (तीखा पानी) और मीठी इमली की चटनी एक दिन पहले बनाने से जड़ी-बूटियाँ और भुने मसाले पानी में गहराई से घुल जाते हैं।"
+    ],
+    [
+     "पूरियों के अंदर पारंपरिक भराई क्या होती है?",
+     "उबले कटे आलू के साथ उबले काले चने (काला चना) या सफेद रगड़ा मटर, चाट मसाला, भुने जीरे और काले नमक से मसालेदार।"
+    ],
+    [
+     "मैं तीखे पानी की तीखापन कैसे समायोजित करूँ?",
+     "पुदीना-धनिया बेस में ब्लेंड की गई हरी तीखी मिर्च की मात्रा समायोजित करें। और अगर वह ज़्यादा तीखा हो जाए, तो ज़्यादा ठंडा पानी या मीठी चटनी उसे संतुलित कर देती है।"
+    ],
+    [
+     "क्या मैं बाज़ार के पानी पूरी पेलेट इस्तेमाल कर सकती हूँ?",
+     "हाँ। तलने के लिए तैयार सूखे पानी पूरी पेलेट गरम तेल में 10 सेकंड के अंदर पूरी तरह गोल, खोखली पूरियों में फूल जाते हैं और दिनों तक कुरकुरे रहते हैं।"
+    ]
+   ],
+   "notes": [
+    "दिल्ली स्ट्रीट-स्टाइल पानी पूरी के सच्चे स्वाद के लिए सबसे ताज़ा सामग्री और असली क्षेत्रीय मसाले इस्तेमाल करें।",
+    "सारा नमक और मसाले अंत में डालने के बजाय हर पकाने के चरण में सोच-समझकर परतों में मसाला डालें।",
+    "पके प्रोटीन को काटने से पहले साफ़ कटिंग बोर्ड पर 5-10 मिनट आराम दें ताकि रस फिर से बँट जाए।"
+   ],
+   "mistakes": [
+    "कड़ाही या बेकिंग ट्रे को ज़्यादा भर देना, जिससे तेज़ आँच पर भूनने के बजाय भाप बनती है।",
+    "गरम तेल में ताज़े साबुत मसाले पीसने या खिलाने के बजाय पहले से पिसे बेजान मसाले इस्तेमाल करना।"
+   ],
+   "variations": [
+    "वैकल्पिक प्रोटीन या शाकाहारी विकल्प: कम पकाने के समय के हिसाब से पनीर, टोफू या मौसमी सब्ज़ियों के साथ बदलें।",
+    "हल्का स्पर्श: मुख्य मसाला संतुलन बिगाड़े बिना पकाने का तेल या मक्खन एक तिहाई कम करें।"
+   ],
+   "storage": "बचे हुए खाने को एयरटाइट डिब्बे में फ्रिज में 3 दिन तक रखें। ढकी कड़ाही या ओवन में हल्के से गरम करें जब तक गरम न हो जाए।",
+   "tip": "तीखे पानी के लिए हमेशा बर्फ़ जैसा ठंडा पानी और खूब काला नमक इस्तेमाल करें। काला नमक ही उसे असली खट्टा स्ट्रीट स्वाद देता है।"
+  },
+  "ru": {
+   "intro": "Pani Puri, jise Golgappa aur Puchka ke naam se bhi pasand kiya jata hai, Bharat ka sabse mashhoor street food hai. Ek bite mein aapko kurkuri kurkurahat, barf jaisa thanda khatta-teekha pudine ka paani, sukoon dene wali meethi imli ki chutney aur bharpoor masaledar aaloo, sab ek saath milte hain.",
+   "ing": [
+    "Talene ke liye taiyaar ya bazaar se khareedi kurkuri khokhli pooriyan 30 se 40 pooriyan",
+    "Uble aaloo chhile aur kate hue 2 bare",
+    "Uble kaale chane (kala chana) ya peeli matar 1 cup",
+    "Taaze pudine ke patte 1.5 cup, taaza dhaniya patte 1 cup",
+    "Hari mirch 3 se 4, taaza adrak 1 inch ka tukra",
+    "Pani Puri masala powder 2 tbsp, kala namak 1.5 tsp, bhuna zeera powder 1.5 tsp, chaat masala 1 tsp",
+    "Heeng ek chutki, neembu ka ras 3 tbsp",
+    "Barf jaisa thanda filter kiya paani 4 cup",
+    "Meethi imli-khajoor ki chutney 0.75 cup",
+    "Kurkuri namkeen boondi 0.5 cup (masaledar paani mein tairaane ke liye)"
+   ],
+   "steps": [
+    "Teekhe paani ke liye: taaza pudina, dhaniya, hari mirch aur adrak ko 0.5 cup thande paani ke saath blend karke chikni hari puree bana len.",
+    "Puree ko chhalni se ek bare jug mein chaan len. Usme 4 cup barf jaisa thanda paani, kala namak, bhuna zeera powder, pani puri masala, chaat masala, heeng aur taaza neembu ka ras milayen. Achhi tarah milayen, oopar kuch kurkuri boondi tairayen aur thanda karen.",
+    "Aaloo ki bharai ke liye: uble aaloo aur kaale chanon ko ek katore mein chaat masala, bhuna zeera, laal mirch powder, namak aur kata dhaniya ke saath mota-mota mash karen.",
+    "Jodne aur parosne ke liye: kurkuri poori ke beech mein angoothe se chhed karen, ek chammach aaloo ki bharai daalen, meethi imli ki chutney tapkayen, poori ko barfeele teekhe hare paani mein duboyen aur ek shandar niwale mein kha len!"
+   ],
+   "faq": [
+    [
+     "Delhi ke pani puri ke paani ko uska khaas street-style khattapan kya deta hai?",
+     "Kala namak, bhuna zeera powder, taaza pudine ki puree aur amchur ya taaza neembu ka ras. Yeh sab milkar woh mashhoor taazgi bhara khattapan banate hain."
+    ],
+    [
+     "Main pooriyon ko kurkuri aur crunchy kaise rakhoon?",
+     "Pooriyon ko paper towel ke saath airtight dabbe mein rakhen. Agar nami se woh naram ho jayen, to pehle se garam oven mein 300°F (150°C) par 3 se 5 minute garam karke kurkurapan wapas layen."
+    ],
+    [
+     "Kya main zaiqe wala paani pehle se bana sakti hoon?",
+     "Haan! Teekha hara paani (teekha pani) aur meethi imli ki chutney ek din pehle banane se jadi-bootiyan aur bhune masale paani mein gehraai se ghul jate hain."
+    ],
+    [
+     "Pooriyon ke andar riwayati bharai kya hoti hai?",
+     "Uble kate aaloo ke saath uble kaale chane (kala chana) ya safed ragda matar, chaat masala, bhune zeere aur kaale namak se masaledar."
+    ],
+    [
+     "Main teekhe paani ki teekhapan kaise adjust karoon?",
+     "Pudina-dhaniya base mein blend ki gayi hari teekhi mirch ki miqdaar adjust karen. Aur agar woh zyada teekha ho jaye, to zyada thanda paani ya meethi chutney use mutawazin kar deti hai."
+    ],
+    [
+     "Kya main bazaar ke pani puri pellets istemal kar sakti hoon?",
+     "Haan. Talene ke liye taiyaar sookhe pani puri pellets garam tel mein 10 second ke andar mukammal gol, khokhli pooriyon mein phool jate hain aur dinon tak kurkure rehte hain."
+    ]
+   ],
+   "notes": [
+    "Delhi Street-Style Pani Puri ke sachhe zaiqe ke liye sabse taazi cheezen aur asli ilaqai masale istemal karen.",
+    "Saara namak aur masale aakhir mein daalne ke bajaye har pakane ke marhale mein soch samajh kar teh-on mein masala daalen.",
+    "Pake protein ko kaatne se pehle saaf cutting board par 5-10 minute aaram den taake ras phir se bant jaye."
+   ],
+   "mistakes": [
+    "Karahi ya baking tray ko zyada bhar dena, jis se tez aanch par bhoonne ke bajaye bhaap banti hai.",
+    "Garam tel mein taaze sabit masale peesne ya khilane ke bajaye pehle se pise bejaan masale istemal karna."
+   ],
+   "variations": [
+    "Mutabadil protein ya sabzi wala option: kam pakane ke waqt ke hisaab se paneer, tofu ya mausami sabziyon ke saath badlen.",
+    "Halka touch: asal masala tawazun bigaade baghair pakane ka tel ya makkhan ek tihai kam karen."
+   ],
+   "storage": "Bache hue khane ko airtight dabbe mein fridge mein 3 din tak rakhen. Dhaki karahi ya oven mein halke se garam karen jab tak garam na ho jaye.",
+   "tip": "Teekhe paani ke liye hamesha barf jaisa thanda paani aur khoob kala namak istemal karen. Kala namak hi use asli khatta street zaiqa deta hai."
+  }
+ },
+ "extra_new": {
+  "es": {
+   "intro": "El Pani Puri, también querido como Golgappa y Puchka, es la comida callejera más celebrada de la India. Un bocado te da un crujido crocante, agua de menta picante y ácida bien fría, una reconfortante chutney dulce de tamarindo y papas especiadas sustanciosas, todo a la vez.",
+   "ing": [
+    "Puris huecas crujientes listas para freír o compradas 30 a 40 puris",
+    "Papas hervidas peladas y en cubos 2 grandes",
+    "Garbanzos negros hervidos (kala chana) o guisantes amarillos 1 taza",
+    "Hojas frescas de menta 1.5 tazas, hojas frescas de cilantro 1 taza",
+    "Chiles verdes 3 a 4, jengibre fresco trozo de 1 pulgada",
+    "Pani Puri masala en polvo 2 cucharadas, sal negra (kala namak) 1.5 cucharadita, comino tostado en polvo 1.5 cucharadita, chaat masala 1 cucharadita",
+    "Hing (asafoetida) una pizca, jugo de limón 3 cucharadas",
+    "Agua filtrada bien fría 4 tazas",
+    "Chutney dulce de tamarindo y dátiles 0.75 taza",
+    "Boondi salado crujiente 0.5 taza (para flotar en el agua especiada)"
+   ],
+   "steps": [
+    "Para el agua picante (Teekha Pani): licúa la menta fresca, el cilantro, los chiles verdes y el jengibre con 0.5 taza de agua fría hasta obtener un puré verde suave.",
+    "Vierte el puré por un colador en una jarra grande. Incorpora 4 tazas de agua bien fría, sal negra, comino tostado en polvo, pani puri masala, chaat masala, hing y jugo de limón fresco. Mezcla bien, deja flotar un poco de boondi crujiente encima y enfría.",
+    "Para el relleno de papa: machaca groseramente las papas hervidas y los garbanzos negros en un bol con chaat masala, comino tostado, chile rojo en polvo, sal y cilantro picado.",
+    "Para armar y servir: haz un agujero con el pulgar en el centro de una puri crujiente, añade una cucharada de relleno de papa, rocía con chutney dulce de tamarindo, sumerge la puri en el agua verde picante helada y cómetela de un solo bocado glorioso."
+   ],
+   "faq": [
+    [
+     "¿Qué le da al agua del pani puri de Delhi su distintivo toque callejero?",
+     "La sal negra (kala namak), el comino tostado en polvo, el puré de menta fresca y el mango seco en polvo (amchur) o jugo de limón fresco. Juntos crean ese icónico toque refrescante."
+    ],
+    [
+     "¿Cómo mantengo las puris crujientes y crocantes?",
+     "Guarda las puris en un recipiente hermético con una toalla de papel. Si la humedad las ablanda, caliéntalas en un horno precalentado a 300°F (150°C) durante 3 a 5 minutos para recuperar el crujido."
+    ],
+    [
+     "¿Puedo hacer el agua saborizada con anticipación?",
+     "¡Sí! Hacer el agua verde picante (teekha pani) y la chutney dulce de tamarindo un día antes permite que las hierbas y las especias tostadas se infusionen profundamente en el agua."
+    ],
+    [
+     "¿Cuál es el relleno tradicional dentro de las puris?",
+     "Papas hervidas en cubos con garbanzos negros hervidos (kala chana) o guisantes blancos ragda, sazonados con chaat masala, comino tostado y sal negra."
+    ],
+    [
+     "¿Cómo ajusto el nivel de picante del teekha pani?",
+     "Ajusta la cantidad de chiles verdes ojo de pájaro licuados en la base de menta y cilantro. Y si queda demasiado picante, más agua fría o chutney dulce lo equilibra."
+    ],
+    [
+     "¿Puedo usar pellets de pani puri comprados?",
+     "Sí. Los pellets secos de pani puri listos para freír se inflan en puris perfectamente redondas y huecas en 10 segundos en aceite caliente, y se mantienen crujientes por días."
+    ]
+   ],
+   "notes": [
+    "Usa los productos más frescos y condimentos regionales auténticos para la expresión más fiel del Pani Puri estilo callejero de Delhi.",
+    "Sazona en capas pensadas durante cada fase de cocción en lugar de echar toda la sal y las especias al final.",
+    "Deja reposar las proteínas cocidas en una tabla de cortar limpia durante 5-10 minutos antes de trinchar para que los jugos se redistribuyan."
+   ],
+   "mistakes": [
+    "Sobrecargar la sartén o la bandeja de horno, lo que lleva a cocinar al vapor en lugar de dorar a fuego alto.",
+    "Usar especias molidas sin brillo en lugar de moler o florecer especias enteras frescas en aceite caliente."
+   ],
+   "variations": [
+    "Opción de proteína alternativa o vegetariana: adapta con paneer, tofu o verduras de temporada ajustadas a un tiempo de cocción más corto.",
+    "Toque más ligero: reduce el aceite de cocina o la mantequilla en un tercio sin comprometer el equilibrio central de condimentos."
+   ],
+   "storage": "Guarda las sobras en un recipiente hermético en el refrigerador hasta 3 días. Recalienta suavemente en una sartén tapada u horno hasta que esté caliente.",
+   "tip": "Usa siempre agua bien fría y mucha sal negra (kala namak) para el agua picante. La sal negra es lo que le da ese auténtico sabor callejero ácido."
+  },
+  "fr": {
+   "intro": "Le Pani Puri, aussi adoré sous les noms de Golgappa et Puchka, est la street food la plus célébrée d'Inde. Une bouchée vous donne un croustillant croquant, une eau de menthe épicée et acidulée glacée, un chutney de tamarin doux et apaisant, et des pommes de terre épicées copieuses, le tout en même temps.",
+   "ing": [
+    "Puris creuses croustillantes prêtes à frire ou du commerce 30 à 40 puris",
+    "Pommes de terre bouillies pelées et coupées en dés 2 grosses",
+    "Pois chiches noirs bouillis (kala chana) ou pois jaunes 1 tasse",
+    "Feuilles de menthe fraîches 1.5 tasse, feuilles de coriandre fraîches 1 tasse",
+    "Piments verts 3 à 4, gingembre frais morceau de 1 pouce",
+    "Pani Puri masala en poudre 2 c. à soupe, sel noir (kala namak) 1.5 c. à café, cumin grillé en poudre 1.5 c. à café, chaat masala 1 c. à café",
+    "Hing (asafoetida) une pincée, jus de citron 3 c. à soupe",
+    "Eau filtrée glacée 4 tasses",
+    "Chutney sucré de tamarin et dattes 0.75 tasse",
+    "Boondi salé croustillant 0.5 tasse (à faire flotter dans l'eau épicée)"
+   ],
+   "steps": [
+    "Pour l'eau épicée (Teekha Pani) : mixez la menthe fraîche, la coriandre, les piments verts et le gingembre avec 0.5 tasse d'eau froide en une purée verte lisse.",
+    "Versez la purée à travers une passoire dans un grand pichet. Incorporez 4 tasses d'eau glacée, le sel noir, le cumin grillé en poudre, le pani puri masala, le chaat masala, le hing et le jus de citron frais. Mélangez bien, faites flotter un peu de boondi croustillant dessus et réfrigérez.",
+    "Pour la farce de pommes de terre : écrasez grossièrement les pommes de terre bouillies et les pois chiches noirs dans un bol avec du chaat masala, du cumin grillé, du piment rouge en poudre, du sel et de la coriandre hachée.",
+    "Pour assembler et servir : percez un trou avec le pouce au centre d'une puri croustillante, ajoutez une cuillerée de farce de pommes de terre, arrosez de chutney de tamarin sucré, plongez la puri dans l'eau verte épicée glacée et mangez-la en une seule bouchée glorieuse !"
+   ],
+   "faq": [
+    [
+     "Qu'est-ce qui donne à l'eau du pani puri de Delhi son piquant street-style distinctif ?",
+     "Le sel noir (kala namak), le cumin grillé en poudre, la purée de menthe fraîche et la mangue sèche en poudre (amchur) ou le jus de citron frais. Ensemble, ils créent ce piquant rafraîchissant emblématique."
+    ],
+    [
+     "Comment garder les puris croustillantes et croquantes ?",
+     "Conservez les puris dans un récipient hermétique avec un essuie-tout. Si l'humidité les ramollit, réchauffez-les dans un four préchauffé à 300°F (150°C) pendant 3 à 5 minutes pour retrouver le croustillant."
+    ],
+    [
+     "Puis-je préparer l'eau aromatisée à l'avance ?",
+     "Oui ! Préparer l'eau verte épicée (teekha pani) et le chutney de tamarin sucré un jour à l'avance permet aux herbes et aux épices grillées d'infuser profondément dans l'eau."
+    ],
+    [
+     "Quelle est la farce traditionnelle à l'intérieur des puris ?",
+     "Des pommes de terre bouillies en dés avec des pois chiches noirs bouillis (kala chana) ou des pois blancs ragda, assaisonnés de chaat masala, cumin grillé et sel noir."
+    ],
+    [
+     "Comment ajuster le niveau d'épice du teekha pani ?",
+     "Ajustez la quantité de piments verts oiseau mixés dans la base menthe-coriandre. Et si c'est trop fort, plus d'eau glacée ou de chutney sucré équilibre le tout."
+    ],
+    [
+     "Puis-je utiliser des pastilles de pani puri du commerce ?",
+     "Oui. Les pastilles sèches de pani puri prêtes à frire gonflent en puris parfaitement rondes et creuses en 10 secondes dans l'huile chaude, et restent croustillantes pendant des jours."
+    ]
+   ],
+   "notes": [
+    "Utilisez les produits les plus frais et des assaisonnements régionaux authentiques pour l'expression la plus fidèle du Pani Puri style street de Delhi.",
+    "Assaisonnez en couches réfléchies pendant chaque phase de cuisson plutôt que de tout mettre le sel et les épices à la fin.",
+    "Laissez reposer les protéines cuites sur une planche à découper propre pendant 5-10 minutes avant de trancher pour permettre aux jus de se redistribuer."
+   ],
+   "mistakes": [
+    "Surcharger la poêle ou la plaque de cuisson, ce qui mène à cuire à la vapeur plutôt qu'à dorer à feu vif.",
+    "Utiliser des épices pré-moulues ternes au lieu de moudre ou de faire fleurir des épices entières fraîches dans l'huile chaude."
+   ],
+   "variations": [
+    "Option protéine alternative ou végétarienne : adaptez avec du paneer, du tofu ou des légumes de saison ajustés pour un temps de cuisson plus court.",
+    "Touche plus légère : réduisez l'huile de cuisson ou le beurre d'un tiers sans compromettre l'équilibre central des assaisonnements."
+   ],
+   "storage": "Conservez les restes dans un récipient hermétique au réfrigérateur jusqu'à 3 jours. Réchauffez doucement dans une poêle couverte ou au four jusqu'à ce que ce soit chaud.",
+   "tip": "Utilisez toujours de l'eau glacée et beaucoup de sel noir (kala namak) pour l'eau épicée. Le sel noir est ce qui lui donne cette authentique saveur de rue acidulée."
+  },
+  "ar": {
+   "intro": "الباني بوري، المحبوب أيضا باسم غولغابا وبوشكا، هو طعام الشارع الأكثر احتفاء به في الهند. قضمة واحدة تمنحك قرمشة مقرمشة وماء نعناع حار وحامض مثلج وتشاتني تمر هندي حلو مهدئ وبطاطس متبلة مشبعة، كلها في وقت واحد.",
+   "ing": [
+    "بوري مجوف مقرمش جاهز للقلي أو مشترى 30 إلى 40 حبة بوري",
+    "بطاطس مسلوقة مقشرة ومقطعة 2 كبيرة",
+    "حمص أسود مسلوق (كالا تشانا) أو بازلاء صفراء 1 كوب",
+    "أوراق نعناع طازجة 1.5 كوب، أوراق كزبرة طازجة 1 كوب",
+    "فلفل أخضر 3 إلى 4، زنجبيل طازج قطعة 1 بوصة",
+    "مسحوق باني بوري ماسالا 2 ملعقة كبيرة، ملح أسود (كالا ناماك) 1.5 ملعقة صغيرة، مسحوق كمون محمص 1.5 ملعقة صغيرة، تشات ماسالا 1 ملعقة صغيرة",
+    "هينغ (حلتيت) رشة، عصير ليمون 3 ملاعق كبيرة",
+    "ماء مصفى مثلج 4 أكواب",
+    "تشاتني تمر هندي وتمر حلو 0.75 كوب",
+    "بوندي مملح مقرمش 0.5 كوب (للطفو في الماء المتبل)"
+   ],
+   "steps": [
+    "للماء الحار (تيخا باني): اخلط النعناع الطازج والكزبرة والفلفل الأخضر والزنجبيل مع 0.5 كوب ماء بارد حتى يصبح هريسا أخضر ناعما.",
+    "اسكب الهريس عبر مصفاة في إبريق كبير. اخلط 4 أكواب ماء مثلج والملح الأسود ومسحوق الكمون المحمص وباني بوري ماسالا وتشات ماسالا والهينغ وعصير الليمون الطازج. اخلط جيدا، ودع بعض البوندي المقرمش يطفو على السطح، وبرده.",
+    "لحشوة البطاطس: اهرس البطاطس المسلوقة والحمص الأسود بشكل خشن في وعاء مع تشات ماسالا والكمون المحمص ومسحوق الفلفل الأحمر والملح والكزبرة المفرومة.",
+    "للتجميع والتقديم: اثقب فتحة بإبهامك في وسط بوري مقرمشة، أضف ملعقة من حشوة البطاطس، رش تشاتني التمر الهندي الحلو، اغمس البوري في الماء الأخضر الحار المثلج وكُلها في قضمة واحدة رائعة!"
+   ],
+   "faq": [
+    [
+     "ما الذي يعطي ماء الباني بوري في دلهي نكهته الحامضة المميزة على طريقة الشارع؟",
+     "الملح الأسود (كالا ناماك) ومسحوق الكمون المحمص وهريس النعناع الطازج ومسحوق المانجو المجفف (أمشور) أو عصير الليمون الطازج. معا يخلقون تلك النكهة المنعشة الشهيرة."
+    ],
+    [
+     "كيف أحافظ على البوري مقرمشا؟",
+     "احفظ البوري في وعاء محكم مع منشفة ورقية. إذا جعلته الرطوبة طريا، سخّنه في فرن مسخن مسبقا على 300°F (150°C) لمدة 3 إلى 5 دقائق لاستعادة القرمشة."
+    ],
+    [
+     "هل يمكنني تحضير الماء المنكّه مسبقا؟",
+     "نعم! تحضير الماء الأخضر الحار (تيخا باني) وتشاتني التمر الهندي الحلو قبل يوم يسمح للأعشاب والتوابل المحمصة بالتغلغل بعمق في الماء."
+    ],
+    [
+     "ما الحشوة التقليدية داخل البوري؟",
+     "بطاطس مسلوقة مقطعة مع حمص أسود مسلوق (كالا تشانا) أو بازلاء راغدا بيضاء، متبلة بتشات ماسالا وكمون محمص وملح أسود."
+    ],
+    [
+     "كيف أضبط مستوى حرارة التيخا باني؟",
+     "اضبط كمية الفلفل الأخضر الحار المخلوط في قاعدة النعناع والكزبرة. وإذا أصبح حارا جدا، فإن المزيد من الماء المثلج أو التشاتني الحلو يوازنه."
+    ],
+    [
+     "هل يمكنني استخدام حبيبات باني بوري جاهزة؟",
+     "نعم. حبيبات الباني بوري المجففة الجاهزة للقلي تنتفخ إلى بوري مستديرة ومجوفة تماما خلال 10 ثوانٍ في الزيت الساخن، وتبقى مقرمشة لأيام."
+    ]
+   ],
+   "notes": [
+    "استخدم أطزج المنتجات والتوابل الإقليمية الأصيلة للتعبير الأصدق عن باني بوري على طريقة شارع دلهي.",
+    "تبّل في طبقات مدروسة خلال كل مرحلة طهي بدلا من وضع كل الملح والتوابل في النهاية.",
+    "اترك البروتينات المطهوة ترتاح على لوح تقطيع نظيف لمدة 5-10 دقائق قبل التقطيع للسماح للعصارات بإعادة التوزيع."
+   ],
+   "mistakes": [
+    "ازدحام المقلاة أو صينية الخبز، مما يؤدي إلى الطهي بالبخار بدلا من التحمير على نار عالية.",
+    "استخدام توابل مطحونة باهتة بدلا من طحن التوابل الكاملة الطازجة أو تفتيحها في الزيت الساخن."
+   ],
+   "variations": [
+    "خيار بروتين بديل أو نباتي: تكيّف مع البانير أو التوفو أو الخضروات الموسمية المعدلة لوقت طهي أقصر.",
+    "لمسة أخف: قلّل زيت الطهي أو الزبدة بمقدار الثلث دون المساس بتوازن التوابل الأساسي."
+   ],
+   "storage": "احفظ البقايا في وعاء محكم في الثلاجة حتى 3 أيام. أعد تسخينها بلطف في مقلاة مغطاة أو فرن حتى تسخن.",
+   "tip": "استخدم دائما الماء المثلج والكثير من الملح الأسود (كالا ناماك) للماء الحار. الملح الأسود هو ما يعطيه نكهة الشارع الحامضة الأصيلة."
+  },
+  "pt": {
+   "intro": "O Pani Puri, também adorado como Golgappa e Puchka, é a comida de rua mais celebrada da Índia. Uma mordida te dá crocância crocante, água de hortelã picante e azedinha bem gelada, chutney doce de tamarindo reconfortante e batatas temperadas substanciosas, tudo de uma vez.",
+   "ing": [
+    "Puris ocos crocantes prontos para fritar ou comprados 30 a 40 puris",
+    "Batatas cozidas descascadas e em cubos 2 grandes",
+    "Grão-de-bico preto cozido (kala chana) ou ervilhas amarelas 1 xícara",
+    "Folhas frescas de hortelã 1.5 xícara, folhas frescas de coentro 1 xícara",
+    "Pimentas verdes 3 a 4, gengibre fresco pedaço de 1 polegada",
+    "Pani Puri masala em pó 2 colheres de sopa, sal preto (kala namak) 1.5 colher de chá, cominho torrado em pó 1.5 colher de chá, chaat masala 1 colher de chá",
+    "Hing (assafétida) uma pitada, suco de limão 3 colheres de sopa",
+    "Água filtrada bem gelada 4 xícaras",
+    "Chutney doce de tamarindo e tâmaras 0.75 xícara",
+    "Boondi salgado crocante 0.5 xícara (para flutuar na água temperada)"
+   ],
+   "steps": [
+    "Para a água picante (Teekha Pani): bata a hortelã fresca, o coentro, as pimentas verdes e o gengibre com 0.5 xícara de água fria até virar um purê verde liso.",
+    "Despeje o purê por uma peneira numa jarra grande. Misture 4 xícaras de água bem gelada, sal preto, cominho torrado em pó, pani puri masala, chaat masala, hing e suco de limão fresco. Misture bem, deixe um pouco de boondi crocante flutuar por cima e gele.",
+    "Para o recheio de batata: amasse grosseiramente as batatas cozidas e o grão-de-bico preto numa tigela com chaat masala, cominho torrado, pimenta vermelha em pó, sal e coentro picado.",
+    "Para montar e servir: faça um buraco com o polegar no centro de um puri crocante, adicione uma colherada de recheio de batata, regue com chutney doce de tamarindo, mergulhe o puri na água verde picante gelada e coma de uma só bocada gloriosa!"
+   ],
+   "faq": [
+    [
+     "O que dá à água do pani puri de Delhi seu toque azedinho característico de rua?",
+     "Sal preto (kala namak), cominho torrado em pó, purê de hortelã fresca e manga seca em pó (amchur) ou suco de limão fresco. Juntos criam aquele toque refrescante icônico."
+    ],
+    [
+     "Como mantenho os puris crocantes?",
+     "Guarde os puris num recipiente hermético com papel toalha. Se a umidade os amolecer, aqueça-os em forno preaquecido a 300°F (150°C) por 3 a 5 minutos para recuperar a crocância."
+    ],
+    [
+     "Posso fazer a água aromatizada com antecedência?",
+     "Sim! Fazer a água verde picante (teekha pani) e o chutney doce de tamarindo um dia antes permite que as ervas e as especiarias torradas se infundam profundamente na água."
+    ],
+    [
+     "Qual é o recheio tradicional dentro dos puris?",
+     "Batatas cozidas em cubos com grão-de-bico preto cozido (kala chana) ou ervilhas brancas ragda, temperados com chaat masala, cominho torrado e sal preto."
+    ],
+    [
+     "Como ajusto o nível de picância do teekha pani?",
+     "Ajuste a quantidade de pimentas verdes olho-de-pássaro batidas na base de hortelã e coentro. E se ficar picante demais, mais água gelada ou chutney doce equilibra."
+    ],
+    [
+     "Posso usar pellets de pani puri comprados?",
+     "Sim. Os pellets secos de pani puri prontos para fritar incham em puris perfeitamente redondos e ocos em 10 segundos em óleo quente, e ficam crocantes por dias."
+    ]
+   ],
+   "notes": [
+    "Use os produtos mais frescos e temperos regionais autênticos para a expressão mais fiel do Pani Puri estilo rua de Delhi.",
+    "Tempere em camadas pensadas durante cada fase de cozimento em vez de jogar todo o sal e as especiarias no final.",
+    "Deixe as proteínas cozidas descansarem numa tábua limpa por 5-10 minutos antes de fatiar para os sucos se redistribuírem."
+   ],
+   "mistakes": [
+    "Superlotar a frigideira ou a assadeira, o que leva a cozinhar no vapor em vez de dourar em fogo alto.",
+    "Usar especiarias pré-moídas sem brilho em vez de moer ou florescer especiarias inteiras frescas em óleo quente."
+   ],
+   "variations": [
+    "Opção de proteína alternativa ou vegetariana: adapte com paneer, tofu ou legumes da estação ajustados para tempo de cozimento menor.",
+    "Toque mais leve: reduza o óleo de cozinha ou a manteiga em um terço sem comprometer o equilíbrio central de temperos."
+   ],
+   "storage": "Guarde as sobras num recipiente hermético na geladeira por até 3 dias. Reaqueça suavemente numa frigideira tampada ou forno até aquecer.",
+   "tip": "Use sempre água bem gelada e bastante sal preto (kala namak) para a água picante. O sal preto é o que dá aquele autêntico sabor azedinho de rua."
+  },
+  "rus": {
+   "intro": "Пани Пури, также любимый как Голгаппа и Пучка, — самая знаменитая уличная еда Индии. Один укус даёт хрустящую корочку, ледяную кисло-острую мятную воду, успокаивающий сладкий чатни из тамаринда и сытный пряный картофель — всё сразу.",
+   "ing": [
+    "Готовые к жарке или покупные хрустящие полые пури 30-40 штук",
+    "Варёный картофель очищенный и нарезанный кубиками 2 крупных",
+    "Варёный чёрный нут (кала чана) или жёлтый горох 1 стакан",
+    "Свежие листья мяты 1.5 стакана, свежие листья кориандра 1 стакан",
+    "Зелёный перец 3-4, свежий имбирь кусочек 1 дюйм",
+    "Пани Пури масала молотая 2 ст. л., чёрная соль (кала намак) 1.5 ч. л., жареная зира молотая 1.5 ч. л., чаат масала 1 ч. л.",
+    "Хинг (асафетида) щепотка, лимонный сок 3 ст. л.",
+    "Ледяная фильтрованная вода 4 стакана",
+    "Сладкий чатни из тамаринда и фиников 0.75 стакана",
+    "Хрустящий солёный бунди 0.5 стакана (чтобы плавал в пряной воде)"
+   ],
+   "steps": [
+    "Для острой воды (Тикха Пани): взбейте свежую мяту, кориандр, зелёный перец и имбирь с 0.5 стакана холодной воды в гладкое зелёное пюре.",
+    "Процедите пюре через сито в большой кувшин. Вмешайте 4 стакана ледяной воды, чёрную соль, жареную зиру, пани пури масалу, чаат масалу, хинг и свежий лимонный сок. Хорошо перемешайте, дайте немного хрустящего бунди плавать сверху и охладите.",
+    "Для картофельной начинки: грубо разомните варёный картофель и чёрный нут в миске с чаат масалой, жареной зирой, красным перцем молотым, солью и нарезанным кориандром.",
+    "Сборка и подача: проделайте большим пальцем отверстие в центре хрустящей пури, добавьте ложку картофельной начинки, полейте сладким чатни из тамаринда, окуните пури в ледяную острую зелёную воду и съешьте одним славным укусом!"
+   ],
+   "faq": [
+    [
+     "Что придаёт воде пани пури из Дели её характерную уличную кислинку?",
+     "Чёрная соль (кала намак), жареная зира молотая, пюре из свежей мяты и порошок сушёного манго (амчур) или свежий лимонный сок. Вместе они создают ту самую знаменитую освежающую кислинку."
+    ],
+    [
+     "Как сохранить пури хрустящими?",
+     "Храните пури в герметичном контейнере с бумажным полотенцем. Если влажность сделает их мягкими, прогрейте в разогретой духовке при 300°F (150°C) 3-5 минут, чтобы вернуть хруст."
+    ],
+    [
+     "Можно ли приготовить ароматизированную воду заранее?",
+     "Да! Приготовление острой зелёной воды (тикха пани) и сладкого чатни из тамаринда за день позволяет травам и жареным специям глубоко настояться в воде."
+    ],
+    [
+     "Какая традиционная начинка внутри пури?",
+     "Варёный нарезанный картофель с варёным чёрным нутом (кала чана) или белым горохом рагда, приправленные чаат масалой, жареной зирой и чёрной солью."
+    ],
+    [
+     "Как регулировать остроту тикха пани?",
+     "Регулируйте количество зелёного перца «птичий глаз», взбитого в мятно-кориандровой основе. А если станет слишком остро, больше ледяной воды или сладкого чатни всё сбалансирует."
+    ],
+    [
+     "Можно ли использовать покупные гранулы пани пури?",
+     "Да. Сухие гранулы пани пури, готовые к жарке, раздуваются в идеально круглые полые пури за 10 секунд в горячем масле и остаются хрустящими днями."
+    ]
+   ],
+   "notes": [
+    "Используйте самые свежие продукты и подлинные региональные приправы для самого верного выражения Пани Пури в уличном стиле Дели.",
+    "Приправляйте продуманными слоями на каждом этапе готовки, а не высыпайте всю соль и специи в конце.",
+    "Дайте готовым белкам отдохнуть на чистой разделочной доске 5-10 минут перед нарезкой, чтобы соки перераспределились."
+   ],
+   "mistakes": [
+    "Перегружать сковороду или противень — это приводит к тушению на пару вместо обжаривания на сильном огне.",
+    "Использовать тусклые готовые молотые специи вместо того, чтобы молоть или раскрывать свежие цельные специи в горячем масле."
+   ],
+   "variations": [
+    "Альтернативный белок или вегетарианский вариант: адаптируйте с паниром, тофу или сезонными овощами с сокращённым временем готовки.",
+    "Более лёгкий вариант: уменьшите масло или сливочное масло на треть, не нарушая основной баланс приправ."
+   ],
+   "storage": "Храните остатки в герметичном контейнере в холодильнике до 3 дней. Разогревайте мягко в закрытой сковороде или духовке до прогревания.",
+   "tip": "Всегда используйте ледяную воду и много чёрной соли (кала намак) для острой воды. Именно чёрная соль даёт тот самый подлинный кислый уличный вкус."
+  },
+  "zh": {
+   "intro": "Pani Puri，也被喜爱地称为 Golgappa 和 Puchka，是印度最受欢迎的街头小吃。一口咬下去，你能同时尝到酥脆的口感、冰凉的酸辣薄荷水、舒缓的甜罗望子酸辣酱和丰盛的香辣土豆。",
+   "ing": [
+    "即炸或市售酥脆空心 puri 30 到 40 个",
+    "煮土豆去皮切丁 2 个大的",
+    "煮黑鹰嘴豆（kala chana）或黄豌豆 1 杯",
+    "新鲜薄荷叶 1.5 杯，新鲜香菜叶 1 杯",
+    "青辣椒 3 到 4 个，新鲜生姜 1 英寸长一段",
+    "Pani Puri masala 粉 2 汤匙，黑盐（kala namak）1.5 茶匙，烤孜然粉 1.5 茶匙，chaat masala 1 茶匙",
+    "Hing（阿魏）一小撮，柠檬汁 3 汤匙",
+    "冰镇过滤水 4 杯",
+    "甜罗望子枣酸辣酱 0.75 杯",
+    "酥脆咸 boondi 0.5 杯（用于漂浮在香辣水中）"
+   ],
+   "steps": [
+    "制作辣水（Teekha Pani）：将新鲜薄荷、香菜、青辣椒和生姜与 0.5 杯冷水搅打成顺滑的绿色泥。",
+    "将泥通过滤网倒入大壶中。拌入 4 杯冰镇水、黑盐、烤孜然粉、pani puri masala、chaat masala、hing 和新鲜柠檬汁。搅拌均匀，让一些酥脆 boondi 漂浮在上面，然后冷藏。",
+    "制作土豆馅：将煮土豆和黑鹰嘴豆在碗中与 chaat masala、烤孜然、红辣椒粉、盐和切碎的香菜粗略压碎。",
+    "组装上桌：在酥脆 puri 中央用拇指戳一个洞，加入一勺土豆馅，淋上甜罗望子酸辣酱，将 puri 浸入冰镇的辣绿水中，一口吃掉，尽享美味！"
+   ],
+   "faq": [
+    [
+     "什么让德里 pani puri 的水有其独特的街头风味酸味？",
+     "黑盐（kala namak）、烤孜然粉、新鲜薄荷泥和干芒果粉（amchur）或新鲜柠檬汁。它们共同创造出那种标志性的清爽酸味。"
+    ],
+    [
+     "如何保持 puri 酥脆？",
+     "将 puri 放在垫有纸巾的密封容器中。如果潮湿使它们变软，在预热的烤箱中以 300°F (150°C) 加热 3 到 5 分钟以恢复酥脆。"
+    ],
+    [
+     "我可以提前做调味水吗？",
+     "可以！提前一天制作辣绿水（teekha pani）和甜罗望子酸辣酱，实际上能让香草和烤香料深深渗入水中。"
+    ],
+    [
+     "puri 里面传统的馅料是什么？",
+     "煮土豆丁配煮黑鹰嘴豆（kala chana）或白 ragda 豌豆，用 chaat masala、烤孜然和黑盐调味。"
+    ],
+    [
+     "如何调整 teekha pani 的辣度？",
+     "调整搅打入薄荷香菜基底的青色朝天椒的量。如果太辣，多加冰镇水或甜酸辣酱可以平衡。"
+    ],
+    [
+     "我可以使用市售的 pani puri 颗粒吗？",
+     "可以。即炸的干 pani puri 颗粒在热油中 10 秒内就能膨化成完美的圆形空心 puri，并且能保持酥脆数天。"
+    ]
+   ],
+   "notes": [
+    "使用最新鲜的食材和正宗的地方调味料，展现德里街头风味 Pani Puri 最真实的味道。",
+    "在每个烹饪阶段分层调味，而不是在最后把所有盐和香料都倒进去。",
+    "煮好的蛋白质在切片前放在干净的砧板上静置 5-10 分钟，让汁液重新分布。"
+   ],
+   "mistakes": [
+    "煎锅或烤盘放得太满，导致蒸煮而不是高温煎烤。",
+    "使用预磨的暗淡香料，而不是在热油中现磨或激发新鲜整粒香料。"
+   ],
+   "variations": [
+    "替代蛋白质或素食选项：用奶酪、豆腐或时令蔬菜调整，缩短烹饪时间。",
+    "更清淡：减少三分之一的食用油或黄油，不影响核心调味平衡。"
+   ],
+   "storage": "将剩菜放在密封容器中冷藏保存最多 3 天。在盖盖的煎锅或烤箱中轻轻加热至热透。",
+   "tip": "辣水务必使用冰镇水和大量的黑盐（kala namak）。黑盐正是赋予它正宗酸味街头风味的关键。"
+  },
+  "ja": {
+   "intro": "パニプリはゴルガッパやプチカとも呼ばれ、インドで最も愛されるストリートフードです。一口で、サクサクの食感、氷のように冷たい酸っぱくて辛いミント水、ほっとする甘いタマリンドチャツネ、そしてボリュームのあるスパイスポテトが一度に味わえます。",
+   "ing": [
+    "揚げるだけ、または市販のサクサク空洞プリ 30〜40個",
+    "茹でたじゃがいも（皮をむいて角切り） 大きいもの2個",
+    "茹でた黒ひよこ豆（カラチャナ）または黄色いえんどう豆 1カップ",
+    "新鮮なミントの葉 1.5カップ、新鮮なコリアンダーの葉 1カップ",
+    "青唐辛子 3〜4本、新鮮な生姜 1インチの一切れ",
+    "パニプリマサラパウダー 大さじ2、黒塩（カラナマク） 小さじ1.5、ローストクミンパウダー 小さじ1.5、チャートマサラ 小さじ1",
+    "ヒング（アサフェティダ） ひとつまみ、レモン汁 大さじ3",
+    "氷のように冷たいろ過水 4カップ",
+    "甘いタマリンド・デーツチャツネ 0.75カップ",
+    "サクサク塩味ブーンディ 0.5カップ（スパイス水に浮かべる用）"
+   ],
+   "steps": [
+    "辛い水（ティーカ・パニ）用：新鮮なミント、コリアンダー、青唐辛子、生姜を冷水0.5カップと一緒に滑らかな緑のピューレにブレンドします。",
+    "ピューレをこし器で大きなピッチャーに注ぎます。氷のように冷たい水4カップ、黒塩、ローストクミンパウダー、パニプリマサラ、チャートマサラ、ヒング、新鮮なレモン汁を混ぜます。よく混ぜ、サクサクのブーンディを少し浮かべて冷やします。",
+    "じゃがいもの詰め物用：茹でたじゃがいもと黒ひよこ豆をボウルでチャートマサラ、ローストクミン、赤唐辛子粉、塩、刻んだコリアンダーと一緒に粗くつぶします。",
+    "組み立てて出す：サクサクのプリの中心に親指で穴を開け、じゃがいもの詰め物をスプーン一杯入れ、甘いタマリンドチャツネをかけ、プリを氷のように冷たい辛い緑の水に浸して、素晴らしい一口で食べましょう！"
+   ],
+   "faq": [
+    [
+     "デリーのパニプリの水に独特のストリート風の酸味を与えるものは何ですか？",
+     "黒塩（カラナマク）、ローストクミンパウダー、新鮮なミントピューレ、乾燥マンゴーパウダー（アムチュール）または新鮮なレモン汁です。一緒にあの象徴的な爽やかな酸味を作ります。"
+    ],
+    [
+     "プリをサクサクに保つにはどうすればいいですか？",
+     "プリをペーパータオルと一緒に密閉容器に保管します。湿気で柔らかくなったら、予熱したオーブンで300°F (150°C) で3〜5分温めてサクサク感を取り戻します。"
+    ],
+    [
+     "風味水を前もって作れますか？",
+     "はい！辛い緑の水（ティーカ・パニ）と甘いタマリンドチャツネを1日前に作ると、ハーブとローストスパイスが水に深く染み込みます。"
+    ],
+    [
+     "プリの中の伝統的な詰め物は何ですか？",
+     "茹でた角切りじゃがいもと茹でた黒ひよこ豆（カラチャナ）または白いラグダえんどう豆を、チャートマサラ、ローストクミン、黒塩で味付けしたものです。"
+    ],
+    [
+     "ティーカ・パニの辛さのレベルを調整するにはどうすればいいですか？",
+     "ミント・コリアンダーベースにブレンドする青唐辛子の量を調整します。辛すぎたら、冷たい水や甘いチャツネを増やすとバランスが取れます。"
+    ],
+    [
+     "市販のパニプリペレットを使えますか？",
+     "はい。揚げるだけの乾燥パニプリペレットは、熱い油の中で10秒以内に完璧に丸い空洞のプリに膨らみ、何日もサクサクのままです。"
+    ]
+   ],
+   "notes": [
+    "デリーのストリート風パニプリの最も忠実な味わいのため、最も新鮮な食材と本格的な地域の調味料を使いましょう。",
+    "塩とスパイスを最後に全部入れるのではなく、各調理段階で考えて層ごとに味付けしましょう。",
+    "調理したタンパク質は切る前に清潔なまな板で5-10分休ませ、肉汁を再分配させましょう。"
+   ],
+   "mistakes": [
+    "フライパンや天板に詰め込みすぎること。高温で焼き色をつける代わりに蒸してしまいます。",
+    "熱い油で新鮮なホールスパイスを挽いたり開かせたりする代わりに、風味の落ちた粉末スパイスを使うこと。"
+   ],
+   "variations": [
+    "代替タンパク質またはベジタリアンオプション：短い調理時間に合わせてパニール、豆腐、季節の野菜でアレンジしましょう。",
+    "軽いタッチ：核心の調味料バランスを損なわずに、食用油またはバターを3分の1減らしましょう。"
+   ],
+   "storage": "残りは密閉容器で冷蔵庫に最大3日保存します。蓋をしたフライパンまたはオーブンで温まるまで優しく温め直します。",
+   "tip": "辛い水には常に氷のように冷たい水とたっぷりの黒塩（カラナマク）を使いましょう。黒塩こそが本格的な酸っぱいストリートの味を与えます。"
+  },
+  "de": {
+   "intro": "Pani Puri, auch geliebt als Golgappa und Puchka, ist Indiens gefeiertestes Street Food. Ein Bissen gibt Ihnen knusprigen Crunch, eisgekühltes säuerlich-scharfes Minzwasser, beruhigendes süßes Tamarinden-Chutney und herzhafte gewürzte Kartoffeln, alles auf einmal.",
+   "ing": [
+    "Fertige oder gekaufte knusprige hohle Puris 30 bis 40 Puris",
+    "Gekochte Kartoffeln geschält und gewürfelt 2 große",
+    "Gekochte schwarze Kichererbsen (Kala Chana) oder gelbe Erbsen 1 Tasse",
+    "Frische Minzblätter 1.5 Tassen, frische Korianderblätter 1 Tasse",
+    "Grüne Chilis 3 bis 4, frischer Ingwer 1-Zoll-Stück",
+    "Pani Puri Masala Pulver 2 EL, schwarzes Salz (Kala Namak) 1.5 TL, geröstetes Kreuzkümmelpulver 1.5 TL, Chaat Masala 1 TL",
+    "Hing (Asafoetida) eine Prise, Zitronensaft 3 EL",
+    "Eiskaltes gefiltertes Wasser 4 Tassen",
+    "Süßes Tamarinden-Dattel-Chutney 0.75 Tasse",
+    "Knuspriges gesalzenes Boondi 0.5 Tasse (zum Schwimmen im gewürzten Wasser)"
+   ],
+   "steps": [
+    "Für das scharfe Wasser (Teekha Pani): frische Minze, Koriander, grüne Chilis und Ingwer mit 0.5 Tasse kaltem Wasser zu einem glatten grünen Püree mixen.",
+    "Püree durch ein Sieb in einen großen Krug gießen. 4 Tassen eiskaltes Wasser, schwarzes Salz, geröstetes Kreuzkümmelpulver, Pani Puri Masala, Chaat Masala, Hing und frischen Zitronensaft einrühren. Gut mischen, etwas knuspriges Boondi oben schwimmen lassen und kühlen.",
+    "Für die Kartoffelfüllung: gekochte Kartoffeln und schwarze Kichererbsen in einer Schüssel mit Chaat Masala, geröstetem Kreuzkümmel, rotem Chilipulver, Salz und gehacktem Koriander grob zerdrücken.",
+    "Zum Zusammensetzen und Servieren: mit dem Daumen ein Loch in die Mitte einer knusprigen Puri drücken, einen Löffel Kartoffelfüllung hineingeben, mit süßem Tamarinden-Chutney beträufeln, die Puri in das eisige scharfe grüne Wasser tauchen und in einem herrlichen Bissen essen!"
+   ],
+   "faq": [
+    [
+     "Was gibt dem Wasser des Delhi Pani Puri seinen unverwechselbaren Street-Style-Tang?",
+     "Schwarzes Salz (Kala Namak), geröstetes Kreuzkümmelpulver, frisches Minzpüree und getrocknetes Mangopulver (Amchur) oder frischer Zitronensaft. Zusammen schaffen sie diesen ikonischen erfrischenden Tang."
+    ],
+    [
+     "Wie halte ich Puris knusprig und crunchy?",
+     "Puris in einem luftdichten Behälter mit einem Papiertuch aufbewahren. Wenn Feuchtigkeit sie weich macht, in einem vorgeheizten Ofen bei 300°F (150°C) 3 bis 5 Minuten erwärmen, um die Knusprigkeit zurückzubringen."
+    ],
+    [
+     "Kann ich das aromatisierte Wasser im Voraus machen?",
+     "Ja! Das scharfe grüne Wasser (Teekha Pani) und das süße Tamarinden-Chutney einen Tag im Voraus zu machen, lässt Kräuter und geröstete Gewürze tief ins Wasser einziehen."
+    ],
+    [
+     "Was ist die traditionelle Füllung in den Puris?",
+     "Gekochte gewürfelte Kartoffeln mit gekochten schwarzen Kichererbsen (Kala Chana) oder weißen Ragda-Erbsen, gewürzt mit Chaat Masala, geröstetem Kreuzkümmel und schwarzem Salz."
+    ],
+    [
+     "Wie passe ich den Schärfegrad des Teekha Pani an?",
+     "Die Menge der grünen Vogelaugen-Chilis anpassen, die in die Minz-Koriander-Basis gemixt werden. Und wenn es zu scharf wird, gleicht mehr eiskaltes Wasser oder süßes Chutney es aus."
+    ],
+    [
+     "Kann ich gekaufte Pani Puri Pellets verwenden?",
+     "Ja. Fertige trockene Pani Puri Pellets blähen sich in 10 Sekunden in heißem Öl zu perfekt runden, hohlen Puris auf und bleiben tagelang knusprig."
+    ]
+   ],
+   "notes": [
+    "Die frischesten Produkte und authentische regionale Gewürze für den treuesten Ausdruck des Delhi Street-Style Pani Puri verwenden.",
+    "In durchdachten Schichten während jeder Kochphase würzen, statt alles Salz und Gewürze am Ende hineinzuschütten.",
+    "Gekochte Proteine vor dem Tranchieren 5-10 Minuten auf einem sauberen Schneidebrett ruhen lassen, damit sich die Säfte umverteilen."
+   ],
+   "mistakes": [
+    "Die Pfanne oder das Backblech überfüllen, was zum Dämpfen statt zum Bräunen bei hoher Hitze führt.",
+    "Vorgemahlene matte Gewürze verwenden statt frische ganze Gewürze in heißem Öl zu mahlen oder aufzublühen."
+   ],
+   "variations": [
+    "Alternative Protein- oder vegetarische Option: mit Paneer, Tofu oder saisonalem Gemüse für kürzere Kochzeit anpassen.",
+    "Leichtere Note: Speiseöl oder Butter um ein Drittel reduzieren, ohne die Kern-Würzbalance zu beeinträchtigen."
+   ],
+   "storage": "Reste in einem luftdichten Behälter im Kühlschrank bis zu 3 Tage aufbewahren. Sanft in einer abgedeckten Pfanne oder im Ofen erwärmen, bis es durchgewärmt ist.",
+   "tip": "Für das scharfe Wasser immer eiskaltes Wasser und reichlich schwarzes Salz (Kala Namak) verwenden. Das schwarze Salz gibt ihm diesen authentischen säuerlichen Street-Geschmack."
+  },
+  "tr": {
+   "intro": "Golgappa ve Puchka olarak da sevilen Pani Puri, Hindistan'ın en ünlü sokak yemeğidir. Bir ısırık size çıtır çıtırlık, buz gibi soğuk ekşi acılı nane suyu, yatıştırıcı tatlı demirhindi sosu ve doyurucu baharatlı patatesi hepsini bir arada verir.",
+   "ing": [
+    "Kızartmaya hazır veya satın alınmış çıtır içi boş puriler 30 ila 40 puri",
+    "Haşlanmış patates soyulmuş ve küp doğranmış 2 büyük",
+    "Haşlanmış siyah nohut (kala chana) veya sarı bezelye 1 su bardağı",
+    "Taze nane yaprağı 1.5 su bardağı, taze kişniş yaprağı 1 su bardağı",
+    "Yeşil biber 3 ila 4, taze zencefil 1 inçlik parça",
+    "Pani Puri masala tozu 2 yemek kaşığı, siyah tuz (kala namak) 1.5 çay kaşığı, kavrulmuş kimyon tozu 1.5 çay kaşığı, chaat masala 1 çay kaşığı",
+    "Hing (şeytan tersi) bir tutam, limon suyu 3 yemek kaşığı",
+    "Buz gibi soğuk filtrelenmiş su 4 su bardağı",
+    "Tatlı demirhindi-hurma sosu 0.75 su bardağı",
+    "Çıtır tuzlu boondi 0.5 su bardağı (baharatlı suda yüzdürmek için)"
+   ],
+   "steps": [
+    "Acılı su (Teekha Pani) için: taze nane, kişniş, yeşil biber ve zencefili 0.5 su bardağı soğuk suyla pürüzsüz yeşil bir püre olana kadar karıştırın.",
+    "Püreyi süzgeçten büyük bir sürahiye dökün. 4 su bardağı buz gibi soğuk su, siyah tuz, kavrulmuş kimyon tozu, pani puri masala, chaat masala, hing ve taze limon suyunu karıştırın. İyice karıştırın, üstte biraz çıtır boondi yüzdürün ve soğutun.",
+    "Patates dolgusu için: haşlanmış patatesleri ve siyah nohutu bir kasede chaat masala, kavrulmuş kimyon, kırmızı biber tozu, tuz ve doğranmış kişnişle kabaca ezin.",
+    "Birleştirmek ve servis etmek için: çıtır bir purinin ortasına başparmağınızla delik açın, bir kaşık patates dolgusu ekleyin, tatlı demirhindi sosu gezdirin, puriyi buzlu acılı yeşil suya daldırın ve tek muhteşem lokmada yiyin!"
+   ],
+   "faq": [
+    [
+     "Delhi pani puri suyuna kendine özgü sokak tarzı ekşiliğini ne verir?",
+     "Siyah tuz (kala namak), kavrulmuş kimyon tozu, taze nane püresi ve kuru mango tozu (amchur) veya taze limon suyu. Birlikte o ikonik ferahlatıcı ekşiliği yaratırlar."
+    ],
+    [
+     "Purileri nasıl çıtır tutarım?",
+     "Purileri kağıt havluyla hava geçirmez kapta saklayın. Nem onları yumuşatırsa, çıtırlığı geri getirmek için önceden ısıtılmış fırında 300°F (150°C) sıcaklıkta 3 ila 5 dakika ısıtın."
+    ],
+    [
+     "Aromalı suyu önceden yapabilir miyim?",
+     "Evet! Acılı yeşil suyu (teekha pani) ve tatlı demirhindi sosunu bir gün önceden yapmak, otların ve kavrulmuş baharatların suya derinlemesine işlemesini sağlar."
+    ],
+    [
+     "Purilerin içindeki geleneksel dolgu nedir?",
+     "Chaat masala, kavrulmuş kimyon ve siyah tuzla tatlandırılmış haşlanmış siyah nohut (kala chana) veya beyaz ragda bezelyesi ile haşlanmış küp patates."
+    ],
+    [
+     "Teekha pani'nin acılığını nasıl ayarlarım?",
+     "Nane-kişniş bazına karıştırılan yeşil kuş gözü biberlerinin miktarını ayarlayın. Ve çok acı olursa, daha fazla buzlu su veya tatlı sos dengeler."
+    ],
+    [
+     "Hazır pani puri pelletleri kullanabilir miyim?",
+     "Evet. Kızartmaya hazır kuru pani puri pelletleri, sıcak yağda 10 saniye içinde mükemmel yuvarlak, içi boş purilere kabarır ve günlerce çıtır kalır."
+    ]
+   ],
+   "notes": [
+    "Delhi Sokak Tarzı Pani Puri'nin en gerçek ifadesi için en taze ürünleri ve otantik bölgesel baharatları kullanın.",
+    "Tüm tuzu ve baharatları sonunda dökmek yerine her pişirme aşamasında düşünceli katmanlar halinde baharatlayın.",
+    "Pişmiş proteinleri dilimlemeden önce temiz bir kesme tahtasında 5-10 dakika dinlendirin, böylece suları yeniden dağılır."
+   ],
+   "mistakes": [
+    "Tavayı veya fırın tepsisini aşırı doldurmak, bu da yüksek ateşte kızartmak yerine buharda pişirmeye yol açar.",
+    "Taze bütün baharatları sıcak yağda öğütmek veya açmak yerine önceden öğütülmüş mat baharatlar kullanmak."
+   ],
+   "variations": [
+    "Alternatif protein veya vejetaryen seçenek: daha kısa pişirme süresine ayarlanmış paneer, tofu veya mevsim sebzeleriyle uyarlayın.",
+    "Daha hafif dokunuş: temel baharat dengesini bozmadan pişirme yağını veya tereyağını üçte bir azaltın."
+   ],
+   "storage": "Artıkları buzdolabında hava geçirmez kapta 3 güne kadar saklayın. Kapaklı tavada veya fırında ısınana kadar nazikçe ısıtın.",
+   "tip": "Acılı su için her zaman buz gibi soğuk su ve bol siyah tuz (kala namak) kullanın. Siyah tuz, ona o otantik ekşi sokak lezzetini veren şeydir."
+  },
+  "bn": {
+   "intro": "পানি পুরি, গোলগাপ্পা ও পুচকা নামেও প্রিয়, ভারতের সবচেয়ে বিখ্যাত স্ট্রিট ফুড। এক কামড়ে পাবেন মচমচে কুড়মুড়ে ভাব, বরফ-ঠান্ডা টক-ঝাল পুদিনার পানি, প্রশান্তিদায়ক মিষ্টি তেঁতুলের চাটনি এবং ভরপুর মশলাদার আলু, সব একসঙ্গে।",
+   "ing": [
+    "ভাজার জন্য তৈরি বা কেনা মচমচে ফাঁপা পুরি 30 থেকে 40টি পুরি",
+    "সেদ্ধ আলু খোসা ছাড়িয়ে কাটা 2টি বড়",
+    "সেদ্ধ কালো ছোলা (কালা চানা) বা হলুদ মটর 1 কাপ",
+    "তাজা পুদিনা পাতা 1.5 কাপ, তাজা ধনে পাতা 1 কাপ",
+    "কাঁচা মরিচ 3 থেকে 4টি, তাজা আদা 1 ইঞ্চি টুকরো",
+    "পানি পুরি মশলা গুঁড়ো 2 টেবিল চামচ, বিট লবণ (কালা নামক) 1.5 চা চামচ, ভাজা জিরা গুঁড়ো 1.5 চা চামচ, চাট মশলা 1 চা চামচ",
+    "হিং এক চিমটি, লেবুর রস 3 টেবিল চামচ",
+    "বরফ-ঠান্ডা ফিল্টার করা পানি 4 কাপ",
+    "মিষ্টি তেঁতুল-খেজুরের চাটনি 0.75 কাপ",
+    "মচমচে নোনতা বুন্দি 0.5 কাপ (মশলাদার পানিতে ভাসানোর জন্য)"
+   ],
+   "steps": [
+    "ঝাল পানির (তিখা পানি) জন্য: তাজা পুদিনা, ধনে, কাঁচা মরিচ ও আদা 0.5 কাপ ঠান্ডা পানি দিয়ে মসৃণ সবুজ পিউরি বানান।",
+    "পিউরি ছাঁকনি দিয়ে বড় জগে ঢালুন। 4 কাপ বরফ-ঠান্ডা পানি, বিট লবণ, ভাজা জিরা গুঁড়ো, পানি পুরি মশলা, চাট মশলা, হিং ও তাজা লেবুর রস মেশান। ভালো করে মিশিয়ে উপরে কিছু মচমচে বুন্দি ভাসান এবং ঠান্ডা করুন।",
+    "আলুর পুরের জন্য: সেদ্ধ আলু ও কালো ছোলা একটি বাটিতে চাট মশলা, ভাজা জিরা, লাল মরিচ গুঁড়ো, লবণ ও কাটা ধনে দিয়ে মোটামুটি মেখে নিন।",
+    "সাজানো ও পরিবেশনের জন্য: মচমচে পুরির মাঝখানে বুড়ো আঙুল দিয়ে ছিদ্র করুন, এক চামচ আলুর পুর দিন, মিষ্টি তেঁতুলের চাটনি ছিটান, পুরি বরফের ঝাল সবুজ পানিতে ডুবিয়ে এক অসাধারণ কামড়ে খেয়ে নিন!"
+   ],
+   "faq": [
+    [
+     "দিল্লির পানি পুরির পানিকে তার স্বতন্ত্র স্ট্রিট-স্টাইল টকভাব কী দেয়?",
+     "বিট লবণ (কালা নামক), ভাজা জিরা গুঁড়ো, তাজা পুদিনার পিউরি এবং আমচুর বা তাজা লেবুর রস। একসঙ্গে এরা সেই বিখ্যাত সতেজ টকভাব তৈরি করে।"
+    ],
+    [
+     "পুরিগুলো মচমচে রাখব কীভাবে?",
+     "পুরিগুলো পেপার টাওয়েলসহ বায়ুরোধী পাত্রে রাখুন। আর্দ্রতায় নরম হয়ে গেলে, আগে থেকে গরম ওভেনে 300°F (150°C) তাপমাত্রায় 3 থেকে 5 মিনিট গরম করে মচমচে ভাব ফিরিয়ে আনুন।"
+    ],
+    [
+     "আমি কি স্বাদযুক্ত পানি আগে থেকে বানাতে পারি?",
+     "হ্যাঁ! ঝাল সবুজ পানি (তিখা পানি) ও মিষ্টি তেঁতুলের চাটনি একদিন আগে বানালে ভেষজ ও ভাজা মশলা পানিতে গভীরভাবে মিশে যায়।"
+    ],
+    [
+     "পুরির ভেতরে ঐতিহ্যবাহী পুর কী?",
+     "সেদ্ধ কাটা আলু সঙ্গে সেদ্ধ কালো ছোলা (কালা চানা) বা সাদা রাগড়া মটর, চাট মশলা, ভাজা জিরা ও বিট লবণ দিয়ে মশলাদার।"
+    ],
+    [
+     "তিখা পানির ঝালের মাত্রা কীভাবে ঠিক করব?",
+     "পুদিনা-ধনে ভিত্তিতে ব্লেন্ড করা কাঁচা ঝাল মরিচের পরিমাণ ঠিক করুন। আর খুব ঝাল হয়ে গেলে, আরও ঠান্ডা পানি বা মিষ্টি চাটনি ভারসাম্য আনে।"
+    ],
+    [
+     "আমি কি কেনা পানি পুরি পেলেট ব্যবহার করতে পারি?",
+     "হ্যাঁ। ভাজার জন্য তৈরি শুকনো পানি পুরি পেলেট গরম তেলে 10 সেকেন্ডের মধ্যে নিখুঁত গোল, ফাঁপা পুরিতে ফুলে ওঠে এবং দিনের পর দিন মচমচে থাকে।"
+    ]
+   ],
+   "notes": [
+    "দিল্লি স্ট্রিট-স্টাইল পানি পুরির সবচেয়ে সত্যিকারের স্বাদের জন্য সবচেয়ে তাজা উপকরণ ও আসল আঞ্চলিক মশলা ব্যবহার করুন।",
+    "সব লবণ ও মশলা শেষে ঢেলে দেওয়ার বদলে প্রতিটি রান্নার ধাপে ভেবেচিন্তে স্তরে স্তরে মশলা দিন।",
+    "রান্না করা প্রোটিন কাটার আগে পরিষ্কার কাটিং বোর্ডে 5-10 মিনিট বিশ্রাম দিন যাতে রস আবার ছড়িয়ে যায়।"
+   ],
+   "mistakes": [
+    "কড়াই বা বেকিং ট্রে বেশি ভরে ফেলা, এতে উচ্চ তাপে ভাজার বদলে ভাপে সেদ্ধ হয়।",
+    "গরম তেলে তাজা গোটা মশলা পিষে বা ফুটিয়ে নেওয়ার বদলে আগে থেকে পেষা নিষ্প্রভ মশলা ব্যবহার করা।"
+   ],
+   "variations": [
+    "বিকল্প প্রোটিন বা নিরামিষ বিকল্প: কম রান্নার সময়ের জন্য পনির, টোফু বা মৌসুমি সবজি দিয়ে মানিয়ে নিন।",
+    "হালকা ছোঁয়া: মূল মশলার ভারসাম্য না নষ্ট করে রান্নার তেল বা মাখন এক তৃতীয়াংশ কমান।"
+   ],
+   "storage": "বাকিটা বায়ুরোধী পাত্রে ফ্রিজে 3 দিন পর্যন্ত রাখুন। ঢাকা কড়াই বা ওভেনে গরম হওয়া পর্যন্ত আলতো করে গরম করুন।",
+   "tip": "ঝাল পানির জন্য সবসময় বরফ-ঠান্ডা পানি ও প্রচুর বিট লবণ (কালা নামক) ব্যবহার করুন। বিট লবণই এটিকে আসল টক স্ট্রিট স্বাদ দেয়।"
+  }
+ },
+ "lang_new": {
+  "es": [
+   "Pani Puri estilo callejero de Delhi",
+   "Puris huecas ultracrujientes cargadas con relleno de papa y garbanzo especiado, llenas hasta el borde con refrescante agua picante de menta y cilantro y chutney dulce de tamarindo.",
+   "Puris huecas doradas y crujientes rellenas de papas especiadas y agua picante de menta jaljeera"
+  ],
+  "fr": [
+   "Pani Puri style street de Delhi",
+   "Puris creuses ultra-croustillantes garnies de pommes de terre et pois chiches épicés, remplies à ras bord d'eau de menthe-coriandre épicée rafraîchissante et de chutney de tamarin sucré.",
+   "Puris creuses dorées croustillantes garnies de pommes de terre épicées et d'eau jaljeera de menthe épicée"
+  ],
+  "ar": [
+   "باني بوري على طريقة شارع دلهي",
+   "بوري مجوف مقرمش للغاية محشو بحشوة البطاطس والحمص المتبلة، مملوء حتى الحافة بماء النعناع والكزبرة الحار المنعش وتشاتني التمر الهندي الحلو.",
+   "بوري مجوف ذهبي مقرمش محشو بالبطاطس المتبلة وماء جالجرا النعناع الحار"
+  ],
+  "pt": [
+   "Pani Puri estilo rua de Delhi",
+   "Puris ocos ultra crocantes carregados com recheio de batata e grão-de-bico temperado, cheios até a borda com água picante refrescante de hortelã e coentro e chutney doce de tamarindo.",
+   "Puris ocos dourados crocantes recheados com batatas temperadas e água jaljeera de hortelã picante"
+  ],
+  "rus": [
+   "Пани Пури в уличном стиле Дели",
+   "Ультрахрустящие полые пури с пряной начинкой из картофеля и нута, наполненные до краёв освежающей острой мятно-кориандровой водой и сладким чатни из тамаринда.",
+   "Хрустящие золотистые полые пури с пряным картофелем и острой мятной водой джалджеры"
+  ],
+  "zh": [
+   "德里街头风味 Pani Puri",
+   "超酥脆的空心 puri 装满香辣土豆鹰嘴豆馅，注满清爽的香辣薄荷香菜水和甜罗望子酸辣酱。",
+   "酥脆金黄的空心 puri 装满香辣土豆和香辣薄荷 jaljeera 水"
+  ],
+  "ja": [
+   "デリーのストリート風パニプリ",
+   "スパイスポテトとひよこ豆の詰め物をたっぷり詰め、爽やかな辛いミント・コリアンダー水と甘いタマリンドチャツネを縁まで満たした超サクサクの空洞プリ。",
+   "スパイスポテトと辛いミントジャルジーラ水を詰めたサクサク黄金の空洞プリ"
+  ],
+  "de": [
+   "Delhi Street-Style Pani Puri",
+   "Ultrakrosse hohle Puris, beladen mit gewürzter Kartoffel- und Kichererbsenfüllung, randvoll mit erfrischendem scharfem Minz-Koriander-Wasser und süßem Tamarinden-Chutney.",
+   "Knusprige goldene hohle Puris gefüllt mit gewürzten Kartoffeln und scharfem Minz-Jaljeera-Wasser"
+  ],
+  "tr": [
+   "Delhi Sokak Tarzı Pani Puri",
+   "Baharatlı patates ve nohut dolgusuyla yüklü, ferahlatıcı acılı nane-kişniş suyu ve tatlı demirhindi sosuyla ağzına kadar dolu ultra çıtır içi boş puriler.",
+   "Baharatlı patates ve acılı nane jaljeera suyuyla dolu çıtır altın içi boş puriler"
+  ],
+  "bn": [
+   "দিল্লি স্ট্রিট-স্টাইল পানি পুরি",
+   "মশলাদার আলু ও ছোলার পুর ভরা অতি মচমচে ফাঁপা পুরি, সতেজ ঝাল পুদিনা-ধনে পানি ও মিষ্টি তেঁতুলের চাটনিতে কানায় কানায় ভরা।",
+   "মশলাদার আলু ও ঝাল পুদিনা জলজিরা পানি ভরা মচমচে সোনালি ফাঁপা পুরি"
+  ]
+ },
+ "lang_data": {
+  "hi": {
+   "name": "दिल्ली स्ट्रीट-स्टाइल पानी पूरी",
+   "catLabel": "Street Food",
+   "diff": "आसान",
+   "servings": "4 लोगों के लिए",
+   "desc": "मसालेदार आलू और चने की भराई से भरी अत्यंत कुरकुरी खोखली पूरियाँ, ताज़गी भरे तीखे पुदीना-धनिया पानी और मीठी इमली की चटनी से लबालब।",
+   "intro": "पानी पूरी, जिसे गोलगप्पा और पुचका के नाम से भी प्यार किया जाता है, भारत का सबसे मशहूर स्ट्रीट फ़ूड है। एक बाइट में आपको कुरकुरी कुरकुराहट, बर्फ़ जैसी ठंडी खट्टी-तीखी पुदीने का पानी, सुकून देने वाली मीठी इमली की चटनी और भरपूर मसालेदार आलू, सब एक साथ मिलते हैं।",
+   "ing": [
+    "तलने के लिए तैयार या बाज़ार से खरीदी कुरकुरी खोखली पूरियाँ 30 से 40 पूरियाँ",
+    "उबले आलू छिले और कटे हुए 2 बड़े",
+    "उबले काले चने (काला चना) या पीली मटर 1 कप",
+    "ताज़े पुदीने के पत्ते 1.5 कप, ताज़ा धनिया पत्ते 1 कप",
+    "हरी मिर्च 3 से 4, ताज़ा अदरक 1 इंच का टुकड़ा",
+    "पानी पूरी मसाला पाउडर 2 बड़े चम्मच, काला नमक 1.5 छोटा चम्मच, भुना जीरा पाउडर 1.5 छोटा चम्मच, चाट मसाला 1 छोटा चम्मच",
+    "हींग एक चुटकी, नींबू का रस 3 बड़े चम्मच",
+    "बर्फ़ जैसा ठंडा फ़िल्टर किया पानी 4 कप",
+    "मीठी इमली-खजूर की चटनी 0.75 कप",
+    "कुरकुरी नमकीन बूंदी 0.5 कप (मसालेदार पानी में तैराने के लिए)"
+   ],
+   "steps": [
+    "तीखे पानी के लिए: ताज़ा पुदीना, धनिया, हरी मिर्च और अदरक को 0.5 कप ठंडे पानी के साथ ब्लेंड करके चिकनी हरी प्यूरी बना लें।",
+    "प्यूरी को छलनी से एक बड़े जग में छान लें। उसमें 4 कप बर्फ़ जैसा ठंडा पानी, काला नमक, भुना जीरा पाउडर, पानी पूरी मसाला, चाट मसाला, हींग और ताज़ा नींबू का रस मिलाएँ। अच्छी तरह मिलाएँ, ऊपर कुछ कुरकुरी बूंदी तैराएँ और ठंडा करें।",
+    "आलू की भराई के लिए: उबले आलू और काले चनों को एक कटोरे में चाट मसाला, भुना जीरा, लाल मिर्च पाउडर, नमक और कटा धनिया के साथ मोटा-मोटा मैश करें।",
+    "जोड़ने और परोसने के लिए: कुरकुरी पूरी के बीच में अंगूठे से छेद करें, एक चम्मच आलू की भराई डालें, मीठी इमली की चटनी टपकाएँ, पूरी को बर्फ़ीले तीखे हरे पानी में डुबोएँ और एक शानदार कौर में खा लें!"
+   ],
+   "tip": "तीखे पानी के लिए हमेशा बर्फ़ जैसा ठंडा पानी और खूब काला नमक इस्तेमाल करें। काला नमक ही उसे असली खट्टा स्ट्रीट स्वाद देता है।",
+   "alt": "मसालेदार आलू और तीखे पुदीने के जलजीरा पानी से भरी कुरकुरी सुनहरी खोखली पूरियाँ"
+  },
+  "ru": {
+   "name": "Delhi Street-Style Pani Puri",
+   "catLabel": "Street Food",
+   "diff": "Aasan",
+   "servings": "4 log",
+   "desc": "Masaledar aaloo aur chane ki bharai se bhari intehai kurkuri khokhli pooriyan, taazgi bhare teekhe pudina-dhaniya paani aur meethi imli ki chutney se labalab.",
+   "intro": "Pani Puri, jise Golgappa aur Puchka ke naam se bhi pasand kiya jata hai, Bharat ka sabse mashhoor street food hai. Ek bite mein aapko kurkuri kurkurahat, barf jaisa thanda khatta-teekha pudine ka paani, sukoon dene wali meethi imli ki chutney aur bharpoor masaledar aaloo, sab ek saath milte hain.",
+   "ing": [
+    "Talene ke liye taiyaar ya bazaar se khareedi kurkuri khokhli pooriyan 30 se 40 pooriyan",
+    "Uble aaloo chhile aur kate hue 2 bare",
+    "Uble kaale chane (kala chana) ya peeli matar 1 cup",
+    "Taaze pudine ke patte 1.5 cup, taaza dhaniya patte 1 cup",
+    "Hari mirch 3 se 4, taaza adrak 1 inch ka tukra",
+    "Pani Puri masala powder 2 tbsp, kala namak 1.5 tsp, bhuna zeera powder 1.5 tsp, chaat masala 1 tsp",
+    "Heeng ek chutki, neembu ka ras 3 tbsp",
+    "Barf jaisa thanda filter kiya paani 4 cup",
+    "Meethi imli-khajoor ki chutney 0.75 cup",
+    "Kurkuri namkeen boondi 0.5 cup (masaledar paani mein tairaane ke liye)"
+   ],
+   "steps": [
+    "Teekhe paani ke liye: taaza pudina, dhaniya, hari mirch aur adrak ko 0.5 cup thande paani ke saath blend karke chikni hari puree bana len.",
+    "Puree ko chhalni se ek bare jug mein chaan len. Usme 4 cup barf jaisa thanda paani, kala namak, bhuna zeera powder, pani puri masala, chaat masala, heeng aur taaza neembu ka ras milayen. Achhi tarah milayen, oopar kuch kurkuri boondi tairayen aur thanda karen.",
+    "Aaloo ki bharai ke liye: uble aaloo aur kaale chanon ko ek katore mein chaat masala, bhuna zeera, laal mirch powder, namak aur kata dhaniya ke saath mota-mota mash karen.",
+    "Jodne aur parosne ke liye: kurkuri poori ke beech mein angoothe se chhed karen, ek chammach aaloo ki bharai daalen, meethi imli ki chutney tapkayen, poori ko barfeele teekhe hare paani mein duboyen aur ek shandar niwale mein kha len!"
+   ],
+   "tip": "Teekhe paani ke liye hamesha barf jaisa thanda paani aur khoob kala namak istemal karen. Kala namak hi use asli khatta street zaiqa deta hai.",
+   "alt": "Masaledar aaloo aur teekhe pudine ke jaljeera paani se bhari kurkuri sunehri khokhli pooriyan"
+  }
+ }
+}

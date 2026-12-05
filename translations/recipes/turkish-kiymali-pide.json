@@ -1,0 +1,959 @@
+{
+ "id": "turkish-kiymali-pide",
+ "extra": {
+  "hi": {
+   "intro": "पिदे, जिसे अक्सर तुर्की पिज़्ज़ा कहा जाता है, तुर्की के सबसे प्रसिद्ध लकड़ी की आंच पर बने स्ट्रीट फूड्स में से एक है। नरम खमीरी आटे को लंबे नाव के आकार में बेला जाता है, जिसके सिरे दबाकर बंद किए जाते हैं, फिर इसमें मसालेदार कीमा, मीठी लाल शिमला मिर्च, टमाटर और पार्सले भरकर पत्थर के तवे पर फफोले पड़ने तक सेंका जाता है और ऊपर से मक्खन लगाया जाता है।",
+   "ing": [
+    "खमीरी आटे के लिए आटा 3 कप (375g)",
+    "इंस्टेंट सूखा खमीर 1 छोटा चम्मच, चीनी 1 छोटा चम्मच, गुनगुना पानी 1 कप, जैतून का तेल 2 बड़े चम्मच",
+    "कीमा किया गोमांस या भेड़ का मांस 400g",
+    "बारीक कटी मीठी लाल शिमला मिर्च 1",
+    "बारीक कटी हरी शिमला मिर्च 1",
+    "बारीक कटे पके टमाटर 1 बड़ा",
+    "बारीक कसी प्याज, रस निचोड़कर 1",
+    "टमाटर का पेस्ट 1 बड़ा चम्मच",
+    "तुर्की मिर्च फ्लेक्स (पुल बिबेर) 1 बड़ा चम्मच",
+    "काली मिर्च और जीरा प्रत्येक 1 छोटा चम्मच",
+    "कद्दूकस किया तुर्की काशर या मोज़ेरेला चीज़ 1 कप",
+    "परत पर लगाने के लिए पिघला मक्खन 3 बड़े चम्मच",
+    "नमक 1.25 छोटा चम्मच"
+   ],
+   "steps": [
+    "आटा, खमीर, चीनी, गुनगुना पानी, जैतून का तेल और 1 छोटा चम्मच नमक मिलाकर चिकना, लचीला आटा गूंधें। ढककर 1 घंटे के लिए रखें, जब तक आटा दोगुना न हो जाए।",
+    "एक कटोरे में कीमे को कटी शिमला मिर्च, टमाटर, प्याज, टमाटर पेस्ट, पुल बिबेर, काली मिर्च, जीरा और नमक के साथ मिलाकर फैलाने योग्य भरावन तैयार करें।",
+    "ओवन को 230°C (450°F) पर पहले से गरम करें, अंदर भारी बेकिंग स्टील या उलटी बेकिंग ट्रे रखकर।",
+    "आटे को 3 अंडाकार हिस्सों में बांटें। प्रत्येक को पार्चमेंट पेपर पर पतला बेलकर लंबा अंडाकार बनाएं, लगभग 14 इंच लंबा।",
+    "मसालेदार मांस भरावन को आटे पर समान रूप से फैलाएं, 1 इंच का किनारा छोड़कर। ऊपर से कद्दूकस किया चीज़ छिड़कें।",
+    "आटे के किनारों को भरावन के ऊपर अंदर की ओर मोड़ें और दोनों सिरों को कसकर दबाकर नुकीली नाव का आकार दें।",
+    "इसे गरम बेकिंग स्टील पर खिसकाएं। 12 से 14 मिनट तक बेक करें, जब तक परत फफोलों के साथ सुनहरी भूरी न हो जाए और मांस चटकने न लगे।",
+    "परत के किनारों पर तुरंत पिघला मक्खन लगाएं। मोटे तिरछे उंगली जैसे टुकड़ों में काटें और नींबू की फांक के साथ गरम परोसें।"
+   ],
+   "tip": "इसे पहले से गरम स्टील या पत्थर पर तेज आंच में बेक करें। यह पारंपरिक तुर्की पत्थर के चूल्हे जैसा असर देता है और नीचे से कुरकुरी परत के साथ नरम, फूला हुआ किनारा बनता है।",
+   "notes": [
+    "तुर्की क़ीमाली पिदे का असली स्वाद पाने के लिए सबसे ताजी सामग्री और असली क्षेत्रीय मसाले इस्तेमाल करें।",
+    "अंत में सारा नमक और मसाले डालने के बजाय हर चरण में सोच-समझकर परत दर परत मसाला डालें।",
+    "पके प्रोटीन को काटने से पहले साफ कटिंग बोर्ड पर 5-10 मिनट रखें ताकि रस फिर से फैल जाए।"
+   ],
+   "mistakes": [
+    "कड़ाही या बेकिंग ट्रे में ज्यादा भर देना, जिससे तेज आंच पर भुनने के बजाय भाप में पकने लगता है।",
+    "गरम तेल में ताजे साबुत मसाले भूनने या पीसने के बजाय बासी पिसे मसाले इस्तेमाल करना।"
+   ],
+   "variations": [
+    "वैकल्पिक प्रोटीन या शाकाहारी विकल्प: पनीर, टोफू या मौसमी सब्जियों के साथ बनाएं, पकने का समय कम रखें।",
+    "हल्का विकल्प: मूल मसाला संतुलन बिगाड़े बिना तेल या मक्खन एक तिहाई कम कर दें।"
+   ],
+   "storage": "बचा हुआ खाना एयरटाइट डिब्बे में फ्रिज में 3 दिन तक रखें। ढकी कड़ाही या ओवन में धीरे से गरम करें जब तक पूरी तरह गरम न हो जाए।",
+   "faq": [
+    [
+     "सबसे अच्छा तुर्की क़ीमाली पिदे बनाने का राज क्या है?",
+     "सच कहूं तो यह धैर्य है। तकनीक और आराम के समय का पालन करें, ताजी सामग्री इस्तेमाल करें और विधि में लिखे अनुसार आटे और भरावन के बीच संतुलन रखें।"
+    ],
+    [
+     "क्या मैं तुर्की क़ीमाली पिदे पहले से बनाकर रख सकती हूं या बचा हुआ फ्रीज कर सकती हूं?",
+     "हां। बचा हुआ खाना एयरटाइट डिब्बे में फ्रिज में 3 से 4 दिन तक रहता है। धीरे से, धीमी आंच पर या ओवन में गरम करें ताकि बनावट सही रहे।"
+    ],
+    [
+     "क्या मैं तुर्की क़ीमाली पिदे का शाकाहारी या हल्का संस्करण बना सकती हूं?",
+     "हां, आप मांस की जगह सख्त टोफू, मशरूम, पनीर या मिली-जुली सब्जियां इस्तेमाल कर सकते हैं। बस पकने का समय समायोजित करें ताकि कुछ ज्यादा न पके।"
+    ],
+    [
+     "तुर्की क़ीमाली पिदे बनाते समय सबसे आम गलती कौन सी है जिससे बचना चाहिए?",
+     "जल्दबाजी। या तो आंच ज्यादा तेज होती है या आराम का चरण छूट जाता है। इसे सुझाए गए तापमान पर पकाएं और स्वादों को ठीक से घुलने दें।"
+    ],
+    [
+     "तुर्की क़ीमाली पिदे के साथ कौन से व्यंजन या साइड सबसे अच्छे लगते हैं?",
+     "यह पारंपरिक क्षेत्रीय साइड्स, उबले चावल, रोटियों या ताजे सलाद के साथ बहुत अच्छा लगता है। कुछ भी जो भरपूर स्वाद को थोड़ा काट दे।"
+    ],
+    [
+     "तुर्की क़ीमाली पिदे को सूखने से बचाने के लिए कैसे दोबारा गरम करूं?",
+     "इसे मध्यम-धीमी आंच पर थोड़ा सा पानी या शोरबा छिड़ककर, ढक्कन से ढककर धीरे से गरम करें ताकि भाप नमी वापस ले आए।"
+    ]
+   ]
+  },
+  "ru": {
+   "intro": "Pide, jisay aksar Turkish pizza kaha jata hai, Turkey ke sab se mashhoor lakdi ki aag par bannay walay street foods mein se ek hai. Naram khameeri aatay ko lambi kashti ki shakal mein bela jata hai jis ke siray daba kar band kiye jatay hain, phir is mein masaledar qeema, meethi laal shimla mirch, tamatar aur parsley bhar kar pathar par phaphola parnay tak senka jata hai aur upar makkhan lagaya jata hai.",
+   "ing": [
+    "Khameeri aatay ke liye aata 3 cup (375g)",
+    "Instant khushk khameer 1 chhota chamach, cheeni 1 chhota chamach, gunguna paani 1 cup, zaitoon ka tel 2 baray chamach",
+    "Qeema kiya gosht ya bher ka gosht 400g",
+    "Bareek kati meethi laal shimla mirch 1",
+    "Bareek kati hari shimla mirch 1",
+    "Bareek katay pakay tamatar 1 bara",
+    "Bareek kasi pyaaz, ras nichor kar 1",
+    "Tamatar ka paste 1 bara chamach",
+    "Turkish mirch flakes (pul biber) 1 bara chamach",
+    "Kaali mirch aur zeera har ek 1 chhota chamach",
+    "Kadukash kiya Turkish kashar ya mozzarella cheese 1 cup",
+    "Parat par laganay ke liye pighla makkhan 3 baray chamach",
+    "Namak 1.25 chhota chamach"
+   ],
+   "steps": [
+    "Aata, khameer, cheeni, gunguna paani, zaitoon ka tel aur 1 chhota chamach namak mila kar chikna, lachila aata goondhen. Dhak kar 1 ghantay ke liye rakhen, jab tak aata doguna na ho jaye.",
+    "Ek katoray mein qeemay ko kati shimla mirch, tamatar, pyaaz, tamatar paste, pul biber, kaali mirch, zeera aur namak ke saath mila kar phailanay wali bharawan tayyar karen.",
+    "Oven ko 230°C (450°F) par pehlay se garam karen, andar bhaari baking steel ya ulti baking tray rakh kar.",
+    "Aatay ko 3 anday ki shakal ke hisson mein baanten. Har ek ko parchment paper par patla bel kar lamba anday ki shakal banayen, taqreeban 14 inch lamba.",
+    "Masaledar gosht ki bharawan ko aatay par barabar phailayen, 1 inch ka kinara chhor kar. Upar se kadukash kiya cheese chhirken.",
+    "Aatay ke kinaaron ko bharawan ke upar andar ki taraf moren aur dono siron ko kas kar daba kar nokeeli kashti ki shakal den.",
+    "Isay garam baking steel par khiskayen. 12 se 14 minute tak bake karen, jab tak parat phapholon ke saath sunehri bhoori na ho jaye aur gosht chataknay na lagay.",
+    "Parat ke kinaaron par foran pighla makkhan lagayen. Motay tirchay ungli jaisay tukron mein kaaten aur neembu ki phaank ke saath garam parosen."
+   ],
+   "tip": "Isay pehlay se garam steel ya pathar par tez aanch mein bake karen. Yeh riwayati Turkish pathar ke choolhay jaisa asar deta hai aur neechay se kurkuri parat ke saath naram, phoola hua kinara banta hai.",
+   "notes": [
+    "Turkish Kiymali Pide ka asal zaiqa panay ke liye sab se taaza ajza aur asli ilaqai masalay istemal karen.",
+    "Aakhir mein saara namak aur masalay daalnay ke bajaye har marhalay mein soch samajh kar teh dar teh masala daalen.",
+    "Pakay protein ko kaatnay se pehlay saaf cutting board par 5-10 minute rakhen taake ras phir se phail jaye."
+   ],
+   "mistakes": [
+    "Karahi ya baking tray mein zyada bhar dena, jis se tez aanch par bhunnay ke bajaye bhaap mein paknay lagta hai.",
+    "Garam tel mein taaza sabit masalay bhunnay ya peesnay ke bajaye baasi pisay masalay istemal karna."
+   ],
+   "variations": [
+    "Mutabadil protein ya sabzi wala option: paneer, tofu ya mausami sabziyon ke saath banayen, paknay ka waqt kam rakhen.",
+    "Halka option: asal masala tawazun bigaarray baghair tel ya makkhan ek tihaai kam kar den."
+   ],
+   "storage": "Bacha hua khana airtight dabbay mein fridge mein 3 din tak rakhen. Dhaki karahi ya oven mein dheere se garam karen jab tak mukammal garam na ho jaye.",
+   "faq": [
+    [
+     "Sab se acha Turkish Kiymali Pide bananay ka raaz kya hai?",
+     "Sach kahoon to yeh sabar hai. Technique aur aaram ke waqt ki pabandi karen, taaza ajza istemal karen aur tareeqay mein likhay mutabiq aatay aur bharawan ke darmiyan tawazun rakhen."
+    ],
+    [
+     "Kya mein Turkish Kiymali Pide pehlay se bana kar rakh sakti hoon ya bacha hua freeze kar sakti hoon?",
+     "Haan. Bacha hua khana airtight dabbay mein fridge mein 3 se 4 din tak rehta hai. Dheere se, dheemi aanch par ya oven mein garam karen taake banawat sahi rahe."
+    ],
+    [
+     "Kya mein Turkish Kiymali Pide ka sabzi wala ya halka version bana sakti hoon?",
+     "Haan, aap gosht ki jagah sakht tofu, mushroom, paneer ya mili juli sabziyan istemal kar saktay hain. Bas paknay ka waqt adjust karen taake kuch zyada na pakay."
+    ],
+    [
+     "Turkish Kiymali Pide banatay waqt sab se aam ghalti konsi hai jis se bachna chahiye?",
+     "Jaldbaazi. Ya to aanch zyada tez hoti hai ya aaram ka marhala chhoot jata hai. Isay tajweez karda darja hararat par pakayen aur zaiqon ko theek se ghulnay den."
+    ],
+    [
+     "Turkish Kiymali Pide ke saath konsi dishes ya sides sab se achi lagti hain?",
+     "Yeh riwayati ilaqai sides, ublay chawal, rotiyon ya taaza salad ke saath bohat acha lagta hai. Kuch bhi jo bharpoor zaiqay ko thoda kaat de."
+    ],
+    [
+     "Turkish Kiymali Pide ko sookhnay se bachanay ke liye kaisay dobara garam karoon?",
+     "Isay darmiyani-dheemi aanch par thoda sa paani ya shorba chhirak kar, dhakkan se dhak kar dheere se garam karen taake bhaap nami wapas le aaye."
+    ]
+   ]
+  }
+ },
+ "extra_new": {
+  "es": {
+   "intro": "El pide, a menudo llamado pizza turca, es una de las comidas callejeras al fuego de leña más famosas de Turquía. La masa suave con levadura se estira en una larga forma de barco con los extremos pellizcados, se rellena con carne picada sazonada, pimientos rojos dulces, tomates y perejil, y luego se hornea sobre piedra hasta que burbujea y se unta con mantequilla.",
+   "ing": [
+    "Harina para masa con levadura 3 tazas (375g)",
+    "Levadura seca instantánea 1 cucharadita, azúcar 1 cucharadita, agua tibia 1 taza, aceite de oliva 2 cucharadas",
+    "Carne de res o cordero picada 400g",
+    "Pimiento rojo dulce finamente picado 1",
+    "Pimiento verde finamente picado 1",
+    "Tomates maduros finamente picados 1 grande",
+    "Cebolla finamente rallada con el jugo escurrido 1",
+    "Pasta de tomate 1 cucharada",
+    "Copos de chile turco (pul biber) 1 cucharada",
+    "Pimienta negra y comino 1 cucharadita de cada uno",
+    "Queso turco kashar o mozzarella rallado 1 taza",
+    "Mantequilla derretida para untar la corteza 3 cucharadas",
+    "Sal 1.25 cucharaditas"
+   ],
+   "steps": [
+    "Amasa la harina, la levadura, el azúcar, el agua tibia, el aceite de oliva y 1 cucharadita de sal hasta obtener una masa suave y elástica. Cubre y deja reposar 1 hora, hasta que duplique su tamaño.",
+    "En un bol, mezcla la carne picada con los pimientos, los tomates, la cebolla, la pasta de tomate, el pul biber, la pimienta negra, el comino y la sal hasta formar un relleno untable.",
+    "Precalienta el horno a 230°C (450°F) con una plancha de acero pesada o una bandeja de horno al revés dentro.",
+    "Divide la masa en 3 porciones ovaladas. Estira cada una finamente sobre papel pergamino formando un óvalo alargado, de unas 14 pulgadas de largo.",
+    "Extiende el relleno de carne especiada de manera uniforme sobre la masa, dejando un borde de 1 pulgada. Espolvorea con el queso rallado.",
+    "Dobla los bordes de la masa hacia adentro sobre el relleno y pellizca ambos extremos firmemente formando una punta de barco.",
+    "Deslízalo sobre la plancha caliente. Hornea de 12 a 14 minutos, hasta que la corteza esté dorada con burbujas y la carne chisporrotee.",
+    "Unta los bordes de la corteza con mantequilla derretida de inmediato. Corta en trozos gruesos diagonales tipo dedo y sirve caliente con gajos de limón."
+   ],
+   "tip": "Hornéalo bien caliente, sobre un acero o una piedra precalentada. Eso imita un tradicional horno de piedra turco y da una base crujiente con un borde suave y esponjoso.",
+   "notes": [
+    "Usa los productos más frescos y los condimentos regionales auténticos para la expresión más fiel del Kiymali Pide turco.",
+    "Sazona en capas cuidadosas durante cada fase de cocción en lugar de echar toda la sal y las especias al final.",
+    "Deja reposar las proteínas cocidas sobre una tabla limpia de 5-10 minutos antes de cortarlas para que los jugos se redistribuyan."
+   ],
+   "mistakes": [
+    "Sobrecargar la sartén o la bandeja, lo que lleva a cocinar al vapor en lugar de dorar a fuego alto.",
+    "Usar especias molidas viejas y sin aroma en lugar de moler o tostar especias enteras frescas en aceite caliente."
+   ],
+   "variations": [
+    "Proteína alternativa u opción vegetariana: adáptalo con paneer, tofu o verduras de temporada ajustando un tiempo de cocción más corto.",
+    "Toque más ligero: reduce el aceite o la mantequilla en un tercio sin comprometer el equilibrio básico de condimentos."
+   ],
+   "storage": "Guarda las sobras en un recipiente hermético en el refrigerador hasta 3 días. Recalienta suavemente en una sartén tapada o en el horno hasta que esté bien caliente.",
+   "faq": [
+    [
+     "¿Cuál es el secreto para hacer el mejor Kiymali Pide turco?",
+     "Sinceramente, es la paciencia. Sigue la técnica y los tiempos de reposo, usa ingredientes frescos y mantén el equilibrio entre la masa y el relleno tal como está escrito en el método."
+    ],
+    [
+     "¿Puedo preparar el Kiymali Pide turco con anticipación o congelar las sobras?",
+     "Sí. Las sobras se conservan en un recipiente hermético en la nevera hasta 3 o 4 días. Recalienta suavemente, a fuego bajo o en el horno, para que la textura se mantenga bien."
+    ],
+    [
+     "¿Puedo hacer una versión vegetariana o más ligera del Kiymali Pide turco?",
+     "Sí, puedes cambiar la carne por tofu firme, champiñones, paneer o verduras mixtas. Solo ajusta los tiempos de cocción para que nada se pase."
+    ],
+    [
+     "¿Cuál es el error más común que hay que evitar al cocinar Kiymali Pide turco?",
+     "Las prisas. O el fuego está demasiado alto o se salta el paso de reposo. Cocínalo a la temperatura recomendada y deja que los sabores se integren bien."
+    ],
+    [
+     "¿Qué platos o acompañamientos van mejor con el Kiymali Pide turco?",
+     "Va de maravilla con acompañamientos regionales tradicionales, arroz al vapor, panes planos o una ensalada fresca. Cualquier cosa que corte un poco la riqueza."
+    ],
+    [
+     "¿Cómo recaliento el Kiymali Pide turco para que no se seque?",
+     "Recaliéntalo suavemente a fuego medio-bajo con un chorrito de agua o caldo, tapado con una tapa para que el vapor devuelva la humedad."
+    ]
+   ]
+  },
+  "fr": {
+   "intro": "Le pide, souvent appelé pizza turque, est l'une des nourritures de rue au feu de bois les plus célèbres de Turquie. La pâte levée souple est étalée en une longue forme de bateau aux extrémités pincées, garnie de bœuf haché assaisonné, de poivrons rouges doux, de tomates et de persil, puis cuite sur pierre jusqu'à cloquer et badigeonnée de beurre.",
+   "ing": [
+    "Farine pour pâte levée 3 tasses (375g)",
+    "Levure sèche instantanée 1 cuillère à café, sucre 1 cuillère à café, eau tiède 1 tasse, huile d'olive 2 cuillères à soupe",
+    "Bœuf ou agneau haché 400g",
+    "Poivron rouge doux finement coupé en dés 1",
+    "Poivron vert finement coupé en dés 1",
+    "Tomates mûres finement coupées en dés 1 grosse",
+    "Oignon finement râpé, jus pressé 1",
+    "Concentré de tomate 1 cuillère à soupe",
+    "Flocons de piment turc (pul biber) 1 cuillère à soupe",
+    "Poivre noir et cumin 1 cuillère à café chacun",
+    "Fromage turc kashar ou mozzarella râpé 1 tasse",
+    "Beurre fondu pour badigeonner la croûte 3 cuillères à soupe",
+    "Sel 1.25 cuillère à café"
+   ],
+   "steps": [
+    "Pétrissez la farine, la levure, le sucre, l'eau tiède, l'huile d'olive et 1 cuillère à café de sel en une pâte lisse et élastique. Couvrez et laissez reposer 1 heure, jusqu'à ce qu'elle double de volume.",
+    "Dans un bol, mélangez le bœuf haché avec les poivrons en dés, les tomates, l'oignon, le concentré de tomate, le pul biber, le poivre noir, le cumin et le sel en une garniture tartinable.",
+    "Préchauffez le four à 230°C (450°F) avec une plaque d'acier lourde ou une plaque de cuisson retournée à l'intérieur.",
+    "Divisez la pâte en 3 portions ovales. Étalez chacune finement sur du papier sulfurisé en un ovale allongé, d'environ 14 pouces de long.",
+    "Étalez la garniture de viande épicée uniformément sur la pâte, en laissant une bordure de 1 pouce. Saupoudrez de fromage râpé.",
+    "Repliez les bords de la pâte vers l'intérieur sur la garniture et pincez fermement les deux extrémités en une pointe de bateau.",
+    "Faites-le glisser sur la plaque chaude. Enfournez 12 à 14 minutes, jusqu'à ce que la croûte soit dorée et cloquée et que la viande grésille.",
+    "Badigeonnez aussitôt les bords de la croûte de beurre fondu. Coupez en épais morceaux diagonaux en forme de doigts et servez chaud avec des quartiers de citron."
+   ],
+   "tip": "Cuisez-le bien chaud, sur un acier ou une pierre préchauffée. Cela imite un foyer de pierre turc traditionnel et donne une base croustillante avec un bord doux et moelleux.",
+   "notes": [
+    "Utilisez les produits les plus frais et les assaisonnements régionaux authentiques pour l'expression la plus fidèle du Kiymali Pide turc.",
+    "Assaisonnez en couches réfléchies à chaque phase de cuisson plutôt que de tout verser à la fin.",
+    "Laissez reposer les protéines cuites sur une planche propre 5-10 minutes avant de les découper pour laisser les jus se redistribuer."
+   ],
+   "mistakes": [
+    "Surcharger la poêle ou la plaque, ce qui cuit à la vapeur au lieu de dorer à feu vif.",
+    "Utiliser des épices moulues fades plutôt que de moudre ou de faire revenir des épices entières fraîches dans l'huile chaude."
+   ],
+   "variations": [
+    "Protéine alternative ou option végétarienne : adaptez avec du paneer, du tofu ou des légumes de saison en ajustant un temps de cuisson plus court.",
+    "Touche plus légère : réduisez l'huile ou le beurre d'un tiers sans compromettre l'équilibre de base des assaisonnements."
+   ],
+   "storage": "Conservez les restes dans un récipient hermétique au réfrigérateur jusqu'à 3 jours. Réchauffez doucement dans une poêle couverte ou au four jusqu'à ce que ce soit bien chaud.",
+   "faq": [
+    [
+     "Quel est le secret pour réussir le meilleur Kiymali Pide turc ?",
+     "Honnêtement, c'est la patience. Suivez la technique et les temps de repos, utilisez des ingrédients frais et gardez l'équilibre entre la pâte et la garniture tel qu'écrit dans la méthode."
+    ],
+    [
+     "Puis-je préparer le Kiymali Pide turc à l'avance ou congeler les restes ?",
+     "Oui. Les restes se conservent dans un récipient hermétique au réfrigérateur jusqu'à 3 à 4 jours. Réchauffez doucement, à feu doux ou au four, pour que la texture reste bonne."
+    ],
+    [
+     "Puis-je faire une version végétarienne ou plus légère du Kiymali Pide turc ?",
+     "Oui, vous pouvez remplacer la viande par du tofu ferme, des champignons, du paneer ou des légumes mélangés. Ajustez simplement les temps de cuisson pour que rien ne soit trop cuit."
+    ],
+    [
+     "Quelle est l'erreur la plus courante à éviter en cuisinant le Kiymali Pide turc ?",
+     "La précipitation. Soit le feu est trop fort, soit l'étape de repos est sautée. Cuisez-le à la température recommandée et laissez les saveurs bien se mélanger."
+    ],
+    [
+     "Quels plats ou accompagnements vont le mieux avec le Kiymali Pide turc ?",
+     "Il va à merveille avec les accompagnements régionaux traditionnels, le riz vapeur, les pains plats ou une salade fraîche. Tout ce qui coupe un peu la richesse."
+    ],
+    [
+     "Comment réchauffer le Kiymali Pide turc pour qu'il ne se dessèche pas ?",
+     "Réchauffez-le doucement à feu moyen-doux avec un petit filet d'eau ou de bouillon, couvert d'un couvercle pour que la vapeur ramène l'humidité."
+    ]
+   ]
+  },
+  "ar": {
+   "intro": "البيدا، التي تُسمى غالبًا البيتزا التركية، هي واحدة من أشهر أطعمة الشوارع المخبوزة على الحطب في تركيا. تُفرد عجينة الخميرة الطرية على شكل قارب طويل بأطراف مضغوطة، وتُحشى باللحم البقري المفروم المتبل والفلفل الأحمر الحلو والطماطم والبقدونس، ثم تُخبز على الحجر حتى تتقرمش وتُدهن بالزبدة.",
+   "ing": [
+    "دقيق لعجينة الخميرة 3 أكواب (375g)",
+    "خميرة جافة فورية 1 ملعقة صغيرة، سكر 1 ملعقة صغيرة، ماء دافئ 1 كوب، زيت زيتون 2 ملعقة كبيرة",
+    "لحم بقري أو ضأن مفروم 400g",
+    "فلفل أحمر حلو مقطع ناعمًا 1",
+    "فلفل أخضر مقطع ناعمًا 1",
+    "طماطم ناضجة مقطعة ناعمًا 1 كبيرة",
+    "بصل مبشور ناعمًا مع عصر العصير 1",
+    "معجون طماطم 1 ملعقة كبيرة",
+    "رقائق الفلفل التركي (بول بيبر) 1 ملعقة كبيرة",
+    "فلفل أسود وكمون 1 ملعقة صغيرة لكل منهما",
+    "جبن كاشار تركي أو موزاريلا مبشور 1 كوب",
+    "زبدة ذائبة لدهن القشرة 3 ملاعق كبيرة",
+    "ملح 1.25 ملعقة صغيرة"
+   ],
+   "steps": [
+    "اعجن الدقيق والخميرة والسكر والماء الدافئ وزيت الزيتون و1 ملعقة صغيرة ملح حتى تحصل على عجينة ناعمة ومرنة. غطِّها واتركها ترتاح 1 ساعة، حتى يتضاعف حجمها.",
+    "في وعاء، اخلط اللحم المفروم مع الفلفل المقطع والطماطم والبصل ومعجون الطماطم والبول بيبر والفلفل الأسود والكمون والملح حتى تحصل على حشوة قابلة للفرد.",
+    "سخّن الفرن إلى 230°C (450°F) مع صاج خبز ثقيل أو صينية خبز مقلوبة بالداخل.",
+    "قسّم العجينة إلى 3 أجزاء بيضاوية. افرد كل جزء رقيقًا على ورق زبدة على شكل بيضاوي ممدود، بطول حوالي 14 بوصة.",
+    "افرد حشوة اللحم المتبلة بالتساوي فوق العجينة، مع ترك حافة 1 بوصة. رش الجبن المبشور.",
+    "اطوِ حواف العجينة إلى الداخل فوق الحشوة واضغط الطرفين بإحكام معًا على شكل قارب مدبب.",
+    "زلّقها على صاج الخبز الساخن. اخبزها من 12 إلى 14 دقيقة، حتى تصبح القشرة ذهبية متقرمشة ويبدأ اللحم في الأزيز.",
+    "ادهن حواف القشرة بالزبدة الذائبة على الفور. قطّعها إلى قطع قطرية سميكة على شكل أصابع وقدّمها ساخنة مع شرائح الليمون."
+   ],
+   "tip": "اخبزها ساخنة، على صاج أو حجر مُسخن مسبقًا. هذا يحاكي الموقد الحجري التركي التقليدي ويمنحك قاعدة مقرمشة مع حافة طرية ومنتفخة.",
+   "notes": [
+    "استخدم أطزج المنتجات والتوابل الإقليمية الأصلية للحصول على التعبير الأصدق عن البيدا التركية باللحم المفروم.",
+    "تبّل على طبقات مدروسة خلال كل مرحلة طهي بدلًا من إضافة كل الملح والتوابل في النهاية.",
+    "اترك البروتينات المطهوة على لوح تقطيع نظيف لمدة 5-10 دقائق قبل التقطيع للسماح للعصائر بإعادة التوزيع."
+   ],
+   "mistakes": [
+    "ازدحام المقلاة أو صينية الخبز، مما يؤدي إلى الطهي بالبخار بدلًا من التحمير على نار عالية.",
+    "استخدام توابل مطحونة باهتة بدلًا من طحن أو تحميص التوابل الكاملة الطازجة في الزيت الساخن."
+   ],
+   "variations": [
+    "بروتين بديل أو خيار نباتي: عدّلها بالبانير أو التوفو أو الخضروات الموسمية مع تعديل وقت طهي أقصر.",
+    "لمسة أخف: قلّل زيت الطهي أو الزبدة بمقدار الثلث دون المساس بتوازن التوابل الأساسي."
+   ],
+   "storage": "احتفظ بالبقايا في وعاء محكم في الثلاجة لمدة تصل إلى 3 أيام. أعد تسخينها بلطف في مقلاة مغطاة أو في الفرن حتى تسخن تمامًا.",
+   "faq": [
+    [
+     "ما سر تحضير أفضل بيدا تركية باللحم المفروم؟",
+     "بصراحة، إنه الصبر. اتبع التقنية وأوقات الراحة، واستخدم مكونات طازجة، وحافظ على التوازن بين العجينة والحشوة كما هو مكتوب في الطريقة."
+    ],
+    [
+     "هل يمكنني تحضير البيدا التركية باللحم المفروم مسبقًا أو تجميد البقايا؟",
+     "نعم. تبقى البقايا في وعاء محكم في الثلاجة لمدة تصل إلى 3 إلى 4 أيام. أعد تسخينها بلطف، على نار هادئة أو في الفرن، حتى يبقى القوام صحيحًا."
+    ],
+    [
+     "هل يمكنني عمل نسخة نباتية أو أخف من البيدا التركية باللحم المفروم؟",
+     "نعم، يمكنك استبدال اللحم بالتوفو الصلب أو الفطر أو البانير أو الخضروات المشكلة. فقط عدّل أوقات الطهي حتى لا يُطهى أي شيء أكثر من اللازم."
+    ],
+    [
+     "ما الخطأ الأكثر شيوعًا الذي يجب تجنبه عند طهي البيدا التركية باللحم المفروم؟",
+     "التسرع. إما أن تكون النار عالية جدًا أو يتم تخطي خطوة الراحة. اطبخها على درجة الحرارة الموصى بها ودع النكهات تمتزج بشكل صحيح."
+    ],
+    [
+     "ما الأطباق أو الأطباق الجانبية التي تناسب البيدا التركية باللحم المفروم؟",
+     "تناسبها الأطباق الجانبية الإقليمية التقليدية والأرز المطهو على البخار والخبز المسطح أو سلطة طازجة. أي شيء يقطع الغنى قليلًا."
+    ],
+    [
+     "كيف أعيد تسخين البيدا التركية باللحم المفروم حتى لا تجف؟",
+     "أعد تسخينها بلطف على نار متوسطة منخفضة مع رشفة صغيرة من الماء أو المرق، مغطاة بغطاء حتى يعيد البخار الرطوبة."
+    ]
+   ]
+  },
+  "pt": {
+   "intro": "O pide, muitas vezes chamado de pizza turca, é uma das comidas de rua assadas a lenha mais famosas da Turquia. A massa macia com fermento é aberta num longo formato de barco com as pontas apertadas, recheada com carne moída temperada, pimentões vermelhos doces, tomates e salsa, depois assada na pedra até borbulhar e pincelada com manteiga.",
+   "ing": [
+    "Farinha para massa com fermento 3 xícaras (375g)",
+    "Fermento seco instantâneo 1 colher de chá, açúcar 1 colher de chá, água morna 1 xícara, azeite 2 colheres de sopa",
+    "Carne bovina ou de cordeiro moída 400g",
+    "Pimentão vermelho doce finamente picado 1",
+    "Pimentão verde finamente picado 1",
+    "Tomates maduros finamente picados 1 grande",
+    "Cebola finamente ralada com o suco espremido 1",
+    "Pasta de tomate 1 colher de sopa",
+    "Flocos de pimenta turca (pul biber) 1 colher de sopa",
+    "Pimenta-do-reino e cominho 1 colher de chá de cada",
+    "Queijo turco kashar ou mussarela ralado 1 xícara",
+    "Manteiga derretida para pincelar a crosta 3 colheres de sopa",
+    "Sal 1.25 colher de chá"
+   ],
+   "steps": [
+    "Sove a farinha, o fermento, o açúcar, a água morna, o azeite e 1 colher de chá de sal até obter uma massa lisa e elástica. Cubra e deixe descansar 1 hora, até dobrar de volume.",
+    "Numa tigela, misture a carne moída com os pimentões picados, os tomates, a cebola, a pasta de tomate, o pul biber, a pimenta-do-reino, o cominho e o sal até formar um recheio espalhável.",
+    "Pré-aqueça o forno a 230°C (450°F) com uma chapa de aço pesada ou uma assadeira virada dentro.",
+    "Divida a massa em 3 porções ovais. Abra cada uma finamente sobre papel manteiga num oval alongado, com cerca de 14 polegadas de comprimento.",
+    "Espalhe o recheio de carne temperada uniformemente sobre a massa, deixando uma borda de 1 polegada. Polvilhe com o queijo ralado.",
+    "Dobre as bordas da massa para dentro sobre o recheio e aperte as duas pontas firmemente formando um barco pontudo.",
+    "Deslize para a chapa quente. Asse por 12 a 14 minutos, até a crosta ficar dourada com bolhas e a carne chiar.",
+    "Pincele as bordas da crosta com manteiga derretida imediatamente. Corte em pedaços diagonais grossos em formato de dedo e sirva quente com gomos de limão."
+   ],
+   "tip": "Asse bem quente, sobre um aço ou pedra pré-aquecida. Isso imita um tradicional fogão de pedra turco e dá uma base crocante com uma borda macia e fofa.",
+   "notes": [
+    "Use os produtos mais frescos e temperos regionais autênticos para a expressão mais fiel do Kiymali Pide turco.",
+    "Tempere em camadas cuidadosas durante cada fase do cozimento em vez de jogar todo o sal e as especiarias no final.",
+    "Deixe as proteínas cozidas descansarem sobre uma tábua limpa por 5-10 minutos antes de cortar para os sucos se redistribuírem."
+   ],
+   "mistakes": [
+    "Superlotar a frigideira ou a assadeira, o que leva a cozinhar no vapor em vez de dourar em fogo alto.",
+    "Usar especiarias moídas velhas em vez de moer ou dourar especiarias inteiras frescas em óleo quente."
+   ],
+   "variations": [
+    "Proteína alternativa ou opção vegetariana: adapte com paneer, tofu ou legumes da estação ajustando um tempo de cozimento menor.",
+    "Toque mais leve: reduza o óleo ou a manteiga em um terço sem comprometer o equilíbrio básico de temperos."
+   ],
+   "storage": "Guarde as sobras num recipiente hermético na geladeira por até 3 dias. Reaqueça suavemente numa frigideira tampada ou no forno até aquecer bem.",
+   "faq": [
+    [
+     "Qual é o segredo para fazer o melhor Kiymali Pide turco?",
+     "Sinceramente, é paciência. Siga a técnica e os tempos de descanso, use ingredientes frescos e mantenha o equilíbrio entre a massa e o recheio como está escrito no método."
+    ],
+    [
+     "Posso preparar o Kiymali Pide turco com antecedência ou congelar as sobras?",
+     "Sim. As sobras duram num recipiente hermético na geladeira por até 3 a 4 dias. Reaqueça suavemente, em fogo baixo ou no forno, para a textura ficar certa."
+    ],
+    [
+     "Posso fazer uma versão vegetariana ou mais leve do Kiymali Pide turco?",
+     "Sim, você pode trocar a carne por tofu firme, cogumelos, paneer ou legumes mistos. Só ajuste os tempos de cozimento para nada passar do ponto."
+    ],
+    [
+     "Qual é o erro mais comum a evitar ao cozinhar Kiymali Pide turco?",
+     "Pressa. Ou o fogo está alto demais ou a etapa de descanso é pulada. Cozinhe na temperatura recomendada e deixe os sabores se integrarem bem."
+    ],
+    [
+     "Quais pratos ou acompanhamentos combinam melhor com o Kiymali Pide turco?",
+     "Combina lindamente com acompanhamentos regionais tradicionais, arroz no vapor, pães achatados ou uma salada fresca. Qualquer coisa que corte um pouco a riqueza."
+    ],
+    [
+     "Como reaqueço o Kiymali Pide turco para não ressecar?",
+     "Reaqueça suavemente em fogo médio-baixo com um fio de água ou caldo, tampado para o vapor trazer a umidade de volta."
+    ]
+   ]
+  },
+  "rus": {
+   "intro": "Пиде, который часто называют турецкой пиццей, — одна из самых известных уличных блюд Турции, выпекаемых на дровах. Мягкое дрожжевое тесто раскатывают в длинную форму лодочки со защипнутыми концами, наполняют приправленным фаршем, сладким красным перцем, помидорами и петрушкой, затем выпекают на камне до пузырей и смазывают маслом.",
+   "ing": [
+    "Мука для дрожжевого теста 3 стакана (375g)",
+    "Сухие быстродействующие дрожжи 1 чайная ложка, сахар 1 чайная ложка, тёплая вода 1 стакан, оливковое масло 2 столовые ложки",
+    "Говяжий или бараний фарш 400g",
+    "Мелко нарезанный сладкий красный перец 1",
+    "Мелко нарезанный зелёный перец 1",
+    "Мелко нарезанные спелые помидоры 1 крупный",
+    "Мелко натёртый лук с отжатым соком 1",
+    "Томатная паста 1 столовая ложка",
+    "Турецкие хлопья чили (пул бибер) 1 столовая ложка",
+    "Чёрный перец и зира по 1 чайной ложке",
+    "Тёртый турецкий сыр кашар или моцарелла 1 стакан",
+    "Растопленное сливочное масло для смазывания корочки 3 столовые ложки",
+    "Соль 1.25 чайной ложки"
+   ],
+   "steps": [
+    "Замесите муку, дрожжи, сахар, тёплую воду, оливковое масло и 1 чайную ложку соли в гладкое эластичное тесто. Накройте и оставьте на 1 час, пока тесто не увеличится вдвое.",
+    "В миске смешайте фарш с нарезанным перцем, помидорами, луком, томатной пастой, пул бибером, чёрным перцем, зирой и солью в намазываемую начинку.",
+    "Разогрейте духовку до 230°C (450°F) с тяжёлым стальным листом или перевёрнутым противнем внутри.",
+    "Разделите тесто на 3 овальные части. Раскатайте каждую тонко на пергаменте в вытянутый овал длиной около 14 дюймов.",
+    "Равномерно распределите приправленную мясную начинку по тесту, оставив край 1 дюйм. Посыпьте тёртым сыром.",
+    "Загните края теста внутрь поверх начинки и плотно защипните оба конца в заострённую форму лодочки.",
+    "Сдвиньте на горячий стальной лист. Выпекайте от 12 до 14 минут, пока корочка не станет пузырчатой золотисто-коричневой, а мясо не зашипит.",
+    "Сразу смажьте края корочки растопленным маслом. Нарежьте толстыми диагональными кусочками-палочками и подавайте горячим с дольками лимона."
+   ],
+   "tip": "Выпекайте при высокой температуре, на разогретом стальном листе или камне. Это имитирует традиционный турецкий каменный очаг и даёт хрустящую нижнюю корочку с мягким пышным краем.",
+   "notes": [
+    "Используйте самые свежие продукты и подлинные региональные приправы для самого верного выражения турецкого кыймалы пиде.",
+    "Приправляйте продуманными слоями на каждом этапе готовки, а не высыпайте всю соль и специи в конце.",
+    "Дайте готовым белкам отдохнуть на чистой разделочной доске 5-10 минут перед нарезкой, чтобы соки перераспределились."
+   ],
+   "mistakes": [
+    "Переполнение сковороды или противня, что приводит к готовке на пару вместо обжаривания на сильном огне.",
+    "Использование старых молотых специй вместо того, чтобы молоть или обжаривать свежие цельные специи в горячем масле."
+   ],
+   "variations": [
+    "Альтернативный белок или вегетарианский вариант: адаптируйте с паниром, тофу или сезонными овощами, сократив время готовки.",
+    "Более лёгкий вариант: уменьшите масло на треть, не нарушая основной баланс приправ."
+   ],
+   "storage": "Храните остатки в герметичном контейнере в холодильнике до 3 дней. Разогревайте мягко в закрытой сковороде или духовке, пока не прогреется полностью.",
+   "faq": [
+    [
+     "В чём секрет лучшего турецкого кыймалы пиде?",
+     "Честно говоря, в терпении. Следуйте технике и времени отдыха, используйте свежие ингредиенты и сохраняйте баланс между тестом и начинкой, как написано в методе."
+    ],
+    [
+     "Можно ли приготовить турецкий кыймалы пиде заранее или заморозить остатки?",
+     "Да. Остатки хранятся в герметичном контейнере в холодильнике до 3-4 дней. Разогревайте мягко, на слабом огне или в духовке, чтобы текстура осталась правильной."
+    ],
+    [
+     "Можно ли сделать вегетарианскую или более лёгкую версию турецкого кыймалы пиде?",
+     "Да, мясо можно заменить плотным тофу, грибами, паниром или смешанными овощами. Просто скорректируйте время готовки, чтобы ничего не переготовилось."
+    ],
+    [
+     "Какая самая частая ошибка при готовке турецкого кыймалы пиде?",
+     "Спешка. Либо огонь слишком сильный, либо этап отдыха пропущен. Готовьте при рекомендованной температуре и дайте вкусам правильно соединиться."
+    ],
+    [
+     "Какие блюда или гарниры лучше всего подходят к турецкому кыймалы пиде?",
+     "Он прекрасно сочетается с традиционными региональными гарнирами, рисом на пару, лепёшками или свежим салатом. Всем, что немного срезает богатство вкуса."
+    ],
+    [
+     "Как разогреть турецкий кыймалы пиде, чтобы он не пересох?",
+     "Разогревайте мягко на средне-слабом огне с небольшим количеством воды или бульона, накрыв крышкой, чтобы пар вернул влагу."
+    ]
+   ]
+  },
+  "zh": {
+   "intro": "皮代（Pide）常被称为土耳其披萨，是土耳其最著名的柴火街头美食之一。柔软的酵母面团擀成长船形，两端捏紧，填入调味的牛肉末、甜红椒、番茄和欧芹，然后在石板上烤至起泡，再刷上黄油。",
+   "ing": [
+    "酵母面团用面粉 3 杯 (375g)",
+    "即发干酵母 1 茶匙，糖 1 茶匙，温水 1 杯，橄榄油 2 汤匙",
+    "牛肉末或羊肉末 400g",
+    "切细的甜红椒 1 个",
+    "切细的青椒 1 个",
+    "切细的熟番茄 1 大个",
+    "细擦的洋葱，挤出汁液 1 个",
+    "番茄膏 1 汤匙",
+    "土耳其辣椒碎 (pul biber) 1 汤匙",
+    "黑胡椒和孜然各 1 茶匙",
+    "刨碎的土耳其卡沙尔奶酪或马苏里拉奶酪 1 杯",
+    "刷饼皮用的融化黄油 3 汤匙",
+    "盐 1.25 茶匙"
+   ],
+   "steps": [
+    "将面粉、酵母、糖、温水、橄榄油和 1 茶匙盐揉成光滑有弹性的面团。盖好静置 1 小时，直到体积翻倍。",
+    "在碗中将牛肉末与切好的辣椒、番茄、洋葱、番茄膏、pul biber、黑胡椒、孜然和盐混合成可涂抹的馅料。",
+    "将烤箱预热至 230°C (450°F)，里面放一块重型烘焙钢板或倒扣的烤盘。",
+    "将面团分成 3 份椭圆形。在烘焙纸上将每份擀薄成长椭圆形，长约 14 英寸。",
+    "将调味肉馅均匀铺在面团上，留出 1 英寸边缘。撒上刨碎的奶酪。",
+    "将面团边缘向内折到馅料上，并将两端紧紧捏合，成尖船形。",
+    "滑到热钢板上。烤 12 到 14 分钟，直到饼皮起泡呈金黄色，肉滋滋作响。",
+    "立即在饼皮边缘刷上融化黄油。切成粗的斜条手指状，配柠檬角趁热食用。"
+   ],
+   "tip": "在预热的钢板或石板上高温烘烤。这模拟了传统的土耳其石灶，能做出酥脆的底部和柔软蓬松的边缘。",
+   "notes": [
+    "使用最新鲜的食材和正宗的地方调味料，才能最真实地呈现土耳其肉末皮代饼的风味。",
+    "在每个烹饪阶段有层次地调味，而不是在最后把所有盐和香料一股脑倒进去。",
+    "煮熟的蛋白质在切之前放在干净的砧板上静置 5-10 分钟，让汁水重新分布。"
+   ],
+   "mistakes": [
+    "煎锅或烤盘装得太满，导致蒸煮而不是高温上色。",
+    "使用陈旧的预磨香料，而不是在热油中现磨或爆香新鲜整粒香料。"
+   ],
+   "variations": [
+    "替代蛋白质或素食选项：用奶酪、豆腐或时令蔬菜调整，缩短烹饪时间。",
+    "清淡做法：将食用油或黄油减少三分之一，同时不破坏核心调味平衡。"
+   ],
+   "storage": "剩菜装入密封容器冷藏，最多保存 3 天。在加盖的煎锅或烤箱中轻轻加热至热透。",
+   "faq": [
+    [
+     "做出最佳土耳其肉末皮代饼的秘诀是什么？",
+     "老实说，是耐心。遵循技巧和静置时间，使用新鲜食材，并保持面团与馅料之间如方法所述的平衡。"
+    ],
+    [
+     "我可以提前准备土耳其肉末皮代饼或冷冻剩菜吗？",
+     "可以。剩菜在密封容器中冷藏可保存 3 到 4 天。用小火或烤箱轻轻加热，让口感保持恰当。"
+    ],
+    [
+     "我可以做素食或更清淡版的土耳其肉末皮代饼吗？",
+     "可以，你可以用硬豆腐、蘑菇、奶酪或混合蔬菜代替肉。只需调整烹饪时间，避免任何东西煮过头。"
+    ],
+    [
+     "烹饪土耳其肉末皮代饼时最常见的错误是什么？",
+     "操之过急。要么火太高，要么跳过了静置步骤。按推荐温度烹饪，让风味充分融合。"
+    ],
+    [
+     "什么菜肴或配菜最配土耳其肉末皮代饼？",
+     "它与传统地方配菜、蒸米饭、扁面包或新鲜沙拉都很搭。任何能稍微中和浓郁口感的东西都可以。"
+    ],
+    [
+     "如何加热土耳其肉末皮代饼才不会变干？",
+     "用中小火加少许水或高汤轻轻加热，盖上盖子，让蒸汽带回水分。"
+    ]
+   ]
+  },
+  "ja": {
+   "intro": "ピデは「トルコのピザ」とも呼ばれ、トルコで最も有名な薪火のストリートフードのひとつです。柔らかいイースト生地を両端をつまんだ長い舟形に伸ばし、味付けした牛ひき肉、甘い赤ピーマン、トマト、パセリを詰めて、石窯でふくれるまで焼き、バターを塗ります。",
+   "ing": [
+    "イースト生地用の小麦粉 3 カップ (375g)",
+    "インスタントドライイースト 小さじ1、砂糖 小さじ1、ぬるま湯 1 カップ、オリーブオイル 大さじ2",
+    "牛または羊のひき肉 400g",
+    "細かく刻んだ甘い赤ピーマン 1 個",
+    "細かく刻んだ緑ピーマン 1 個",
+    "細かく刻んだ熟したトマト 大きいもの1個",
+    "細かくすりおろし汁を絞った玉ねぎ 1 個",
+    "トマトペースト 大さじ1",
+    "トルコの唐辛子フレーク（プル・ビベル）大さじ1",
+    "黒こしょうとクミン 各小さじ1",
+    "すりおろしたトルコのカシャルチーズまたはモッツァレラ 1 カップ",
+    "皮に塗る溶かしバター 大さじ3",
+    "塩 小さじ1.25"
+   ],
+   "steps": [
+    "小麦粉、イースト、砂糖、ぬるま湯、オリーブオイル、塩 小さじ1 を滑らかで弾力のある生地にこねます。覆って1時間休ませ、二倍に膨らむまで待ちます。",
+    "ボウルでひき肉に刻んだピーマン、トマト、玉ねぎ、トマトペースト、プル・ビベル、黒こしょう、クミン、塩を混ぜ、塗り広げられる具にします。",
+    "オーブンを 230°C (450°F) に予熱し、中に重いベーキングスチールまたは逆さまにした天板を入れておきます。",
+    "生地を3つの楕円形に分けます。それぞれをクッキングシートの上で薄く伸ばし、長さ約14インチの細長い楕円形にします。",
+    "味付けした肉の具を生地の上に均等に広げ、1インチの縁を残します。すりおろしたチーズを振りかけます。",
+    "生地の縁を具の上へ内側に折り、両端をしっかりつまんで尖った舟形にします。",
+    "熱いベーキングスチールに滑らせます。皮がふくれてきつね色になり、肉がジュージュー言うまで12〜14分焼きます。",
+    "皮の縁にすぐ溶かしバターを塗ります。太い斜めの指状に切り分け、レモンのくし切りを添えて熱々で出します。"
+   ],
+   "tip": "予熱したスチールや石の上で高温で焼きます。伝統的なトルコの石窯を再現し、底はパリッと、縁は柔らかくふんわり仕上がります。",
+   "notes": [
+    "トルコのキイマリ・ピデの真の味わいには、最も新鮮な食材と本格的な地方の調味料を使いましょう。",
+    "最後に塩とスパイスを全部入れるのではなく、調理の各段階で考えながら層状に味付けします。",
+    "調理したタンパク質は切る前に清潔なまな板の上で5-10分休ませ、肉汁を再び行き渡らせます。"
+   ],
+   "mistakes": [
+    "フライパンや天板に詰め込みすぎること。高温で焼き色をつける代わりに蒸し焼きになってしまいます。",
+    "熱い油で新鮮なホールスパイスを挽いたり香りを出したりする代わりに、古い粉末スパイスを使うこと。"
+   ],
+   "variations": [
+    "代替タンパク質またはベジタリアン版：パニール、豆腐、季節の野菜でアレンジし、調理時間を短く調整します。",
+    "軽めのアレンジ：基本の味付けバランスを損なわずに、油やバターを3分の1減らします。"
+   ],
+   "storage": "残りは密閉容器に入れて冷蔵庫で最大3日保存できます。蓋をしたフライパンやオーブンで、温まるまで優しく温め直します。",
+   "faq": [
+    [
+     "最高のトルコのキイマリ・ピデを作る秘訣は何ですか？",
+     "正直なところ、忍耐です。技術と休ませる時間を守り、新鮮な材料を使い、作り方に書かれた通りに生地と具のバランスを保ちましょう。"
+    ],
+    [
+     "トルコのキイマリ・ピデを前もって作ったり、残りを冷凍したりできますか？",
+     "はい。残りは密閉容器で冷蔵庫に3〜4日保存できます。食感が保たれるよう、弱火かオーブンで優しく温め直してください。"
+    ],
+    [
+     "トルコのキイマリ・ピデのベジタリアン版や軽めの版は作れますか？",
+     "はい、肉を固い豆腐、きのこ、パニール、ミックス野菜に替えることができます。何も焼きすぎないよう調理時間を調整してください。"
+    ],
+    [
+     "トルコのキイマリ・ピデを作る時に避けるべき最も一般的な間違いは何ですか？",
+     "急ぐことです。火が強すぎるか、休ませる工程を省いてしまいます。推奨温度で調理し、味がきちんとまとまるようにしましょう。"
+    ],
+    [
+     "トルコのキイマリ・ピデに最も合う料理や付け合わせは何ですか？",
+     "伝統的な地方の付け合わせ、蒸しご飯、フラットブレッド、新鮮なサラダとよく合います。濃厚さを少し和らげるものなら何でも大丈夫です。"
+    ],
+    [
+     "トルコのキイマリ・ピデを乾燥させずに温め直すにはどうすればいいですか？",
+     "中弱火で水かスープを少し加え、蓋をして蒸気で水分を戻しながら優しく温め直します。"
+    ]
+   ]
+  },
+  "de": {
+   "intro": "Pide, oft türkische Pizza genannt, ist eines der berühmtesten Straßenessen der Türkei aus dem Holzofen. Weicher Hefeteig wird zu einer langen Bootsform mit zusammengedrückten Enden ausgerollt, mit gewürztem Rinderhack, süßen roten Paprika, Tomaten und Petersilie gefüllt und dann auf Stein gebacken, bis er Blasen wirft, und mit Butter bestrichen.",
+   "ing": [
+    "Mehl für Hefeteig 3 Tassen (375g)",
+    "Trockenhefe 1 Teelöffel, Zucker 1 Teelöffel, warmes Wasser 1 Tasse, Olivenöl 2 Esslöffel",
+    "Rinder- oder Lammhack 400g",
+    "Fein gewürfelte süße rote Paprika 1",
+    "Fein gewürfelte grüne Paprika 1",
+    "Fein gewürfelte reife Tomaten 1 große",
+    "Fein geriebene Zwiebel, Saft ausgedrückt 1",
+    "Tomatenmark 1 Esslöffel",
+    "Türkische Chiliflocken (Pul Biber) 1 Esslöffel",
+    "Schwarzer Pfeffer und Kreuzkümmel je 1 Teelöffel",
+    "Geriebener türkischer Kaschar oder Mozzarella 1 Tasse",
+    "Geschmolzene Butter zum Bestreichen der Kruste 3 Esslöffel",
+    "Salz 1.25 Teelöffel"
+   ],
+   "steps": [
+    "Kneten Sie Mehl, Hefe, Zucker, warmes Wasser, Olivenöl und 1 Teelöffel Salz zu einem glatten, elastischen Teig. Abdecken und 1 Stunde ruhen lassen, bis er sich verdoppelt hat.",
+    "Mischen Sie in einer Schüssel das Hackfleisch mit den gewürfelten Paprika, Tomaten, Zwiebel, Tomatenmark, Pul Biber, schwarzem Pfeffer, Kreuzkümmel und Salz zu einer streichfähigen Füllung.",
+    "Heizen Sie den Ofen auf 230°C (450°F) vor, mit einem schweren Backstahl oder einem umgedrehten Backblech darin.",
+    "Teilen Sie den Teig in 3 ovale Portionen. Rollen Sie jede auf Backpapier dünn zu einem länglichen Oval aus, etwa 14 Zoll lang.",
+    "Verteilen Sie die gewürzte Fleischfüllung gleichmäßig auf dem Teig und lassen Sie einen Rand von 1 Zoll frei. Mit geriebenem Käse bestreuen.",
+    "Falten Sie die Teigränder nach innen über die Füllung und drücken Sie beide Enden fest zu einer spitzen Bootsform zusammen.",
+    "Schieben Sie es auf den heißen Backstahl. Backen Sie 12 bis 14 Minuten, bis die Kruste blasig goldbraun ist und das Fleisch brutzelt.",
+    "Bestreichen Sie die Krustenränder sofort mit geschmolzener Butter. In dicke diagonale Fingerstücke schneiden und heiß mit Zitronenspalten servieren."
+   ],
+   "tip": "Backen Sie es heiß, auf einem vorgeheizten Stahl oder Stein. Das ahmt einen traditionellen türkischen Steinherd nach und ergibt eine knusprige Unterseite mit weichem, luftigem Rand.",
+   "notes": [
+    "Verwenden Sie die frischesten Zutaten und authentische regionale Gewürze für den wahrsten Ausdruck des türkischen Kiymali Pide.",
+    "Würzen Sie in durchdachten Schichten während jeder Kochphase, statt am Ende alles Salz und alle Gewürze hineinzukippen.",
+    "Lassen Sie gekochte Proteine vor dem Aufschneiden 5-10 Minuten auf einem sauberen Schneidebrett ruhen, damit sich die Säfte neu verteilen."
+   ],
+   "mistakes": [
+    "Die Pfanne oder das Backblech zu überfüllen, was zu Dämpfen statt Bräunen bei hoher Hitze führt.",
+    "Alte gemahlene Gewürze zu verwenden, statt frische ganze Gewürze zu mahlen oder in heißem Öl anzurösten."
+   ],
+   "variations": [
+    "Alternative Protein- oder vegetarische Option: mit Paneer, Tofu oder saisonalem Gemüse anpassen und die Kochzeit verkürzen.",
+    "Leichtere Variante: Öl oder Butter um ein Drittel reduzieren, ohne die grundlegende Würzbalance zu beeinträchtigen."
+   ],
+   "storage": "Bewahren Sie Reste in einem luftdichten Behälter im Kühlschrank bis zu 3 Tage auf. Sanft in einer abgedeckten Pfanne oder im Ofen aufwärmen, bis alles durchgewärmt ist.",
+   "faq": [
+    [
+     "Was ist das Geheimnis für das beste türkische Kiymali Pide?",
+     "Ehrlich gesagt, Geduld. Folgen Sie der Technik und den Ruhezeiten, verwenden Sie frische Zutaten und halten Sie das Gleichgewicht zwischen Teig und Füllung wie in der Methode geschrieben."
+    ],
+    [
+     "Kann ich türkisches Kiymali Pide im Voraus zubereiten oder Reste einfrieren?",
+     "Ja. Reste halten sich in einem luftdichten Behälter im Kühlschrank bis zu 3 bis 4 Tage. Sanft aufwärmen, bei niedriger Hitze oder im Ofen, damit die Textur stimmt."
+    ],
+    [
+     "Kann ich eine vegetarische oder leichtere Version des türkischen Kiymali Pide machen?",
+     "Ja, Sie können das Fleisch durch festen Tofu, Pilze, Paneer oder gemischtes Gemüse ersetzen. Passen Sie einfach die Kochzeiten an, damit nichts übergart."
+    ],
+    [
+     "Was ist der häufigste Fehler beim Kochen von türkischem Kiymali Pide?",
+     "Hast. Entweder ist die Hitze zu hoch oder der Ruheschritt wird übersprungen. Garen Sie es bei der empfohlenen Temperatur und lassen Sie die Aromen richtig zusammenkommen."
+    ],
+    [
+     "Welche Gerichte oder Beilagen passen am besten zu türkischem Kiymali Pide?",
+     "Es passt wunderbar zu traditionellen regionalen Beilagen, gedämpftem Reis, Fladenbroten oder einem frischen Salat. Alles, was die Reichhaltigkeit ein wenig durchbricht."
+    ],
+    [
+     "Wie wärme ich türkisches Kiymali Pide auf, damit es nicht austrocknet?",
+     "Wärmen Sie es sanft bei mittlerer bis niedriger Hitze mit einem kleinen Spritzer Wasser oder Brühe auf, mit einem Deckel abgedeckt, damit der Dampf die Feuchtigkeit zurückbringt."
+    ]
+   ]
+  },
+  "tr": {
+   "intro": "Genellikle Türk pizzası olarak adlandırılan pide, Türkiye'nin en ünlü odun ateşinde pişen sokak lezzetlerinden biridir. Yumuşak mayalı hamur, uçları sıkıştırılmış uzun bir kayık şekline açılır, baharatlı dana kıyması, tatlı kırmızı biber, domates ve maydanozla doldurulur, ardından taşta kabarcıklanana kadar pişirilir ve tereyağıyla sürülür.",
+   "ing": [
+    "Mayalı hamur için un 3 su bardağı (375g)",
+    "Instant kuru maya 1 çay kaşığı, şeker 1 çay kaşığı, ılık su 1 su bardağı, zeytinyağı 2 yemek kaşığı",
+    "Dana veya kuzu kıyma 400g",
+    "İnce doğranmış tatlı kırmızı biber 1",
+    "İnce doğranmış yeşil biber 1",
+    "İnce doğranmış olgun domates 1 büyük",
+    "Suyu sıkılmış ince rendelenmiş soğan 1",
+    "Domates salçası 1 yemek kaşığı",
+    "Pul biber 1 yemek kaşığı",
+    "Karabiber ve kimyon her biri 1 çay kaşığı",
+    "Rendelenmiş kaşar veya mozzarella peyniri 1 su bardağı",
+    "Kenarları sürmek için eritilmiş tereyağı 3 yemek kaşığı",
+    "Tuz 1.25 çay kaşığı"
+   ],
+   "steps": [
+    "Unu, mayayı, şekeri, ılık suyu, zeytinyağını ve 1 çay kaşığı tuzu pürüzsüz, elastik bir hamur yoğurun. Üzerini örtüp 1 saat, iki katına çıkana kadar dinlendirin.",
+    "Bir kasede kıymayı doğranmış biberler, domatesler, soğan, domates salçası, pul biber, karabiber, kimyon ve tuzla karıştırarak sürülebilir bir iç harç hazırlayın.",
+    "Fırını içinde ağır bir pişirme çeliği veya ters çevrilmiş bir fırın tepsisiyle 230°C (450°F) sıcaklığa önceden ısıtın.",
+    "Hamuru 3 oval parçaya bölün. Her birini pişirme kağıdı üzerinde ince açarak yaklaşık 14 inç uzunluğunda uzun bir oval yapın.",
+    "Baharatlı et harcını hamurun üzerine eşit şekilde yayın, 1 inç kenar bırakın. Rendelenmiş peynir serpin.",
+    "Hamur kenarlarını harcın üzerine içe doğru katlayın ve iki ucu sıkıca sıkıştırarak sivri bir kayık şekli verin.",
+    "Sıcak pişirme çeliğine kaydırın. Kenar kabarcıklanıp altın rengi olana ve et cızırdayana kadar 12 ila 14 dakika pişirin.",
+    "Kenarlara hemen eritilmiş tereyağı sürün. Kalın çapraz parmak dilimleri halinde kesin ve limon dilimleriyle sıcak servis edin."
+   ],
+   "tip": "Önceden ısıtılmış çelik veya taş üzerinde yüksek ateşte pişirin. Bu, geleneksel Türk taş ocağını taklit eder ve yumuşak, kabarık bir kenarla çıtır bir alt taban verir.",
+   "notes": [
+    "Kıymalı pidenin en gerçek ifadesi için en taze ürünleri ve otantik bölgesel baharatları kullanın.",
+    "Tüm tuz ve baharatları sona bırakmak yerine her pişirme aşamasında düşünceli katmanlar halinde baharatlayın.",
+    "Pişmiş proteinleri kesmeden önce temiz bir kesme tahtasında 5-10 dakika dinlendirin, böylece sular yeniden dağılır."
+   ],
+   "mistakes": [
+    "Tavayı veya fırın tepsisini aşırı doldurmak, bu da yüksek ateşte kızartmak yerine buharda pişirmeye yol açar.",
+    "Taze bütün baharatları öğütmek veya sıcak yağda kavurmak yerine bayat öğütülmüş baharatlar kullanmak."
+   ],
+   "variations": [
+    "Alternatif protein veya vejetaryen seçenek: paneer, tofu veya mevsim sebzeleriyle uyarlayın ve pişirme süresini kısaltın.",
+    "Daha hafif dokunuş: temel baharat dengesini bozmadan yağı veya tereyağını üçte bir oranında azaltın."
+   ],
+   "storage": "Artıkları hava geçirmez bir kapta buzdolabında 3 güne kadar saklayın. Kapaklı bir tavada veya fırında tamamen ısınana kadar nazikçe ısıtın.",
+   "faq": [
+    [
+     "En iyi kıymalı pideyi yapmanın sırrı nedir?",
+     "Dürüst olmak gerekirse, sabır. Tekniği ve dinlendirme sürelerini takip edin, taze malzemeler kullanın ve yöntemde yazıldığı gibi hamur ile iç harç arasındaki dengeyi koruyun."
+    ],
+    [
+     "Kıymalı pideyi önceden hazırlayabilir veya artıkları dondurabilir miyim?",
+     "Evet. Artıklar hava geçirmez bir kapta buzdolabında 3 ila 4 gün dayanır. Dokunun doğru kalması için kısık ateşte veya fırında nazikçe ısıtın."
+    ],
+    [
+     "Kıymalı pidenin vejetaryen veya daha hafif bir versiyonunu yapabilir miyim?",
+     "Evet, eti sert tofu, mantar, paneer veya karışık sebzelerle değiştirebilirsiniz. Hiçbir şeyin fazla pişmemesi için pişirme sürelerini ayarlayın."
+    ],
+    [
+     "Kıymalı pide pişirirken kaçınılması gereken en yaygın hata nedir?",
+     "Acele etmek. Ya ateş çok yüksektir ya da dinlendirme adımı atlanır. Önerilen sıcaklıkta pişirin ve lezzetlerin düzgünce birleşmesini bekleyin."
+    ],
+    [
+     "Kıymalı pideye en iyi hangi yemekler veya garnitürler uyar?",
+     "Geleneksel bölgesel garnitürler, buharda pişmiş pirinç, yassı ekmekler veya taze bir salatayla harika gider. Zenginliği biraz kesecek her şey."
+    ],
+    [
+     "Kıymalı pideyi kurumaması için nasıl ısıtmalıyım?",
+     "Orta-kısık ateşte az miktarda su veya et suyuyla, buharın nemi geri getirmesi için kapakla örtülü olarak nazikçe ısıtın."
+    ]
+   ]
+  },
+  "bn": {
+   "intro": "পিদে, যাকে প্রায়ই তুর্কি পিৎজা বলা হয়, তুরস্কের সবচেয়ে বিখ্যাত কাঠের আগুনে তৈরি স্ট্রিট ফুডগুলোর একটি। নরম খামিরের ময়দা দুই প্রান্ত চেপে বন্ধ করে লম্বা নৌকার আকারে বেলা হয়, তাতে মসলা দেওয়া কিমা, মিষ্টি লাল ক্যাপসিকাম, টমেটো ও পার্সলে ভরে পাথরে ফোস্কা পড়া পর্যন্ত সেঁকে উপরে মাখন মাখানো হয়।",
+   "ing": [
+    "খামিরের ময়দার জন্য ময়দা 3 কাপ (375g)",
+    "ইনস্ট্যান্ট শুকনো খামির 1 চা চামচ, চিনি 1 চা চামচ, কুসুম গরম পানি 1 কাপ, জলপাই তেল 2 টেবিল চামচ",
+    "গরুর মাংস বা ভেড়ার কিমা 400g",
+    "মিহি কুচি করা মিষ্টি লাল ক্যাপসিকাম 1টি",
+    "মিহি কুচি করা সবুজ ক্যাপসিকাম 1টি",
+    "মিহি কুচি করা পাকা টমেটো 1টি বড়",
+    "মিহি কুচানো পেঁয়াজ, রস চিপে নেওয়া 1টি",
+    "টমেটো পেস্ট 1 টেবিল চামচ",
+    "তুর্কি মরিচ ফ্লেক্স (পুল বিবের) 1 টেবিল চামচ",
+    "গোলমরিচ ও জিরা প্রতিটি 1 চা চামচ",
+    "কুচানো তুর্কি কাশার বা মোজারেলা পনির 1 কাপ",
+    "ধারে মাখানোর জন্য গলানো মাখন 3 টেবিল চামচ",
+    "লবণ 1.25 চা চামচ"
+   ],
+   "steps": [
+    "ময়দা, খামির, চিনি, কুসুম গরম পানি, জলপাই তেল ও 1 চা চামচ লবণ মিশিয়ে মসৃণ, স্থিতিস্থাপক ময়দা মাখুন। ঢেকে 1 ঘণ্টা রাখুন, যতক্ষণ না দ্বিগুণ হয়।",
+    "একটি বাটিতে কিমার সঙ্গে কুচি করা ক্যাপসিকাম, টমেটো, পেঁয়াজ, টমেটো পেস্ট, পুল বিবের, গোলমরিচ, জিরা ও লবণ মিশিয়ে ছড়ানোর মতো পুর তৈরি করুন।",
+    "ভেতরে ভারী বেকিং স্টিল বা উল্টানো বেকিং ট্রে রেখে ওভেন 230°C (450°F) তাপে আগে থেকে গরম করুন।",
+    "ময়দা 3টি ডিম্বাকার ভাগে ভাগ করুন। প্রতিটিকে পার্চমেন্ট পেপারের উপর পাতলা করে বেলে লম্বা ডিম্বাকার করুন, প্রায় 14 ইঞ্চি লম্বা।",
+    "মসলা দেওয়া মাংসের পুর ময়দার উপর সমানভাবে ছড়িয়ে দিন, 1 ইঞ্চি ধার ছেড়ে। উপরে কুচানো পনির ছিটিয়ে দিন।",
+    "ময়দার ধারগুলো পুরের উপর ভেতরের দিকে ভাঁজ করুন এবং দুই প্রান্ত শক্ত করে চেপে সূঁচালো নৌকার আকার দিন।",
+    "গরম বেকিং স্টিলে স্লাইড করুন। 12 থেকে 14 মিনিট বেক করুন, যতক্ষণ না ধার ফোস্কা পড়ে সোনালি বাদামি হয় এবং মাংস চড়চড় করে।",
+    "ধারগুলোতে সঙ্গে সঙ্গে গলানো মাখন মাখান। মোটা আড়াআড়ি আঙুলের মতো টুকরো করে কেটে লেবুর ফালি দিয়ে গরম পরিবেশন করুন।"
+   ],
+   "tip": "আগে থেকে গরম করা স্টিল বা পাথরে জোরালো তাপে বেক করুন। এটি ঐতিহ্যবাহী তুর্কি পাথরের চুলার মতো কাজ করে এবং নরম ফোলা ধারের সঙ্গে নিচে খাস্তা স্তর দেয়।",
+   "notes": [
+    "তুর্কি কিমালি পিদের আসল স্বাদের জন্য সবচেয়ে তাজা উপকরণ ও খাঁটি আঞ্চলিক মসলা ব্যবহার করুন।",
+    "শেষে সব লবণ ও মসলা ঢেলে না দিয়ে প্রতিটি ধাপে ভেবেচিন্তে স্তরে স্তরে মসলা দিন।",
+    "রান্না করা প্রোটিন কাটার আগে পরিষ্কার কাটিং বোর্ডে 5-10 মিনিট রাখুন যাতে রস আবার ছড়িয়ে যায়।"
+   ],
+   "mistakes": [
+    "কড়াই বা বেকিং ট্রেতে বেশি ভরে দেওয়া, যাতে জোরালো তাপে ভাজার বদলে ভাপে সিদ্ধ হতে থাকে।",
+    "গরম তেলে তাজা গোটা মসলা বাটা বা ভাজার বদলে বাসি গুঁড়ো মসলা ব্যবহার করা।"
+   ],
+   "variations": [
+    "বিকল্প প্রোটিন বা নিরামিষ বিকল্প: পনির, টোফু বা মৌসুমি সবজি দিয়ে বানান, রান্নার সময় কম রাখুন।",
+    "হালকা বিকল্প: মূল মসলার ভারসাম্য না নষ্ট করে তেল বা মাখন এক তৃতীয়াংশ কমিয়ে দিন।"
+   ],
+   "storage": "বাকি খাবার বায়ুরোধী পাত্রে ফ্রিজে 3 দিন পর্যন্ত রাখুন। ঢাকা কড়াই বা ওভেনে ধীরে ধীরে গরম করুন যতক্ষণ না পুরোপুরি গরম হয়।",
+   "faq": [
+    [
+     "সবচেয়ে ভালো তুর্কি কিমালি পিদে বানানোর রহস্য কী?",
+     "সত্যি বলতে, এটা ধৈর্য। কৌশল ও বিশ্রামের সময় মেনে চলুন, তাজা উপকরণ ব্যবহার করুন এবং পদ্ধতিতে লেখা অনুযায়ী ময়দা ও পুরের মধ্যে ভারসাম্য রাখুন।"
+    ],
+    [
+     "আমি কি তুর্কি কিমালি পিদে আগে থেকে বানিয়ে রাখতে পারি বা বাকিটা ফ্রিজ করতে পারি?",
+     "হ্যাঁ। বাকিটা বায়ুরোধী পাত্রে ফ্রিজে 3 থেকে 4 দিন থাকে। ধীরে ধীরে, কম আঁচে বা ওভেনে গরম করুন যাতে গঠন ঠিক থাকে।"
+    ],
+    [
+     "আমি কি তুর্কি কিমালি পিদের নিরামিষ বা হালকা সংস্করণ বানাতে পারি?",
+     "হ্যাঁ, আপনি মাংসের বদলে শক্ত টোফু, মাশরুম, পনির বা মিশ্র সবজি ব্যবহার করতে পারেন। শুধু রান্নার সময় ঠিক করুন যাতে কিছু বেশি না রান্না হয়।"
+    ],
+    [
+     "তুর্কি কিমালি পিদে বানানোর সময় সবচেয়ে সাধারণ ভুল কোনটি যা এড়ানো উচিত?",
+     "তাড়াহুড়ো। হয় আঁচ বেশি জোরালো থাকে নয়তো বিশ্রামের ধাপ বাদ যায়। প্রস্তাবিত তাপমাত্রায় রান্না করুন এবং স্বাদগুলোকে ঠিকমতো মিশতে দিন।"
+    ],
+    [
+     "তুর্কি কিমালি পিদের সঙ্গে কোন খাবার বা সাইড সবচেয়ে ভালো লাগে?",
+     "এটি ঐতিহ্যবাহী আঞ্চলিক সাইড, সেদ্ধ ভাত, রুটি বা তাজা সালাদের সঙ্গে দারুণ লাগে। যা কিছু ভরপুর স্বাদকে একটু কেটে দেয়।"
+    ],
+    [
+     "তুর্কি কিমালি পিদে শুকিয়ে যাওয়া থেকে বাঁচাতে কীভাবে আবার গরম করব?",
+     "মাঝারি-কম আঁচে একটু পানি বা ঝোল ছিটিয়ে, ঢাকনা দিয়ে ঢেকে ধীরে ধীরে গরম করুন যাতে ভাপ আর্দ্রতা ফিরিয়ে আনে।"
+    ]
+   ]
+  }
+ },
+ "lang_new": {
+  "es": [
+   "Pide turco de carne picada (Kiymali Pide)",
+   "Auténtico pan plano turco en forma de barco relleno de carne picada especiada, pimientos, tomates y queso dorado fundido con corteza crujiente.",
+   "Pan plano turco en forma de barco horneado en piedra, relleno de carne picada especiada, tomate y queso fundido, con el logo de ZaikaWorlds"
+  ],
+  "fr": [
+   "Pide turc à la viande hachée (Kiymali Pide)",
+   "Authentique pain plat turc en forme de bateau garni de bœuf haché épicé, de poivrons, de tomates et de fromage fondu doré à la croûte croustillante.",
+   "Pain plat turc en forme de bateau cuit sur pierre, garni de bœuf haché épicé, de tomate et de fromage fondu, avec le logo ZaikaWorlds"
+  ],
+  "ar": [
+   "بيدا تركية باللحم المفروم (كييمالي بيدا)",
+   "خبز تركي مسطح أصيل على شكل قارب محشو باللحم البقري المفروم المتبل والفلفل والطماطم والجبن الذهبي الذائب بقشرة مقرمشة.",
+   "خبز تركي مسطح على شكل قارب مخبوز على الحجر محشو باللحم المفروم المتبل والطماطم والجبن الذائب مع شعار ZaikaWorlds"
+  ],
+  "pt": [
+   "Pide turco de carne moída (Kiymali Pide)",
+   "Autêntico pão achatado turco em formato de barco recheado com carne moída temperada, pimentões, tomates e queijo dourado derretido com crosta crocante.",
+   "Pão achatado turco em formato de barco assado na pedra, recheado com carne moída temperada, tomate e queijo derretido, com o logotipo ZaikaWorlds"
+  ],
+  "rus": [
+   "Турецкий пиде с фаршем (кыймалы пиде)",
+   "Подлинная турецкая лепёшка в форме лодочки с начинкой из пряного говяжьего фарша, перца, помидоров и золотистого плавленого сыра с хрустящей корочкой.",
+   "Турецкая лепёшка в форме лодочки, выпеченная на камне, с пряным фаршем, помидором и плавленым сыром, с логотипом ZaikaWorlds"
+  ],
+  "zh": [
+   "土耳其肉末皮代饼 (Kiymali Pide)",
+   "正宗的船形土耳其扁面包，填满香辣牛肉末、辣椒、番茄和金黄融化的奶酪，饼皮酥脆。",
+   "船形石烤土耳其扁面包，填满香辣牛肉末、番茄和融化奶酪，带 ZaikaWorlds 标志"
+  ],
+  "ja": [
+   "トルコのキイマリ・ピデ（ひき肉のピデ）",
+   "舟形の本格トルコ風フラットブレッドに、スパイスの効いた牛ひき肉、ピーマン、トマト、とろける黄金色のチーズを詰め、皮はパリッと仕上げました。",
+   "スパイスの効いた牛ひき肉、トマト、とろけるチーズを詰めた舟形の石窯焼きトルコ風フラットブレッド（ZaikaWorldsロゴ入り）"
+  ],
+  "de": [
+   "Türkisches Kiymali Pide (Pide mit Hackfleisch)",
+   "Authentisches bootsförmiges türkisches Fladenbrot, gefüllt mit würzigem Rinderhack, Paprika, Tomaten und golden geschmolzenem Käse mit knuspriger Kruste.",
+   "Bootsförmiges, auf Stein gebackenes türkisches Fladenbrot, gefüllt mit gewürztem Rinderhack, Tomate und geschmolzenem Käse, mit ZaikaWorlds-Logo"
+  ],
+  "tr": [
+   "Kıymalı Pide",
+   "Baharatlı dana kıyması, biber, domates ve çıtır kenarlı altın rengi erimiş peynirle doldurulmuş otantik kayık şekilli Türk pidesi.",
+   "Baharatlı dana kıyması, domates ve erimiş peynirle doldurulmuş kayık şekilli taş fırın pidesi, ZaikaWorlds logosuyla"
+  ],
+  "bn": [
+   "তুর্কি কিমালি পিদে",
+   "মসলা দেওয়া গরুর কিমা, ক্যাপসিকাম, টমেটো ও সোনালি গলানো পনির ভরা খাস্তা ধারের খাঁটি নৌকা আকারের তুর্কি ফ্ল্যাটব্রেড।",
+   "মসলা দেওয়া গরুর কিমা, টমেটো ও গলানো পনির ভরা নৌকা আকারের পাথরে সেঁকা তুর্কি ফ্ল্যাটব্রেড, ZaikaWorlds লোগোসহ"
+  ]
+ },
+ "lang_data": {
+  "hi": {
+   "name": "तुर्की क़ीमाली पिदे",
+   "catLabel": "Street Food",
+   "diff": "मध्यम",
+   "servings": "4 लोगों के लिए",
+   "desc": "मसालेदार कीमा, शिमला मिर्च, टमाटर और सुनहरे पिघले चीज़ से भरा कुरकुरी परत वाला असली नाव आकार का तुर्की फ्लैटब्रेड।",
+   "intro": "पिदे, जिसे अक्सर तुर्की पिज़्ज़ा कहा जाता है, तुर्की के सबसे प्रसिद्ध लकड़ी की आंच पर बने स्ट्रीट फूड्स में से एक है। नरम खमीरी आटे को लंबे नाव के आकार में बेला जाता है, जिसके सिरे दबाकर बंद किए जाते हैं, फिर इसमें मसालेदार कीमा, मीठी लाल शिमला मिर्च, टमाटर और पार्सले भरकर पत्थर के तवे पर फफोले पड़ने तक सेंका जाता है और ऊपर से मक्खन लगाया जाता है।",
+   "ing": [
+    "खमीरी आटे के लिए आटा 3 कप (375g)",
+    "इंस्टेंट सूखा खमीर 1 छोटा चम्मच, चीनी 1 छोटा चम्मच, गुनगुना पानी 1 कप, जैतून का तेल 2 बड़े चम्मच",
+    "कीमा किया गोमांस या भेड़ का मांस 400g",
+    "बारीक कटी मीठी लाल शिमला मिर्च 1",
+    "बारीक कटी हरी शिमला मिर्च 1",
+    "बारीक कटे पके टमाटर 1 बड़ा",
+    "बारीक कसी प्याज, रस निचोड़कर 1",
+    "टमाटर का पेस्ट 1 बड़ा चम्मच",
+    "तुर्की मिर्च फ्लेक्स (पुल बिबेर) 1 बड़ा चम्मच",
+    "काली मिर्च और जीरा प्रत्येक 1 छोटा चम्मच",
+    "कद्दूकस किया तुर्की काशर या मोज़ेरेला चीज़ 1 कप",
+    "परत पर लगाने के लिए पिघला मक्खन 3 बड़े चम्मच",
+    "नमक 1.25 छोटा चम्मच"
+   ],
+   "steps": [
+    "आटा, खमीर, चीनी, गुनगुना पानी, जैतून का तेल और 1 छोटा चम्मच नमक मिलाकर चिकना, लचीला आटा गूंधें। ढककर 1 घंटे के लिए रखें, जब तक आटा दोगुना न हो जाए।",
+    "एक कटोरे में कीमे को कटी शिमला मिर्च, टमाटर, प्याज, टमाटर पेस्ट, पुल बिबेर, काली मिर्च, जीरा और नमक के साथ मिलाकर फैलाने योग्य भरावन तैयार करें।",
+    "ओवन को 230°C (450°F) पर पहले से गरम करें, अंदर भारी बेकिंग स्टील या उलटी बेकिंग ट्रे रखकर।",
+    "आटे को 3 अंडाकार हिस्सों में बांटें। प्रत्येक को पार्चमेंट पेपर पर पतला बेलकर लंबा अंडाकार बनाएं, लगभग 14 इंच लंबा।",
+    "मसालेदार मांस भरावन को आटे पर समान रूप से फैलाएं, 1 इंच का किनारा छोड़कर। ऊपर से कद्दूकस किया चीज़ छिड़कें।",
+    "आटे के किनारों को भरावन के ऊपर अंदर की ओर मोड़ें और दोनों सिरों को कसकर दबाकर नुकीली नाव का आकार दें।",
+    "इसे गरम बेकिंग स्टील पर खिसकाएं। 12 से 14 मिनट तक बेक करें, जब तक परत फफोलों के साथ सुनहरी भूरी न हो जाए और मांस चटकने न लगे।",
+    "परत के किनारों पर तुरंत पिघला मक्खन लगाएं। मोटे तिरछे उंगली जैसे टुकड़ों में काटें और नींबू की फांक के साथ गरम परोसें।"
+   ],
+   "tip": "इसे पहले से गरम स्टील या पत्थर पर तेज आंच में बेक करें। यह पारंपरिक तुर्की पत्थर के चूल्हे जैसा असर देता है और नीचे से कुरकुरी परत के साथ नरम, फूला हुआ किनारा बनता है।",
+   "alt": "मसालेदार कीमा, टमाटर और पिघले चीज़ से भरा नाव आकार का पत्थर पर सिका तुर्की फ्लैटब्रेड, ZaikaWorlds लोगो के साथ"
+  },
+  "ru": {
+   "name": "Turkish Kiymali Pide",
+   "catLabel": "Street Food",
+   "diff": "Darmiyana",
+   "servings": "4 log",
+   "desc": "Masaledar qeema, shimla mirch, tamatar aur sunehray pighlay cheese se bhara kurkuri parat wala asli kashti shakal ka Turkish flatbread.",
+   "intro": "Pide, jisay aksar Turkish pizza kaha jata hai, Turkey ke sab se mashhoor lakdi ki aag par bannay walay street foods mein se ek hai. Naram khameeri aatay ko lambi kashti ki shakal mein bela jata hai jis ke siray daba kar band kiye jatay hain, phir is mein masaledar qeema, meethi laal shimla mirch, tamatar aur parsley bhar kar pathar par phaphola parnay tak senka jata hai aur upar makkhan lagaya jata hai.",
+   "ing": [
+    "Khameeri aatay ke liye aata 3 cup (375g)",
+    "Instant khushk khameer 1 chhota chamach, cheeni 1 chhota chamach, gunguna paani 1 cup, zaitoon ka tel 2 baray chamach",
+    "Qeema kiya gosht ya bher ka gosht 400g",
+    "Bareek kati meethi laal shimla mirch 1",
+    "Bareek kati hari shimla mirch 1",
+    "Bareek katay pakay tamatar 1 bara",
+    "Bareek kasi pyaaz, ras nichor kar 1",
+    "Tamatar ka paste 1 bara chamach",
+    "Turkish mirch flakes (pul biber) 1 bara chamach",
+    "Kaali mirch aur zeera har ek 1 chhota chamach",
+    "Kadukash kiya Turkish kashar ya mozzarella cheese 1 cup",
+    "Parat par laganay ke liye pighla makkhan 3 baray chamach",
+    "Namak 1.25 chhota chamach"
+   ],
+   "steps": [
+    "Aata, khameer, cheeni, gunguna paani, zaitoon ka tel aur 1 chhota chamach namak mila kar chikna, lachila aata goondhen. Dhak kar 1 ghantay ke liye rakhen, jab tak aata doguna na ho jaye.",
+    "Ek katoray mein qeemay ko kati shimla mirch, tamatar, pyaaz, tamatar paste, pul biber, kaali mirch, zeera aur namak ke saath mila kar phailanay wali bharawan tayyar karen.",
+    "Oven ko 230°C (450°F) par pehlay se garam karen, andar bhaari baking steel ya ulti baking tray rakh kar.",
+    "Aatay ko 3 anday ki shakal ke hisson mein baanten. Har ek ko parchment paper par patla bel kar lamba anday ki shakal banayen, taqreeban 14 inch lamba.",
+    "Masaledar gosht ki bharawan ko aatay par barabar phailayen, 1 inch ka kinara chhor kar. Upar se kadukash kiya cheese chhirken.",
+    "Aatay ke kinaaron ko bharawan ke upar andar ki taraf moren aur dono siron ko kas kar daba kar nokeeli kashti ki shakal den.",
+    "Isay garam baking steel par khiskayen. 12 se 14 minute tak bake karen, jab tak parat phapholon ke saath sunehri bhoori na ho jaye aur gosht chataknay na lagay.",
+    "Parat ke kinaaron par foran pighla makkhan lagayen. Motay tirchay ungli jaisay tukron mein kaaten aur neembu ki phaank ke saath garam parosen."
+   ],
+   "tip": "Isay pehlay se garam steel ya pathar par tez aanch mein bake karen. Yeh riwayati Turkish pathar ke choolhay jaisa asar deta hai aur neechay se kurkuri parat ke saath naram, phoola hua kinara banta hai.",
+   "alt": "Masaledar qeema, tamatar aur pighlay cheese se bhara kashti shakal ka pathar par sika Turkish flatbread, ZaikaWorlds logo ke saath"
+  }
+ }
+}
