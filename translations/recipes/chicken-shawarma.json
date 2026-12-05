@@ -1,0 +1,875 @@
+{
+ "id": "chicken-shawarma",
+ "extra": {
+  "hi": {
+   "intro": "लेबनानी चिकन शावरमा मिडिल ईस्टर्न स्ट्रीट फूड का बेताज बादशाह है। गरम मसालों, नींबू के रस, लहसुन और इलायची में मैरिनेट की हुई रसीली चिकन थाइज़, चार्ड परफेक्शन तक सेकी हुई और लहसुन टूम के साथ गरम फ्लैटब्रेड में रोल की हुई।",
+   "ing": [
+    "बोनलेस चिकन थाइज़ 700 g, पतली स्लाइस की हुई",
+    "लहसुन पेस्ट 2 tbsp, नींबू का रस 3 tbsp, जैतून का तेल 3 tbsp",
+    "शावरमा मसाले: पिसा जीरा 1 tbsp, धनिया 1 tbsp, पेपरिका 1 tbsp, इलायची 1/2 tsp, दालचीनी 1/4 tsp",
+    "नमक 1 1/2 tsp, काली मिर्च 1 tsp",
+    "पीटा ब्रेड या लेबनानी फ्लैटब्रेड 4",
+    "लहसुन टूम या तहिनी सॉस 1/2 कप",
+    "अचार वाले खीरे और अचार वाली शलजम, स्लाइस की हुई",
+    "कुरकुरी फ्रेंच फ्राइज़ (रैप के अंदर के लिए वैकल्पिक)"
+   ],
+   "steps": [
+    "एक बाउल में जैतून का तेल, नींबू का रस, लहसुन पेस्ट, शावरमा मसाले और नमक मिलाएं। चिकन स्लाइस को अच्छी तरह कोट करें और 30 मिनट के लिए मैरिनेट करें।",
+    "एक बड़ी कास्ट-आयरन कड़ाही या ग्रिल पैन को मीडियम-हाई आंच पर 1 टेबलस्पून तेल के साथ गरम करें।",
+    "चिकन को बिना भीड़ किए बैचों में सेकें, जब तक किनारे गहरे चार्ड न हो जाएं और पूरी तरह पक न जाए, लगभग 6-8 मिनट।",
+    "उसी पैन पर पीटा ब्रेड को हल्का गरम करें ताकि वह पैन के स्वाद सोख ले।",
+    "हर पीटा के बीच में 2 बड़े चम्मच लहसुन टूम सॉस फैलाएं।",
+    "चार्ड चिकन शावरमा स्ट्रिप्स, स्लाइस किया अचार और कुरकुरी फ्रेंच फ्राइज़ की परत लगाएं।",
+    "कसकर रैप में रोल करें, कुरकुरी बाहरी परत के लिए सूखे गरम पैन पर 1 मिनट टोस्ट करें, और तुरंत परोसें।"
+   ],
+   "faq": [
+    [
+     "सबसे अच्छा क्लासिक चिकन शावरमा बनाने का राज क्या है?",
+     "यह सही तकनीक और रेस्टिंग टाइम का पालन करना है। ताज़ी सामग्री का उपयोग करें, सब कुछ संतुलित रखें, और चरण-दर-चरण विधि पर टिके रहें।"
+    ],
+    [
+     "क्या मैं क्लासिक चिकन शावरमा पहले से तैयार कर सकता हूं या बचा हुआ फ्रीज़ कर सकता हूं?",
+     "हां। बचा हुआ क्लासिक चिकन शावरमा एयरटाइट कंटेनर में फ्रिज में 3 से 4 दिनों तक रहता है। इसकी मूल बनावट बनाए रखने के लिए इसे धीमी आंच पर, या ओवन में, हल्के से गरम करें।"
+    ],
+    [
+     "क्या मैं क्लासिक चिकन शावरमा का शाकाहारी या हल्का संस्करण बना सकता हूं?",
+     "हां। आप मांस की जगह फर्म टोफू, मशरूम, पनीर, या मिली-जुली सब्ज़ियां ले सकते हैं। बस पकाने का समय समायोजित करें ताकि वे ज़्यादा न पकें।"
+    ],
+    [
+     "क्लासिक चिकन शावरमा पकाते समय सबसे आम गलती क्या है जिससे बचना चाहिए?",
+     "आंच में जल्दबाज़ी करना, या रेस्टिंग छोड़ देना। सिफारिश किए गए तापमान पर पकाने से स्वाद ठीक से मिल जाते हैं।"
+    ],
+    [
+     "क्लासिक चिकन शावरमा के साथ कौन से व्यंजन या साइड सबसे अच्छे लगते हैं?",
+     "क्लासिक चिकन शावरमा पारंपरिक क्षेत्रीय साइड, उबले चावल, फ्लैटब्रेड, या ताज़े सलाद के साथ अच्छा लगता है जो इसके भरपूर स्वाद को उभारते हैं।"
+    ],
+    [
+     "मैं क्लासिक चिकन शावरमा को कैसे गरम करूं ताकि वह सूख न जाए?",
+     "इसे मीडियम-लो आंच पर थोड़े पानी या शोरबे के छींटे के साथ हल्के से गरम करें, ढक्कन से ढककर भाप रोकें और नमी वापस लाएं।"
+    ]
+   ],
+   "notes": [
+    "क्लासिक चिकन शावरमा के सच्चे स्वाद के लिए सबसे ताज़ी सामग्री और असली क्षेत्रीय मसालों का उपयोग करें।",
+    "अंत में सारा नमक और मसाले डालने के बजाय हर पकाने के चरण में सोच-समझकर परतों में मसाला डालें।",
+    "पके हुए प्रोटीन को काटने से पहले साफ कटिंग बोर्ड पर 5-10 मिनट रखें ताकि रस फिर से फैल जाए।"
+   ],
+   "mistakes": [
+    "कड़ाही या बेकिंग ट्रे में भीड़ करना, जिससे हाई-हीट ब्राउनिंग के बजाय स्टीमिंग होती है।",
+    "ताज़े साबुत मसालों को गरम तेल में पीसने या खिलाने के बजाय पहले से पिसे फीके मसालों का उपयोग करना।"
+   ],
+   "variations": [
+    "वैकल्पिक प्रोटीन या शाकाहारी विकल्प: कम पकाने के समय के हिसाब से पनीर, टोफू, या मौसमी सब्ज़ियों के साथ बनाएं।",
+    "हल्का स्पर्श: मूल मसाला संतुलन से समझौता किए बिना पकाने का तेल या मक्खन एक तिहाई कम करें।"
+   ],
+   "storage": "बचे हुए को एयरटाइट कंटेनर में फ्रिज में 3 दिनों तक रखें। ढकी हुई कड़ाही या ओवन में गरम होने तक हल्के से गरम करें।",
+   "tip": "हमेशा ब्रेस्ट मीट के बजाय स्किनलेस चिकन थाइज़ का उपयोग करें। थाइज़ तेज़ आंच पर पैन में सेकने पर भी नम और नरम रहते हैं।"
+  },
+  "ru": {
+   "intro": "Lebanese Chicken Shawarma Middle Eastern street food ka betaj badshah hai. Garam masalon, nimbu ke ras, lehsun aur ilaichi mein marinate ki hui raseeli chicken thighs, charred perfection tak seki hui aur lehsun toum ke saath garam flatbread mein roll ki hui.",
+   "ing": [
+    "Boneless chicken thighs 700 g, patli slice ki hui",
+    "Lehsun paste 2 tbsp, nimbu ka ras 3 tbsp, zaitoon ka tel 3 tbsp",
+    "Shawarma masalay: pisa zeera 1 tbsp, dhaniya 1 tbsp, paprika 1 tbsp, ilaichi 1/2 tsp, dalchini 1/4 tsp",
+    "Namak 1 1/2 tsp, kaali mirch 1 tsp",
+    "Pita bread ya Lebanese flatbread 4",
+    "Lehsun toum ya tahini sauce 1/2 cup",
+    "Achaar walay kheere aur achaar wali shaljam, slice ki hui",
+    "Kur kuri French fries (wrap ke andar ke liye optional)"
+   ],
+   "steps": [
+    "Aik bowl mein zaitoon ka tel, nimbu ka ras, lehsun paste, shawarma masalay aur namak milayen. Chicken slices ko achi tarah coat karen aur 30 minute ke liye marinate karen.",
+    "Aik badi cast-iron karahi ya grill pan ko medium-high aanch par 1 tablespoon tel ke saath garam karen.",
+    "Chicken ko bheed kiye baghair batches mein seken, jab tak kinaray gehre charred na ho jayen aur poori tarah pak na jaye, taqreeban 6-8 minute.",
+    "Usi pan par pita bread ko halka garam karen taake woh pan ke zaiqay sokh le.",
+    "Har pita ke beech mein 2 bade chamach lehsun toum sauce phailayen.",
+    "Charred chicken shawarma strips, slice kiya achaar aur kur kuri french fries ki parat lagayen.",
+    "Kas kar wrap mein roll karen, kur kuri bahari parat ke liye sookhe garam pan par 1 minute toast karen, aur foran serve karen."
+   ],
+   "faq": [
+    [
+     "Sab se acha Classic Chicken Shawarma bananay ka raaz kya hai?",
+     "Ye sahi technique aur resting times ka khayal rakhna hai. Taza ingredients istemal karen, sab kuch balanced rakhen, aur step-by-step method par qaim rahen."
+    ],
+    [
+     "Kya mein Classic Chicken Shawarma pehle se tayar kar sakta hun ya bacha hua freeze kar sakta hun?",
+     "Haan. Bacha hua Classic Chicken Shawarma airtight container mein fridge mein 3 se 4 din tak rehta hai. Iski asli texture barqarar rakhne ke liye ise halki aanch par, ya oven mein, narmi se garam karen."
+    ],
+    [
+     "Kya mein Classic Chicken Shawarma ka vegetarian ya halka version bana sakta hun?",
+     "Haan. Aap gosht ki jagah firm tofu, mushrooms, paneer, ya mili-juli sabziyan le sakte hain. Bas pakane ka waqt adjust karen taake woh zyada na pakaen."
+    ],
+    [
+     "Classic Chicken Shawarma pakate waqt sab se aam ghalti kya hai jis se bachna chahiye?",
+     "Aanch mein jaldbazi karna, ya resting chor dena. Recommended temperature par pakane se zaiqay theek se mil jate hain."
+    ],
+    [
+     "Classic Chicken Shawarma ke saath kon se dishes ya sides sab se achi lagti hain?",
+     "Classic Chicken Shawarma traditional regional sides, uble chawal, flatbreads, ya taza salads ke saath acha lagta hai jo iske bharpoor zaiqay ko ubharte hain."
+    ],
+    [
+     "Mein Classic Chicken Shawarma ko kaise garam karun taake woh sookh na jaye?",
+     "Ise medium-low aanch par thode paani ya shorbay ke chheente ke saath narmi se garam karen, dhakkan se dhak kar bhaap roken aur nami wapas layen."
+    ]
+   ],
+   "notes": [
+    "Classic Chicken Shawarma ke sachay zaiqay ke liye sab se taza ingredients aur asli regional seasonings istemal karen.",
+    "Aakhir mein sara namak aur masalay daalne ke bajaye har pakane ke marhalay mein soch samajh kar layers mein masala daalen.",
+    "Pake hue proteins ko kaatne se pehle saaf cutting board par 5-10 minute rakhen taake juices phir se phail jayen."
+   ],
+   "mistakes": [
+    "Karahi ya baking tray mein bheed karna, jis se high-heat browning ke bajaye steaming hoti hai.",
+    "Taza sabut masalon ko garam tel mein peesne ya blooming karne ke bajaye pehle se pise pheekay masalon ka istemal karna."
+   ],
+   "variations": [
+    "Alternative protein ya vegetarian option: kam pakane ke waqt ke hisaab se paneer, tofu, ya seasonal sabziyon ke saath banayen.",
+    "Halka touch: core seasoning balance se samjhota kiye baghair pakane ka tel ya makkhan aik third kam karen."
+   ],
+   "storage": "Bache hue ko airtight container mein fridge mein 3 din tak rakhen. Dhaki hui karahi ya oven mein garam hone tak narmi se garam karen.",
+   "tip": "Hamesha breast meat ke bajaye skinless chicken thighs istemal karen. Thighs tez aanch par pan searing mein bhi nam aur naram rehte hain."
+  }
+ },
+ "extra_new": {
+  "es": {
+   "intro": "El shawarma de pollo libanés es el rey indiscutible de la comida callejera de Oriente Medio. Jugosos muslos de pollo marinados con especias cálidas, jugo de limón, ajo y cardamomo, sellados hasta quedar perfectamente chamuscados y enrollados en panes planos calientes con toum de ajo.",
+   "ing": [
+    "Muslos de pollo deshuesados 700 g, cortados en rodajas finas",
+    "Pasta de ajo 2 cucharadas, jugo de limón 3 cucharadas, aceite de oliva 3 cucharadas",
+    "Especias de shawarma: comino molido 1 cucharada, cilantro 1 cucharada, pimentón 1 cucharada, cardamomo 1/2 cucharadita, canela 1/4 cucharadita",
+    "Sal 1 1/2 cucharadita, pimienta negra 1 cucharadita",
+    "Pan de pita o panes planos libaneses 4",
+    "Toum de ajo o salsa de tahini 1/2 taza",
+    "Pepinos encurtidos y nabos encurtidos, en rodajas",
+    "Papas fritas crujientes (opcional para dentro del wrap)"
+   ],
+   "steps": [
+    "En un bol, mezcla el aceite de oliva, el jugo de limón, la pasta de ajo, las especias de shawarma y la sal. Cubre bien las rodajas de pollo y marina durante 30 minutos.",
+    "Calienta una sartén grande de hierro fundido o una plancha a fuego medio-alto con 1 cucharada de aceite.",
+    "Sella el pollo por tandas sin amontonarlo, hasta que los bordes estén bien chamuscados y esté totalmente cocido, unos 6-8 minutos.",
+    "Calienta ligeramente el pan de pita en la misma sartén para que recoja los sabores de la sartén.",
+    "Unta 2 cucharadas generosas de salsa toum de ajo por el centro de cada pita.",
+    "Coloca encima las tiras de shawarma de pollo chamuscadas, los encurtidos en rodajas y las papas fritas crujientes.",
+    "Enrolla firmemente en wraps, tuesta en una sartén caliente y seca durante 1 minuto para un exterior crujiente, y sirve de inmediato."
+   ],
+   "faq": [
+    [
+     "¿Cuál es el secreto para hacer el mejor shawarma de pollo clásico?",
+     "Es seguir la técnica adecuada y los tiempos de reposo. Usa ingredientes frescos, mantén todo equilibrado y sigue el método paso a paso."
+    ],
+    [
+     "¿Puedo preparar el shawarma de pollo clásico con antelación o congelar las sobras?",
+     "Sí. Las sobras del shawarma de pollo clásico se conservan en un recipiente hermético en la nevera hasta 3 a 4 días. Recalienta suavemente a fuego bajo, o en el horno, para mantener su textura original."
+    ],
+    [
+     "¿Puedo hacer una versión vegetariana o más ligera del shawarma de pollo clásico?",
+     "Sí. Puedes cambiar la carne por tofu firme, champiñones, paneer o verduras mixtas. Solo ajusta los tiempos de cocción para que no se pasen."
+    ],
+    [
+     "¿Cuál es el error más común que hay que evitar al cocinar shawarma de pollo clásico?",
+     "Apresurar el calor o saltarse el reposo. Cocinar a la temperatura recomendada permite que los sabores se integren bien."
+    ],
+    [
+     "¿Qué platos o acompañamientos combinan mejor con el shawarma de pollo clásico?",
+     "El shawarma de pollo clásico va bien con acompañamientos regionales tradicionales, arroz al vapor, panes planos o ensaladas frescas que realzan su perfil intenso."
+    ],
+    [
+     "¿Cómo recaliento el shawarma de pollo clásico para que no se seque?",
+     "Recalienta suavemente a fuego medio-bajo con un pequeño chorro de agua o caldo, tapado con una tapa para atrapar el vapor y recuperar la humedad."
+    ]
+   ],
+   "notes": [
+    "Usa los productos más frescos y condimentos regionales auténticos para la expresión más fiel del shawarma de pollo clásico.",
+    "Sazona en capas cuidadosas durante cada fase de cocción en lugar de echar toda la sal y las especias al final.",
+    "Deja reposar las proteínas cocidas sobre una tabla de cortar limpia durante 5-10 minutos antes de cortarlas para que los jugos se redistribuyan."
+   ],
+   "mistakes": [
+    "Amontonar la sartén o la bandeja de horno, lo que lleva a cocer al vapor en lugar de dorar a fuego alto.",
+    "Usar especias molidas sin aroma en lugar de moler o florecer especias enteras frescas en aceite caliente."
+   ],
+   "variations": [
+    "Proteína alternativa u opción vegetariana: adapta con paneer, tofu o verduras de temporada ajustadas a un tiempo de cocción más corto.",
+    "Toque más ligero: reduce el aceite de cocina o la mantequilla en un tercio sin comprometer el equilibrio básico de condimentos."
+   ],
+   "storage": "Guarda las sobras en un recipiente hermético en la nevera hasta 3 días. Recalienta suavemente en una sartén tapada o en el horno hasta que esté caliente.",
+   "tip": "Usa siempre muslos de pollo sin piel en lugar de pechuga. Los muslos se mantienen jugosos y tiernos con el sellado en sartén a fuego alto."
+  },
+  "fr": {
+   "intro": "Le shawarma au poulet libanais est le roi incontesté de la street food du Moyen-Orient. Des hauts de cuisse de poulet juteux marinés aux épices chaudes, au jus de citron, à l'ail et à la cardamome, saisis jusqu'à être parfaitement grillés et roulés dans des pains plats chauds avec du toum à l'ail.",
+   "ing": [
+    "Hauts de cuisse de poulet désossés 700 g, finement émincés",
+    "Pâte d'ail 2 cuillères à soupe, jus de citron 3 cuillères à soupe, huile d'olive 3 cuillères à soupe",
+    "Épices à shawarma : cumin moulu 1 cuillère à soupe, coriandre 1 cuillère à soupe, paprika 1 cuillère à soupe, cardamome 1/2 cuillère à café, cannelle 1/4 cuillère à café",
+    "Sel 1 1/2 cuillère à café, poivre noir 1 cuillère à café",
+    "Pain pita ou pains plats libanais 4",
+    "Toum à l'ail ou sauce tahini 1/2 tasse",
+    "Cornichons et navets marinés, émincés",
+    "Frites croustillantes (facultatif pour l'intérieur du wrap)"
+   ],
+   "steps": [
+    "Dans un bol, mélange l'huile d'olive, le jus de citron, la pâte d'ail, les épices à shawarma et le sel. Enrobe bien les lamelles de poulet et laisse mariner 30 minutes.",
+    "Fais chauffer une grande poêle en fonte ou une poêle à griller à feu moyen-vif avec 1 cuillère à soupe d'huile.",
+    "Saisis le poulet par lots sans le serrer, jusqu'à ce que les bords soient bien grillés et qu'il soit entièrement cuit, environ 6-8 minutes.",
+    "Réchauffe légèrement le pain pita dans la même poêle pour qu'il prenne les saveurs de la poêle.",
+    "Étale 2 généreuses cuillères à soupe de sauce toum à l'ail au centre de chaque pita.",
+    "Dispose les lamelles de shawarma de poulet grillées, les marinades émincées et les frites croustillantes.",
+    "Roule fermement en wraps, grille dans une poêle chaude et sèche pendant 1 minute pour un extérieur croustillant, et sers aussitôt."
+   ],
+   "faq": [
+    [
+     "Quel est le secret pour réussir le meilleur shawarma au poulet classique ?",
+     "C'est de suivre la bonne technique et les temps de repos. Utilise des ingrédients frais, garde tout équilibré et suis la méthode étape par étape."
+    ],
+    [
+     "Puis-je préparer le shawarma au poulet classique à l'avance ou congeler les restes ?",
+     "Oui. Les restes de shawarma au poulet classique se conservent dans un récipient hermétique au réfrigérateur jusqu'à 3 à 4 jours. Réchauffe-les doucement à feu doux, ou au four, pour garder leur texture d'origine."
+    ],
+    [
+     "Puis-je faire une version végétarienne ou plus légère du shawarma au poulet classique ?",
+     "Oui. Tu peux remplacer la viande par du tofu ferme, des champignons, du paneer ou des légumes mélangés. Ajuste simplement les temps de cuisson pour ne pas trop les cuire."
+    ],
+    [
+     "Quelle est l'erreur la plus fréquente à éviter en cuisinant le shawarma au poulet classique ?",
+     "Précipiter la cuisson ou sauter le repos. Cuire à la température recommandée permet aux saveurs de bien se marier."
+    ],
+    [
+     "Quels plats ou accompagnements vont le mieux avec le shawarma au poulet classique ?",
+     "Le shawarma au poulet classique va bien avec les accompagnements régionaux traditionnels, le riz vapeur, les pains plats ou les salades fraîches qui relèvent son profil riche."
+    ],
+    [
+     "Comment réchauffer le shawarma au poulet classique pour qu'il ne se dessèche pas ?",
+     "Réchauffe-le doucement à feu moyen-doux avec un petit filet d'eau ou de bouillon, couvert d'un couvercle pour emprisonner la vapeur et retrouver l'humidité."
+    ]
+   ],
+   "notes": [
+    "Utilise les produits les plus frais et des assaisonnements régionaux authentiques pour l'expression la plus fidèle du shawarma au poulet classique.",
+    "Assaisonne en couches réfléchies pendant chaque phase de cuisson plutôt que de tout mettre, sel et épices, à la fin.",
+    "Laisse reposer les protéines cuites sur une planche propre pendant 5-10 minutes avant de les découper pour que les jus se redistribuent."
+   ],
+   "mistakes": [
+    "Surcharger la poêle ou la plaque de cuisson, ce qui conduit à cuire à la vapeur plutôt qu'à dorer à feu vif.",
+    "Utiliser des épices moulues fades au lieu de moudre ou de faire fleurir des épices entières fraîches dans l'huile chaude."
+   ],
+   "variations": [
+    "Protéine alternative ou option végétarienne : adapte avec du paneer, du tofu ou des légumes de saison ajustés à un temps de cuisson plus court.",
+    "Touche plus légère : réduis l'huile de cuisson ou le beurre d'un tiers sans compromettre l'équilibre de base de l'assaisonnement."
+   ],
+   "storage": "Conserve les restes dans un récipient hermétique au réfrigérateur jusqu'à 3 jours. Réchauffe doucement dans une poêle couverte ou au four jusqu'à ce que ce soit chaud.",
+   "tip": "Utilise toujours des hauts de cuisse de poulet sans peau plutôt que du blanc. Les cuisses restent moelleuses et tendres lors d'une saisie à feu vif."
+  },
+  "ar": {
+   "intro": "شاورما الدجاج اللبنانية هي الملك المتوّج لأطعمة الشارع في الشرق الأوسط. أفخاذ دجاج طرية متبلة بالتوابل الدافئة وعصير الليمون والثوم والهيل، تُحمَّر حتى تتفحم تماماً وتُلف في خبز مسطح دافئ مع التوم (ثومية).",
+   "ing": [
+    "أفخاذ دجاج بدون عظم 700 g، مقطعة شرائح رفيعة",
+    "معجون الثوم 2 ملعقة كبيرة، عصير الليمون 3 ملعقة كبيرة، زيت الزيتون 3 ملعقة كبيرة",
+    "توابل الشاورما: كمون مطحون 1 ملعقة كبيرة، كزبرة 1 ملعقة كبيرة، بابريكا 1 ملعقة كبيرة، هيل 1/2 ملعقة صغيرة، قرفة 1/4 ملعقة صغيرة",
+    "ملح 1 1/2 ملعقة صغيرة، فلفل أسود 1 ملعقة صغيرة",
+    "خبز بيتا أو خبز لبناني مسطح 4",
+    "توم الثوم أو صلصة الطحينة 1/2 كوب",
+    "خيار مخلل ولفت مخلل، مقطع شرائح",
+    "بطاطس مقلية مقرمشة (اختياري داخل اللفة)"
+   ],
+   "steps": [
+    "في وعاء، اخلط زيت الزيتون وعصير الليمون ومعجون الثوم وتوابل الشاورما والملح. غطِّ شرائح الدجاج جيداً واتركها تتبل لمدة 30 دقيقة.",
+    "سخّن مقلاة كبيرة من الحديد الزهر أو مقلاة شواء على نار متوسطة إلى عالية مع 1 ملعقة كبيرة من الزيت.",
+    "حمّر الدجاج على دفعات دون ازدحام، حتى تتفحم الحواف بعمق وينضج تماماً، حوالي 6-8 دقائق.",
+    "سخّن خبز البيتا قليلاً على نفس المقلاة حتى يتشرب نكهات المقلاة.",
+    "ادهن 2 ملعقة كبيرة سخية من صلصة توم الثوم في وسط كل خبز بيتا.",
+    "ضع شرائح شاورما الدجاج المتفحمة والمخلل المقطع والبطاطس المقلية المقرمشة.",
+    "لفّها بإحكام على شكل لفات، وحمّصها على مقلاة ساخنة جافة لمدة 1 دقيقة للحصول على قشرة مقرمشة، وقدّمها فوراً."
+   ],
+   "faq": [
+    [
+     "ما سر تحضير أفضل شاورما دجاج كلاسيكية؟",
+     "إنه اتباع التقنية الصحيحة وأوقات الراحة. استخدم مكونات طازجة، وحافظ على التوازن في كل شيء، والتزم بالطريقة خطوة بخطوة."
+    ],
+    [
+     "هل يمكنني تحضير شاورما الدجاج الكلاسيكية مسبقاً أو تجميد البقايا؟",
+     "نعم. تبقى بقايا شاورما الدجاج الكلاسيكية في علبة محكمة الإغلاق في الثلاجة لمدة تصل إلى 3 إلى 4 أيام. أعد تسخينها بلطف على نار هادئة، أو في الفرن، للحفاظ على قوامها الأصلي."
+    ],
+    [
+     "هل يمكنني عمل نسخة نباتية أو أخف من شاورما الدجاج الكلاسيكية؟",
+     "نعم. يمكنك استبدال اللحم بالتوفو الصلب أو الفطر أو البانير أو خضروات مشكلة. فقط عدّل أوقات الطهي حتى لا تفرط في طهيها."
+    ],
+    [
+     "ما الخطأ الأكثر شيوعاً الذي يجب تجنبه عند طهي شاورما الدجاج الكلاسيكية؟",
+     "التسرع في الحرارة، أو تخطي الراحة. الطهي على درجة الحرارة الموصى بها يسمح للنكهات بأن تمتزج بشكل صحيح."
+    ],
+    [
+     "ما الأطباق أو الأطباق الجانبية التي تناسب شاورما الدجاج الكلاسيكية أكثر؟",
+     "تناسب شاورما الدجاج الكلاسيكية الأطباق الجانبية الإقليمية التقليدية أو الأرز المطهو على البخار أو الخبز المسطح أو السلطات الطازجة التي تبرز نكهتها الغنية."
+    ],
+    [
+     "كيف أعيد تسخين شاورما الدجاج الكلاسيكية حتى لا تجف؟",
+     "أعد تسخينها بلطف على نار متوسطة إلى هادئة مع رشة صغيرة من الماء أو المرق، مغطاة بغطاء لحبس البخار واستعادة الرطوبة."
+    ]
+   ],
+   "notes": [
+    "استخدم أطزج المنتجات والتوابل الإقليمية الأصلية للحصول على أصدق تعبير عن شاورما الدجاج الكلاسيكية.",
+    "تبّل على طبقات مدروسة خلال كل مرحلة طهي بدلاً من إضافة كل الملح والتوابل في النهاية.",
+    "اترك البروتينات المطهوة على لوح تقطيع نظيف لمدة 5-10 دقائق قبل التقطيع للسماح للعصارات بإعادة التوزيع."
+   ],
+   "mistakes": [
+    "ازدحام المقلاة أو صينية الخبز، مما يؤدي إلى الطهي بالبخار بدلاً من التحمير على نار عالية.",
+    "استخدام توابل مطحونة باهتة بدلاً من طحن التوابل الكاملة الطازجة أو تحميصها في الزيت الساخن."
+   ],
+   "variations": [
+    "بروتين بديل أو خيار نباتي: عدّل باستخدام البانير أو التوفو أو الخضروات الموسمية المعدلة لوقت طهي أقصر.",
+    "لمسة أخف: قلل زيت الطهي أو الزبدة بمقدار الثلث دون المساس بتوازن التتبيلة الأساسي."
+   ],
+   "storage": "احفظ البقايا في علبة محكمة الإغلاق في الثلاجة لمدة تصل إلى 3 أيام. أعد تسخينها بلطف في مقلاة مغطاة أو في الفرن حتى تسخن تماماً.",
+   "tip": "استخدم دائماً أفخاذ الدجاج بدون جلد بدلاً من لحم الصدر. تبقى الأفخاذ رطبة وطرية عند التحمير في المقلاة على نار عالية."
+  },
+  "pt": {
+   "intro": "O shawarma de frango libanês é o rei indiscutível da comida de rua do Oriente Médio. Coxas de frango suculentas marinadas com especiarias quentes, suco de limão, alho e cardamomo, seladas até ficarem perfeitamente chamuscadas e enroladas em pães chatos quentes com toum de alho.",
+   "ing": [
+    "Coxas de frango desossadas 700 g, fatiadas finamente",
+    "Pasta de alho 2 colheres de sopa, suco de limão 3 colheres de sopa, azeite 3 colheres de sopa",
+    "Especiarias de shawarma: cominho moído 1 colher de sopa, coentro 1 colher de sopa, páprica 1 colher de sopa, cardamomo 1/2 colher de chá, canela 1/4 colher de chá",
+    "Sal 1 1/2 colher de chá, pimenta-do-reino 1 colher de chá",
+    "Pão pita ou pães chatos libaneses 4",
+    "Toum de alho ou molho de tahini 1/2 xícara",
+    "Pepinos em conserva e nabos em conserva, fatiados",
+    "Batatas fritas crocantes (opcional para dentro do wrap)"
+   ],
+   "steps": [
+    "Em uma tigela, misture o azeite, o suco de limão, a pasta de alho, as especiarias de shawarma e o sal. Cubra bem as fatias de frango e marine por 30 minutos.",
+    "Aqueça uma frigideira grande de ferro fundido ou uma frigideira de grelhar em fogo médio-alto com 1 colher de sopa de óleo.",
+    "Sele o frango em levas sem amontoar, até as bordas ficarem bem chamuscadas e totalmente cozido, cerca de 6-8 minutos.",
+    "Aqueça levemente o pão pita na mesma frigideira para que absorva os sabores da frigideira.",
+    "Espalhe 2 colheres de sopa generosas de molho toum de alho pelo centro de cada pita.",
+    "Coloque por cima as tiras de shawarma de frango chamuscadas, as conservas fatiadas e as batatas fritas crocantes.",
+    "Enrole firmemente em wraps, toste em uma frigideira quente e seca por 1 minuto para um exterior crocante e sirva imediatamente."
+   ],
+   "faq": [
+    [
+     "Qual é o segredo para fazer o melhor shawarma de frango clássico?",
+     "É seguir a técnica adequada e os tempos de descanso. Use ingredientes frescos, mantenha tudo equilibrado e siga o método passo a passo."
+    ],
+    [
+     "Posso preparar o shawarma de frango clássico com antecedência ou congelar as sobras?",
+     "Sim. As sobras do shawarma de frango clássico duram em um recipiente hermético na geladeira por até 3 a 4 dias. Reaqueça suavemente em fogo baixo, ou no forno, para manter a textura original."
+    ],
+    [
+     "Posso fazer uma versão vegetariana ou mais leve do shawarma de frango clássico?",
+     "Sim. Você pode trocar a carne por tofu firme, cogumelos, paneer ou legumes mistos. Apenas ajuste os tempos de cozimento para não cozinharem demais."
+    ],
+    [
+     "Qual é o erro mais comum a evitar ao cozinhar shawarma de frango clássico?",
+     "Apressar o fogo ou pular o descanso. Cozinhar na temperatura recomendada permite que os sabores se integrem bem."
+    ],
+    [
+     "Quais pratos ou acompanhamentos combinam melhor com o shawarma de frango clássico?",
+     "O shawarma de frango clássico combina bem com acompanhamentos regionais tradicionais, arroz cozido no vapor, pães chatos ou saladas frescas que realçam seu perfil rico."
+    ],
+    [
+     "Como reaqueço o shawarma de frango clássico para não ressecar?",
+     "Reaqueça suavemente em fogo médio-baixo com um pequeno fio de água ou caldo, coberto com uma tampa para prender o vapor e recuperar a umidade."
+    ]
+   ],
+   "notes": [
+    "Use os produtos mais frescos e temperos regionais autênticos para a expressão mais fiel do shawarma de frango clássico.",
+    "Tempere em camadas cuidadosas durante cada fase do cozimento, em vez de despejar todo o sal e as especiarias no final.",
+    "Deixe as proteínas cozidas descansarem sobre uma tábua limpa por 5-10 minutos antes de fatiar para que os sucos se redistribuam."
+   ],
+   "mistakes": [
+    "Amontoar a frigideira ou a assadeira, o que leva a cozinhar no vapor em vez de dourar em fogo alto.",
+    "Usar especiarias moídas sem aroma em vez de moer ou florescer especiarias inteiras frescas em óleo quente."
+   ],
+   "variations": [
+    "Proteína alternativa ou opção vegetariana: adapte com paneer, tofu ou legumes da estação ajustados para um tempo de cozimento menor.",
+    "Toque mais leve: reduza o óleo de cozinha ou a manteiga em um terço sem comprometer o equilíbrio básico de temperos."
+   ],
+   "storage": "Guarde as sobras em um recipiente hermético na geladeira por até 3 dias. Reaqueça suavemente em uma frigideira tampada ou no forno até aquecer bem.",
+   "tip": "Use sempre coxas de frango sem pele em vez de peito. As coxas permanecem úmidas e macias ao selar na frigideira em fogo alto."
+  },
+  "rus": {
+   "intro": "Ливанская куриная шаурма — бесспорный король ближневосточной уличной еды. Сочные куриные бёдра, маринованные с тёплыми специями, лимонным соком, чесноком и кардамоном, обжаренные до идеальной корочки и завёрнутые в тёплые лепёшки с чесночным тумом.",
+   "ing": [
+    "Куриные бёдра без костей 700 g, тонко нарезанные",
+    "Чесночная паста 2 ст. ложки, лимонный сок 3 ст. ложки, оливковое масло 3 ст. ложки",
+    "Специи для шаурмы: молотый тмин 1 ст. ложка, кориандр 1 ст. ложка, паприка 1 ст. ложка, кардамон 1/2 ч. ложки, корица 1/4 ч. ложки",
+    "Соль 1 1/2 ч. ложки, чёрный перец 1 ч. ложка",
+    "Пита или ливанские лепёшки 4",
+    "Чесночный тум или соус тахини 1/2 стакана",
+    "Маринованные огурцы и маринованная репа, нарезанные",
+    "Хрустящий картофель фри (по желанию внутрь рулета)"
+   ],
+   "steps": [
+    "В миске смешайте оливковое масло, лимонный сок, чесночную пасту, специи для шаурмы и соль. Тщательно обваляйте ломтики курицы и маринуйте 30 минут.",
+    "Разогрейте большую чугунную сковороду или сковороду-гриль на средне-сильном огне с 1 столовой ложкой масла.",
+    "Обжаривайте курицу партиями, не перегружая сковороду, пока края сильно не поджарятся и курица полностью не приготовится, около 6-8 минут.",
+    "Слегка подогрейте питу на той же сковороде, чтобы она впитала ароматы сковороды.",
+    "Намажьте 2 щедрые столовые ложки чесночного соуса тум по центру каждой питы.",
+    "Выложите полоски обжаренной куриной шаурмы, нарезанные маринованные овощи и хрустящий картофель фри.",
+    "Плотно сверните в рулеты, поджарьте на сухой горячей сковороде 1 минуту для хрустящей корочки и сразу подавайте."
+   ],
+   "faq": [
+    [
+     "В чём секрет лучшей классической куриной шаурмы?",
+     "В соблюдении правильной техники и времени отдыха. Используйте свежие ингредиенты, держите всё в балансе и придерживайтесь пошагового метода."
+    ],
+    [
+     "Можно ли приготовить классическую куриную шаурму заранее или заморозить остатки?",
+     "Да. Остатки классической куриной шаурмы хранятся в герметичном контейнере в холодильнике до 3-4 дней. Разогревайте осторожно на слабом огне или в духовке, чтобы сохранить исходную текстуру."
+    ],
+    [
+     "Можно ли сделать вегетарианскую или более лёгкую версию классической куриной шаурмы?",
+     "Да. Можно заменить мясо твёрдым тофу, грибами, паниром или смешанными овощами. Просто скорректируйте время приготовления, чтобы они не переготовились."
+    ],
+    [
+     "Какая самая распространённая ошибка при приготовлении классической куриной шаурмы?",
+     "Спешить с огнём или пропускать отдых. Приготовление при рекомендованной температуре позволяет вкусам правильно соединиться."
+    ],
+    [
+     "Какие блюда или гарниры лучше всего сочетаются с классической куриной шаурмой?",
+     "Классическая куриная шаурма хорошо сочетается с традиционными региональными гарнирами, рисом на пару, лепёшками или свежими салатами, которые подчёркивают её насыщенный вкус."
+    ],
+    [
+     "Как разогреть классическую куриную шаурму, чтобы она не высохла?",
+     "Разогревайте осторожно на средне-слабом огне с небольшим количеством воды или бульона, накрыв крышкой, чтобы удержать пар и вернуть влагу."
+    ]
+   ],
+   "notes": [
+    "Используйте самые свежие продукты и аутентичные региональные приправы для самого верного вкуса классической куриной шаурмы.",
+    "Приправляйте продуманными слоями на каждом этапе приготовления, а не добавляйте всю соль и специи в конце.",
+    "Дайте готовым белкам отдохнуть на чистой разделочной доске 5-10 минут перед нарезкой, чтобы соки перераспределились."
+   ],
+   "mistakes": [
+    "Перегружать сковороду или противень, что приводит к приготовлению на пару вместо обжаривания на сильном огне.",
+    "Использовать выдохшиеся молотые специи вместо того, чтобы молоть или раскрывать свежие цельные специи в горячем масле."
+   ],
+   "variations": [
+    "Альтернативный белок или вегетарианский вариант: адаптируйте с паниром, тофу или сезонными овощами с более коротким временем приготовления.",
+    "Более лёгкий вариант: уменьшите растительное масло или сливочное масло на треть, не нарушая базовый баланс приправ."
+   ],
+   "storage": "Храните остатки в герметичном контейнере в холодильнике до 3 дней. Разогревайте осторожно в закрытой сковороде или духовке до полного прогрева.",
+   "tip": "Всегда используйте куриные бёдра без кожи вместо грудки. Бёдра остаются влажными и нежными при обжаривании на сильном огне."
+  },
+  "zh": {
+   "intro": "黎巴嫩鸡肉沙威玛是中东街头美食无可争议的王者。多汁的鸡腿肉用温暖香料、柠檬汁、大蒜和豆蔻腌制，煎至完美焦香，再卷入温热的扁面包，配上蒜味图姆酱。",
+   "ing": [
+    "去骨鸡腿肉 700 g，切薄片",
+    "蒜泥 2 汤匙，柠檬汁 3 汤匙，橄榄油 3 汤匙",
+    "沙威玛香料：孜然粉 1 汤匙，香菜粉 1 汤匙，红椒粉 1 汤匙，豆蔻 1/2 茶匙，肉桂 1/4 茶匙",
+    "盐 1 1/2 茶匙，黑胡椒 1 茶匙",
+    "皮塔饼或黎巴嫩扁面包 4 个",
+    "蒜味图姆酱或芝麻酱 1/2 杯",
+    "腌黄瓜和腌萝卜，切片",
+    "酥脆薯条（可选，卷入卷饼内）"
+   ],
+   "steps": [
+    "在碗中混合橄榄油、柠檬汁、蒜泥、沙威玛香料和盐。将鸡肉片充分裹匀，腌制 30 分钟。",
+    "用 1 汤匙油在中高火上加热大铸铁煎锅或烤盘。",
+    "分批煎鸡肉，不要挤满，煎至边缘深焦且完全熟透，约 6-8 分钟。",
+    "在同一锅中轻轻加热皮塔饼，让它吸收锅中的风味。",
+    "在每张皮塔饼中央涂抹 2 满汤匙蒜味图姆酱。",
+    "铺上焦香的鸡肉沙威玛条、切片腌菜和酥脆薯条。",
+    "紧紧卷成卷饼，在干热的锅上烤 1 分钟使外皮酥脆，立即享用。"
+   ],
+   "faq": [
+    [
+     "做最好的经典鸡肉沙威玛的秘诀是什么？",
+     "是遵循正确的技巧和静置时间。使用新鲜食材，保持一切平衡，并坚持分步方法。"
+    ],
+    [
+     "我可以提前准备经典鸡肉沙威玛或冷冻剩菜吗？",
+     "可以。剩下的经典鸡肉沙威玛放在密封容器中冷藏可保存 3 到 4 天。用小火或烤箱轻轻加热，以保持原有口感。"
+    ],
+    [
+     "我可以做素食或更清淡版的经典鸡肉沙威玛吗？",
+     "可以。你可以用老豆腐、蘑菇、帕尼尔奶酪或混合蔬菜代替肉类。只需调整烹饪时间，以免煮过头。"
+    ],
+    [
+     "做经典鸡肉沙威玛时最应避免的常见错误是什么？",
+     "火候太急，或跳过静置。按推荐温度烹饪能让风味恰当融合。"
+    ],
+    [
+     "什么菜或配菜最适合搭配经典鸡肉沙威玛？",
+     "经典鸡肉沙威玛适合搭配传统地方配菜、蒸米饭、扁面包或新鲜沙拉，以衬托其浓郁风味。"
+    ],
+    [
+     "我应该如何加热经典鸡肉沙威玛才不会变干？",
+     "用中低火加少量水或高汤轻轻加热，盖上锅盖锁住蒸汽，恢复水分。"
+    ]
+   ],
+   "notes": [
+    "使用最新鲜的食材和地道的地方调味料，以最真实地呈现经典鸡肉沙威玛。",
+    "在每个烹饪阶段有层次地调味，而不是在最后把所有盐和香料一股脑倒入。",
+    "将熟蛋白放在干净的砧板上静置 5-10 分钟再切，让肉汁重新分布。"
+   ],
+   "mistakes": [
+    "煎锅或烤盘太挤，导致蒸煮而不是高温上色。",
+    "使用预先磨好的无味香料，而不是在热油中现磨或激发新鲜整香料。"
+   ],
+   "variations": [
+    "替代蛋白或素食选项：用帕尼尔、豆腐或时令蔬菜调整，缩短烹饪时间。",
+    "更清淡：减少三分之一烹饪油或黄油，不影响核心调味平衡。"
+   ],
+   "storage": "将剩菜放入密封容器冷藏，最多保存 3 天。在盖盖的煎锅或烤箱中轻轻加热至热透。",
+   "tip": "始终使用去皮鸡腿肉代替鸡胸肉。鸡腿肉在高温煎制下仍保持湿润嫩滑。"
+  },
+  "ja": {
+   "intro": "レバノンのチキンシャワルマは、中東のストリートフードの紛れもない王様です。温かいスパイス、レモン汁、にんにく、カルダモンでマリネしたジューシーな鶏もも肉を、香ばしく焼き上げ、にんにくトゥームと一緒に温かいフラットブレッドに巻きます。",
+   "ing": [
+    "骨なし鶏もも肉 700 g、薄切り",
+    "にんにくペースト 2 大さじ、レモン汁 3 大さじ、オリーブオイル 3 大さじ",
+    "シャワルマスパイス：クミンパウダー 1 大さじ、コリアンダー 1 大さじ、パプリカ 1 大さじ、カルダモン 1/2 小さじ、シナモン 1/4 小さじ",
+    "塩 1 1/2 小さじ、黒こしょう 1 小さじ",
+    "ピタパンまたはレバノンのフラットブレッド 4 枚",
+    "にんにくトゥームまたはタヒニソース 1/2 カップ",
+    "きゅうりのピクルスとかぶのピクルス、スライス",
+    "カリッとしたフライドポテト（ラップの中に入れる場合は任意）"
+   ],
+   "steps": [
+    "ボウルにオリーブオイル、レモン汁、にんにくペースト、シャワルマスパイス、塩を混ぜます。鶏肉のスライスにしっかり絡め、30 分マリネします。",
+    "大きな鋳鉄のスキレットまたはグリルパンを中火から強火で熱し、油 1 大さじを入れます。",
+    "鶏肉を詰め込まずに数回に分けて焼き、縁がしっかり焦げて完全に火が通るまで、約 6-8 分焼きます。",
+    "同じフライパンでピタパンを軽く温め、フライパンの風味を移します。",
+    "各ピタの中央ににんにくトゥームソースを 2 大さじたっぷり塗ります。",
+    "焦がしたチキンシャワルマのストリップ、スライスしたピクルス、カリッとしたフライドポテトを重ねます。",
+    "しっかりとラップに巻き、乾いた熱いフライパンで 1 分焼いて外側をカリッとさせ、すぐに召し上がれ。"
+   ],
+   "faq": [
+    [
+     "最高のクラシックチキンシャワルマを作る秘訣は何ですか？",
+     "正しいテクニックと休ませる時間を守ることです。新鮮な材料を使い、すべてバランスよく保ち、手順通りの方法に従ってください。"
+    ],
+    [
+     "クラシックチキンシャワルマを事前に準備したり、残りを冷凍したりできますか？",
+     "はい。残ったクラシックチキンシャワルマは密閉容器に入れて冷蔵庫で 3 から 4 日まで保存できます。元の食感を保つため、弱火またはオーブンで優しく温め直してください。"
+    ],
+    [
+     "クラシックチキンシャワルマのベジタリアン版や軽い版を作れますか？",
+     "はい。肉を固い豆腐、きのこ、パニール、またはミックス野菜に替えることができます。火を通しすぎないよう調理時間を調整してください。"
+    ],
+    [
+     "クラシックチキンシャワルマを作るときに避けるべき最も一般的な間違いは何ですか？",
+     "火を急いだり、休ませるのを省略したりすることです。推奨温度で調理すると風味がうまくまとまります。"
+    ],
+    [
+     "クラシックチキンシャワルマに最も合う料理や付け合わせは何ですか？",
+     "クラシックチキンシャワルマは、伝統的な地域の付け合わせ、蒸しご飯、フラットブレッド、またはその濃厚な風味を引き立てる新鮮なサラダとよく合います。"
+    ],
+    [
+     "クラシックチキンシャワルマを乾燥させずに温め直すにはどうすればいいですか？",
+     "少量の水またはスープを加え、蓋をして蒸気を閉じ込め、水分を取り戻しながら中火から弱火で優しく温め直してください。"
+    ]
+   ],
+   "notes": [
+    "クラシックチキンシャワルマの最も真の味わいのために、最も新鮮な食材と本格的な地域の調味料を使いましょう。",
+    "最後に塩とスパイスを全部入れるのではなく、各調理段階で考えて層になるよう味付けしましょう。",
+    "調理したタンパク質は切る前に清潔なまな板の上で 5-10 分休ませ、肉汁を再び行き渡らせましょう。"
+   ],
+   "mistakes": [
+    "スキレットや天板に詰め込みすぎること。これにより高温で焼き色をつける代わりに蒸し焼きになります。",
+    "熱い油で新鮮なホールスパイスを挽いたり香りを出したりする代わりに、挽いてある風味のないスパイスを使うこと。"
+   ],
+   "variations": [
+    "代替タンパク質またはベジタリアンオプション：短い調理時間に合わせてパニール、豆腐、または季節の野菜でアレンジします。",
+    "軽い仕上がり：基本の味付けバランスを損なわずに、調理油またはバターを 3 分の 1 減らします。"
+   ],
+   "storage": "残りは密閉容器に入れて冷蔵庫で最大 3 日保存します。蓋をしたスキレットまたはオーブンで温まるまで優しく温め直してください。",
+   "tip": "胸肉の代わりに皮なし鶏もも肉を常に使いましょう。もも肉は高温で焼いてもしっとり柔らかく保てます。"
+  },
+  "de": {
+   "intro": "Libanesisches Hähnchen-Shawarma ist der unbestrittene König des nahöstlichen Streetfoods. Saftige Hähnchenschenkel, mariniert mit warmen Gewürzen, Zitronensaft, Knoblauch und Kardamom, bis zur perfekten Bräunung angebraten und in warme Fladenbrote mit Knoblauch-Toum gerollt.",
+   "ing": [
+    "Hähnchenschenkel ohne Knochen 700 g, dünn geschnitten",
+    "Knoblauchpaste 2 EL, Zitronensaft 3 EL, Olivenöl 3 EL",
+    "Shawarma-Gewürze: gemahlener Kreuzkümmel 1 EL, Koriander 1 EL, Paprika 1 EL, Kardamom 1/2 TL, Zimt 1/4 TL",
+    "Salz 1 1/2 TL, schwarzer Pfeffer 1 TL",
+    "Pitabrot oder libanesische Fladenbrote 4",
+    "Knoblauch-Toum oder Tahini-Sauce 1/2 Tasse",
+    "Eingelegte Gurken und eingelegte Rüben, in Scheiben geschnitten",
+    "Knusprige Pommes frites (optional für in den Wrap)"
+   ],
+   "steps": [
+    "In einer Schüssel Olivenöl, Zitronensaft, Knoblauchpaste, Shawarma-Gewürze und Salz vermischen. Die Hähnchenscheiben gründlich damit überziehen und 30 Minuten marinieren.",
+    "Eine große gusseiserne Pfanne oder Grillpfanne bei mittlerer bis hoher Hitze mit 1 Esslöffel Öl erhitzen.",
+    "Das Hähnchen in Portionen ohne Überfüllung anbraten, bis die Ränder tief gebräunt und es vollständig gar ist, etwa 6-8 Minuten.",
+    "Das Pitabrot leicht in derselben Pfanne erwärmen, damit es die Pfannenaromen aufnimmt.",
+    "2 großzügige Esslöffel Knoblauch-Toum-Sauce über die Mitte jeder Pita streichen.",
+    "Die gebräunten Hähnchen-Shawarma-Streifen, geschnittene Pickles und knusprige Pommes frites darauf schichten.",
+    "Fest zu Wraps aufrollen, in einer trockenen heißen Pfanne 1 Minute rösten für eine knusprige Außenseite und sofort servieren."
+   ],
+   "faq": [
+    [
+     "Was ist das Geheimnis für das beste klassische Hähnchen-Shawarma?",
+     "Es ist die richtige Technik und die Ruhezeiten einzuhalten. Verwenden Sie frische Zutaten, halten Sie alles ausgewogen und bleiben Sie bei der Schritt-für-Schritt-Methode."
+    ],
+    [
+     "Kann ich klassisches Hähnchen-Shawarma im Voraus zubereiten oder Reste einfrieren?",
+     "Ja. Reste von klassischem Hähnchen-Shawarma halten sich in einem luftdichten Behälter im Kühlschrank bis zu 3 bis 4 Tage. Wärmen Sie es sanft bei niedriger Hitze oder im Ofen auf, um seine ursprüngliche Textur zu bewahren."
+    ],
+    [
+     "Kann ich eine vegetarische oder leichtere Version von klassischem Hähnchen-Shawarma machen?",
+     "Ja. Sie können das Fleisch durch festen Tofu, Pilze, Paneer oder gemischtes Gemüse ersetzen. Passen Sie einfach die Garzeiten an, damit sie nicht überkochen."
+    ],
+    [
+     "Was ist der häufigste Fehler beim Kochen von klassischem Hähnchen-Shawarma?",
+     "Die Hitze zu überstürzen oder das Ruhen auszulassen. Bei der empfohlenen Temperatur zu garen lässt die Aromen richtig zusammenkommen."
+    ],
+    [
+     "Welche Gerichte oder Beilagen passen am besten zu klassischem Hähnchen-Shawarma?",
+     "Klassisches Hähnchen-Shawarma passt gut zu traditionellen regionalen Beilagen, gedämpftem Reis, Fladenbroten oder frischen Salaten, die sein reiches Profil zur Geltung bringen."
+    ],
+    [
+     "Wie wärme ich klassisches Hähnchen-Shawarma auf, damit es nicht austrocknet?",
+     "Wärmen Sie es sanft bei mittlerer bis niedriger Hitze mit einem kleinen Spritzer Wasser oder Brühe auf, abgedeckt mit einem Deckel, um den Dampf einzuschließen und die Feuchtigkeit zurückzubringen."
+    ]
+   ],
+   "notes": [
+    "Verwenden Sie die frischesten Produkte und authentische regionale Gewürze für den wahrsten Ausdruck von klassischem Hähnchen-Shawarma.",
+    "Würzen Sie in durchdachten Schichten während jeder Garphase, statt am Ende alles Salz und alle Gewürze hineinzukippen.",
+    "Lassen Sie gegarte Proteine auf einem sauberen Schneidebrett 5-10 Minuten ruhen, bevor Sie sie schneiden, damit sich die Säfte neu verteilen."
+   ],
+   "mistakes": [
+    "Die Pfanne oder das Backblech zu überfüllen, was zu Dämpfen statt Bräunen bei hoher Hitze führt.",
+    "Vorgemahlene fade Gewürze zu verwenden, statt frische ganze Gewürze in heißem Öl zu mahlen oder aufzublühen."
+   ],
+   "variations": [
+    "Alternative Protein- oder vegetarische Option: mit Paneer, Tofu oder saisonalem Gemüse anpassen, eingestellt auf kürzere Garzeit.",
+    "Leichterer Touch: Speiseöl oder Butter um ein Drittel reduzieren, ohne die Kernwürzbalance zu beeinträchtigen."
+   ],
+   "storage": "Reste in einem luftdichten Behälter im Kühlschrank bis zu 3 Tage aufbewahren. Sanft in einer abgedeckten Pfanne oder im Ofen aufwärmen, bis es durchgewärmt ist.",
+   "tip": "Verwenden Sie immer Hähnchenschenkel ohne Haut statt Brustfleisch. Schenkel bleiben beim Anbraten in der Pfanne bei hoher Hitze feucht und zart."
+  },
+  "tr": {
+   "intro": "Lübnan tavuk şavarması, Orta Doğu sokak lezzetlerinin tartışmasız kralıdır. Sıcak baharatlar, limon suyu, sarımsak ve kakule ile marine edilmiş sulu tavuk butları, mükemmel şekilde kızartılıp sarımsaklı toum ile sıcak yassı ekmeklere sarılır.",
+   "ing": [
+    "Kemiksiz tavuk butları 700 g, ince dilimlenmiş",
+    "Sarımsak ezmesi 2 yemek kaşığı, limon suyu 3 yemek kaşığı, zeytinyağı 3 yemek kaşığı",
+    "Şavarma baharatları: öğütülmüş kimyon 1 yemek kaşığı, kişniş 1 yemek kaşığı, kırmızı biber 1 yemek kaşığı, kakule 1/2 çay kaşığı, tarçın 1/4 çay kaşığı",
+    "Tuz 1 1/2 çay kaşığı, karabiber 1 çay kaşığı",
+    "Pita ekmeği veya Lübnan yassı ekmekleri 4",
+    "Sarımsaklı toum veya tahin sosu 1/2 su bardağı",
+    "Salatalık turşusu ve şalgam turşusu, dilimlenmiş",
+    "Çıtır patates kızartması (dürümün içi için isteğe bağlı)"
+   ],
+   "steps": [
+    "Bir kasede zeytinyağı, limon suyu, sarımsak ezmesi, şavarma baharatları ve tuzu karıştırın. Tavuk dilimlerini iyice kaplayın ve 30 dakika marine edin.",
+    "Büyük bir döküm tava veya ızgara tavasını 1 yemek kaşığı yağ ile orta-yüksek ateşte ısıtın.",
+    "Tavuğu kalabalıklaştırmadan partiler halinde, kenarları iyice kızarıp tamamen pişene kadar, yaklaşık 6-8 dakika mühürleyin.",
+    "Pita ekmeğini aynı tavada hafifçe ısıtın, böylece tava aromalarını alsın.",
+    "Her pita'nın ortasına 2 bol yemek kaşığı sarımsaklı toum sosu sürün.",
+    "Kızarmış tavuk şavarma şeritlerini, dilimlenmiş turşuları ve çıtır patates kızartmasını katmanlayın.",
+    "Sıkıca dürüm haline getirin, çıtır bir dış yüzey için kuru sıcak tavada 1 dakika kızartın ve hemen servis edin."
+   ],
+   "faq": [
+    [
+     "En iyi klasik tavuk şavarmasını yapmanın sırrı nedir?",
+     "Doğru tekniği ve dinlendirme sürelerini takip etmektir. Taze malzemeler kullanın, her şeyi dengeli tutun ve adım adım yönteme bağlı kalın."
+    ],
+    [
+     "Klasik tavuk şavarmasını önceden hazırlayabilir veya artanları dondurabilir miyim?",
+     "Evet. Artan klasik tavuk şavarması, hava geçirmez bir kapta buzdolabında 3 ila 4 güne kadar dayanır. Orijinal dokusunu korumak için kısık ateşte veya fırında nazikçe ısıtın."
+    ],
+    [
+     "Klasik tavuk şavarmasının vejetaryen veya daha hafif bir versiyonunu yapabilir miyim?",
+     "Evet. Eti sert tofu, mantar, paneer veya karışık sebzelerle değiştirebilirsiniz. Fazla pişmemeleri için pişirme sürelerini ayarlayın."
+    ],
+    [
+     "Klasik tavuk şavarması pişirirken kaçınılması gereken en yaygın hata nedir?",
+     "Ateşi aceleye getirmek veya dinlendirmeyi atlamak. Önerilen sıcaklıkta pişirmek, lezzetlerin düzgünce bir araya gelmesini sağlar."
+    ],
+    [
+     "Klasik tavuk şavarmasına en iyi hangi yemekler veya garnitürler yakışır?",
+     "Klasik tavuk şavarması, geleneksel bölgesel garnitürler, buharda pişmiş pirinç, yassı ekmekler veya zengin profilini öne çıkaran taze salatalarla iyi gider."
+    ],
+    [
+     "Klasik tavuk şavarmasını kurumaması için nasıl ısıtmalıyım?",
+     "Buharı hapsedip nemi geri getirmek için kapağını kapatarak, az miktarda su veya et suyu ile orta-kısık ateşte nazikçe ısıtın."
+    ]
+   ],
+   "notes": [
+    "Klasik tavuk şavarmasının en gerçek ifadesi için en taze ürünleri ve otantik bölgesel baharatları kullanın.",
+    "Sonunda tüm tuzu ve baharatları dökmek yerine, her pişirme aşamasında düşünceli katmanlar halinde baharatlayın.",
+    "Pişmiş proteinleri kesmeden önce temiz bir kesme tahtasında 5-10 dakika dinlendirin, böylece suları yeniden dağılsın."
+   ],
+   "mistakes": [
+    "Tavayı veya fırın tepsisini aşırı doldurmak; bu, yüksek ateşte kızartma yerine buharda pişirmeye yol açar.",
+    "Sıcak yağda taze bütün baharatları öğütmek veya açmak yerine, önceden öğütülmüş soluk baharatlar kullanmak."
+   ],
+   "variations": [
+    "Alternatif protein veya vejetaryen seçenek: daha kısa pişirme süresine ayarlanmış paneer, tofu veya mevsim sebzeleri ile uyarlayın.",
+    "Daha hafif dokunuş: temel baharat dengesini bozmadan pişirme yağını veya tereyağını üçte bir oranında azaltın."
+   ],
+   "storage": "Artanları hava geçirmez bir kapta buzdolabında 3 güne kadar saklayın. Kapalı bir tavada veya fırında ısınana kadar nazikçe ısıtın.",
+   "tip": "Her zaman göğüs eti yerine derisiz tavuk butları kullanın. Butlar yüksek ateşte tavada mühürlenirken nemli ve yumuşak kalır."
+  },
+  "bn": {
+   "intro": "লেবানিজ চিকেন শাওয়ারমা মধ্যপ্রাচ্যের স্ট্রিট ফুডের অনস্বীকার্য রাজা। গরম মসলা, লেবুর রস, রসুন এবং এলাচ দিয়ে ম্যারিনেট করা রসালো মুরগির থাই, পোড়া পরিপূর্ণতায় সেঁকে রসুন টুম সহ গরম ফ্ল্যাটব্রেডে রোল করা হয়।",
+   "ing": [
+    "হাড়হীন মুরগির থাই 700 g, পাতলা করে কাটা",
+    "রসুনের পেস্ট 2 টেবিল চামচ, লেবুর রস 3 টেবিল চামচ, জলপাই তেল 3 টেবিল চামচ",
+    "শাওয়ারমা মসলা: গুঁড়ো জিরা 1 টেবিল চামচ, ধনে 1 টেবিল চামচ, প্যাপরিকা 1 টেবিল চামচ, এলাচ 1/2 চা চামচ, দারুচিনি 1/4 চা চামচ",
+    "লবণ 1 1/2 চা চামচ, কালো মরিচ 1 চা চামচ",
+    "পিটা ব্রেড বা লেবানিজ ফ্ল্যাটব্রেড 4",
+    "রসুন টুম বা তাহিনি সস 1/2 কাপ",
+    "আচার করা শসা এবং আচার করা শালগম, কাটা",
+    "মচমচে ফ্রেঞ্চ ফ্রাই (র্যাপের ভিতরের জন্য ঐচ্ছিক)"
+   ],
+   "steps": [
+    "একটি বাটিতে জলপাই তেল, লেবুর রস, রসুনের পেস্ট, শাওয়ারমা মসলা এবং লবণ মেশান। মুরগির স্লাইসগুলি ভালভাবে মাখিয়ে 30 মিনিট ম্যারিনেট করুন।",
+    "1 টেবিল চামচ তেল দিয়ে মাঝারি-উচ্চ আঁচে একটি বড় কাস্ট-আয়রন কড়াই বা গ্রিল প্যান গরম করুন।",
+    "ভিড় না করে ব্যাচে ব্যাচে মুরগি সেঁকুন, যতক্ষণ না কিনারা গভীরভাবে পোড়া হয় এবং সম্পূর্ণ রান্না হয়, প্রায় 6-8 মিনিট।",
+    "একই প্যানে পিটা ব্রেড হালকা গরম করুন যাতে এটি প্যানের স্বাদ শোষণ করে।",
+    "প্রতিটি পিটার মাঝখানে 2 টেবিল চামচ রসুন টুম সস ছড়িয়ে দিন।",
+    "পোড়া চিকেন শাওয়ারমা স্ট্রিপ, কাটা আচার এবং মচমচে ফ্রেঞ্চ ফ্রাই সাজান।",
+    "শক্ত করে র্যাপে রোল করুন, মচমচে বাইরের জন্য শুকনো গরম প্যানে 1 মিনিট টোস্ট করুন এবং সঙ্গে সঙ্গে পরিবেশন করুন।"
+   ],
+   "faq": [
+    [
+     "সেরা ক্লাসিক চিকেন শাওয়ারমা তৈরির রহস্য কী?",
+     "এটি সঠিক কৌশল এবং বিশ্রামের সময় অনুসরণ করা। তাজা উপকরণ ব্যবহার করুন, সবকিছু ভারসাম্যপূর্ণ রাখুন এবং ধাপে ধাপে পদ্ধতি মেনে চলুন।"
+    ],
+    [
+     "আমি কি ক্লাসিক চিকেন শাওয়ারমা আগেই প্রস্তুত করতে পারি বা অবশিষ্টাংশ ফ্রিজ করতে পারি?",
+     "হ্যাঁ। অবশিষ্ট ক্লাসিক চিকেন শাওয়ারমা বায়ুরোধী পাত্রে ফ্রিজে 3 থেকে 4 দিন পর্যন্ত থাকে। এর মূল গঠন ধরে রাখতে কম আঁচে বা ওভেনে আলতো করে গরম করুন।"
+    ],
+    [
+     "আমি কি ক্লাসিক চিকেন শাওয়ারমার নিরামিষ বা হালকা সংস্করণ তৈরি করতে পারি?",
+     "হ্যাঁ। আপনি মাংসের বদলে শক্ত টোফু, মাশরুম, পনির বা মিশ্র সবজি নিতে পারেন। শুধু রান্নার সময় সামঞ্জস্য করুন যাতে সেগুলি বেশি রান্না না হয়।"
+    ],
+    [
+     "ক্লাসিক চিকেন শাওয়ারমা রান্না করার সময় সবচেয়ে সাধারণ ভুল কোনটি এড়ানো উচিত?",
+     "তাড়াহুড়ো করে আঁচ বাড়ানো, বা বিশ্রাম এড়িয়ে যাওয়া। প্রস্তাবিত তাপমাত্রায় রান্না করলে স্বাদগুলি ঠিকভাবে মিশে যায়।"
+    ],
+    [
+     "ক্লাসিক চিকেন শাওয়ারমার সাথে কোন খাবার বা সাইড সবচেয়ে ভালো মানায়?",
+     "ক্লাসিক চিকেন শাওয়ারমা ঐতিহ্যবাহী আঞ্চলিক সাইড, ভাপে রান্না করা ভাত, ফ্ল্যাটব্রেড বা তাজা সালাদের সাথে ভালো যায় যা এর সমৃদ্ধ স্বাদকে ফুটিয়ে তোলে।"
+    ],
+    [
+     "ক্লাসিক চিকেন শাওয়ারমা যাতে শুকিয়ে না যায় সেভাবে কীভাবে গরম করব?",
+     "অল্প পানি বা ঝোলের ছিটে দিয়ে মাঝারি-কম আঁচে আলতো করে গরম করুন, ঢাকনা দিয়ে ঢেকে বাষ্প আটকে আর্দ্রতা ফিরিয়ে আনুন।"
+    ]
+   ],
+   "notes": [
+    "ক্লাসিক চিকেন শাওয়ারমার সবচেয়ে সত্য প্রকাশের জন্য সবচেয়ে তাজা উপকরণ এবং খাঁটি আঞ্চলিক মসলা ব্যবহার করুন।",
+    "শেষে সব লবণ ও মসলা ঢেলে দেওয়ার বদলে প্রতিটি রান্নার ধাপে চিন্তাভাবনা করে স্তরে স্তরে মসলা দিন।",
+    "রান্না করা প্রোটিন কাটার আগে পরিষ্কার কাটিং বোর্ডে 5-10 মিনিট বিশ্রাম দিন যাতে রস আবার ছড়িয়ে যায়।"
+   ],
+   "mistakes": [
+    "কড়াই বা বেকিং ট্রেতে ভিড় করা, যার ফলে উচ্চ আঁচে বাদামি করার বদলে বাষ্পে রান্না হয়।",
+    "গরম তেলে তাজা গোটা মসলা গুঁড়ো করা বা ফোটানোর বদলে আগে থেকে গুঁড়ো করা ম্লান মসলা ব্যবহার করা।"
+   ],
+   "variations": [
+    "বিকল্প প্রোটিন বা নিরামিষ বিকল্প: কম রান্নার সময়ের জন্য পনির, টোফু বা মৌসুমী সবজি দিয়ে মানিয়ে নিন।",
+    "হালকা ছোঁয়া: মূল মসলা ভারসাম্য নষ্ট না করে রান্নার তেল বা মাখন এক তৃতীয়াংশ কমিয়ে দিন।"
+   ],
+   "storage": "অবশিষ্টাংশ বায়ুরোধী পাত্রে ফ্রিজে 3 দিন পর্যন্ত রাখুন। ঢাকা কড়াই বা ওভেনে গরম হওয়া পর্যন্ত আলতো করে গরম করুন।",
+   "tip": "সবসময় বুকের মাংসের বদলে চামড়াহীন মুরগির থাই ব্যবহার করুন। থাই উচ্চ আঁচে প্যানে সেঁকার সময়ও আর্দ্র ও নরম থাকে।"
+  }
+ },
+ "lang_new": {
+  "es": [
+   "Shawarma de Pollo Clásico",
+   "Tiernos muslos de pollo marinados con especias, sellados hasta quedar crujientes, envueltos en pita caliente con toum de ajo cremoso, pepinos silvestres encurtidos salados y papas fritas doradas.",
+   "Shawarma de Pollo Libanés Clásico con toum de ajo y logo de ZaikaWorlds"
+  ],
+  "fr": [
+   "Shawarma au Poulet Classique",
+   "Hauts de cuisse de poulet tendres marinés aux épices, saisis jusqu'à être croustillants, enveloppés dans une pita chaude avec du toum à l'ail crémeux, des cornichons salés et des frites dorées.",
+   "Shawarma au Poulet Libanais Classique avec toum à l'ail et logo ZaikaWorlds"
+  ],
+  "ar": [
+   "شاورما الدجاج الكلاسيكية",
+   "أفخاذ دجاج طرية متبلة بالتوابل تُحمَّر حتى تصبح مقرمشة، ملفوفة في خبز بيتا دافئ مع توم الثوم الكريمي ومخلل الخيار البري المملح والبطاطس الذهبية.",
+   "شاورما دجاج لبنانية كلاسيكية مع توم الثوم وشعار ZaikaWorlds"
+  ],
+  "pt": [
+   "Shawarma de Frango Clássico",
+   "Coxas de frango macias marinadas com especiarias, seladas até ficarem crocantes, enroladas em pita quente com toum de alho cremoso, pepinos silvestres em conserva salgados e batatas fritas douradas.",
+   "Shawarma de Frango Libanês Clássico com toum de alho e logo da ZaikaWorlds"
+  ],
+  "rus": [
+   "Классическая куриная шаурма",
+   "Нежные куриные бёдра, маринованные в специях и обжаренные до хрустящей корочки, завёрнутые в тёплую питу с кремовым чесночным тумом, солёными маринованными дикими огурцами и золотистым картофелем фри.",
+   "Классическая ливанская куриная шаурма с чесночным тумом и логотипом ZaikaWorlds"
+  ],
+  "zh": [
+   "经典鸡肉沙威玛",
+   "嫩滑的香料腌鸡腿肉煎至酥脆，卷入温热皮塔饼，配奶油蒜味图姆酱、咸味野黄瓜腌菜和金黄薯条。",
+   "经典黎巴嫩鸡肉沙威玛配蒜味图姆酱和 ZaikaWorlds 标志"
+  ],
+  "ja": [
+   "クラシックチキンシャワルマ",
+   "スパイスでマリネした柔らかい鶏もも肉をカリッと焼き、温かいピタにクリーミーなにんにくトゥーム、塩味の野生きゅうりのピクルス、黄金色のフライドポテトと一緒に巻いたもの。",
+   "にんにくトゥームと ZaikaWorlds ロゴ付きクラシックレバノンチキンシャワルマ"
+  ],
+  "de": [
+   "Klassisches Hähnchen-Shawarma",
+   "Zarte, mit Gewürzen marinierte Hähnchenschenkel, knusprig angebraten, in warmer Pita mit cremigem Knoblauch-Toum, salzigen eingelegten Wildgurken und goldenen Pommes frites gewickelt.",
+   "Klassisches libanesisches Hähnchen-Shawarma mit Knoblauch-Toum und ZaikaWorlds-Logo"
+  ],
+  "tr": [
+   "Klasik Tavuk Şavarması",
+   "Baharatla marine edilmiş yumuşak tavuk butları çıtır kızartılıp sıcak pitada kremalı sarımsaklı toum, tuzlu yabani salatalık turşusu ve altın rengi patates kızartması ile sarılır.",
+   "Sarımsaklı toum ve ZaikaWorlds logosu ile Klasik Lübnan Tavuk Şavarması"
+  ],
+  "bn": [
+   "ক্লাসিক চিকেন শাওয়ারমা",
+   "মসলায় ম্যারিনেট করা নরম মুরগির থাই মচমচে সেঁকে, গরম পিটায় ক্রিমি রসুন টুম, নোনতা বন্য শসার আচার এবং সোনালি ফ্রাই দিয়ে মোড়ানো।",
+   "রসুন টুম এবং ZaikaWorlds লোগো সহ ক্লাসিক লেবানিজ চিকেন শাওয়ারমা"
+  ]
+ },
+ "lang_data": {
+  "hi": {
+   "name": "क्लासिक चिकन शावरमा",
+   "catLabel": "स्ट्रीट फ़ूड",
+   "diff": "आसान",
+   "servings": "4 रैप",
+   "desc": "नरम मसालों में मैरिनेट की हुई चिकन थाइज़ कुरकुरी सेकी हुई, गरम पीटा में क्रीमी लहसुन टूम, नमकीन जंगली खीरे के अचार और सुनहरी फ्राइज़ के साथ लिपटी हुई।",
+   "intro": "लेबनानी चिकन शावरमा मिडिल ईस्टर्न स्ट्रीट फूड का बेताज बादशाह है। गरम मसालों, नींबू के रस, लहसुन और इलायची में मैरिनेट की हुई रसीली चिकन थाइज़, चार्ड परफेक्शन तक सेकी हुई और लहसुन टूम के साथ गरम फ्लैटब्रेड में रोल की हुई।",
+   "ing": [
+    "बोनलेस चिकन थाइज़ 700 g, पतली स्लाइस की हुई",
+    "लहसुन पेस्ट 2 tbsp, नींबू का रस 3 tbsp, जैतून का तेल 3 tbsp",
+    "शावरमा मसाले: पिसा जीरा 1 tbsp, धनिया 1 tbsp, पेपरिका 1 tbsp, इलायची 1/2 tsp, दालचीनी 1/4 tsp",
+    "नमक 1 1/2 tsp, काली मिर्च 1 tsp",
+    "पीटा ब्रेड या लेबनानी फ्लैटब्रेड 4",
+    "लहसुन टूम या तहिनी सॉस 1/2 कप",
+    "अचार वाले खीरे और अचार वाली शलजम, स्लाइस की हुई",
+    "कुरकुरी फ्रेंच फ्राइज़ (रैप के अंदर के लिए वैकल्पिक)"
+   ],
+   "steps": [
+    "एक बाउल में जैतून का तेल, नींबू का रस, लहसुन पेस्ट, शावरमा मसाले और नमक मिलाएं। चिकन स्लाइस को अच्छी तरह कोट करें और 30 मिनट के लिए मैरिनेट करें।",
+    "एक बड़ी कास्ट-आयरन कड़ाही या ग्रिल पैन को मीडियम-हाई आंच पर 1 टेबलस्पून तेल के साथ गरम करें।",
+    "चिकन को बिना भीड़ किए बैचों में सेकें, जब तक किनारे गहरे चार्ड न हो जाएं और पूरी तरह पक न जाए, लगभग 6-8 मिनट।",
+    "उसी पैन पर पीटा ब्रेड को हल्का गरम करें ताकि वह पैन के स्वाद सोख ले।",
+    "हर पीटा के बीच में 2 बड़े चम्मच लहसुन टूम सॉस फैलाएं।",
+    "चार्ड चिकन शावरमा स्ट्रिप्स, स्लाइस किया अचार और कुरकुरी फ्रेंच फ्राइज़ की परत लगाएं।",
+    "कसकर रैप में रोल करें, कुरकुरी बाहरी परत के लिए सूखे गरम पैन पर 1 मिनट टोस्ट करें, और तुरंत परोसें।"
+   ],
+   "tip": "हमेशा ब्रेस्ट मीट के बजाय स्किनलेस चिकन थाइज़ का उपयोग करें। थाइज़ तेज़ आंच पर पैन में सेकने पर भी नम और नरम रहते हैं।",
+   "alt": "लहसुन टूम और ZaikaWorlds लोगो के साथ क्लासिक लेबनानी चिकन शावरमा"
+  },
+  "ru": {
+   "name": "Classic Chicken Shawarma",
+   "catLabel": "Street Food",
+   "diff": "Aasan",
+   "servings": "4 wraps",
+   "desc": "Naram masalon mein marinate ki hui chicken thighs kur kuri seki hui, garam pita mein creamy lehsun toum, namkeen jangli kheere ke achaar aur sunehri fries ke saath lipti hui.",
+   "intro": "Lebanese Chicken Shawarma Middle Eastern street food ka betaj badshah hai. Garam masalon, nimbu ke ras, lehsun aur ilaichi mein marinate ki hui raseeli chicken thighs, charred perfection tak seki hui aur lehsun toum ke saath garam flatbread mein roll ki hui.",
+   "ing": [
+    "Boneless chicken thighs 700 g, patli slice ki hui",
+    "Lehsun paste 2 tbsp, nimbu ka ras 3 tbsp, zaitoon ka tel 3 tbsp",
+    "Shawarma masalay: pisa zeera 1 tbsp, dhaniya 1 tbsp, paprika 1 tbsp, ilaichi 1/2 tsp, dalchini 1/4 tsp",
+    "Namak 1 1/2 tsp, kaali mirch 1 tsp",
+    "Pita bread ya Lebanese flatbread 4",
+    "Lehsun toum ya tahini sauce 1/2 cup",
+    "Achaar walay kheere aur achaar wali shaljam, slice ki hui",
+    "Kur kuri French fries (wrap ke andar ke liye optional)"
+   ],
+   "steps": [
+    "Aik bowl mein zaitoon ka tel, nimbu ka ras, lehsun paste, shawarma masalay aur namak milayen. Chicken slices ko achi tarah coat karen aur 30 minute ke liye marinate karen.",
+    "Aik badi cast-iron karahi ya grill pan ko medium-high aanch par 1 tablespoon tel ke saath garam karen.",
+    "Chicken ko bheed kiye baghair batches mein seken, jab tak kinaray gehre charred na ho jayen aur poori tarah pak na jaye, taqreeban 6-8 minute.",
+    "Usi pan par pita bread ko halka garam karen taake woh pan ke zaiqay sokh le.",
+    "Har pita ke beech mein 2 bade chamach lehsun toum sauce phailayen.",
+    "Charred chicken shawarma strips, slice kiya achaar aur kur kuri french fries ki parat lagayen.",
+    "Kas kar wrap mein roll karen, kur kuri bahari parat ke liye sookhe garam pan par 1 minute toast karen, aur foran serve karen."
+   ],
+   "tip": "Hamesha breast meat ke bajaye skinless chicken thighs istemal karen. Thighs tez aanch par pan searing mein bhi nam aur naram rehte hain.",
+   "alt": "Lehsun toum aur ZaikaWorlds logo ke saath Classic Lebanese Chicken Shawarma"
+  }
+ }
+}

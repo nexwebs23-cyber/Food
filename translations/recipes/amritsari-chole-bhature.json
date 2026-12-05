@@ -1,0 +1,917 @@
+{
+ "id": "amritsari-chole-bhature",
+ "extra": {
+  "hi": {
+   "intro": "छोले भटूरे पंजाब का पसंदीदा आरामदायक खाना है। मोटे छोले भुने जीरे, धनिया और अमचूर के साथ गहरे चाय-पत्ती के शोरबे में नरम और गहरे स्वादिष्ट होने तक पकते हैं। साथ में आते हैं विशाल सुनहरे भटूरे जो गरम तेल में गुब्बारों की तरह फूल जाते हैं। कटी प्याज़ और हरी मिर्च के साथ परोसें।",
+   "ing": [
+    "सूखे सफ़ेद छोले (काबुली चना) 2 कप (400g), 0.5 tsp बेकिंग सोडा के साथ रात भर भिगोए हुए",
+    "काली चाय के बैग 2 (असली गहरे अमृतसरी रंग के लिए छोलों के साथ उबाले गए)",
+    "मैदा 2.5 कप (350g), बारीक सूजी 3 tbsp",
+    "सादा दही 0.33 कप, बेकिंग पाउडर 1 tsp, चीनी 1 tsp, नमक 1 tsp",
+    "प्याज़ 2 बड़ी बारीक कटी हुई, ताज़ा अदरक-लहसुन का पेस्ट 2 tbsp",
+    "ताज़ा टमाटर की प्यूरी 1 कप",
+    "छोले मसाला पाउडर 2 tbsp, भुना जीरा पाउडर 1 tsp, अमचूर (सूखा आम पाउडर) 1 tsp, कसूरी मेथी 1 tbsp",
+    "साबुत मसाले: 2 तेज पत्ते, 1 बड़ी इलायची, 4 लौंग, 1 दालचीनी की छड़ी",
+    "घी या सरसों का तेल 4 tbsp, तलने के लिए खाना पकाने का तेल",
+    "सजावट: अदरक की कतरनें, चीरी हुई हरी मिर्च, सिरका प्याज़ (अचार वाली प्याज़), ताज़ा धनिया"
+   ],
+   "steps": [
+    "भिगोए हुए छोलों को प्रेशर कुकर में 4 कप पानी, 2 चाय के बैग, साबुत मसाले और नमक के साथ 5 से 6 सीटी तक उबालें, जब तक पूरी तरह नरम न हो जाएं। चाय के बैग निकाल दें।",
+    "भटूरे के आटे के लिए: मैदा, सूजी, दही, बेकिंग पाउडर, चीनी, नमक और 1 tbsp तेल मिलाएं। गरम पानी से नरम, लोचदार आटा गूंथें, गीले कपड़े से ढकें और 2 घंटे आराम दें।",
+    "एक पैन में घी गरम करें और कटी प्याज़ को सुनहरा भूरा होने तक भूनें। अदरक-लहसुन का पेस्ट डालें और कच्ची गंध जाने तक पकाएं।",
+    "टमाटर की प्यूरी, छोले मसाला, भुना जीरा और अमचूर मिलाएं। मसाले से खुशबूदार तेल निकलने तक पकाएं।",
+    "उबले हुए गहरे छोले उनके पकाने के शोरबे के साथ डालें। ग्रेवी को गाढ़ापन देने के लिए कुछ चम्मच बर्तन के किनारे से मैश करें, फिर धीमी आंच पर 20 मिनट पकाएं।",
+    "छोलों को कसूरी मेथी और अदरक की कतरनों व चीरी हुई हरी मिर्च के गरम घी तड़के से समाप्त करें।",
+    "आराम दिए आटे के हिस्सों को अंडाकार बेलें और धुआं उठते गरम तेल में तलें, झिरझिरे चम्मच से हल्का दबाते हुए जब तक वे सुनहरे, फूले हुए भटूरे न बन जाएं।",
+    "गरमागरम भटूरे तुरंत मसालेदार अमृतसरी छोले, अचार वाली प्याज़ और नींबू की फाँकों के साथ परोसें।"
+   ],
+   "faq": [
+    [
+     "अमृतसरी छोले गहरे रंग के क्यों होते हैं?",
+     "असली अमृतसरी छोले प्रेशर कुकर में काली चाय के बैग या सूखे आँवले (आमला) के साथ उबाले जाते हैं। इससे उन्हें बिना किसी कड़वाहट के मिट्टी जैसा गहरा रंग मिलता है।"
+    ],
+    [
+     "भटूरे सुनहरे गुब्बारों की तरह कैसे फूलें?",
+     "तेल धुआं उठता गरम होना चाहिए। बेले हुए भटूरे को डालें और तुरंत झिरझिरे चम्मच के पीछे से हल्का दबाएं। भाप का दबाव इसे तुरंत गुब्बारा बना देता है।"
+    ],
+    [
+     "क्या मैं बिना खमीर के भटूरे का आटा बना सकता हूँ?",
+     "हाँ! पारंपरिक भटूरे के आटे में बेकिंग पाउडर, एक चुटकी बेकिंग सोडा और ताज़ा सादा दही इस्तेमाल होता है। 2 घंटे आराम देने पर यह स्वाभाविक रूप से खमीर उठाता है।"
+    ],
+    [
+     "भटूरे के आटे में सूजी क्यों डाली जाती है?",
+     "आटे में कुछ बड़े चम्मच बारीक सूजी भटूरों को नाज़ुक कुरकुरापन देती है। यह उन्हें तुरंत पिचकने के बजाय लंबे समय तक फूला रखती है।"
+    ],
+    [
+     "छोले मसाला पाउडर के बदले क्या इस्तेमाल कर सकता हूँ?",
+     "भुना पिसा जीरा, धनिया पाउडर, अमचूर (सूखा आम पाउडर), अनारदाना (अनार के बीज का पाउडर), काला नमक और गरम मसाला मिलाएं।"
+    ],
+    [
+     "पके हुए अमृतसरी छोले कितने समय तक रखे जा सकते हैं?",
+     "पके हुए छोले अगले दिन और भी समृद्ध स्वाद देते हैं, जब छोले मसालों को सोख लेते हैं। उन्हें एयरटाइट डिब्बे में फ्रिज में 4 दिन तक रखें, या 2 महीने के लिए जमा दें।"
+    ]
+   ],
+   "notes": [
+    "प्याज़ को धीरे-धीरे एक समान हेज़लनट सुनहरा होने तक भूनें; असमान रूप से जली प्याज़ करी की ग्रेवी को कड़वा बना देती है।",
+    "भुनाई (मसाले को तेल अलग होने तक भूनना) वह अनिवार्य चरण है जो असली गहराई विकसित करता है और कच्चे मसाले की तीखापन को नरम करता है।",
+    "ग्रेवी के लिए हड्डी वाले मांस के टुकड़े इस्तेमाल करें क्योंकि मज्जा और जिलेटिन समृद्ध, रेशमी गाढ़ापन देते हैं जो बिना हड्डी के मांस में नहीं होता।"
+   ],
+   "mistakes": [
+    "उबलती करी में ठंडा नल का पानी डालना; पकाने का तापमान स्थिर रखने के लिए हमेशा गरम या उबलता पानी इस्तेमाल करें।",
+    "अंत की ओर नाज़ुक पके हुए मांस को ज़्यादा चलाना, जिससे पके टुकड़े सॉस में बिखर जाते हैं।"
+   ],
+   "variations": [
+    "और ज़्यादा मखमली: पकने के अंतिम 5 मिनट के दौरान ग्रेवी में 2 tbsp भारी क्रीम या काजू का पेस्ट मिलाएं।",
+    "मसाला समायोजित करें: तेज़ तीखापन बढ़ाए बिना सुगंधित खुशबू के लिए साबुत हरी मिर्च को चीरा लगाएं।"
+   ],
+   "storage": "करी अगले दिन और भी स्वादिष्ट लगती है क्योंकि मसाले ग्रेवी में घुल जाते हैं। एयरटाइट करके 4 दिन तक फ्रिज में रखें। मध्यम-धीमी आंच पर ढके हुए बर्तन में गरम पानी के छींटे के साथ धीरे-धीरे दोबारा गरम करें।",
+   "tip": "छोलों को काली चाय के बैग के साथ उबालने से अमृतसरी छोलों को उनका विशिष्ट गहरा रंग और मिट्टी जैसा स्वाद मिलता है। उबलने के बाद चाय के बैग निकाल दें।"
+  },
+  "ru": {
+   "intro": "Chole Bhature Punjab ka pasandeeda aaramdeh khana hai. Motay chole bhune jeere, dhaniya aur amchur ke saath gehre chai-patti ke shorbe mein narm aur gehre zaiqedaar hone tak pakte hain. Saath mein aate hain baray sunehray bhature jo garam tel mein gubbaron ki tarah phool jate hain. Kati pyaz aur hari mirch ke saath parosen.",
+   "ing": [
+    "Sookhe safed chole (Kabuli Chana) 2 cup (400g), 0.5 tsp baking soda ke saath raat bhar bhigoye hue",
+    "Kaali chai ke bag 2 (asli gehre Amritsari rang ke liye cholon ke saath ubale gaye)",
+    "Maida 2.5 cup (350g), bareek sooji 3 tbsp",
+    "Saada dahi 0.33 cup, baking powder 1 tsp, cheeni 1 tsp, namak 1 tsp",
+    "Pyaz 2 bari bareek kati hui, taza adrak-lehsan ka paste 2 tbsp",
+    "Taza tamatar ki puree 1 cup",
+    "Chole Masala powder 2 tbsp, bhuna jeera powder 1 tsp, amchur (sookha aam powder) 1 tsp, kasuri methi 1 tbsp",
+    "Saabit masale: 2 tez patte, 1 bari elaichi, 4 laung, 1 dalchini ki chhari",
+    "Ghee ya sarson ka tel 4 tbsp, talne ke liye khana pakane ka tel",
+    "Sajawat: adrak ki katranen, cheeri hui hari mirch, sirka pyaz (achar wali pyaz), taza dhaniya"
+   ],
+   "steps": [
+    "Bhigoye hue cholon ko pressure cooker mein 4 cup pani, 2 chai ke bag, saabit masale aur namak ke saath 5 se 6 seeti tak ubalen, jab tak poori tarah narm na ho jayen. Chai ke bag nikaal den.",
+    "Bhature ke aate ke liye: maida, sooji, dahi, baking powder, cheeni, namak aur 1 tbsp tel milayen. Garam pani se narm, lachakdaar aata goondhen, geele kapde se dhaken aur 2 ghante aaram den.",
+    "Ek pan mein ghee garam karen aur kati pyaz ko sunehra bhoora hone tak bhunen. Adrak-lehsan ka paste daalen aur kacchhi boo jane tak pakayen.",
+    "Tamatar ki puree, chole masala, bhuna jeera aur amchur milayen. Masale se khushboodar tel nikalne tak pakayen.",
+    "Ubale hue gehre chole unke pakane ke shorbe ke saath daalen. Gravy ko garhapan dene ke liye kuch chammach bartan ke kinare se mash karen, phir halki aanch par 20 minutes pakayen.",
+    "Cholon ko kasuri methi aur adrak ki katranon wa cheeri hui hari mirch ke garam ghee tadke se khatam karen.",
+    "Aaram diye aate ke hisson ko andakar belen aur dhuaan uthte garam tel mein talen, jhirjhire chammach se halka dabate hue jab tak woh sunehray, phoole hue bhature na ban jayen.",
+    "Garma garam bhature foran masaledaar Amritsari chole, achar wali pyaz aur neembu ki phaankon ke saath parosen."
+   ],
+   "faq": [
+    [
+     "Amritsari chole gehre rang ke kyun hote hain?",
+     "Asli Amritsari chole pressure cooker mein kaali chai ke bag ya sookhe aanwle (amla) ke saath ubale jate hain. Is se unhen bina kisi karwahat ke mitti jesa gehra rang milta hai."
+    ],
+    [
+     "Bhature sunehray gubbaron ki tarah kese phoolen?",
+     "Tel dhuaan uthta garam hona chahiye. Bele hue bhature ko daalen aur foran jhirjhire chammach ke peeche se halka dabayen. Bhaap ka dabao ise foran gubbora bana deta hai."
+    ],
+    [
+     "Kya main bina khameer ke bhature ka aata bana sakta hoon?",
+     "Ji haan! Riwayati bhature ke aate mein baking powder, ek chutki baking soda aur taza saada dahi istemal hota hai. 2 ghante aaram dene par ye qudrati tor par khameer uthata hai."
+    ],
+    [
+     "Bhature ke aate mein sooji kyun daali jati hai?",
+     "Aate mein kuch bare chammach bareek sooji bhaturon ko nazuk kurkurapan deti hai. Ye unhen foran pichakne ki bajaye lambe waqt tak phoola rakhti hai."
+    ],
+    [
+     "Chole masala powder ke badle kya istemal kar sakta hoon?",
+     "Bhuna pisa jeera, dhaniya powder, amchur (sookha aam powder), anardana (anar ke beej ka powder), kaala namak aur garam masala milayen."
+    ],
+    [
+     "Pake hue Amritsari chole kitne waqt tak rakhe ja sakte hain?",
+     "Pake hue chole agle din aur bhi bharpoor zaiqa dete hain, jab chole masalon ko sokh lete hain. Unhe airtight dibbe mein fridge mein 4 din tak rakhen, ya 2 mahine ke liye jama den."
+    ]
+   ],
+   "notes": [
+    "Pyaz ko aahista aahista ek jesa hazelnut sunehra hone tak bhunen; ghair barabar jali pyaz curry ki gravy ko karwa bana deti hai.",
+    "Bhunai (masale ko tel alag hone tak bhunna) woh lazmi marhala hai jo asli gehraai paida karta hai aur kacche masale ki teekhapan ko narm karta hai.",
+    "Gravy ke liye haddi wale gosht ke tukde istemal karen kyunke gudda aur gelatin bharpoor, reshmi garhapan dete hain jo bina haddi ke gosht mein nahi hota."
+   ],
+   "mistakes": [
+    "Ubalti curry mein thanda nalke ka pani daalna; pakane ka temperature mustaqil rakhne ke liye hamesha garam ya ubalta pani istemal karen.",
+    "Aakhir ki taraf nazuk pake hue gosht ko zyada chalana, jis se pake tukde sauce mein bikhar jate hain."
+   ],
+   "variations": [
+    "Aur zyada makhmali: pakne ke aakhri 5 minutes ke dauran gravy mein 2 tbsp heavy cream ya kaju ka paste milayen.",
+    "Masala adjust karen: tez teekhapan barhaye baghair khushboodar mehak ke liye saabit hari mirch ko cheera lagayen."
+   ],
+   "storage": "Curry agle din aur bhi mazedar lagti hai kyunke masale gravy mein ghul jate hain. Airtight karke 4 din tak fridge mein rakhen. Darmiyani-halki aanch par dhake hue bartan mein garam pani ke chheente ke saath aahista dobara garam karen.",
+   "tip": "Cholon ko kaali chai ke bag ke saath ubalne se Amritsari cholon ko unka makhsoos gehra rang aur mitti jesa zaiqa milta hai. Ubalne ke baad chai ke bag nikaal den."
+  }
+ },
+ "extra_new": {
+  "es": {
+   "intro": "El Chole Bhature es la comida reconfortante favorita de Punjab. Los garbanzos gordos se cocinan a fuego lento en un caldo oscuro de hojas de té con comino tostado, cilantro y amchur hasta que estén suaves y profundamente sabrosos. Al lado vienen unos bhature dorados gigantes que se inflan como globos en aceite caliente. Sirve con cebolla en rodajas y chiles verdes.",
+   "ing": [
+    "Garbanzos blancos secos (Kabuli Chana) 2 tazas (400g), remojados toda la noche con 0.5 tsp de bicarbonato",
+    "Bolsitas de té negro 2 (hervidas con los garbanzos para el auténtico color oscuro amritsari)",
+    "Harina de trigo (Maida) 2.5 tazas (350g), sémola fina (Sooji) 3 tbsp",
+    "Yogur natural (dahi) 0.33 taza, levadura en polvo 1 tsp, azúcar 1 tsp, sal 1 tsp",
+    "Cebollas 2 grandes finamente picadas, pasta fresca de jengibre y ajo 2 tbsp",
+    "Puré de tomate fresco 1 taza",
+    "Chole Masala en polvo 2 tbsp, comino tostado en polvo 1 tsp, amchur (mango seco en polvo) 1 tsp, kasuri methi 1 tbsp",
+    "Especias enteras: 2 hojas de laurel, 1 cardamomo negro, 4 clavos, 1 rama de canela",
+    "Ghee o aceite de mostaza 4 tbsp, aceite de cocina para freír",
+    "Decoración: jengibre en juliana, chiles verdes abiertos, sirka pyaz (cebollas encurtidas), cilantro fresco"
+   ],
+   "steps": [
+    "Hierve los garbanzos remojados en una olla a presión con 4 tazas de agua, 2 bolsitas de té, las especias enteras y sal durante 5 a 6 silbatos, hasta que estén completamente tiernos y suaves. Desecha las bolsitas de té.",
+    "Para la masa de bhatura: mezcla la harina, la sémola, el yogur, la levadura en polvo, el azúcar, la sal y 1 tbsp de aceite. Amasa con agua tibia hasta obtener una masa suave y elástica, cubre con un paño húmedo y deja reposar 2 horas.",
+    "Calienta el ghee en una sartén y sofríe las cebollas picadas hasta que estén doradas. Añade la pasta de jengibre y ajo y cocina hasta que desaparezca el olor crudo.",
+    "Incorpora el puré de tomate, el chole masala, el comino tostado y el amchur. Cocina hasta que la masala suelte un aceite fragante.",
+    "Añade los garbanzos oscuros hervidos junto con su caldo de cocción. Machaca unas cucharadas contra la olla para dar cuerpo a la salsa, luego cocina a fuego lento durante 20 minutos.",
+    "Termina los chole con kasuri methi y un tadka caliente de ghee con jengibre en juliana y chiles verdes abiertos.",
+    "Estira porciones de la masa reposada en óvalos y fríelas en aceite muy caliente, presionando suavemente con una espumadera hasta que se inflen en bhature dorados y esponjosos.",
+    "Sirve los bhature humeantes de inmediato con los chole amritsari especiados, cebollas encurtidas y gajos de limón."
+   ],
+   "faq": [
+    [
+     "¿Por qué los chole amritsari son de color oscuro?",
+     "Los auténticos chole amritsari se hierven con bolsitas de té negro o grosella india seca (amla) en la olla a presión. Eso les da el color oscuro terroso, sin amargor."
+    ],
+    [
+     "¿Cómo hago para que los bhature se inflen como globos dorados?",
+     "El aceite tiene que estar humeante. Desliza el bhatura estirado y presiona suavemente enseguida con el dorso de una espumadera. La presión del vapor lo infla al instante."
+    ],
+    [
+     "¿Puedo hacer la masa de bhatura sin levadura?",
+     "¡Sí! La masa tradicional de bhatura usa levadura en polvo, una pizca de bicarbonato y yogur natural fresco (dahi). Fermenta de forma natural al reposar 2 horas."
+    ],
+    [
+     "¿Por qué se añade sémola (sooji) a la masa de bhatura?",
+     "Unas cucharadas de sémola fina en la harina dan a los bhature un crujido delicado. Los mantiene inflados por más tiempo en lugar de desinflarse enseguida."
+    ],
+    [
+     "¿Qué puedo sustituir por el chole masala en polvo?",
+     "Mezcla comino molido tostado, cilantro en polvo, amchur (mango seco en polvo), anardana (semilla de granada en polvo), sal negra y garam masala."
+    ],
+    [
+     "¿Cuánto tiempo se pueden guardar los chole amritsari cocidos?",
+     "Los chole cocidos saben más ricos al día siguiente, una vez que los garbanzos han absorbido las especias. Guárdalos en un recipiente hermético en la nevera hasta 4 días, o congélalos 2 meses."
+    ]
+   ],
+   "notes": [
+    "Dora las cebollas lentamente hasta que estén uniformemente doradas color avellana; las cebollas quemadas de forma desigual vuelven amarga la salsa del curry.",
+    "El bhunai (sofreír la masala hasta que el aceite se separe) es el paso innegociable que desarrolla la verdadera profundidad y suaviza el picante crudo de las especias.",
+    "Usa trozos de carne con hueso para las salsas, ya que el tuétano y la gelatina aportan un cuerpo rico y sedoso que la carne sin hueso no tiene."
+   ],
+   "mistakes": [
+    "Añadir agua fría del grifo al curry que hierve a fuego lento; usa siempre agua tibia o hirviendo para mantener estable la temperatura de cocción.",
+    "Remover en exceso la carne tierna cocida a fuego lento hacia el final, lo que deshace los trozos cocidos en la salsa."
+   ],
+   "variations": [
+    "Extra aterciopelado: incorpora 2 tbsp de crema espesa o pasta de anacardo a la salsa durante los últimos 5 minutos de cocción a fuego lento.",
+    "Ajusta el picante: abre los chiles verdes enteros para obtener un aroma fragante sin aumentar el calor picante."
+   ],
+   "storage": "Los currys saben aún mejor al día siguiente, cuando las especias se infusionan en la salsa. Refrigera herméticamente hasta 4 días. Recalienta lentamente en una olla tapada a fuego medio-bajo con un chorro de agua caliente.",
+   "tip": "Hervir los garbanzos con bolsitas de té negro da a los chole amritsari su característico color oscuro y sabor terroso. Desecha las bolsitas de té una vez hervidos."
+  },
+  "fr": {
+   "intro": "Le Chole Bhature est le plat réconfortant préféré du Pendjab. De gros pois chiches mijotent dans un bouillon sombre aux feuilles de thé avec du cumin rôti, de la coriandre et de l'amchur jusqu'à être tendres et profondément savoureux. À côté viennent de gigantesques bhature dorés qui gonflent comme des ballons dans l'huile chaude. Servez avec des oignons émincés et des piments verts.",
+   "ing": [
+    "Pois chiches blancs secs (Kabuli Chana) 2 tasses (400g), trempés toute la nuit avec 0.5 tsp de bicarbonate",
+    "Sachets de thé noir 2 (bouillis avec les pois chiches pour la couleur sombre amritsari authentique)",
+    "Farine tout usage (Maida) 2.5 tasses (350g), semoule fine (Sooji) 3 tbsp",
+    "Yaourt nature (dahi) 0.33 tasse, levure chimique 1 tsp, sucre 1 tsp, sel 1 tsp",
+    "Oignons 2 gros finement hachés, pâte fraîche de gingembre et d'ail 2 tbsp",
+    "Purée de tomate fraîche 1 tasse",
+    "Chole Masala en poudre 2 tbsp, cumin rôti en poudre 1 tsp, amchur (mangue séchée en poudre) 1 tsp, kasuri methi 1 tbsp",
+    "Épices entières : 2 feuilles de laurier, 1 cardamome noire, 4 clous de girofle, 1 bâton de cannelle",
+    "Ghee ou huile de moutarde 4 tbsp, huile de cuisson pour la friture",
+    "Garniture : gingembre en julienne, piments verts fendus, sirka pyaz (oignons marinés), coriandre fraîche"
+   ],
+   "steps": [
+    "Faites bouillir les pois chiches trempés dans un autocuiseur avec 4 tasses d'eau, 2 sachets de thé, les épices entières et le sel pendant 5 à 6 coups de sifflet, jusqu'à ce qu'ils soient complètement tendres. Jetez les sachets de thé.",
+    "Pour la pâte à bhatura : mélangez la farine, la semoule, le yaourt, la levure chimique, le sucre, le sel et 1 tbsp d'huile. Pétrissez avec de l'eau tiède en une pâte souple et élastique, couvrez d'un linge humide et laissez reposer 2 heures.",
+    "Chauffez le ghee dans une poêle et faites revenir les oignons hachés jusqu'à ce qu'ils soient dorés. Ajoutez la pâte de gingembre et d'ail et cuisez jusqu'à ce que l'odeur crue disparaisse.",
+    "Incorporez la purée de tomate, le chole masala, le cumin rôti et l'amchur. Cuisez jusqu'à ce que la masala libère une huile parfumée.",
+    "Ajoutez les pois chiches sombres bouillis avec leur bouillon de cuisson. Écrasez quelques cuillerées contre la casserole pour donner du corps à la sauce, puis laissez mijoter à feu doux 20 minutes.",
+    "Terminez les chole avec du kasuri methi et un tadka chaud de ghee au gingembre en julienne et piments verts fendus.",
+    "Étalez des portions de pâte reposée en ovales et faites-les frire dans de l'huile fumante, en pressant doucement avec une écumoire jusqu'à ce qu'elles gonflent en bhature dorés et moelleux.",
+    "Servez les bhature fumants immédiatement avec les chole amritsari épicés, les oignons marinés et des quartiers de citron."
+   ],
+   "faq": [
+    [
+     "Pourquoi les chole amritsari sont-ils de couleur sombre ?",
+     "Les authentiques chole amritsari sont bouillis avec des sachets de thé noir ou de la groseille indienne séchée (amla) dans l'autocuiseur. Cela leur donne la couleur sombre terreuse, sans aucune amertume."
+    ],
+    [
+     "Comment faire gonfler les bhature en ballons dorés ?",
+     "L'huile doit être fumante. Glissez le bhatura étalé et pressez doucement tout de suite avec le dos d'une écumoire. La pression de la vapeur le fait gonfler instantanément."
+    ],
+    [
+     "Puis-je faire la pâte à bhatura sans levure ?",
+     "Oui ! La pâte à bhatura traditionnelle utilise de la levure chimique, une pincée de bicarbonate et du yaourt nature frais (dahi). Elle fermente naturellement après 2 heures de repos."
+    ],
+    [
+     "Pourquoi ajoute-t-on de la semoule (sooji) à la pâte à bhatura ?",
+     "Quelques cuillerées de semoule fine dans la farine donnent aux bhature un croustillant délicat. Cela les garde gonflés plus longtemps au lieu de retomber tout de suite."
+    ],
+    [
+     "Que puis-je utiliser à la place du chole masala en poudre ?",
+     "Mélangez du cumin moulu rôti, de la coriandre en poudre, de l'amchur (mangue séchée en poudre), de l'anardana (graines de grenade en poudre), du sel noir et du garam masala."
+    ],
+    [
+     "Combien de temps les chole amritsari cuits peuvent-ils se conserver ?",
+     "Les chole cuits ont un goût plus riche le lendemain, une fois que les pois chiches ont absorbé les épices. Conservez-les dans un récipient hermétique au réfrigérateur jusqu'à 4 jours, ou congelez-les 2 mois."
+    ]
+   ],
+   "notes": [
+    "Faites dorer les oignons lentement jusqu'à un doré noisette uniforme ; des oignons brûlés de façon inégale rendent la sauce du curry amère.",
+    "Le bhunai (faire revenir la masala jusqu'à ce que l'huile se sépare) est l'étape non négociable qui développe la vraie profondeur et adoucit le piquant cru des épices.",
+    "Utilisez des morceaux de viande avec os pour les sauces, car la moelle et la gélatine donnent un corps riche et soyeux que la viande sans os n'a pas."
+   ],
+   "mistakes": [
+    "Ajouter de l'eau froide du robinet au curry qui mijote ; utilisez toujours de l'eau chaude ou bouillante pour garder la température de cuisson stable.",
+    "Trop remuer la viande tendre mijotée vers la fin, ce qui déchiquette les morceaux cuits dans la sauce."
+   ],
+   "variations": [
+    "Extra velouté : incorporez 2 tbsp de crème épaisse ou de pâte de noix de cajou à la sauce pendant les 5 dernières minutes de mijotage.",
+    "Ajustez le piquant : fendez les piments verts entiers pour un arôme parfumé sans augmenter le feu piquant."
+   ],
+   "storage": "Les currys sont encore meilleurs le lendemain, quand les épices infusent dans la sauce. Réfrigérez hermétiquement jusqu'à 4 jours. Réchauffez lentement dans une casserole couverte à feu moyen-doux avec un filet d'eau chaude.",
+   "tip": "Bouillir les pois chiches avec des sachets de thé noir donne aux chole amritsari leur couleur sombre signature et leur saveur terreuse. Jetez les sachets de thé une fois bouillis."
+  },
+  "ar": {
+   "intro": "تشولي بهاتوري هو الطبق المريح المفضل في البنجاب. يُطهى الحمص الممتلئ في مرق داكن من أوراق الشاي مع الكمون المحمص والكزبرة والأمشور حتى يصبح طريًا وغنيًا بالنكهة. بجانبه تأتي بهاتوري ذهبية عملاقة تنتفخ مثل البالونات في الزيت الساخن. قدّمها مع شرائح البصل والفلفل الأخضر الحار.",
+   "ing": [
+    "حمص أبيض مجفف (كابولي تشانا) 2 كوب (400g)، منقوع طوال الليل مع 0.5 tsp من صودا الخبز",
+    "أكياس شاي أسود 2 (تُغلى مع الحمص للحصول على اللون الداكن الأمritsari الأصيل)",
+    "دقيق متعدد الاستخدامات (مايدا) 2.5 كوب (350g)، سميد ناعم (سوجي) 3 tbsp",
+    "زبادي عادي (داهي) 0.33 كوب، مسحوق الخبز 1 tsp، سكر 1 tsp، ملح 1 tsp",
+    "بصل 2 كبير مفروم ناعمًا، معجون زنجبيل وثوم طازج 2 tbsp",
+    "هريس طماطم طازج 1 كوب",
+    "مسحوق تشولي ماسالا 2 tbsp، مسحوق كمون محمص 1 tsp، أمشور (مسحوق المانجو المجفف) 1 tsp، كاسوري ميثي 1 tbsp",
+    "توابل كاملة: 2 ورق غار، 1 هيل أسود، 4 قرنفل، 1 عود قرفة",
+    "سمن أو زيت خردل 4 tbsp، زيت طهي للقلي العميق",
+    "للتزيين: زنجبيل جوليان، فلفل أخضر حار مشقوق، سيركا بياز (بصل مخلل)، كزبرة طازجة"
+   ],
+   "steps": [
+    "اغلِ الحمص المنقوع في قدر ضغط مع 4 أكواب ماء و2 من أكياس الشاي والتوابل الكاملة والملح لمدة 5 إلى 6 صفارات، حتى يصبح طريًا تمامًا. تخلص من أكياس الشاي.",
+    "لعجينة البهاتورا: اخلط الدقيق والسميد والزبادي ومسحوق الخبز والسكر والملح و1 tbsp من الزيت. اعجن بالماء الدافئ حتى تصبح عجينة ناعمة ومرنة، وغطِّها بقطعة قماش رطبة واتركها ترتاح لمدة 2 ساعة.",
+    "سخّن السمن في مقلاة وقلّب البصل المفروم حتى يصبح ذهبيًا. أضف معجون الزنجبيل والثوم واطبخ حتى تختفي الرائحة النيئة.",
+    "أضف هريس الطماطم وتشولي ماسالا والكمون المحمص والأمشور. اطبخ حتى يخرج زيت عطري من الماسالا.",
+    "أضف الحمص الداكن المسلوق مع مرق الطهي. اهرس بضع ملاعق على القدر لمنح الصلصة قوامًا، ثم اتركها على نار منخفضة لمدة 20 دقيقة.",
+    "أنهِ التشولي بالكاسوري ميثي وتادكا سمن ساخن من الزنجبيل الجوليان والفلفل الأخضر الحار المشقوق.",
+    "افرد أجزاء من العجينة المرتاحة على شكل بيضاوي واقْلِها في زيت ساخن جدًا، مع الضغط بلطف بملعقة مثقوبة حتى تنتفخ إلى بهاتوري ذهبية منتفخة.",
+    "قدّم البهاتوري الساخنة فورًا مع تشولي أمritsari المتبل والبصل المخلل وشرائح الليمون."
+   ],
+   "faq": [
+    [
+     "لماذا تشولي أمritsari داكنة اللون؟",
+     "يُغلى تشولي أمritsari الأصيل مع أكياس الشاي الأسود أو عنب الثعلب الهندي المجفف (أملا) في قدر الضغط. وهذا يمنحها اللون الداكن الترابي، دون أي مرارة."
+    ],
+    [
+     "كيف أجعل البهاتوري تنتفخ إلى بالونات ذهبية؟",
+     "يجب أن يكون الزيت ساخنًا جدًا. ضع البهاتورا المفرودة واضغط بلطف على الفور بظهر ملعقة مثقوبة. ضغط البخار يجعلها تنتفخ فورًا."
+    ],
+    [
+     "هل يمكنني صنع عجينة البهاتورا بدون خميرة؟",
+     "نعم! تستخدم عجينة البهاتورا التقليدية مسحوق الخبز وقليلًا من صودا الخبز والزبادي العادي الطازج (داهي). تتخمر بشكل طبيعي عند تركها ترتاح لمدة 2 ساعة."
+    ],
+    [
+     "لماذا يُضاف السميد (سوجي) إلى عجينة البهاتورا؟",
+     "بضع ملاعق كبيرة من السميد الناعم في الدقيق تمنح البهاتوري قرمشة رقيقة. يحافظ عليها منتفخة لفترة أطول بدلاً من أن تهبط فورًا."
+    ],
+    [
+     "ما الذي يمكنني استبداله بمسحوق تشولي ماسالا؟",
+     "اخلط الكمون المطحون المحمص ومسحوق الكزبرة والأمشور (مسحوق المانجو المجفف) والأناردانا (مسحوق بذور الرمان) والملح الأسود والغارام ماسالا."
+    ],
+    [
+     "كم من الوقت يمكن تخزين تشولي أمritsari المطبوخة؟",
+     "طعم التشولي المطبوخة يصبح أغنى في اليوم التالي، بمجرد أن يمتص الحمص التوابل. خزّنها في وعاء محكم الإغلاق في الثلاجة لمدة تصل إلى 4 أيام، أو جمّدها لمدة 2 شهر."
+    ]
+   ],
+   "notes": [
+    "حمّر البصل ببطء حتى يصبح ذهبيًا بلون البندق بشكل متساوٍ؛ فالبصل المحروق بشكل غير متساوٍ يجعل صلصة الكاري مرة.",
+    "البوناي (قلي الماسالا حتى ينفصل الزيت) هو الخطوة غير القابلة للتفاوض التي تطوّر العمق الحقيقي وتخفف حدة التوابل النيئة.",
+    "استخدم قطع اللحم بالعظم للصلصات لأن النخاع والجيلاتين يمنحان قوامًا غنيًا وحريريًا يفتقر إليه اللحم بدون عظم."
+   ],
+   "mistakes": [
+    "إضافة ماء بارد من الصنبور إلى الكاري الذي يغلي؛ استخدم دائمًا ماءً دافئًا أو مغليًا للحفاظ على درجة حرارة الطهي ثابتة.",
+    "التقليب المفرط للحم المطهو الطري نحو النهاية، مما يفتت القطع المطهوة في الصلصة."
+   ],
+   "variations": [
+    "مخملي إضافي: اخفق 2 tbsp من الكريمة الثقيلة أو معجون الكاجو في الصلصة خلال آخر 5 دقائق من الغليان.",
+    "اضبط الحرارة: اشق الفلفل الأخضر الحار الكامل للحصول على رائحة عطرية دون رفع الحرارة الحادة."
+   ],
+   "storage": "طعم الكاري يصبح أفضل في اليوم التالي حيث تتغلغل التوابل في الصلصة. ضعه في الثلاجة محكم الإغلاق لمدة تصل إلى 4 أيام. أعد تسخينه ببطء في قدر مغطى على نار متوسطة منخفضة مع رشة من الماء الساخن.",
+   "tip": "غلي الحمص مع أكياس الشاي الأسود يمنح تشولي أمritsari لونها الداكن المميز ونكهتها الترابية. تخلص من أكياس الشاي بمجرد الغليان."
+  },
+  "pt": {
+   "intro": "Chole Bhature é a refeição reconfortante favorita do Punjab. Grão-de-bico carnudo cozinha em um caldo escuro de folhas de chá com cominho torrado, coentro e amchur até ficar macio e profundamente saboroso. Ao lado vêm bhature dourados gigantes que incham como balões no óleo quente. Sirva com cebolas fatiadas e pimentas verdes.",
+   "ing": [
+    "Grão-de-bico branco seco (Kabuli Chana) 2 xícaras (400g), de molho durante a noite com 0.5 tsp de bicarbonato de sódio",
+    "Saquinhos de chá preto 2 (fervidos com o grão-de-bico para a autêntica cor escura amritsari)",
+    "Farinha de trigo (Maida) 2.5 xícaras (350g), semolina fina (Sooji) 3 tbsp",
+    "Iogurte natural (dahi) 0.33 xícara, fermento em pó 1 tsp, açúcar 1 tsp, sal 1 tsp",
+    "Cebolas 2 grandes finamente picadas, pasta fresca de gengibre e alho 2 tbsp",
+    "Purê de tomate fresco 1 xícara",
+    "Chole Masala em pó 2 tbsp, cominho torrado em pó 1 tsp, amchur (manga seca em pó) 1 tsp, kasuri methi 1 tbsp",
+    "Especiarias inteiras: 2 folhas de louro, 1 cardamomo preto, 4 cravos, 1 pau de canela",
+    "Ghee ou óleo de mostarda 4 tbsp, óleo de cozinha para fritar",
+    "Guarnição: gengibre em juliana, pimentas verdes abertas, sirka pyaz (cebolas em conserva), coentro fresco"
+   ],
+   "steps": [
+    "Ferva o grão-de-bico de molho em uma panela de pressão com 4 xícaras de água, 2 saquinhos de chá, as especiarias inteiras e sal por 5 a 6 apitos, até ficar completamente macio. Descarte os saquinhos de chá.",
+    "Para a massa do bhatura: misture a farinha, a semolina, o iogurte, o fermento em pó, o açúcar, o sal e 1 tbsp de óleo. Amasse com água morna até obter uma massa macia e elástica, cubra com um pano úmido e deixe descansar por 2 horas.",
+    "Aqueça o ghee em uma panela e refogue as cebolas picadas até dourarem. Adicione a pasta de gengibre e alho e cozinhe até o cheiro cru desaparecer.",
+    "Misture o purê de tomate, o chole masala, o cominho torrado e o amchur. Cozinhe até a masala liberar um óleo perfumado.",
+    "Adicione o grão-de-bico escuro cozido junto com o caldo do cozimento. Amasse algumas colheradas contra a panela para dar corpo ao molho, depois cozinhe em fogo baixo por 20 minutos.",
+    "Finalize o chole com kasuri methi e um tadka quente de ghee com gengibre em juliana e pimentas verdes abertas.",
+    "Abra porções da massa descansada em ovais e frite em óleo bem quente, pressionando delicadamente com uma escumadeira até incharem em bhature dourados e fofos.",
+    "Sirva os bhature fumegantes imediatamente com o chole amritsari temperado, cebolas em conserva e fatias de limão."
+   ],
+   "faq": [
+    [
+     "Por que o chole amritsari é de cor escura?",
+     "O autêntico chole amritsari é fervido com saquinhos de chá preto ou groselha indiana seca (amla) na panela de pressão. Isso lhes dá a cor escura terrosa, sem nenhum amargor."
+    ],
+    [
+     "Como faço os bhature incharem em balões dourados?",
+     "O óleo tem que estar fumegante. Deslize o bhatura aberto e pressione delicadamente logo em seguida com as costas de uma escumadeira. A pressão do vapor o faz inchar instantaneamente."
+    ],
+    [
+     "Posso fazer a massa do bhatura sem fermento biológico?",
+     "Sim! A massa tradicional de bhatura usa fermento em pó, uma pitada de bicarbonato de sódio e iogurte natural fresco (dahi). Fermenta naturalmente ao descansar por 2 horas."
+    ],
+    [
+     "Por que a semolina (sooji) é adicionada à massa do bhatura?",
+     "Algumas colheres de semolina fina na farinha dão aos bhature uma crocância delicada. Mantém-os inchados por mais tempo em vez de murcharem logo."
+    ],
+    [
+     "O que posso substituir pelo chole masala em pó?",
+     "Misture cominho moído torrado, coentro em pó, amchur (manga seca em pó), anardana (semente de romã em pó), sal preto e garam masala."
+    ],
+    [
+     "Por quanto tempo o chole amritsari cozido pode ser armazenado?",
+     "O chole cozido fica com sabor mais rico no dia seguinte, depois que o grão-de-bico absorveu as especiarias. Guarde em um recipiente hermético na geladeira por até 4 dias, ou congele por 2 meses."
+    ]
+   ],
+   "notes": [
+    "Doure as cebolas lentamente até ficarem uniformemente douradas cor de avelã; cebolas queimadas de forma desigual deixam o molho do curry amargo.",
+    "O bhunai (refogar a masala até o óleo se separar) é a etapa inegociável que desenvolve a profundidade verdadeira e suaviza a pungência crua das especiarias.",
+    "Use pedaços de carne com osso nos molhos, pois o tutano e a gelatina dão um corpo rico e sedoso que a carne sem osso não tem."
+   ],
+   "mistakes": [
+    "Adicionar água fria da torneira ao curry que está fervendo; use sempre água morna ou fervente para manter a temperatura de cozimento estável.",
+    "Mexer demais a carne macia cozida lentamente no final, o que desfia os pedaços cozidos no molho."
+   ],
+   "variations": [
+    "Extra aveludado: misture 2 tbsp de creme de leite fresco ou pasta de castanha-de-caju ao molho durante os últimos 5 minutos de cozimento.",
+    "Ajuste a picância: abra pimentas verdes inteiras para um aroma perfumado sem aumentar o ardor forte."
+   ],
+   "storage": "Currys ficam ainda mais gostosos no dia seguinte, conforme as especiarias se infundem no molho. Refrigere hermeticamente por até 4 dias. Reaqueça lentamente em uma panela tampada em fogo médio-baixo com um respingo de água quente.",
+   "tip": "Ferver o grão-de-bico com saquinhos de chá preto dá ao chole amritsari sua cor escura característica e sabor terroso. Descarte os saquinhos de chá depois de ferver."
+  },
+  "rus": {
+   "intro": "Чоле Бхатуре — любимая комфортная еда Пенджаба. Пухлый нут тушится в тёмном бульоне из чайных листьев с жареным тмином, кориандром и амчуром, пока не станет мягким и глубоко ароматным. Рядом — гигантские золотистые бхатуре, которые надуваются как шарики в горячем масле. Подавайте с нарезанным луком и зелёным чили.",
+   "ing": [
+    "Сухой белый нут (Кабули Чана) 2 стакана (400g), замоченный на ночь с 0.5 tsp пищевой соды",
+    "Пакетики чёрного чая 2 (варят с нутом для подлинного тёмного амритсарского цвета)",
+    "Пшеничная мука (Майда) 2.5 стакана (350g), мелкая манная крупа (Суджи) 3 tbsp",
+    "Обычный йогурт (дахи) 0.33 стакана, разрыхлитель 1 tsp, сахар 1 tsp, соль 1 tsp",
+    "Лук 2 больших мелко нарезанных, свежая паста из имбиря и чеснока 2 tbsp",
+    "Свежее томатное пюре 1 стакан",
+    "Порошок Чоле Масала 2 tbsp, порошок жареного тмина 1 tsp, амчур (порошок сухого манго) 1 tsp, касури метхи 1 tbsp",
+    "Целые специи: 2 лавровых листа, 1 чёрный кардамон, 4 гвоздики, 1 палочка корицы",
+    "Гхи или горчичное масло 4 tbsp, растительное масло для жарки во фритюре",
+    "Гарнир: имбирь соломкой, надрезанный зелёный чили, сирка пиаз (маринованный лук), свежий кориандр"
+   ],
+   "steps": [
+    "Сварите замоченный нут в скороварке с 4 стаканами воды, 2 пакетиками чая, целыми специями и солью 5–6 свистков, пока он полностью не станет нежным и мягким. Выбросьте пакетики чая.",
+    "Для теста бхатура: смешайте муку, манную крупу, йогурт, разрыхлитель, сахар, соль и 1 tbsp масла. Замесите тёплой водой мягкое эластичное тесто, накройте влажной тканью и оставьте на 2 часа.",
+    "Разогрейте гхи в сковороде и обжарьте нарезанный лук до золотисто-коричневого цвета. Добавьте пасту из имбиря и чеснока и готовьте, пока сырой запах не исчезнет.",
+    "Вмешайте томатное пюре, чоле масалу, жареный тмин и амчур. Готовьте, пока из масалы не выделится ароматное масло.",
+    "Добавьте варёный тёмный нут вместе с бульоном. Разомните несколько ложек о кастрюлю, чтобы придать соусу тело, затем тушите на слабом огне 20 минут.",
+    "Завершите чоле касури метхи и горячей тадкой из гхи с имбирём соломкой и надрезанным зелёным чили.",
+    "Раскатайте порции отдохнувшего теста в овалы и жарьте во фритюре в дымящемся масле, аккуратно нажимая шумовкой, пока они не надуются в золотистые пухлые бхатуре.",
+    "Подавайте дымящиеся бхатуре сразу с пряным амритсарским чоле, маринованным луком и дольками лимона."
+   ],
+   "faq": [
+    [
+     "Почему амритсарское чоле тёмного цвета?",
+     "Подлинное амритсарское чоле варят с пакетиками чёрного чая или сушёным индийским крыжовником (амла) в скороварке. Это даёт им землистый тёмный цвет без горечи."
+    ],
+    [
+     "Как заставить бхатуре надуться в золотистые шарики?",
+     "Масло должно дымиться. Опустите раскатанную бхатуру и сразу аккуратно нажмите обратной стороной шумовки. Давление пара мгновенно надувает её."
+    ],
+    [
+     "Могу ли я сделать тесто для бхатуры без дрожжей?",
+     "Да! Традиционное тесто для бхатуры использует разрыхлитель, щепотку пищевой соды и свежий обычный йогурт (дахи). Оно бродит естественным образом при отдыхе 2 часа."
+    ],
+    [
+     "Зачем в тесто для бхатуры добавляют манную крупу (суджи)?",
+     "Несколько столовых ложек мелкой манной крупы в муке придают бхатуре деликатную хрусткость. Это дольше сохраняет их надутыми вместо того, чтобы сразу опадать."
+    ],
+    [
+     "Чем можно заменить порошок чоле масала?",
+     "Смешайте жареный молотый тмин, порошок кориандра, амчур (порошок сухого манго), анардану (порошок семян граната), чёрную соль и гарам масалу."
+    ],
+    [
+     "Как долго можно хранить приготовленное амритсарское чоле?",
+     "Приготовленное чоле на следующий день становится вкуснее, когда нут впитал специи. Храните в герметичном контейнере в холодильнике до 4 дней или заморозьте на 2 месяца."
+    ]
+   ],
+   "notes": [
+    "Обжаривайте лук медленно до равномерного орехово-золотистого цвета; неравномерно подгоревший лук делает соус карри горьким.",
+    "Бхунай (обжаривание масалы до отделения масла) — это обязательный этап, который развивает настоящую глубину и смягчает сырую остроту специй.",
+    "Используйте куски мяса на кости для соусов, так как костный мозг и желатин дают богатое, шелковистое тело, которого нет у мяса без кости."
+   ],
+   "mistakes": [
+    "Добавление холодной воды из-под крана в кипящее карри; всегда используйте тёплую или кипящую воду, чтобы температура приготовления оставалась стабильной.",
+    "Чрезмерное помешивание нежного тушёного мяса в конце, из-за чего приготовленные кусочки распадаются в соусе."
+   ],
+   "variations": [
+    "Особенно бархатисто: вмешайте 2 tbsp жирных сливок или пасты из кешью в соус в последние 5 минут тушения.",
+    "Отрегулируйте остроту: надрежьте целые зелёные чили для ароматного запаха без усиления резкой жгучести."
+   ],
+   "storage": "Карри на следующий день становится ещё вкуснее, так как специи проникают в соус. Храните в холодильнике герметично до 4 дней. Разогревайте медленно в закрытой кастрюле на средне-слабом огне с небольшим количеством горячей воды.",
+   "tip": "Варка нута с пакетиками чёрного чая даёт амритсарскому чоле его фирменный тёмный цвет и землистый вкус. Выбросьте пакетики чая после варки."
+  },
+  "zh": {
+   "intro": "Chole Bhature 是旁遮普最受欢迎的舒适食品。饱满的鹰嘴豆在深色茶叶汤中与烤孜然、香菜和amchur一起炖煮，直到柔软且味道浓郁。旁边是巨大的金色bhature，在热油中像气球一样膨胀。配切片洋葱和青辣椒食用。",
+   "ing": [
+    "干白鹰嘴豆（Kabuli Chana）2 杯（400g），用 0.5 tsp 小苏打浸泡过夜",
+    "红茶包 2（与鹰嘴豆一起煮以获得正宗的深色Amritsari颜色）",
+    "通用面粉（Maida）2.5 杯（350g），细粗面粉（Sooji）3 tbsp",
+    "原味酸奶（dahi）0.33 杯，泡打粉 1 tsp，糖 1 tsp，盐 1 tsp",
+    "洋葱 2 个大的细切，新鲜姜蒜泥 2 tbsp",
+    "新鲜番茄泥 1 杯",
+    "Chole Masala粉 2 tbsp，烤孜然粉 1 tsp，amchur（干芒果粉）1 tsp，kasuri methi 1 tbsp",
+    "整香料：2 片月桂叶，1 个黑豆蔻，4 个丁香，1 根肉桂棒",
+    "Ghee或芥末油 4 tbsp，油炸用食用油",
+    "装饰：姜丝，剖开的青辣椒，sirka pyaz（腌洋葱），新鲜香菜"
+   ],
+   "steps": [
+    "将浸泡过的鹰嘴豆在高压锅中加 4 杯水、2 个茶包、整香料和盐煮 5 到 6 声，直到完全嫩软。丢弃茶包。",
+    "制作bhatura面团：将面粉、粗面粉、酸奶、泡打粉、糖、盐和 1 tbsp 油混合。用温水揉成柔软有弹性的面团，用湿布盖住，静置 2 小时。",
+    "在锅中加热ghee，将切好的洋葱炒至金黄色。加入姜蒜泥，煮至生味消失。",
+    "拌入番茄泥、chole masala、烤孜然和amchur。煮至masala释放出香油。",
+    "加入煮好的深色鹰嘴豆及其烹饪汤。将几勺压在锅边以增加酱汁浓度，然后小火慢炖 20 分钟。",
+    "用kasuri methi和姜丝、剖开青辣椒的热ghee tadka完成chole。",
+    "将静置好的面团擀成椭圆形，在冒烟的热油中油炸，用漏勺轻轻按压，直到膨胀成金色蓬松的bhature。",
+    "立即将热气腾腾的bhature与香料Amritsari chole、腌洋葱和柠檬角一起食用。"
+   ],
+   "faq": [
+    [
+     "为什么Amritsari chole颜色深？",
+     "正宗的Amritsari chole在高压锅中与红茶包或干印度醋栗（amla）一起煮。这赋予它们泥土般的深色，没有任何苦味。"
+    ],
+    [
+     "如何让bhature膨胀成金色气球？",
+     "油必须冒烟。滑入擀好的bhatura，立即用漏勺背面轻轻按压。蒸汽压力使它瞬间膨胀。"
+    ],
+    [
+     "我可以不用酵母做bhatura面团吗？",
+     "可以！传统bhatura面团使用泡打粉、一撮小苏打和新鲜原味酸奶（dahi）。静置 2 小时后自然发酵。"
+    ],
+    [
+     "为什么在bhatura面团中加入粗面粉（sooji）？",
+     "面粉中几汤匙细粗面粉赋予bhature细腻的酥脆感。它使它们保持膨胀更久，而不是立即泄气。"
+    ],
+    [
+     "我可以用什么代替chole masala粉？",
+     "混合烤孜然粉、香菜粉、amchur（干芒果粉）、anardana（石榴籽粉）、黑盐和garam masala。"
+    ],
+    [
+     "煮好的Amritsari chole可以保存多久？",
+     "煮好的chole第二天味道更浓郁，一旦鹰嘴豆吸收了香料。将其存放在密封容器中在冰箱里最多 4 天，或冷冻 2 个月。"
+    ]
+   ],
+   "notes": [
+    "慢慢把洋葱炒至均匀的榛子金黄色；烧焦不均的洋葱会让咖喱酱变苦。",
+    "Bhunai（将masala炒至油分离）是不可妥协的一步，它能发展出真正的深度，并缓和生香料的辛辣。",
+    "酱汁使用带骨肉块，因为骨髓和明胶能带来丰富丝滑的质地，这是无骨肉所缺乏的。"
+   ],
+   "mistakes": [
+    "往炖着的咖喱里加冷自来水；始终使用温水或沸水以保持烹饪温度稳定。",
+    "在最后过度搅拌嫩炖肉，这会把煮好的肉块撕碎到酱汁中。"
+   ],
+   "variations": [
+    "额外丝滑：在最后 5 分钟慢炖时将 2 tbsp 浓奶油或腰果酱拌入酱汁。",
+    "调整辣度：将整根青辣椒剖开，获得芬芳香气而不增加尖锐的辣味。"
+   ],
+   "storage": "咖喱第二天味道更好，因为香料渗入酱汁。密封冷藏最多 4 天。在盖着的锅中用中小火加一点热水慢慢加热。",
+   "tip": "用红茶包煮鹰嘴豆赋予Amritsari chole其标志性的深色和泥土味。煮好后丢弃茶包。"
+  },
+  "ja": {
+   "intro": "Chole Bhature はパンジャーブで最も愛されるコンフォートフードです。ふっくらしたひよこ豆が、ローストクミン、コリアンダー、amchur と一緒に濃い茶葉のスープで柔らかく深い味わいになるまで煮込まれます。横には熱い油で風船のように膨らむ巨大な黄金色の bhature が添えられます。スライスした玉ねぎと青唐辛子と一緒にどうぞ。",
+   "ing": [
+    "乾燥白ひよこ豆（Kabuli Chana）2 カップ（400g）、0.5 tsp の重曹で一晩浸したもの",
+    "紅茶ティーバッグ 2（本格的な濃いアムリトサル色のためにひよこ豆と一緒に煮る）",
+    "薄力粉（Maida）2.5 カップ（350g）、細かいセモリナ（Sooji）3 tbsp",
+    "プレーンヨーグルト（dahi）0.33 カップ、ベーキングパウダー 1 tsp、砂糖 1 tsp、塩 1 tsp",
+    "玉ねぎ 2 個（大）細かく刻んだもの、新鮮なしょうがにんにくペースト 2 tbsp",
+    "新鮮なトマトピューレ 1 カップ",
+    "Chole Masala パウダー 2 tbsp、ローストクミンパウダー 1 tsp、amchur（乾燥マンゴーパウダー）1 tsp、kasuri methi 1 tbsp",
+    "ホールスパイス：月桂樹の葉 2、ブラックカルダモン 1、クローブ 4、シナモンスティック 1",
+    "Ghee またはマスタードオイル 4 tbsp、揚げ物用の食用油",
+    "飾り：千切りしょうが、切り開いた青唐辛子、sirka pyaz（ピクルス玉ねぎ）、新鮮なコリアンダー"
+   ],
+   "steps": [
+    "浸したひよこ豆を圧力鍋で 4 カップの水、2 つのティーバッグ、ホールスパイス、塩と一緒に 5 から 6 回の笛まで煮て、完全に柔らかくなるまで煮ます。ティーバッグを捨てます。",
+    "bhatura 生地用：小麦粉、セモリナ、ヨーグルト、ベーキングパウダー、砂糖、塩、1 tbsp の油を混ぜます。温水で柔らかく弾力のある生地にこね、湿った布で覆って 2 時間休ませます。",
+    "フライパンで ghee を熱し、刻んだ玉ねぎを黄金色になるまで炒めます。しょうがにんにくペーストを加え、生の匂いが消えるまで煮ます。",
+    "トマトピューレ、chole masala、ローストクミン、amchur を混ぜます。マサラから香りのよい油が出るまで煮ます。",
+    "煮た濃いひよこ豆を調理スープと一緒に加えます。グレービーにコクを出すために数杯分を鍋に押し付けてつぶし、弱火で 20 分煮込みます。",
+    "kasuri methi と千切りしょうがと切り開いた青唐辛子の熱い ghee タドカで chole を仕上げます。",
+    "休ませた生地の一部を楕円形に伸ばし、煙の出る熱い油で揚げ、穴あきスプーンでそっと押しながら黄金色でふっくらした bhature に膨らむまで揚げます。",
+    "熱々の bhature をすぐにスパイスの効いたアムリトサル chole、ピクルス玉ねぎ、レモンのくし形切りと一緒にどうぞ。"
+   ],
+   "faq": [
+    [
+     "なぜアムリトサル chole は色が濃いのですか？",
+     "本格的なアムリトサル chole は圧力鍋で紅茶ティーバッグまたは乾燥インドグーズベリー（amla）と一緒に煮られます。それが苦味なしに土のような濃い色を与えます。"
+    ],
+    [
+     "bhature を黄金色の風船のように膨らませるにはどうすればいいですか？",
+     "油は煙が出るほど熱くなければなりません。伸ばした bhatura を滑り込ませ、すぐに穴あきスプーンの背でそっと押します。蒸気の圧力が瞬時に膨らませます。"
+    ],
+    [
+     "イーストなしで bhatura 生地を作れますか？",
+     "はい！伝統的な bhatura 生地はベーキングパウダー、ひとつまみの重曹、新鮮なプレーンヨーグルト（dahi）を使います。2 時間休ませると自然に発酵します。"
+    ],
+    [
+     "なぜ bhatura 生地にセモリナ（sooji）を加えるのですか？",
+     "小麦粉に数杯の細かいセモリナを加えると bhature に繊細なサクサク感を与えます。すぐにしぼむのではなく、より長く膨らんだ状態を保ちます。"
+    ],
+    [
+     "chole masala パウダーの代わりに何を使えますか？",
+     "ローストした粉末クミン、コリアンダーパウダー、amchur（乾燥マンゴーパウダー）、anardana（ザクロの種パウダー）、黒塩、garam masala を混ぜてください。"
+    ],
+    [
+     "調理したアムリトサル chole はどのくらい保存できますか？",
+     "調理した chole は、ひよこ豆がスパイスを吸収すると翌日さらに豊かな味になります。密閉容器に入れて冷蔵庫で 4 日まで、または 2 か月冷凍してください。"
+    ]
+   ],
+   "notes": [
+    "玉ねぎを均一なヘーゼルナッツ色の黄金色になるまでゆっくり炒めます。不均一に焦げた玉ねぎはカレーのグレービーを苦くします。",
+    "Bhunai（油が分離するまでマサラを炒めること）は、本当の深みを生み出し生のスパイスの辛さを和らげる、譲れないステップです。",
+    "グレービーには骨付き肉を使ってください。骨髄とゼラチンが、骨なし肉にはない豊かでシルキーなコクを与えます。"
+   ],
+   "mistakes": [
+    "煮込んでいるカレーに冷たい水道水を加えること。調理温度を安定させるため、常に温水か沸騰したお湯を使ってください。",
+    "最後の方で柔らかく煮込んだ肉をかき混ぜすぎること。調理された肉片がソースの中で崩れてしまいます。"
+   ],
+   "variations": [
+    "よりベルベットのように：最後の 5 分の煮込み中に 2 tbsp の生クリームかカシューペーストをグレービーに混ぜます。",
+    "辛さを調整：青唐辛子を丸ごと切り開いて、鋭い辛さを上げずに香り高い香りを出します。"
+   ],
+   "storage": "カレーは翌日さらに美味しくなります。スパイスがグレービーに染み込むからです。密閉して冷蔵庫で 4 日まで保存できます。中弱火で蓋をした鍋で、熱湯を少し加えてゆっくり温め直してください。",
+   "tip": "紅茶ティーバッグでひよこ豆を煮ると、アムリトサル chole に特徴的な濃い色と土のような風味が与えられます。煮た後はティーバッグを捨ててください。"
+  },
+  "de": {
+   "intro": "Chole Bhature ist Punjabs liebstes Wohlfühlgericht. Pralle Kichererbsen köcheln in einer dunklen Teeblattbrühe mit geröstetem Kreuzkümmel, Koriander und Amchur, bis sie weich und tief aromatisch sind. Daneben kommen riesige goldene Bhature, die in heißem Öl wie Ballons aufblähen. Mit geschnittenen Zwiebeln und grünen Chilis servieren.",
+   "ing": [
+    "Getrocknete weiße Kichererbsen (Kabuli Chana) 2 Tassen (400g), über Nacht mit 0.5 tsp Natron eingeweicht",
+    "Schwarztee-Beutel 2 (mit den Kichererbsen gekocht für die authentische dunkle Amritsari-Farbe)",
+    "Allzweckmehl (Maida) 2.5 Tassen (350g), feiner Grieß (Sooji) 3 tbsp",
+    "Naturjoghurt (Dahi) 0.33 Tasse, Backpulver 1 tsp, Zucker 1 tsp, Salz 1 tsp",
+    "Zwiebeln 2 große fein gehackt, frische Ingwer-Knoblauch-Paste 2 tbsp",
+    "Frisches Tomatenpüree 1 Tasse",
+    "Chole Masala Pulver 2 tbsp, geröstetes Kreuzkümmelpulver 1 tsp, Amchur (Trockenmango-Pulver) 1 tsp, Kasuri Methi 1 tbsp",
+    "Ganze Gewürze: 2 Lorbeerblätter, 1 schwarzer Kardamom, 4 Nelken, 1 Zimtstange",
+    "Ghee oder Senföl 4 tbsp, Speiseöl zum Frittieren",
+    "Garnitur: Ingwer in Julienne, aufgeschlitzte grüne Chilis, Sirka Pyaz (eingelegte Zwiebeln), frischer Koriander"
+   ],
+   "steps": [
+    "Kochen Sie die eingeweichten Kichererbsen in einem Schnellkochtopf mit 4 Tassen Wasser, 2 Teebeuteln, ganzen Gewürzen und Salz 5 bis 6 Pfiffe, bis sie vollständig zart und weich sind. Werfen Sie die Teebeutel weg.",
+    "Für den Bhatura-Teig: Mehl, Grieß, Joghurt, Backpulver, Zucker, Salz und 1 tbsp Öl mischen. Mit warmem Wasser zu einem weichen, elastischen Teig kneten, mit einem feuchten Tuch abdecken und 2 Stunden ruhen lassen.",
+    "Erhitzen Sie Ghee in einer Pfanne und braten Sie die gehackten Zwiebeln goldbraun an. Fügen Sie die Ingwer-Knoblauch-Paste hinzu und kochen Sie, bis der rohe Geruch verschwindet.",
+    "Rühren Sie das Tomatenpüree, Chole Masala, gerösteten Kreuzkümmel und Amchur ein. Kochen, bis duftendes Öl aus der Masala austritt.",
+    "Fügen Sie die gekochten dunklen Kichererbsen zusammen mit ihrer Kochbrühe hinzu. Zerdrücken Sie ein paar Löffel am Topf, um der Sauce Körper zu geben, dann 20 Minuten bei niedriger Hitze köcheln lassen.",
+    "Vollenden Sie die Chole mit Kasuri Methi und einem heißen Ghee-Tadka aus Ingwer in Julienne und aufgeschlitzten grünen Chilis.",
+    "Rollen Sie Portionen des geruhten Teigs zu Ovalen und frittieren Sie sie in rauchend heißem Öl, wobei Sie sanft mit einem Schaumlöffel drücken, bis sie zu goldenen, aufgeblähten Bhature aufblähen.",
+    "Servieren Sie die dampfend heißen Bhature sofort mit den gewürzten Amritsari Chole, eingelegten Zwiebeln und Zitronenspalten."
+   ],
+   "faq": [
+    [
+     "Warum sind Amritsari Chole dunkel in der Farbe?",
+     "Authentische Amritsari Chole werden mit Schwarztee-Beuteln oder getrockneter indischer Stachelbeere (Amla) im Schnellkochtopf gekocht. Das gibt ihnen die erdige dunkle Farbe, ohne Bitterkeit."
+    ],
+    [
+     "Wie lasse ich Bhature zu goldenen Ballons aufblähen?",
+     "Das Öl muss rauchend heiß sein. Lassen Sie die ausgerollte Bhatura hineingleiten und drücken Sie sofort sanft mit der Rückseite eines Schaumlöffels. Der Dampfdruck bläht sie sofort auf."
+    ],
+    [
+     "Kann ich Bhatura-Teig ohne Hefe machen?",
+     "Ja! Traditioneller Bhatura-Teig verwendet Backpulver, eine Prise Natron und frischen Naturjoghurt (Dahi). Er fermentiert natürlich, wenn er 2 Stunden ruht."
+    ],
+    [
+     "Warum wird Grieß (Sooji) zum Bhatura-Teig gegeben?",
+     "Ein paar Esslöffel feiner Grieß im Mehl geben den Bhature eine zarte Knusprigkeit. Es hält sie länger aufgebläht, statt sofort zusammenzufallen."
+    ],
+    [
+     "Was kann ich für Chole Masala Pulver ersetzen?",
+     "Mischen Sie gerösteten gemahlenen Kreuzkümmel, Korianderpulver, Amchur (Trockenmango-Pulver), Anardana (Granatapfelsamen-Pulver), schwarzes Salz und Garam Masala."
+    ],
+    [
+     "Wie lange können gekochte Amritsari Chole aufbewahrt werden?",
+     "Gekochte Chole schmecken am nächsten Tag reicher, sobald die Kichererbsen die Gewürze aufgenommen haben. Bewahren Sie sie in einem luftdichten Behälter im Kühlschrank bis zu 4 Tage auf oder frieren Sie sie 2 Monate ein."
+    ]
+   ],
+   "notes": [
+    "Braten Sie Zwiebeln langsam, bis sie gleichmäßig haselnussgolden sind; ungleichmäßig verkohlte Zwiebeln machen die Curry-Sauce bitter.",
+    "Bhunai (das Anbraten der Masala, bis sich das Öl trennt) ist der nicht verhandelbare Schritt, der wahre Tiefe entwickelt und die rohe Schärfe der Gewürze mildert.",
+    "Verwenden Sie Fleischstücke mit Knochen für Saucen, da Mark und Gelatine einen reichen, seidigen Körper ergeben, den knochenloses Fleisch nicht hat."
+   ],
+   "mistakes": [
+    "Kaltes Leitungswasser zum köchelnden Curry geben; verwenden Sie immer warmes oder kochendes Wasser, um die Kochtemperatur stabil zu halten.",
+    "Zartes geschmortes Fleisch gegen Ende zu viel umrühren, was gekochte Stücke in der Sauce zerreißt."
+   ],
+   "variations": [
+    "Extra samtig: Rühren Sie 2 tbsp schwere Sahne oder Cashewpaste während der letzten 5 Minuten des Köchelns in die Sauce.",
+    "Schärfe anpassen: Ganze grüne Chilis aufschlitzen für duftendes Aroma, ohne die scharfe Hitze zu erhöhen."
+   ],
+   "storage": "Currys schmecken am nächsten Tag noch besser, da die Gewürze in die Sauce einziehen. Luftdicht bis zu 4 Tage im Kühlschrank aufbewahren. Langsam in einem abgedeckten Topf bei mittlerer bis niedriger Hitze mit einem Spritzer heißem Wasser aufwärmen.",
+   "tip": "Das Kochen der Kichererbsen mit Schwarztee-Beuteln gibt Amritsari Chole ihre charakteristische dunkle Farbe und erdigen Geschmack. Werfen Sie die Teebeutel nach dem Kochen weg."
+  },
+  "tr": {
+   "intro": "Chole Bhature, Pencap'ın en sevdiği rahatlatıcı yemeğidir. Dolgun nohutlar, kavrulmuş kimyon, kişniş ve amchur ile koyu çay yaprağı suyunda yumuşak ve derin lezzetli olana kadar pişer. Yanında sıcak yağda balon gibi şişen dev altın bhature gelir. Dilimlenmiş soğan ve yeşil biberle servis edin.",
+   "ing": [
+    "Kuru beyaz nohut (Kabuli Chana) 2 su bardağı (400g), 0.5 tsp kabartma tozu ile gece boyunca ıslatılmış",
+    "Siyah çay poşeti 2 (otantik koyu Amritsari rengi için nohutlarla kaynatılmış)",
+    "Çok amaçlı un (Maida) 2.5 su bardağı (350g), ince irmik (Sooji) 3 tbsp",
+    "Sade yoğurt (dahi) 0.33 su bardağı, kabartma tozu 1 tsp, şeker 1 tsp, tuz 1 tsp",
+    "Soğan 2 büyük ince doğranmış, taze zencefil-sarımsak ezmesi 2 tbsp",
+    "Taze domates püresi 1 su bardağı",
+    "Chole Masala tozu 2 tbsp, kavrulmuş kimyon tozu 1 tsp, amchur (kuru mango tozu) 1 tsp, kasuri methi 1 tbsp",
+    "Bütün baharatlar: 2 defne yaprağı, 1 siyah kakule, 4 karanfil, 1 tarçın çubuğu",
+    "Ghee veya hardal yağı 4 tbsp, kızartma için yemeklik yağ",
+    "Süsleme: Julienne zencefil, yarılmış yeşil biber, sirka pyaz (turşu soğan), taze kişniş"
+   ],
+   "steps": [
+    "Islatılmış nohutları düdüklü tencerede 4 su bardağı su, 2 çay poşeti, bütün baharatlar ve tuz ile 5 ila 6 düdük, tamamen yumuşak olana kadar kaynatın. Çay poşetlerini atın.",
+    "Bhatura hamuru için: unu, irmiği, yoğurdu, kabartma tozunu, şekeri, tuzu ve 1 tbsp yağı karıştırın. Ilık su ile yumuşak, elastik bir hamur yoğurun, nemli bir bezle örtün ve 2 saat dinlendirin.",
+    "Bir tavada ghee ısıtın ve doğranmış soğanları altın kahverengi olana kadar kavurun. Zencefil-sarımsak ezmesini ekleyin ve çiğ koku gidene kadar pişirin.",
+    "Domates püresini, chole masalayı, kavrulmuş kimyonu ve amchuru karıştırın. Masaladan kokulu yağ çıkana kadar pişirin.",
+    "Kaynatılmış koyu nohutları pişirme sularıyla birlikte ekleyin. Sosa gövde vermek için birkaç kaşığı tencereye bastırarak ezin, sonra düşük ateşte 20 dakika pişirin.",
+    "Chole'yi kasuri methi ve julienne zencefil ile yarılmış yeşil biberden sıcak bir ghee tadkası ile bitirin.",
+    "Dinlenmiş hamurun parçalarını oval şeklinde açın ve dumanlı sıcak yağda kızartın, altın, kabarık bhature haline şişene kadar delikli bir kaşıkla nazikçe bastırın.",
+    "Buğulu sıcak bhature'yi hemen baharatlı Amritsari chole, turşu soğan ve limon dilimleriyle servis edin."
+   ],
+   "faq": [
+    [
+     "Amritsari chole neden koyu renklidir?",
+     "Otantik Amritsari chole, düdüklü tencerede siyah çay poşetleri veya kurutulmuş Hint bektaşi üzümü (amla) ile kaynatılır. Bu onlara acılık olmadan topraksı koyu rengi verir."
+    ],
+    [
+     "Bhature'yi altın balonlar halinde nasıl şişiririm?",
+     "Yağ dumanlı sıcak olmalıdır. Açılmış bhatura'yı kaydırın ve hemen delikli bir kaşığın arkasıyla nazikçe bastırın. Buhar basıncı onu anında şişirir."
+    ],
+    [
+     "Mayasız bhatura hamuru yapabilir miyim?",
+     "Evet! Geleneksel bhatura hamuru kabartma tozu, bir tutam kabartma tozu ve taze sade yoğurt (dahi) kullanır. 2 saat dinlendiğinde doğal olarak fermente olur."
+    ],
+    [
+     "Bhatura hamuruna neden irmik (sooji) eklenir?",
+     "Undaki birkaç yemek kaşığı ince irmik, bhature'ye narin bir çıtırlık verir. Hemen sönmek yerine daha uzun süre şişkin kalmalarını sağlar."
+    ],
+    [
+     "Chole masala tozu yerine ne kullanabilirim?",
+     "Kavrulmuş öğütülmüş kimyon, kişniş tozu, amchur (kuru mango tozu), anardana (nar çekirdeği tozu), siyah tuz ve garam masala karıştırın."
+    ],
+    [
+     "Pişmiş Amritsari chole ne kadar süre saklanabilir?",
+     "Pişmiş chole, nohutlar baharatları emdikten sonra ertesi gün daha zengin tat verir. Hava geçirmez bir kapta buzdolabında 4 güne kadar saklayın veya 2 ay dondurun."
+    ]
+   ],
+   "notes": [
+    "Soğanları eşit şekilde fındık altın rengi olana kadar yavaşça kavurun; eşit olmayan şekilde yanmış soğanlar köri sosunu acılaştırır.",
+    "Bhunai (masalayı yağ ayrılana kadar kavurmak), gerçek derinliği geliştiren ve çiğ baharat keskinliğini yumuşatan pazarlık edilemez adımdır.",
+    "Soslar için kemikli et parçaları kullanın çünkü ilik ve jelatin, kemiksiz etin sahip olmadığı zengin, ipeksi bir gövde verir."
+   ],
+   "mistakes": [
+    "Kaynayan köriye soğuk musluk suyu eklemek; pişirme sıcaklığını sabit tutmak için her zaman ılık veya kaynar su kullanın.",
+    "Sonuna doğru yumuşak pişmiş eti aşırı karıştırmak, bu da pişmiş parçaları sosta parçalar."
+   ],
+   "variations": [
+    "Ekstra kadifemsi: Pişirmenin son 5 dakikasında sosa 2 tbsp ağır krema veya kaju ezmesi çırpın.",
+    "Baharatı ayarlayın: Keskin ateşi yükseltmeden kokulu aroma için bütün yeşil biberleri yarın."
+   ],
+   "storage": "Köriler ertesi gün daha da lezzetli olur çünkü baharatlar sosa nüfuz eder. Hava geçirmez şekilde 4 güne kadar buzdolabında saklayın. Orta-düşük ateşte kapaklı bir tencerede sıcak su sıçratmasıyla yavaşça ısıtın.",
+   "tip": "Nohutları siyah çay poşetleriyle kaynatmak, Amritsari chole'ye karakteristik koyu rengini ve topraksı lezzetini verir. Kaynattıktan sonra çay poşetlerini atın."
+  },
+  "bn": {
+   "intro": "Chole Bhature হল পাঞ্জাবের প্রিয় আরামদায়ক খাবার। মোটা ছোলা ভাজা জিরা, ধনে এবং আমচুরের সাথে গাঢ় চা-পাতার ঝোলে নরম এবং গভীর স্বাদযুক্ত হওয়া পর্যন্ত সিদ্ধ হয়। পাশে আসে বিশাল সোনালী ভাটুরে যা গরম তেলে বেলুনের মতো ফুলে ওঠে। কাটা পেঁয়াজ এবং সবুজ মরিচের সাথে পরিবেশন করুন।",
+   "ing": [
+    "শুকনো সাদা ছোলা (কাবুলী চানা) 2 কাপ (400g), 0.5 tsp বেকিং সোডা দিয়ে সারারাত ভিজিয়ে রাখা",
+    "কালো চায়ের ব্যাগ 2 (খাঁটি গাঢ় অমৃতসরী রঙের জন্য ছোলার সাথে সিদ্ধ করা)",
+    "সর্ব-উদ্দেশ্য ময়দা (ময়দা) 2.5 কাপ (350g), সূক্ষ্ম সুজি 3 tbsp",
+    "সাদা দই 0.33 কাপ, বেকিং পাউডার 1 tsp, চিনি 1 tsp, লবণ 1 tsp",
+    "পেঁয়াজ 2 বড় মিহি করে কাটা, তাজা আদা-রসুনের পেস্ট 2 tbsp",
+    "তাজা টমেটো পিউরি 1 কাপ",
+    "ছোলে মসলা পাউডার 2 tbsp, ভাজা জিরা পাউডার 1 tsp, আমচুর (শুকনো আমের পাউডার) 1 tsp, কাসুরি মেথি 1 tbsp",
+    "আস্ত মসলা: 2 তেজপাতা, 1 বড় এলাচ, 4 লবঙ্গ, 1 দারুচিনির কাঠি",
+    "ঘি বা সরিষার তেল 4 tbsp, ভাজার জন্য রান্নার তেল",
+    "সাজসজ্জা: আদার কুচি, চিরা সবুজ মরিচ, সিরকা পিয়াজ (আচার করা পেঁয়াজ), তাজা ধনে"
+   ],
+   "steps": [
+    "ভিজানো ছোলা প্রেসার কুকারে 4 কাপ পানি, 2 চায়ের ব্যাগ, আস্ত মসলা এবং লবণ দিয়ে 5 থেকে 6 সিটি পর্যন্ত সিদ্ধ করুন, যতক্ষণ না সম্পূর্ণ নরম হয়। চায়ের ব্যাগ ফেলে দিন।",
+    "ভাটুরার ময়দার জন্য: ময়দা, সুজি, দই, বেকিং পাউডার, চিনি, লবণ এবং 1 tbsp তেল মেশান। গরম পানি দিয়ে নরম, স্থিতিস্থাপক ময়দা মাখুন, ভেজা কাপড় দিয়ে ঢেকে 2 ঘণ্টা বিশ্রাম দিন।",
+    "একটি প্যানে ঘি গরম করুন এবং কাটা পেঁয়াজ সোনালী বাদামী হওয়া পর্যন্ত ভাজুন। আদা-রসুনের পেস্ট যোগ করুন এবং কাঁচা গন্ধ যাওয়া পর্যন্ত রান্না করুন।",
+    "টমেটো পিউরি, ছোলে মসলা, ভাজা জিরা এবং আমচুর মেশান। মসলা থেকে সুগন্ধি তেল বের না হওয়া পর্যন্ত রান্না করুন।",
+    "সিদ্ধ গাঢ় ছোলা তাদের রান্নার ঝোলসহ যোগ করুন। গ্রেভিকে ঘনত্ব দিতে কয়েক চামচ পাত্রের গায়ে ম্যাশ করুন, তারপর কম আঁচে 20 মিনিট সিদ্ধ করুন।",
+    "ছোলেকে কাসুরি মেথি এবং আদার কুচি ও চিরা সবুজ মরিচের গরম ঘি তড়কা দিয়ে শেষ করুন।",
+    "বিশ্রাম নেওয়া ময়দার অংশগুলিকে ডিম্বাকৃতি করে বেলুন এবং ধোঁয়া ওঠা গরম তেলে ভাজুন, ছিদ্রযুক্ত চামচ দিয়ে আস্তে চাপ দিয়ে যতক্ষণ না সোনালী, ফোলা ভাটুরে হয়।",
+    "গরম ভাটুরে অবিলম্বে মসলাদার অমৃতসরী ছোলে, আচার করা পেঁয়াজ এবং লেবুর ফালি দিয়ে পরিবেশন করুন।"
+   ],
+   "faq": [
+    [
+     "অমৃতসরী ছোলে গাঢ় রঙের কেন?",
+     "খাঁটি অমৃতসরী ছোলে প্রেসার কুকারে কালো চায়ের ব্যাগ বা শুকনো আমলকী (আমলা) দিয়ে সিদ্ধ করা হয়। এটি তাদের কোনো তিতা ছাড়াই মাটির মতো গাঢ় রঙ দেয়।"
+    ],
+    [
+     "ভাটুরে সোনালী বেলুনের মতো ফোলাব কীভাবে?",
+     "তেল ধোঁয়া ওঠা গরম হতে হবে। বেলা ভাটুরে ঢুকিয়ে অবিলম্বে ছিদ্রযুক্ত চামচের পিছন দিয়ে আস্তে চাপ দিন। বাষ্পের চাপ এটিকে তাৎক্ষণিকভাবে বেলুন করে তোলে।"
+    ],
+    [
+     "আমি কি খামির ছাড়া ভাটুরার ময়দা বানাতে পারি?",
+     "হ্যাঁ! ঐতিহ্যবাহী ভাটুরার ময়দায় বেকিং পাউডার, এক চিমটি বেকিং সোডা এবং তাজা সাদা দই ব্যবহার করা হয়। 2 ঘণ্টা বিশ্রাম নিলে এটি স্বাভাবিকভাবে খামির ওঠে।"
+    ],
+    [
+     "ভাটুরার ময়দায় সুজি কেন যোগ করা হয়?",
+     "ময়দায় কয়েক টেবিল চামচ সূক্ষ্ম সুজি ভাটুরেকে সূক্ষ্ম মুচমুচে ভাব দেয়। এটি তাদের অবিলম্বে চুপসে যাওয়ার বদলে দীর্ঘ সময় ফোলা রাখে।"
+    ],
+    [
+     "ছোলে মসলা পাউডারের বদলে কী ব্যবহার করতে পারি?",
+     "ভাজা গুঁড়ো জিরা, ধনে পাউডার, আমচুর (শুকনো আমের পাউডার), অনারদানা (ডালিমের বীজের পাউডার), কালো লবণ এবং গরম মসলা মেশান।"
+    ],
+    [
+     "রান্না করা অমৃতসরী ছোলে কতক্ষণ রাখা যায়?",
+     "রান্না করা ছোলে পরের দিন আরও সমৃদ্ধ স্বাদ দেয়, যখন ছোলে মসলা শোষণ করে। বায়ুরোধী পাত্রে ফ্রিজে 4 দিন পর্যন্ত রাখুন, বা 2 মাসের জন্য হিমায়িত করুন।"
+    ]
+   ],
+   "notes": [
+    "পেঁয়াজ ধীরে ধীরে সমানভাবে হ্যাজেলনাট সোনালী হওয়া পর্যন্ত ভাজুন; অসমভাবে পোড়া পেঁয়াজ কারির গ্রেভিকে তিতা করে তোলে।",
+    "ভুনাই (তেল আলাদা না হওয়া পর্যন্ত মসলা ভাজা) হল অপরিহার্য ধাপ যা সত্যিকারের গভীরতা বিকাশ করে এবং কাঁচা মসলার ঝাঁঝ নরম করে।",
+    "গ্রেভির জন্য হাড়সহ মাংসের টুকরো ব্যবহার করুন কারণ মজ্জা এবং জেলাটিন সমৃদ্ধ, রেশমি ঘনত্ব দেয় যা হাড়ছাড়া মাংসে নেই।"
+   ],
+   "mistakes": [
+    "সিদ্ধ হওয়া কারিতে ঠান্ডা কলের পানি যোগ করা; রান্নার তাপমাত্রা স্থির রাখতে সর্বদা গরম বা ফুটন্ত পানি ব্যবহার করুন।",
+    "শেষের দিকে নরম সিদ্ধ মাংস অতিরিক্ত নাড়া, যা রান্না করা টুকরোগুলিকে সসে ছিন্নভিন্ন করে।"
+   ],
+   "variations": [
+    "অতিরিক্ত মখমলি: সিদ্ধ হওয়ার শেষ 5 মিনিটের মধ্যে গ্রেভিতে 2 tbsp ভারী ক্রিম বা কাজু পেস্ট মেশান।",
+    "মসলা সামঞ্জস্য করুন: তীক্ষ্ণ ঝাঁঝ না বাড়িয়ে সুগন্ধি ঘ্রাণের জন্য আস্ত সবুজ মরিচ চিরে দিন।"
+   ],
+   "storage": "কারি পরের দিন আরও ভালো লাগে কারণ মসলা গ্রেভিতে মিশে যায়। বায়ুরোধী করে 4 দিন পর্যন্ত ফ্রিজে রাখুন। মাঝারি-কম আঁচে ঢাকা পাত্রে গরম পানির ছিটে দিয়ে ধীরে ধীরে পুনরায় গরম করুন।",
+   "tip": "ছোলেকে কালো চায়ের ব্যাগ দিয়ে সিদ্ধ করা অমৃতসরী ছোলেকে তাদের বৈশিষ্ট্যপূর্ণ গাঢ় রঙ এবং মাটির স্বাদ দেয়। সিদ্ধ হওয়ার পর চায়ের ব্যাগ ফেলে দিন।"
+  }
+ },
+ "lang_new": {
+  "es": [
+   "Chole Bhature amritsari",
+   "Bhature esponjosos como globos acompañados de curry de garbanzos amritsari oscuro y especiado, cebollas encurtidas y chutney de menta.",
+   "Bhature dorados y esponjosos con auténtico curry de garbanzos chole amritsari punjabi oscuro y especiado"
+  ],
+  "fr": [
+   "Chole Bhature amritsari",
+   "Bhature gonflés comme des ballons accompagnés d'un curry de pois chiches amritsari sombre et épicé, d'oignons marinés et de chutney à la menthe.",
+   "Bhature dorés et gonflés avec un authentique curry de pois chiches chole amritsari pendjabi sombre et épicé"
+  ],
+  "ar": [
+   "تشولي بهاتوري أمritsari",
+   "بهاتوري منتفخة كالبالونات مع كاري حمص أمritsari داكن متبل وبصل مخلل وصلصة النعناع.",
+   "بهاتوري ذهبية منتفخة مع كاري حمص تشولي أمritsari بنجابي داكن متبل أصيل"
+  ],
+  "pt": [
+   "Chole Bhature amritsari",
+   "Bhature fofos como balões acompanhados de curry de grão-de-bico amritsari escuro e temperado, cebolas em conserva e chutney de hortelã.",
+   "Bhature dourados e fofos com autêntico curry de grão-de-bico chole amritsari punjabi escuro e temperado"
+  ],
+  "rus": [
+   "Амритсарское Чоле Бхатуре",
+   "Пухлые бхатуре-шарики в паре с тёмным пряным амритсарским карри из нута, маринованным луком и мятным чатни.",
+   "Пухлые золотистые бхатуре с подлинным тёмным пряным пенджабским амритсарским карри из нута чоле"
+  ],
+  "zh": [
+   "Amritsari Chole Bhature",
+   "蓬松的气球bhature配深色香料Amritsari鹰嘴豆咖喱、腌洋葱和薄荷酸辣酱。",
+   "蓬松金色的bhature配正宗深色香料旁遮普Amritsari chole鹰嘴豆咖喱"
+  ],
+  "ja": [
+   "Amritsari Chole Bhature",
+   "風船のように膨らんだ bhature に、濃いスパイスの効いたアムリトサルひよこ豆カレー、ピクルス玉ねぎ、ミントチャツネを添えて。",
+   "本格的な濃いスパイスの効いたパンジャーブのアムリトサル chole ひよこ豆カレーと一緒に、膨らんだ黄金色の bhature"
+  ],
+  "de": [
+   "Amritsari Chole Bhature",
+   "Aufgeblähte Ballon-Bhature gepaart mit dunklem, gewürztem Amritsari-Kichererbsencurry, eingelegten Zwiebeln und Minz-Chutney.",
+   "Aufgeblähte goldene Bhature mit authentischem dunklem, gewürztem Punjabi Amritsari Chole Kichererbsencurry"
+  ],
+  "tr": [
+   "Amritsari Chole Bhature",
+   "Balon gibi kabarık bhature, koyu baharatlı Amritsari nohut körisi, turşu soğan ve nane chutney ile eşleşir.",
+   "Otantik koyu baharatlı Pencap Amritsari chole nohut körisi ile kabarık altın bhature"
+  ],
+  "bn": [
+   "Amritsari Chole Bhature",
+   "বেলুনের মতো ফোলা ভাটুরে গাঢ় মসলাদার অমৃতসরী ছোলার কারি, আচার করা পেঁয়াজ এবং পুদিনা চাটনির সাথে।",
+   "খাঁটি গাঢ় মসলাদার পাঞ্জাবী অমৃতসরী ছোলে ছোলার কারির সাথে ফোলা সোনালী ভাটুরে"
+  ]
+ },
+ "lang_data": {
+  "hi": {
+   "name": "अमृतसरी छोले भटूरे",
+   "catLabel": "देसी खाना",
+   "diff": "मध्यम",
+   "servings": "4 लोगों के लिए",
+   "desc": "फूले हुए गुब्बारे भटूरे गहरे, मसालेदार अमृतसरी छोले की करी, अचार वाली प्याज़ और पुदीने की चटनी के साथ।",
+   "intro": "छोले भटूरे पंजाब का पसंदीदा आरामदायक खाना है। मोटे छोले भुने जीरे, धनिया और अमचूर के साथ गहरे चाय-पत्ती के शोरबे में नरम और गहरे स्वादिष्ट होने तक पकते हैं। साथ में आते हैं विशाल सुनहरे भटूरे जो गरम तेल में गुब्बारों की तरह फूल जाते हैं। कटी प्याज़ और हरी मिर्च के साथ परोसें।",
+   "ing": [
+    "सूखे सफ़ेद छोले (काबुली चना) 2 कप (400g), 0.5 tsp बेकिंग सोडा के साथ रात भर भिगोए हुए",
+    "काली चाय के बैग 2 (असली गहरे अमृतसरी रंग के लिए छोलों के साथ उबाले गए)",
+    "मैदा 2.5 कप (350g), बारीक सूजी 3 tbsp",
+    "सादा दही 0.33 कप, बेकिंग पाउडर 1 tsp, चीनी 1 tsp, नमक 1 tsp",
+    "प्याज़ 2 बड़ी बारीक कटी हुई, ताज़ा अदरक-लहसुन का पेस्ट 2 tbsp",
+    "ताज़ा टमाटर की प्यूरी 1 कप",
+    "छोले मसाला पाउडर 2 tbsp, भुना जीरा पाउडर 1 tsp, अमचूर (सूखा आम पाउडर) 1 tsp, कसूरी मेथी 1 tbsp",
+    "साबुत मसाले: 2 तेज पत्ते, 1 बड़ी इलायची, 4 लौंग, 1 दालचीनी की छड़ी",
+    "घी या सरसों का तेल 4 tbsp, तलने के लिए खाना पकाने का तेल",
+    "सजावट: अदरक की कतरनें, चीरी हुई हरी मिर्च, सिरका प्याज़ (अचार वाली प्याज़), ताज़ा धनिया"
+   ],
+   "steps": [
+    "भिगोए हुए छोलों को प्रेशर कुकर में 4 कप पानी, 2 चाय के बैग, साबुत मसाले और नमक के साथ 5 से 6 सीटी तक उबालें, जब तक पूरी तरह नरम न हो जाएं। चाय के बैग निकाल दें।",
+    "भटूरे के आटे के लिए: मैदा, सूजी, दही, बेकिंग पाउडर, चीनी, नमक और 1 tbsp तेल मिलाएं। गरम पानी से नरम, लोचदार आटा गूंथें, गीले कपड़े से ढकें और 2 घंटे आराम दें।",
+    "एक पैन में घी गरम करें और कटी प्याज़ को सुनहरा भूरा होने तक भूनें। अदरक-लहसुन का पेस्ट डालें और कच्ची गंध जाने तक पकाएं।",
+    "टमाटर की प्यूरी, छोले मसाला, भुना जीरा और अमचूर मिलाएं। मसाले से खुशबूदार तेल निकलने तक पकाएं।",
+    "उबले हुए गहरे छोले उनके पकाने के शोरबे के साथ डालें। ग्रेवी को गाढ़ापन देने के लिए कुछ चम्मच बर्तन के किनारे से मैश करें, फिर धीमी आंच पर 20 मिनट पकाएं।",
+    "छोलों को कसूरी मेथी और अदरक की कतरनों व चीरी हुई हरी मिर्च के गरम घी तड़के से समाप्त करें।",
+    "आराम दिए आटे के हिस्सों को अंडाकार बेलें और धुआं उठते गरम तेल में तलें, झिरझिरे चम्मच से हल्का दबाते हुए जब तक वे सुनहरे, फूले हुए भटूरे न बन जाएं।",
+    "गरमागरम भटूरे तुरंत मसालेदार अमृतसरी छोले, अचार वाली प्याज़ और नींबू की फाँकों के साथ परोसें।"
+   ],
+   "tip": "छोलों को काली चाय के बैग के साथ उबालने से अमृतसरी छोलों को उनका विशिष्ट गहरा रंग और मिट्टी जैसा स्वाद मिलता है। उबलने के बाद चाय के बैग निकाल दें।",
+   "alt": "फूले हुए सुनहरे भटूरे असली गहरी मसालेदार पंजाबी अमृतसरी छोले की करी के साथ"
+  },
+  "ru": {
+   "name": "Amritsari Chole Bhature",
+   "catLabel": "Desi Khane",
+   "diff": "Darmiyana",
+   "servings": "4 log",
+   "desc": "Phoole hue gubbora bhature gehre, masaledaar Amritsari chole ki curry, achar wali pyaz aur pudine ki chutney ke saath.",
+   "intro": "Chole Bhature Punjab ka pasandeeda aaramdeh khana hai. Motay chole bhune jeere, dhaniya aur amchur ke saath gehre chai-patti ke shorbe mein narm aur gehre zaiqedaar hone tak pakte hain. Saath mein aate hain baray sunehray bhature jo garam tel mein gubbaron ki tarah phool jate hain. Kati pyaz aur hari mirch ke saath parosen.",
+   "ing": [
+    "Sookhe safed chole (Kabuli Chana) 2 cup (400g), 0.5 tsp baking soda ke saath raat bhar bhigoye hue",
+    "Kaali chai ke bag 2 (asli gehre Amritsari rang ke liye cholon ke saath ubale gaye)",
+    "Maida 2.5 cup (350g), bareek sooji 3 tbsp",
+    "Saada dahi 0.33 cup, baking powder 1 tsp, cheeni 1 tsp, namak 1 tsp",
+    "Pyaz 2 bari bareek kati hui, taza adrak-lehsan ka paste 2 tbsp",
+    "Taza tamatar ki puree 1 cup",
+    "Chole Masala powder 2 tbsp, bhuna jeera powder 1 tsp, amchur (sookha aam powder) 1 tsp, kasuri methi 1 tbsp",
+    "Saabit masale: 2 tez patte, 1 bari elaichi, 4 laung, 1 dalchini ki chhari",
+    "Ghee ya sarson ka tel 4 tbsp, talne ke liye khana pakane ka tel",
+    "Sajawat: adrak ki katranen, cheeri hui hari mirch, sirka pyaz (achar wali pyaz), taza dhaniya"
+   ],
+   "steps": [
+    "Bhigoye hue cholon ko pressure cooker mein 4 cup pani, 2 chai ke bag, saabit masale aur namak ke saath 5 se 6 seeti tak ubalen, jab tak poori tarah narm na ho jayen. Chai ke bag nikaal den.",
+    "Bhature ke aate ke liye: maida, sooji, dahi, baking powder, cheeni, namak aur 1 tbsp tel milayen. Garam pani se narm, lachakdaar aata goondhen, geele kapde se dhaken aur 2 ghante aaram den.",
+    "Ek pan mein ghee garam karen aur kati pyaz ko sunehra bhoora hone tak bhunen. Adrak-lehsan ka paste daalen aur kacchhi boo jane tak pakayen.",
+    "Tamatar ki puree, chole masala, bhuna jeera aur amchur milayen. Masale se khushboodar tel nikalne tak pakayen.",
+    "Ubale hue gehre chole unke pakane ke shorbe ke saath daalen. Gravy ko garhapan dene ke liye kuch chammach bartan ke kinare se mash karen, phir halki aanch par 20 minutes pakayen.",
+    "Cholon ko kasuri methi aur adrak ki katranon wa cheeri hui hari mirch ke garam ghee tadke se khatam karen.",
+    "Aaram diye aate ke hisson ko andakar belen aur dhuaan uthte garam tel mein talen, jhirjhire chammach se halka dabate hue jab tak woh sunehray, phoole hue bhature na ban jayen.",
+    "Garma garam bhature foran masaledaar Amritsari chole, achar wali pyaz aur neembu ki phaankon ke saath parosen."
+   ],
+   "tip": "Cholon ko kaali chai ke bag ke saath ubalne se Amritsari cholon ko unka makhsoos gehra rang aur mitti jesa zaiqa milta hai. Ubalne ke baad chai ke bag nikaal den.",
+   "alt": "Phoole hue sunehray bhature asli gehri masaledaar Punjabi Amritsari chole ki curry ke saath"
+  }
+ }
+}

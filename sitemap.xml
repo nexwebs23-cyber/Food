@@ -547,6 +547,24 @@
     <loc>https://www.zaikaworlds.com/roman-urdu/recipe/yorkshire-pudding</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/roman-urdu/recipe/potatoes-dauphinoise</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/roman-urdu/recipe/puerto-rican-coquito</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/roman-urdu/recipe/italian-new-year-lentils</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/roman-urdu/recipe/beef-wellington</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/roman-urdu/recipe/german-gluhwein</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/roman-urdu/recipe/christmas-pavlova</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/roman-urdu/recipe/crispy-roast-potatoes</loc>
   </url>
   <url>
@@ -715,13 +733,25 @@
     <loc>https://www.zaikaworlds.com/roman-urdu/recipe/shami-kabab</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/roman-urdu/recipe/chicken-mandi</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/roman-urdu/recipe/butter-chicken</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/roman-urdu/recipe/falooda</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/roman-urdu/recipe/chicken-shawarma</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/roman-urdu/recipe/paneer-tikka</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/roman-urdu/recipe/dal-makhani</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/roman-urdu/recipe/chicken-resmi-kebab</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/roman-urdu/recipe/lahori-fried-fish</loc>
@@ -734,6 +764,9 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/roman-urdu/recipe/kashmiri-chai</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/roman-urdu/recipe/chicken-malai-boti</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/roman-urdu/recipe/fish-tikka</loc>
@@ -784,6 +817,9 @@
     <loc>https://www.zaikaworlds.com/roman-urdu/recipe/afghani-chicken-boti</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/roman-urdu/recipe/shahi-tukda-rabri-roll</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/roman-urdu/recipe/kashmiri-mutton-yakhni</loc>
   </url>
   <url>
@@ -794,6 +830,15 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/roman-urdu/recipe/italian-lasagna-bolognese</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/roman-urdu/recipe/balochi-sajji</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/roman-urdu/recipe/palak-paneer</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/roman-urdu/recipe/sindhi-biryani</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/roman-urdu/recipe/lebanese-shish-tawook</loc>
@@ -838,10 +883,19 @@
     <loc>https://www.zaikaworlds.com/roman-urdu/recipe/thai-basil-chicken</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/roman-urdu/recipe/amritsari-chole-bhature</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/roman-urdu/recipe/delhi-pani-puri</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/roman-urdu/recipe/japanese-miso-ramen</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/roman-urdu/recipe/spanish-seafood-paella</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/roman-urdu/recipe/classic-french-onion-soup</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/roman-urdu/recipe/korean-bibimbap</loc>
@@ -851,6 +905,24 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/hi/recipe/yorkshire-pudding</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/hi/recipe/potatoes-dauphinoise</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/hi/recipe/puerto-rican-coquito</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/hi/recipe/italian-new-year-lentils</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/hi/recipe/beef-wellington</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/hi/recipe/german-gluhwein</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/hi/recipe/christmas-pavlova</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/hi/recipe/crispy-roast-potatoes</loc>
@@ -1021,13 +1093,25 @@
     <loc>https://www.zaikaworlds.com/hi/recipe/shami-kabab</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/hi/recipe/chicken-mandi</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/hi/recipe/butter-chicken</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/hi/recipe/falooda</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/hi/recipe/chicken-shawarma</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/hi/recipe/paneer-tikka</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/hi/recipe/dal-makhani</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/hi/recipe/chicken-resmi-kebab</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/hi/recipe/lahori-fried-fish</loc>
@@ -1040,6 +1124,9 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/hi/recipe/kashmiri-chai</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/hi/recipe/chicken-malai-boti</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/hi/recipe/fish-tikka</loc>
@@ -1090,6 +1177,9 @@
     <loc>https://www.zaikaworlds.com/hi/recipe/afghani-chicken-boti</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/hi/recipe/shahi-tukda-rabri-roll</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/hi/recipe/kashmiri-mutton-yakhni</loc>
   </url>
   <url>
@@ -1100,6 +1190,15 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/hi/recipe/italian-lasagna-bolognese</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/hi/recipe/balochi-sajji</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/hi/recipe/palak-paneer</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/hi/recipe/sindhi-biryani</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/hi/recipe/lebanese-shish-tawook</loc>
@@ -1144,10 +1243,19 @@
     <loc>https://www.zaikaworlds.com/hi/recipe/thai-basil-chicken</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/hi/recipe/amritsari-chole-bhature</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/hi/recipe/delhi-pani-puri</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/hi/recipe/japanese-miso-ramen</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/hi/recipe/spanish-seafood-paella</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/hi/recipe/classic-french-onion-soup</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/hi/recipe/korean-bibimbap</loc>
@@ -1157,6 +1265,24 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/es/recipe/yorkshire-pudding</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/es/recipe/potatoes-dauphinoise</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/es/recipe/puerto-rican-coquito</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/es/recipe/italian-new-year-lentils</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/es/recipe/beef-wellington</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/es/recipe/german-gluhwein</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/es/recipe/christmas-pavlova</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/es/recipe/crispy-roast-potatoes</loc>
@@ -1327,13 +1453,25 @@
     <loc>https://www.zaikaworlds.com/es/recipe/shami-kabab</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/es/recipe/chicken-mandi</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/es/recipe/butter-chicken</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/es/recipe/falooda</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/es/recipe/chicken-shawarma</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/es/recipe/paneer-tikka</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/es/recipe/dal-makhani</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/es/recipe/chicken-resmi-kebab</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/es/recipe/lahori-fried-fish</loc>
@@ -1346,6 +1484,9 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/es/recipe/kashmiri-chai</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/es/recipe/chicken-malai-boti</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/es/recipe/fish-tikka</loc>
@@ -1396,6 +1537,9 @@
     <loc>https://www.zaikaworlds.com/es/recipe/afghani-chicken-boti</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/es/recipe/shahi-tukda-rabri-roll</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/es/recipe/kashmiri-mutton-yakhni</loc>
   </url>
   <url>
@@ -1406,6 +1550,15 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/es/recipe/italian-lasagna-bolognese</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/es/recipe/balochi-sajji</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/es/recipe/palak-paneer</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/es/recipe/sindhi-biryani</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/es/recipe/lebanese-shish-tawook</loc>
@@ -1450,10 +1603,19 @@
     <loc>https://www.zaikaworlds.com/es/recipe/thai-basil-chicken</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/es/recipe/amritsari-chole-bhature</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/es/recipe/delhi-pani-puri</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/es/recipe/japanese-miso-ramen</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/es/recipe/spanish-seafood-paella</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/es/recipe/classic-french-onion-soup</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/es/recipe/korean-bibimbap</loc>
@@ -1463,6 +1625,24 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/fr/recipe/yorkshire-pudding</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/fr/recipe/potatoes-dauphinoise</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/fr/recipe/puerto-rican-coquito</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/fr/recipe/italian-new-year-lentils</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/fr/recipe/beef-wellington</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/fr/recipe/german-gluhwein</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/fr/recipe/christmas-pavlova</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/fr/recipe/crispy-roast-potatoes</loc>
@@ -1633,13 +1813,25 @@
     <loc>https://www.zaikaworlds.com/fr/recipe/shami-kabab</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/fr/recipe/chicken-mandi</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/fr/recipe/butter-chicken</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/fr/recipe/falooda</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/fr/recipe/chicken-shawarma</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/fr/recipe/paneer-tikka</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/fr/recipe/dal-makhani</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/fr/recipe/chicken-resmi-kebab</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/fr/recipe/lahori-fried-fish</loc>
@@ -1652,6 +1844,9 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/fr/recipe/kashmiri-chai</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/fr/recipe/chicken-malai-boti</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/fr/recipe/fish-tikka</loc>
@@ -1702,6 +1897,9 @@
     <loc>https://www.zaikaworlds.com/fr/recipe/afghani-chicken-boti</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/fr/recipe/shahi-tukda-rabri-roll</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/fr/recipe/kashmiri-mutton-yakhni</loc>
   </url>
   <url>
@@ -1712,6 +1910,15 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/fr/recipe/italian-lasagna-bolognese</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/fr/recipe/balochi-sajji</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/fr/recipe/palak-paneer</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/fr/recipe/sindhi-biryani</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/fr/recipe/lebanese-shish-tawook</loc>
@@ -1756,10 +1963,19 @@
     <loc>https://www.zaikaworlds.com/fr/recipe/thai-basil-chicken</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/fr/recipe/amritsari-chole-bhature</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/fr/recipe/delhi-pani-puri</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/fr/recipe/japanese-miso-ramen</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/fr/recipe/spanish-seafood-paella</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/fr/recipe/classic-french-onion-soup</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/fr/recipe/korean-bibimbap</loc>
@@ -1769,6 +1985,24 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ar/recipe/yorkshire-pudding</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ar/recipe/potatoes-dauphinoise</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ar/recipe/puerto-rican-coquito</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ar/recipe/italian-new-year-lentils</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ar/recipe/beef-wellington</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ar/recipe/german-gluhwein</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ar/recipe/christmas-pavlova</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ar/recipe/crispy-roast-potatoes</loc>
@@ -1939,13 +2173,25 @@
     <loc>https://www.zaikaworlds.com/ar/recipe/shami-kabab</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/ar/recipe/chicken-mandi</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ar/recipe/butter-chicken</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/ar/recipe/falooda</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ar/recipe/chicken-shawarma</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ar/recipe/paneer-tikka</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ar/recipe/dal-makhani</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ar/recipe/chicken-resmi-kebab</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ar/recipe/lahori-fried-fish</loc>
@@ -1958,6 +2204,9 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ar/recipe/kashmiri-chai</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ar/recipe/chicken-malai-boti</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ar/recipe/fish-tikka</loc>
@@ -2008,6 +2257,9 @@
     <loc>https://www.zaikaworlds.com/ar/recipe/afghani-chicken-boti</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/ar/recipe/shahi-tukda-rabri-roll</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/ar/recipe/kashmiri-mutton-yakhni</loc>
   </url>
   <url>
@@ -2018,6 +2270,15 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ar/recipe/italian-lasagna-bolognese</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ar/recipe/balochi-sajji</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ar/recipe/palak-paneer</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ar/recipe/sindhi-biryani</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ar/recipe/lebanese-shish-tawook</loc>
@@ -2062,10 +2323,19 @@
     <loc>https://www.zaikaworlds.com/ar/recipe/thai-basil-chicken</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/ar/recipe/amritsari-chole-bhature</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/ar/recipe/delhi-pani-puri</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ar/recipe/japanese-miso-ramen</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ar/recipe/spanish-seafood-paella</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ar/recipe/classic-french-onion-soup</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ar/recipe/korean-bibimbap</loc>
@@ -2075,6 +2345,24 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/pt/recipe/yorkshire-pudding</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/pt/recipe/potatoes-dauphinoise</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/pt/recipe/puerto-rican-coquito</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/pt/recipe/italian-new-year-lentils</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/pt/recipe/beef-wellington</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/pt/recipe/german-gluhwein</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/pt/recipe/christmas-pavlova</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/pt/recipe/crispy-roast-potatoes</loc>
@@ -2245,13 +2533,25 @@
     <loc>https://www.zaikaworlds.com/pt/recipe/shami-kabab</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/pt/recipe/chicken-mandi</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/pt/recipe/butter-chicken</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/pt/recipe/falooda</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/pt/recipe/chicken-shawarma</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/pt/recipe/paneer-tikka</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/pt/recipe/dal-makhani</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/pt/recipe/chicken-resmi-kebab</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/pt/recipe/lahori-fried-fish</loc>
@@ -2264,6 +2564,9 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/pt/recipe/kashmiri-chai</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/pt/recipe/chicken-malai-boti</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/pt/recipe/fish-tikka</loc>
@@ -2314,6 +2617,9 @@
     <loc>https://www.zaikaworlds.com/pt/recipe/afghani-chicken-boti</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/pt/recipe/shahi-tukda-rabri-roll</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/pt/recipe/kashmiri-mutton-yakhni</loc>
   </url>
   <url>
@@ -2324,6 +2630,15 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/pt/recipe/italian-lasagna-bolognese</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/pt/recipe/balochi-sajji</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/pt/recipe/palak-paneer</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/pt/recipe/sindhi-biryani</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/pt/recipe/lebanese-shish-tawook</loc>
@@ -2368,10 +2683,19 @@
     <loc>https://www.zaikaworlds.com/pt/recipe/thai-basil-chicken</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/pt/recipe/amritsari-chole-bhature</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/pt/recipe/delhi-pani-puri</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/pt/recipe/japanese-miso-ramen</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/pt/recipe/spanish-seafood-paella</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/pt/recipe/classic-french-onion-soup</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/pt/recipe/korean-bibimbap</loc>
@@ -2381,6 +2705,24 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ru/recipe/yorkshire-pudding</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ru/recipe/potatoes-dauphinoise</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ru/recipe/puerto-rican-coquito</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ru/recipe/italian-new-year-lentils</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ru/recipe/beef-wellington</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ru/recipe/german-gluhwein</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ru/recipe/christmas-pavlova</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ru/recipe/crispy-roast-potatoes</loc>
@@ -2551,13 +2893,25 @@
     <loc>https://www.zaikaworlds.com/ru/recipe/shami-kabab</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/ru/recipe/chicken-mandi</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ru/recipe/butter-chicken</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/ru/recipe/falooda</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ru/recipe/chicken-shawarma</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ru/recipe/paneer-tikka</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ru/recipe/dal-makhani</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ru/recipe/chicken-resmi-kebab</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ru/recipe/lahori-fried-fish</loc>
@@ -2570,6 +2924,9 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ru/recipe/kashmiri-chai</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ru/recipe/chicken-malai-boti</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ru/recipe/fish-tikka</loc>
@@ -2620,6 +2977,9 @@
     <loc>https://www.zaikaworlds.com/ru/recipe/afghani-chicken-boti</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/ru/recipe/shahi-tukda-rabri-roll</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/ru/recipe/kashmiri-mutton-yakhni</loc>
   </url>
   <url>
@@ -2630,6 +2990,15 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ru/recipe/italian-lasagna-bolognese</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ru/recipe/balochi-sajji</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ru/recipe/palak-paneer</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ru/recipe/sindhi-biryani</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ru/recipe/lebanese-shish-tawook</loc>
@@ -2674,10 +3043,19 @@
     <loc>https://www.zaikaworlds.com/ru/recipe/thai-basil-chicken</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/ru/recipe/amritsari-chole-bhature</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/ru/recipe/delhi-pani-puri</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ru/recipe/japanese-miso-ramen</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ru/recipe/spanish-seafood-paella</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ru/recipe/classic-french-onion-soup</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ru/recipe/korean-bibimbap</loc>
@@ -2687,6 +3065,24 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/zh/recipe/yorkshire-pudding</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/zh/recipe/potatoes-dauphinoise</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/zh/recipe/puerto-rican-coquito</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/zh/recipe/italian-new-year-lentils</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/zh/recipe/beef-wellington</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/zh/recipe/german-gluhwein</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/zh/recipe/christmas-pavlova</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/zh/recipe/crispy-roast-potatoes</loc>
@@ -2857,13 +3253,25 @@
     <loc>https://www.zaikaworlds.com/zh/recipe/shami-kabab</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/zh/recipe/chicken-mandi</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/zh/recipe/butter-chicken</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/zh/recipe/falooda</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/zh/recipe/chicken-shawarma</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/zh/recipe/paneer-tikka</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/zh/recipe/dal-makhani</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/zh/recipe/chicken-resmi-kebab</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/zh/recipe/lahori-fried-fish</loc>
@@ -2876,6 +3284,9 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/zh/recipe/kashmiri-chai</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/zh/recipe/chicken-malai-boti</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/zh/recipe/fish-tikka</loc>
@@ -2926,6 +3337,9 @@
     <loc>https://www.zaikaworlds.com/zh/recipe/afghani-chicken-boti</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/zh/recipe/shahi-tukda-rabri-roll</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/zh/recipe/kashmiri-mutton-yakhni</loc>
   </url>
   <url>
@@ -2936,6 +3350,15 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/zh/recipe/italian-lasagna-bolognese</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/zh/recipe/balochi-sajji</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/zh/recipe/palak-paneer</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/zh/recipe/sindhi-biryani</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/zh/recipe/lebanese-shish-tawook</loc>
@@ -2980,10 +3403,19 @@
     <loc>https://www.zaikaworlds.com/zh/recipe/thai-basil-chicken</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/zh/recipe/amritsari-chole-bhature</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/zh/recipe/delhi-pani-puri</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/zh/recipe/japanese-miso-ramen</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/zh/recipe/spanish-seafood-paella</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/zh/recipe/classic-french-onion-soup</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/zh/recipe/korean-bibimbap</loc>
@@ -2993,6 +3425,24 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ja/recipe/yorkshire-pudding</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ja/recipe/potatoes-dauphinoise</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ja/recipe/puerto-rican-coquito</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ja/recipe/italian-new-year-lentils</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ja/recipe/beef-wellington</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ja/recipe/german-gluhwein</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ja/recipe/christmas-pavlova</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ja/recipe/crispy-roast-potatoes</loc>
@@ -3163,13 +3613,25 @@
     <loc>https://www.zaikaworlds.com/ja/recipe/shami-kabab</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/ja/recipe/chicken-mandi</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ja/recipe/butter-chicken</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/ja/recipe/falooda</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ja/recipe/chicken-shawarma</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ja/recipe/paneer-tikka</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ja/recipe/dal-makhani</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ja/recipe/chicken-resmi-kebab</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ja/recipe/lahori-fried-fish</loc>
@@ -3182,6 +3644,9 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ja/recipe/kashmiri-chai</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ja/recipe/chicken-malai-boti</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ja/recipe/fish-tikka</loc>
@@ -3232,6 +3697,9 @@
     <loc>https://www.zaikaworlds.com/ja/recipe/afghani-chicken-boti</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/ja/recipe/shahi-tukda-rabri-roll</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/ja/recipe/kashmiri-mutton-yakhni</loc>
   </url>
   <url>
@@ -3242,6 +3710,15 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ja/recipe/italian-lasagna-bolognese</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ja/recipe/balochi-sajji</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ja/recipe/palak-paneer</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ja/recipe/sindhi-biryani</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ja/recipe/lebanese-shish-tawook</loc>
@@ -3286,10 +3763,19 @@
     <loc>https://www.zaikaworlds.com/ja/recipe/thai-basil-chicken</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/ja/recipe/amritsari-chole-bhature</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/ja/recipe/delhi-pani-puri</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ja/recipe/japanese-miso-ramen</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ja/recipe/spanish-seafood-paella</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/ja/recipe/classic-french-onion-soup</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/ja/recipe/korean-bibimbap</loc>
@@ -3299,6 +3785,24 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/de/recipe/yorkshire-pudding</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/de/recipe/potatoes-dauphinoise</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/de/recipe/puerto-rican-coquito</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/de/recipe/italian-new-year-lentils</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/de/recipe/beef-wellington</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/de/recipe/german-gluhwein</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/de/recipe/christmas-pavlova</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/de/recipe/crispy-roast-potatoes</loc>
@@ -3469,13 +3973,25 @@
     <loc>https://www.zaikaworlds.com/de/recipe/shami-kabab</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/de/recipe/chicken-mandi</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/de/recipe/butter-chicken</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/de/recipe/falooda</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/de/recipe/chicken-shawarma</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/de/recipe/paneer-tikka</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/de/recipe/dal-makhani</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/de/recipe/chicken-resmi-kebab</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/de/recipe/lahori-fried-fish</loc>
@@ -3488,6 +4004,9 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/de/recipe/kashmiri-chai</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/de/recipe/chicken-malai-boti</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/de/recipe/fish-tikka</loc>
@@ -3538,6 +4057,9 @@
     <loc>https://www.zaikaworlds.com/de/recipe/afghani-chicken-boti</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/de/recipe/shahi-tukda-rabri-roll</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/de/recipe/kashmiri-mutton-yakhni</loc>
   </url>
   <url>
@@ -3548,6 +4070,15 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/de/recipe/italian-lasagna-bolognese</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/de/recipe/balochi-sajji</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/de/recipe/palak-paneer</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/de/recipe/sindhi-biryani</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/de/recipe/lebanese-shish-tawook</loc>
@@ -3592,10 +4123,19 @@
     <loc>https://www.zaikaworlds.com/de/recipe/thai-basil-chicken</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/de/recipe/amritsari-chole-bhature</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/de/recipe/delhi-pani-puri</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/de/recipe/japanese-miso-ramen</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/de/recipe/spanish-seafood-paella</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/de/recipe/classic-french-onion-soup</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/de/recipe/korean-bibimbap</loc>
@@ -3605,6 +4145,24 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/tr/recipe/yorkshire-pudding</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/tr/recipe/potatoes-dauphinoise</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/tr/recipe/puerto-rican-coquito</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/tr/recipe/italian-new-year-lentils</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/tr/recipe/beef-wellington</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/tr/recipe/german-gluhwein</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/tr/recipe/christmas-pavlova</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/tr/recipe/crispy-roast-potatoes</loc>
@@ -3775,13 +4333,25 @@
     <loc>https://www.zaikaworlds.com/tr/recipe/shami-kabab</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/tr/recipe/chicken-mandi</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/tr/recipe/butter-chicken</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/tr/recipe/falooda</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/tr/recipe/chicken-shawarma</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/tr/recipe/paneer-tikka</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/tr/recipe/dal-makhani</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/tr/recipe/chicken-resmi-kebab</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/tr/recipe/lahori-fried-fish</loc>
@@ -3794,6 +4364,9 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/tr/recipe/kashmiri-chai</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/tr/recipe/chicken-malai-boti</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/tr/recipe/fish-tikka</loc>
@@ -3844,6 +4417,9 @@
     <loc>https://www.zaikaworlds.com/tr/recipe/afghani-chicken-boti</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/tr/recipe/shahi-tukda-rabri-roll</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/tr/recipe/kashmiri-mutton-yakhni</loc>
   </url>
   <url>
@@ -3854,6 +4430,15 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/tr/recipe/italian-lasagna-bolognese</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/tr/recipe/balochi-sajji</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/tr/recipe/palak-paneer</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/tr/recipe/sindhi-biryani</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/tr/recipe/lebanese-shish-tawook</loc>
@@ -3898,10 +4483,19 @@
     <loc>https://www.zaikaworlds.com/tr/recipe/thai-basil-chicken</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/tr/recipe/amritsari-chole-bhature</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/tr/recipe/delhi-pani-puri</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/tr/recipe/japanese-miso-ramen</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/tr/recipe/spanish-seafood-paella</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/tr/recipe/classic-french-onion-soup</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/tr/recipe/korean-bibimbap</loc>
@@ -3911,6 +4505,24 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/bn/recipe/yorkshire-pudding</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/bn/recipe/potatoes-dauphinoise</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/bn/recipe/puerto-rican-coquito</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/bn/recipe/italian-new-year-lentils</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/bn/recipe/beef-wellington</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/bn/recipe/german-gluhwein</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/bn/recipe/christmas-pavlova</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/bn/recipe/crispy-roast-potatoes</loc>
@@ -4081,13 +4693,25 @@
     <loc>https://www.zaikaworlds.com/bn/recipe/shami-kabab</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/bn/recipe/chicken-mandi</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/bn/recipe/butter-chicken</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/bn/recipe/falooda</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/bn/recipe/chicken-shawarma</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/bn/recipe/paneer-tikka</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/bn/recipe/dal-makhani</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/bn/recipe/chicken-resmi-kebab</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/bn/recipe/lahori-fried-fish</loc>
@@ -4100,6 +4724,9 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/bn/recipe/kashmiri-chai</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/bn/recipe/chicken-malai-boti</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/bn/recipe/fish-tikka</loc>
@@ -4150,6 +4777,9 @@
     <loc>https://www.zaikaworlds.com/bn/recipe/afghani-chicken-boti</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/bn/recipe/shahi-tukda-rabri-roll</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/bn/recipe/kashmiri-mutton-yakhni</loc>
   </url>
   <url>
@@ -4160,6 +4790,15 @@
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/bn/recipe/italian-lasagna-bolognese</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/bn/recipe/balochi-sajji</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/bn/recipe/palak-paneer</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/bn/recipe/sindhi-biryani</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/bn/recipe/lebanese-shish-tawook</loc>
@@ -4204,10 +4843,19 @@
     <loc>https://www.zaikaworlds.com/bn/recipe/thai-basil-chicken</loc>
   </url>
   <url>
+    <loc>https://www.zaikaworlds.com/bn/recipe/amritsari-chole-bhature</loc>
+  </url>
+  <url>
     <loc>https://www.zaikaworlds.com/bn/recipe/delhi-pani-puri</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/bn/recipe/japanese-miso-ramen</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/bn/recipe/spanish-seafood-paella</loc>
+  </url>
+  <url>
+    <loc>https://www.zaikaworlds.com/bn/recipe/classic-french-onion-soup</loc>
   </url>
   <url>
     <loc>https://www.zaikaworlds.com/bn/recipe/korean-bibimbap</loc>

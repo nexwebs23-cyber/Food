@@ -1,0 +1,917 @@
+{
+ "id": "palak-paneer",
+ "extra": {
+  "hi": {
+   "intro": "पालक पनीर उत्तर भारतीय शाकाहारी खाने का बेहतरीन उदाहरण है। पालक को जल्दी से ब्लांच किया जाता है ताकि उसका चमकीला पन्ना हरा रंग बना रहे, फिर उसे हरी मिर्च के साथ पीसकर नरम पनीर के टुकड़ों के साथ धीरे-धीरे पकाया जाता है। अंत में कसूरी मेथी, क्रीम और लहसुन का तड़का, और बस तैयार है।",
+   "ing": [
+    "ताज़ा पालक के पत्ते (पालक) साफ़ किए हुए 500g",
+    "ताज़ा पनीर टुकड़ों में कटा हुआ 250g",
+    "बारीक कटी प्याज़ 1 बड़ी",
+    "टमाटर की प्यूरी 0.5 कप",
+    "अदरक लहसुन का पेस्ट 1.5 tbsp",
+    "तड़के के लिए बारीक कटा ताज़ा लहसुन 1 tbsp",
+    "हरी मिर्च 2",
+    "ताज़ा क्रीम 2 tbsp",
+    "देसी घी 3 tbsp",
+    "कसूरी मेथी 1 tsp",
+    "नमक 1 tsp"
+   ],
+   "steps": [
+    "पालक के पत्तों और हरी मिर्च को उबलते पानी में ठीक 2 मिनट ब्लांच करें। फिर उन्हें तुरंत बर्फ़ जैसे ठंडे पानी में डाल दें ताकि हरा रंग चमकीला रहे।",
+    "अच्छी तरह छानकर पालक को मुलायम, रेशमी प्यूरी में पीस लें।",
+    "एक कड़ाही में 2 tbsp घी गरम करें। कटी प्याज़ को पारदर्शी होने तक भूनें, अदरक-लहसुन का पेस्ट और टमाटर की प्यूरी डालें और 5 मिनट पकाएं।",
+    "पालक की प्यूरी और नमक डालें। मध्यम-धीमी आंच पर 6 मिनट पकाएं। इसे पूरी तरह ढकें नहीं, वरना रंग फीका पड़ जाएगा।",
+    "धीरे से पनीर के टुकड़े और मसली हुई कसूरी मेथी डालें। 3 मिनट पकाएं।",
+    "एक छोटे तड़का पैन में, कटे लहसुन की कतरनों के साथ 1 tbsp घी सुनहरा होने तक गरम करें। गरमागरम तड़का पालक के ऊपर डालें।",
+    "ताज़ा क्रीम की एक घुमावदार धार से समाप्त करें और बटर नान या जीरा राइस के साथ परोसें।"
+   ],
+   "faq": [
+    [
+     "ढाबा स्टाइल पालक पनीर बनाने का राज़ क्या है?",
+     "सच कहूँ तो, यह धैर्य है। विधि और आराम के समय का पालन करें, ताज़ा सामग्री का उपयोग करें, और विधि में लिखे अनुसार पालक और पनीर के बीच संतुलन बनाए रखें।"
+    ],
+    [
+     "क्या मैं ढाबा स्टाइल पालक पनीर पहले से बना सकता हूँ या बचे हुए को जमा सकता हूँ?",
+     "हाँ। बचा हुआ खाना एयरटाइट डिब्बे में फ्रिज में 3 से 4 दिन तक रहता है। धीरे-धीरे, धीमी आंच पर या ओवन में दोबारा गरम करें ताकि बनावट सही रहे।"
+    ],
+    [
+     "क्या मैं ढाबा स्टाइल पालक पनीर में प्रोटीन डाल सकता हूँ या सब्ज़ियाँ बदल सकता हूँ?",
+     "बिल्कुल। यह एक बहुमुखी व्यंजन है। आप टोफू, पनीर, छोले या मौसमी सब्ज़ियाँ डाल सकते हैं और फिर भी असली मसाला आधार बरकरार रख सकते हैं।"
+    ],
+    [
+     "ढाबा स्टाइल पालक पनीर बनाते समय सबसे आम गलती कौन सी है जिससे बचना चाहिए?",
+     "जल्दबाज़ी। या तो आंच बहुत तेज़ होती है या आराम का चरण छूट जाता है। इसे सुझाए गए तापमान पर पकाएं और स्वादों को ठीक से घुलने-मिलने दें।"
+    ],
+    [
+     "ढाबा स्टाइल पालक पनीर के साथ कौन से व्यंजन या साइड सबसे अच्छे लगते हैं?",
+     "यह पारंपरिक क्षेत्रीय साइड्स, उबले चावल, रोटियों या ताज़ा सलाद के साथ बहुत अच्छा लगता है। कुछ भी जो भारीपन को थोड़ा काट दे।"
+    ],
+    [
+     "ढाबा स्टाइल पालक पनीर को दोबारा कैसे गरम करूँ ताकि यह सूखे नहीं?",
+     "इसे मध्यम-धीमी आंच पर थोड़े से पानी या शोरबे के छींटे के साथ धीरे-धीरे गरम करें, ढक्कन से ढककर ताकि भाप नमी वापस ले आए।"
+    ]
+   ],
+   "notes": [
+    "प्याज़ को धीरे-धीरे एक समान हेज़लनट सुनहरा होने तक भूनें; असमान रूप से जली प्याज़ करी की ग्रेवी को कड़वा बना देती है।",
+    "भुनाई (मसाले को तेल अलग होने तक भूनना) वह अनिवार्य चरण है जो असली गहराई विकसित करता है और कच्चे मसाले की तीखापन को नरम करता है।",
+    "ग्रेवी के लिए हड्डी वाले मांस के टुकड़े इस्तेमाल करें क्योंकि मज्जा और जिलेटिन समृद्ध, रेशमी गाढ़ापन देते हैं जो बिना हड्डी के मांस में नहीं होता।"
+   ],
+   "mistakes": [
+    "उबलती करी में ठंडा नल का पानी डालना; पकाने का तापमान स्थिर रखने के लिए हमेशा गरम या उबलता पानी इस्तेमाल करें।",
+    "अंत की ओर नाज़ुक पके हुए मांस को ज़्यादा चलाना, जिससे पके टुकड़े सॉस में बिखर जाते हैं।"
+   ],
+   "variations": [
+    "और ज़्यादा मखमली: पकने के अंतिम 5 मिनट के दौरान ग्रेवी में 2 tbsp भारी क्रीम या काजू का पेस्ट मिलाएं।",
+    "मसाला समायोजित करें: तेज़ तीखापन बढ़ाए बिना सुगंधित खुशबू के लिए साबुत हरी मिर्च को चीरा लगाएं।"
+   ],
+   "storage": "करी अगले दिन और भी स्वादिष्ट लगती है क्योंकि मसाले ग्रेवी में घुल जाते हैं। एयरटाइट करके 4 दिन तक फ्रिज में रखें। मध्यम-धीमी आंच पर ढके हुए बर्तन में गरम पानी के छींटे के साथ धीरे-धीरे दोबारा गरम करें।",
+   "tip": "वह बर्फ़ के पानी का स्नान मायने रखता है। यह पालक को पकना तुरंत रोक देता है, और इसी तरह आपको फीकी ग्रेवी के बजाय जीवंत, रेस्टोरेंट-स्टाइल हरी ग्रेवी मिलती है।"
+  },
+  "ru": {
+   "intro": "Palak Paneer North Indian vegetarian khane ki behtreen misaal hai. Palak ko jaldi se blanch kiya jata hai taake us ka chamkeela sabz rang barqarar rahe, phir use hari mirch ke saath pees kar narm paneer ke tukdon ke saath aahista pakaya jata hai. Aakhir mein kasuri methi, cream aur lehsan ka tadka, aur bas tayyar hai.",
+   "ing": [
+    "Taza palak ke patte (palak) saaf kiye hue 500g",
+    "Taza paneer tukdon mein kata hua 250g",
+    "Bareek kati pyaz 1 bari",
+    "Tamatar ki puree 0.5 cup",
+    "Adrak lehsan ka paste 1.5 tbsp",
+    "Tadke ke liye bareek kata taza lehsan 1 tbsp",
+    "Hari mirch 2",
+    "Taza cream 2 tbsp",
+    "Desi ghee 3 tbsp",
+    "Kasuri methi 1 tsp",
+    "Namak 1 tsp"
+   ],
+   "steps": [
+    "Palak ke patton aur hari mirch ko ubalte pani mein theek 2 minutes blanch karen. Phir unhen foran barf jese thande pani mein daal den taake sabz rang chamkeela rahe.",
+    "Achhi tarah chhan kar palak ko mulayam, reshmi puree mein pees len.",
+    "Ek karahi mein 2 tbsp ghee garam karen. Kati pyaz ko shaffaf hone tak bhunen, adrak-lehsan ka paste aur tamatar ki puree daalen aur 5 minutes pakayen.",
+    "Palak ki puree aur namak daalen. Darmiyani-halki aanch par 6 minutes pakayen. Ise poori tarah dhaken nahi warna rang pheeka par jayega.",
+    "Aahista se paneer ke tukde aur masli hui kasuri methi daalen. 3 minutes pakayen.",
+    "Ek chhote tadka pan mein, kate lehsan ki katranon ke saath 1 tbsp ghee sunehra hone tak garam karen. Garma garam tadka palak ke upar daalen.",
+    "Taza cream ki ek ghumao daar dhaar se khatam karen aur butter naan ya jeera rice ke saath parosen."
+   ],
+   "faq": [
+    [
+     "Dhaba Style Palak Paneer banane ka raaz kya hai?",
+     "Sach kahun to, ye sabr hai. Tareeqe aur aaram ke waqton ki pabandi karen, taza ajza istemal karen, aur tareeqe mein likhe mutabiq palak aur paneer ke darmiyan tawazun barqarar rakhen."
+    ],
+    [
+     "Kya main Dhaba Style Palak Paneer pehle se bana sakta hoon ya bache hue ko jama sakta hoon?",
+     "Ji haan. Bacha hua khana airtight dibbe mein fridge mein 3 se 4 din tak rehta hai. Aahista, halki aanch par ya oven mein dobara garam karen taake banawat sahi rahe."
+    ],
+    [
+     "Kya main Dhaba Style Palak Paneer mein protein daal sakta hoon ya sabziyan badal sakta hoon?",
+     "Bilkul. Ye ek kaseer-istemaal dish hai. Aap tofu, paneer, chole ya mausami sabziyan daal sakte hain aur phir bhi asli masala base barqarar rakh sakte hain."
+    ],
+    [
+     "Dhaba Style Palak Paneer banate waqt sab se aam ghalti konsi hai jis se bachna chahiye?",
+     "Jaldbaazi. Ya to aanch bohat tez hoti hai ya aaram ka marhala chhoot jata hai. Ise tajweez karda temperature par pakayen aur zaiqon ko theek se ghulne-milne den."
+    ],
+    [
+     "Dhaba Style Palak Paneer ke saath konse khane ya sides sab se achhe lagte hain?",
+     "Ye riwayati ilaqai sides, uble chawal, rotiyon ya taza salad ke saath bohat achha lagta hai. Kuch bhi jo bharipan ko thoda kaat de."
+    ],
+    [
+     "Dhaba Style Palak Paneer ko dobara kese garam karun taake ye sookhe nahi?",
+     "Ise darmiyani-halki aanch par thode se pani ya shorbe ke chheente ke saath aahista garam karen, dhakkan se dhak kar taake bhaap nami wapas le aaye."
+    ]
+   ],
+   "notes": [
+    "Pyaz ko aahista aahista ek jesa hazelnut sunehra hone tak bhunen; ghair barabar jali pyaz curry ki gravy ko karwa bana deti hai.",
+    "Bhunai (masale ko tel alag hone tak bhunna) woh lazmi marhala hai jo asli gehraai paida karta hai aur kacche masale ki teekhapan ko narm karta hai.",
+    "Gravy ke liye haddi wale gosht ke tukde istemal karen kyunke gudda aur gelatin bharpoor, reshmi garhapan dete hain jo bina haddi ke gosht mein nahi hota."
+   ],
+   "mistakes": [
+    "Ubalti curry mein thanda nalke ka pani daalna; pakane ka temperature mustaqil rakhne ke liye hamesha garam ya ubalta pani istemal karen.",
+    "Aakhir ki taraf nazuk pake hue gosht ko zyada chalana, jis se pake tukde sauce mein bikhar jate hain."
+   ],
+   "variations": [
+    "Aur zyada makhmali: pakne ke aakhri 5 minutes ke dauran gravy mein 2 tbsp heavy cream ya kaju ka paste milayen.",
+    "Masala adjust karen: tez teekhapan barhaye baghair khushboodar mehak ke liye saabit hari mirch ko cheera lagayen."
+   ],
+   "storage": "Curry agle din aur bhi mazedar lagti hai kyunke masale gravy mein ghul jate hain. Airtight karke 4 din tak fridge mein rakhen. Darmiyani-halki aanch par dhake hue bartan mein garam pani ke chheente ke saath aahista dobara garam karen.",
+   "tip": "Woh barf ke pani ka ghusl mayne rakhta hai. Ye palak ko pakna foran rok deta hai, aur isi tarah aapko pheeki gravy ki bajaye zinda, restaurant-style sabz gravy milti hai."
+  }
+ },
+ "extra_new": {
+  "es": {
+   "intro": "El Palak Paneer es la cocina vegetariana del norte de la India en su mejor versión. La espinaca se blanquea rápidamente para que conserve ese brillante color verde esmeralda, luego se tritura con chiles verdes y se cocina a fuego lento con suaves cubos de paneer. Un toque final de kasuri methi, crema y un tadka de ajo, y está listo.",
+   "ing": [
+    "Hojas de espinaca fresca (palak) limpias 500g",
+    "Paneer fresco cortado en cubos 250g",
+    "Cebolla finamente picada 1 grande",
+    "Puré de tomate 0.5 taza",
+    "Pasta de jengibre y ajo 1.5 tbsp",
+    "Ajo fresco finamente picado para el tadka 1 tbsp",
+    "Chiles verdes 2",
+    "Crema fresca 2 tbsp",
+    "Ghee desi 3 tbsp",
+    "Kasuri methi 1 tsp",
+    "Sal 1 tsp"
+   ],
+   "steps": [
+    "Blanquea las hojas de espinaca y los chiles verdes en agua hirviendo durante exactamente 2 minutos. Luego sumérgelos de inmediato en agua helada para que el verde se mantenga brillante.",
+    "Escurre bien y tritura la espinaca hasta obtener un puré suave y sedoso.",
+    "Calienta 2 tbsp de ghee en un kadai. Sofríe la cebolla picada hasta que esté translúcida, añade la pasta de jengibre y ajo y el puré de tomate, y cocina durante 5 minutos.",
+    "Vierte el puré de espinaca y la sal. Cocina a fuego medio-bajo durante 6 minutos. No lo tapes por completo o el color se apagará.",
+    "Añade con cuidado los cubos de paneer y la kasuri methi triturada. Cocina a fuego lento durante 3 minutos.",
+    "En una sartén pequeña para templar, calienta 1 tbsp de ghee con las láminas de ajo picado hasta que estén doradas. Vierte el tadka chisporroteante sobre la espinaca.",
+    "Termina con un remolino de crema fresca y sirve con naan con mantequilla o arroz jeera."
+   ],
+   "faq": [
+    [
+     "¿Cuál es el secreto para hacer el mejor Palak Paneer estilo dhaba?",
+     "Honestamente, es la paciencia. Sigue la técnica y los tiempos de reposo, usa ingredientes frescos y mantén el equilibrio entre la espinaca y el paneer tal como está escrito en el método."
+    ],
+    [
+     "¿Puedo preparar el Palak Paneer estilo dhaba con antelación o congelar las sobras?",
+     "Sí. Las sobras se conservan en un recipiente hermético en la nevera hasta 3 a 4 días. Recalienta con suavidad, a fuego bajo o en el horno, para que la textura se mantenga bien."
+    ],
+    [
+     "¿Puedo añadir proteína o personalizar las verduras en el Palak Paneer estilo dhaba?",
+     "Por supuesto. Es un plato versátil. Puedes añadir tofu, paneer, garbanzos o verduras de temporada y seguir manteniendo intacta la auténtica base de especias."
+    ],
+    [
+     "¿Cuál es el error más común que hay que evitar al cocinar Palak Paneer estilo dhaba?",
+     "Las prisas. O el fuego está demasiado alto o se salta el paso de reposo. Cocínalo a la temperatura recomendada y deja que los sabores se integren bien."
+    ],
+    [
+     "¿Qué platos o guarniciones combinan mejor con el Palak Paneer estilo dhaba?",
+     "Va de maravilla con guarniciones regionales tradicionales, arroz al vapor, panes planos o una ensalada fresca. Cualquier cosa que corte un poco la riqueza."
+    ],
+    [
+     "¿Cómo debo recalentar el Palak Paneer estilo dhaba para que no se seque?",
+     "Recaliéntalo suavemente a fuego medio-bajo con un pequeño chorro de agua o caldo, tapado con una tapa para que el vapor devuelva la humedad."
+    ]
+   ],
+   "notes": [
+    "Dora las cebollas lentamente hasta que estén uniformemente doradas color avellana; las cebollas quemadas de forma desigual vuelven amarga la salsa del curry.",
+    "El bhunai (sofreír la masala hasta que el aceite se separe) es el paso innegociable que desarrolla la verdadera profundidad y suaviza el picante crudo de las especias.",
+    "Usa trozos de carne con hueso para las salsas, ya que el tuétano y la gelatina aportan un cuerpo rico y sedoso que la carne sin hueso no tiene."
+   ],
+   "mistakes": [
+    "Añadir agua fría del grifo al curry que hierve a fuego lento; usa siempre agua tibia o hirviendo para mantener estable la temperatura de cocción.",
+    "Remover en exceso la carne tierna cocida a fuego lento hacia el final, lo que deshace los trozos cocidos en la salsa."
+   ],
+   "variations": [
+    "Extra aterciopelado: incorpora 2 tbsp de crema espesa o pasta de anacardo a la salsa durante los últimos 5 minutos de cocción a fuego lento.",
+    "Ajusta el picante: abre los chiles verdes enteros para obtener un aroma fragante sin aumentar el calor picante."
+   ],
+   "storage": "Los currys saben aún mejor al día siguiente, cuando las especias se infusionan en la salsa. Refrigera herméticamente hasta 4 días. Recalienta lentamente en una olla tapada a fuego medio-bajo con un chorro de agua caliente.",
+   "tip": "Ese baño de agua helada importa. Detiene la cocción de la espinaca al instante, y así obtienes una salsa verde viva, estilo restaurante, en lugar de una apagada."
+  },
+  "fr": {
+   "intro": "Le Palak Paneer est la cuisine végétarienne du nord de l'Inde à son meilleur. Les épinards sont blanchis rapidement pour garder cette belle couleur vert émeraude éclatante, puis mixés avec des piments verts et mijotés doucement avec de tendres cubes de paneer. Une touche finale de kasuri methi, de crème et un tadka à l'ail, et c'est prêt.",
+   "ing": [
+    "Feuilles d'épinards frais (palak) nettoyées 500g",
+    "Paneer frais coupé en cubes 250g",
+    "Oignon finement haché 1 gros",
+    "Purée de tomate 0.5 tasse",
+    "Pâte de gingembre et d'ail 1.5 tbsp",
+    "Ail frais finement haché pour le tadka 1 tbsp",
+    "Piments verts 2",
+    "Crème fraîche 2 tbsp",
+    "Ghee desi 3 tbsp",
+    "Kasuri methi 1 tsp",
+    "Sel 1 tsp"
+   ],
+   "steps": [
+    "Blanchissez les feuilles d'épinards et les piments verts dans de l'eau bouillante pendant exactement 2 minutes. Plongez-les ensuite immédiatement dans de l'eau glacée pour que le vert reste éclatant.",
+    "Égouttez bien et mixez les épinards en une purée lisse et soyeuse.",
+    "Chauffez 2 tbsp de ghee dans un kadai. Faites revenir l'oignon haché jusqu'à ce qu'il soit translucide, ajoutez la pâte de gingembre et d'ail et la purée de tomate, et cuisez 5 minutes.",
+    "Versez la purée d'épinards et le sel. Laissez mijoter à feu moyen-doux pendant 6 minutes. Ne couvrez pas complètement, sinon la couleur ternira.",
+    "Ajoutez délicatement les cubes de paneer et le kasuri methi écrasé. Laissez mijoter 3 minutes.",
+    "Dans une petite poêle à tadka, chauffez 1 tbsp de ghee avec les lamelles d'ail haché jusqu'à ce qu'elles soient dorées. Versez le tadka grésillant sur les épinards.",
+    "Terminez avec un filet de crème fraîche et servez avec un naan au beurre ou du riz jeera."
+   ],
+   "faq": [
+    [
+     "Quel est le secret pour réussir le meilleur Palak Paneer style dhaba ?",
+     "Honnêtement, c'est la patience. Suivez la technique et les temps de repos, utilisez des ingrédients frais et gardez l'équilibre entre les épinards et le paneer tel qu'écrit dans la méthode."
+    ],
+    [
+     "Puis-je préparer le Palak Paneer style dhaba à l'avance ou congeler les restes ?",
+     "Oui. Les restes se conservent dans un récipient hermétique au réfrigérateur jusqu'à 3 à 4 jours. Réchauffez doucement, à feu doux ou au four, pour que la texture reste bonne."
+    ],
+    [
+     "Puis-je ajouter des protéines ou personnaliser les légumes dans le Palak Paneer style dhaba ?",
+     "Absolument. C'est un plat polyvalent. Vous pouvez ajouter du tofu, du paneer, des pois chiches ou des légumes de saison tout en gardant la base d'épices authentique intacte."
+    ],
+    [
+     "Quelle est l'erreur la plus courante à éviter en cuisinant le Palak Paneer style dhaba ?",
+     "Se précipiter. Soit le feu est trop fort, soit l'étape de repos est sautée. Cuisez-le à la température recommandée et laissez les saveurs bien se marier."
+    ],
+    [
+     "Quels plats ou accompagnements vont le mieux avec le Palak Paneer style dhaba ?",
+     "Il va à merveille avec des accompagnements régionaux traditionnels, du riz vapeur, des pains plats ou une salade fraîche. Tout ce qui tranche un peu avec la richesse."
+    ],
+    [
+     "Comment réchauffer le Palak Paneer style dhaba pour qu'il ne se dessèche pas ?",
+     "Réchauffez-le doucement à feu moyen-doux avec un petit filet d'eau ou de bouillon, couvert d'un couvercle pour que la vapeur ramène l'humidité."
+    ]
+   ],
+   "notes": [
+    "Faites dorer les oignons lentement jusqu'à un doré noisette uniforme ; des oignons brûlés de façon inégale rendent la sauce du curry amère.",
+    "Le bhunai (faire revenir la masala jusqu'à ce que l'huile se sépare) est l'étape non négociable qui développe la vraie profondeur et adoucit le piquant cru des épices.",
+    "Utilisez des morceaux de viande avec os pour les sauces, car la moelle et la gélatine donnent un corps riche et soyeux que la viande sans os n'a pas."
+   ],
+   "mistakes": [
+    "Ajouter de l'eau froide du robinet au curry qui mijote ; utilisez toujours de l'eau chaude ou bouillante pour garder la température de cuisson stable.",
+    "Trop remuer la viande tendre mijotée vers la fin, ce qui déchiquette les morceaux cuits dans la sauce."
+   ],
+   "variations": [
+    "Extra velouté : incorporez 2 tbsp de crème épaisse ou de pâte de noix de cajou à la sauce pendant les 5 dernières minutes de mijotage.",
+    "Ajustez le piquant : fendez les piments verts entiers pour un arôme parfumé sans augmenter le feu piquant."
+   ],
+   "storage": "Les currys sont encore meilleurs le lendemain, quand les épices infusent dans la sauce. Réfrigérez hermétiquement jusqu'à 4 jours. Réchauffez lentement dans une casserole couverte à feu moyen-doux avec un filet d'eau chaude.",
+   "tip": "Ce bain d'eau glacée compte. Il arrête instantanément la cuisson des épinards, et c'est ainsi que vous obtenez une sauce verte vive, style restaurant, plutôt qu'une sauce terne."
+  },
+  "ar": {
+   "intro": "بالاك بانير هو أفضل ما في المطبخ النباتي لشمال الهند. يتم سلق السبانخ بسرعة حتى تحتفظ بلونها الأخضر الزمردي الزاهي، ثم تُهرس مع الفلفل الأخضر الحار وتُطهى على نار هادئة مع مكعبات البانير الطرية. لمسة أخيرة من الكاسوري ميثي والكريمة وتادكا الثوم، وينتهي الأمر.",
+   "ing": [
+    "أوراق سبانخ طازجة (بالاك) منظفة 500g",
+    "بانير طازج مقطع إلى مكعبات 250g",
+    "بصل مفروم ناعمًا 1 كبير",
+    "هريس الطماطم 0.5 كوب",
+    "معجون الزنجبيل والثوم 1.5 tbsp",
+    "ثوم طازج مفروم ناعمًا للتادكا 1 tbsp",
+    "فلفل أخضر حار 2",
+    "كريمة طازجة 2 tbsp",
+    "سمن بلدي 3 tbsp",
+    "كاسوري ميثي 1 tsp",
+    "ملح 1 tsp"
+   ],
+   "steps": [
+    "اسلق أوراق السبانخ والفلفل الأخضر الحار في ماء مغلي لمدة 2 دقائق بالضبط. ثم اغمرها مباشرة في ماء مثلج حتى يبقى اللون الأخضر زاهيًا.",
+    "صفّها جيدًا واخلط السبانخ حتى تصبح هريسًا ناعمًا حريريًا.",
+    "سخّن 2 tbsp من السمن في كاداي. قلّب البصل المفروم حتى يصبح شفافًا، وأضف معجون الزنجبيل والثوم وهريس الطماطم، واطبخ لمدة 5 دقائق.",
+    "اسكب هريس السبانخ والملح. اتركه يغلي على نار متوسطة منخفضة لمدة 6 دقائق. لا تغطِّه بالكامل وإلا سيبهت اللون.",
+    "أضف مكعبات البانير والكاسوري ميثي المسحوق برفق. اتركه يغلي لمدة 3 دقائق.",
+    "في مقلاة تادكا صغيرة، سخّن 1 tbsp من السمن مع شرائح الثوم المفروم حتى تصبح ذهبية. اسكب التادكا الساخن فوق السبانخ.",
+    "أنهِ بلمسة من الكريمة الطازجة وقدّم مع نان بالزبدة أو أرز الجيرا."
+   ],
+   "faq": [
+    [
+     "ما هو سر تحضير أفضل بالاك بانير على طريقة الدابا؟",
+     "بصراحة، إنه الصبر. اتبع التقنية وأوقات الراحة، واستخدم مكونات طازجة، وحافظ على التوازن بين السبانخ والبانير كما هو مكتوب في الطريقة."
+    ],
+    [
+     "هل يمكنني تحضير بالاك بانير على طريقة الدابا مسبقًا أو تجميد البقايا؟",
+     "نعم. تبقى البقايا في وعاء محكم الإغلاق في الثلاجة لمدة تصل إلى 3 إلى 4 أيام. أعد تسخينها بلطف، على نار منخفضة أو في الفرن، حتى يبقى القوام صحيحًا."
+    ],
+    [
+     "هل يمكنني إضافة البروتين أو تخصيص الخضروات في بالاك بانير على طريقة الدابا؟",
+     "بالتأكيد. إنه طبق متعدد الاستخدامات. يمكنك إضافة التوفو أو البانير أو الحمص أو الخضروات الموسمية مع الحفاظ على قاعدة التوابل الأصلية سليمة."
+    ],
+    [
+     "ما هو الخطأ الأكثر شيوعًا الذي يجب تجنبه عند طبخ بالاك بانير على طريقة الدابا؟",
+     "التسرع. إما أن تكون الحرارة مرتفعة جدًا أو يتم تخطي خطوة الراحة. اطبخه على درجة الحرارة الموصى بها ودع النكهات تتجانس بشكل صحيح."
+    ],
+    [
+     "ما هي الأطباق أو الأطباق الجانبية التي تناسب بالاك بانير على طريقة الدابا بشكل أفضل؟",
+     "يتناسب بشكل رائع مع الأطباق الجانبية الإقليمية التقليدية أو الأرز المطهو على البخار أو الخبز المسطح أو سلطة طازجة. أي شيء يخفف من الغنى قليلاً."
+    ],
+    [
+     "كيف يجب أن أعيد تسخين بالاك بانير على طريقة الدابا حتى لا يجف؟",
+     "أعد تسخينه بلطف على نار متوسطة منخفضة مع رشة صغيرة من الماء أو المرق، مغطى بغطاء حتى يعيد البخار الرطوبة."
+    ]
+   ],
+   "notes": [
+    "حمّر البصل ببطء حتى يصبح ذهبيًا بلون البندق بشكل متساوٍ؛ فالبصل المحروق بشكل غير متساوٍ يجعل صلصة الكاري مرة.",
+    "البوناي (قلي الماسالا حتى ينفصل الزيت) هو الخطوة غير القابلة للتفاوض التي تطوّر العمق الحقيقي وتخفف حدة التوابل النيئة.",
+    "استخدم قطع اللحم بالعظم للصلصات لأن النخاع والجيلاتين يمنحان قوامًا غنيًا وحريريًا يفتقر إليه اللحم بدون عظم."
+   ],
+   "mistakes": [
+    "إضافة ماء بارد من الصنبور إلى الكاري الذي يغلي؛ استخدم دائمًا ماءً دافئًا أو مغليًا للحفاظ على درجة حرارة الطهي ثابتة.",
+    "التقليب المفرط للحم المطهو الطري نحو النهاية، مما يفتت القطع المطهوة في الصلصة."
+   ],
+   "variations": [
+    "مخملي إضافي: اخفق 2 tbsp من الكريمة الثقيلة أو معجون الكاجو في الصلصة خلال آخر 5 دقائق من الغليان.",
+    "اضبط الحرارة: اشق الفلفل الأخضر الحار الكامل للحصول على رائحة عطرية دون رفع الحرارة الحادة."
+   ],
+   "storage": "طعم الكاري يصبح أفضل في اليوم التالي حيث تتغلغل التوابل في الصلصة. ضعه في الثلاجة محكم الإغلاق لمدة تصل إلى 4 أيام. أعد تسخينه ببطء في قدر مغطى على نار متوسطة منخفضة مع رشة من الماء الساخن.",
+   "tip": "حمام الماء المثلج مهم. إنه يوقف طهي السبانخ فورًا، وهكذا تحصل على صلصة خضراء نابضة بالحياة على طراز المطاعم بدلاً من صلصة باهتة."
+  },
+  "pt": {
+   "intro": "Palak Paneer é a culinária vegetariana do norte da Índia no seu melhor. O espinafre é branqueado rapidamente para manter aquela cor verde-esmeralda brilhante, depois é batido com pimentas verdes e cozido lentamente com cubos macios de paneer. Um toque final de kasuri methi, creme e um tadka de alho, e está pronto.",
+   "ing": [
+    "Folhas de espinafre fresco (palak) limpas 500g",
+    "Paneer fresco cortado em cubos 250g",
+    "Cebola finamente picada 1 grande",
+    "Purê de tomate 0.5 xícara",
+    "Pasta de gengibre e alho 1.5 tbsp",
+    "Alho fresco finamente picado para o tadka 1 tbsp",
+    "Pimentas verdes 2",
+    "Creme de leite fresco 2 tbsp",
+    "Ghee desi 3 tbsp",
+    "Kasuri methi 1 tsp",
+    "Sal 1 tsp"
+   ],
+   "steps": [
+    "Branqueie as folhas de espinafre e as pimentas verdes em água fervente por exatamente 2 minutos. Depois mergulhe-as direto em água gelada para que o verde continue brilhante.",
+    "Escorra bem e bata o espinafre até obter um purê liso e sedoso.",
+    "Aqueça 2 tbsp de ghee em um kadai. Refogue a cebola picada até ficar translúcida, adicione a pasta de gengibre e alho e o purê de tomate e cozinhe por 5 minutos.",
+    "Despeje o purê de espinafre e o sal. Cozinhe em fogo médio-baixo por 6 minutos. Não tampe completamente ou a cor vai desbotar.",
+    "Adicione delicadamente os cubos de paneer e o kasuri methi esmagado. Cozinhe por 3 minutos.",
+    "Em uma panelinha de tempero, aqueça 1 tbsp de ghee com as lascas de alho picado até dourar. Despeje o tadka fervendo sobre o espinafre.",
+    "Finalize com um fio de creme de leite fresco e sirva com naan de manteiga ou arroz jeera."
+   ],
+   "faq": [
+    [
+     "Qual é o segredo para fazer o melhor Palak Paneer estilo dhaba?",
+     "Honestamente, é paciência. Siga a técnica e os tempos de descanso, use ingredientes frescos e mantenha o equilíbrio entre o espinafre e o paneer como está escrito no método."
+    ],
+    [
+     "Posso preparar o Palak Paneer estilo dhaba com antecedência ou congelar as sobras?",
+     "Sim. As sobras duram em um recipiente hermético na geladeira por até 3 a 4 dias. Reaqueça delicadamente, em fogo baixo ou no forno, para que a textura continue certa."
+    ],
+    [
+     "Posso adicionar proteína ou personalizar os vegetais no Palak Paneer estilo dhaba?",
+     "Com certeza. É um prato versátil. Você pode adicionar tofu, paneer, grão-de-bico ou vegetais da estação e ainda manter a base autêntica de especiarias intacta."
+    ],
+    [
+     "Qual é o erro mais comum a evitar ao cozinhar Palak Paneer estilo dhaba?",
+     "Pressa. Ou o fogo está alto demais ou a etapa de descanso é pulada. Cozinhe na temperatura recomendada e deixe os sabores se integrarem direito."
+    ],
+    [
+     "Quais pratos ou acompanhamentos combinam melhor com o Palak Paneer estilo dhaba?",
+     "Ele combina lindamente com acompanhamentos regionais tradicionais, arroz no vapor, pães achatados ou uma salada fresca. Qualquer coisa que corte um pouco a riqueza."
+    ],
+    [
+     "Como devo reaquecer o Palak Paneer estilo dhaba para não ressecar?",
+     "Reaqueça delicadamente em fogo médio-baixo com um pequeno respingo de água ou caldo, coberto com uma tampa para que o vapor traga a umidade de volta."
+    ]
+   ],
+   "notes": [
+    "Doure as cebolas lentamente até ficarem uniformemente douradas cor de avelã; cebolas queimadas de forma desigual deixam o molho do curry amargo.",
+    "O bhunai (refogar a masala até o óleo se separar) é a etapa inegociável que desenvolve a profundidade verdadeira e suaviza a pungência crua das especiarias.",
+    "Use pedaços de carne com osso nos molhos, pois o tutano e a gelatina dão um corpo rico e sedoso que a carne sem osso não tem."
+   ],
+   "mistakes": [
+    "Adicionar água fria da torneira ao curry que está fervendo; use sempre água morna ou fervente para manter a temperatura de cozimento estável.",
+    "Mexer demais a carne macia cozida lentamente no final, o que desfia os pedaços cozidos no molho."
+   ],
+   "variations": [
+    "Extra aveludado: misture 2 tbsp de creme de leite fresco ou pasta de castanha-de-caju ao molho durante os últimos 5 minutos de cozimento.",
+    "Ajuste a picância: abra pimentas verdes inteiras para um aroma perfumado sem aumentar o ardor forte."
+   ],
+   "storage": "Currys ficam ainda mais gostosos no dia seguinte, conforme as especiarias se infundem no molho. Refrigere hermeticamente por até 4 dias. Reaqueça lentamente em uma panela tampada em fogo médio-baixo com um respingo de água quente.",
+   "tip": "Esse banho de água gelada importa. Ele para o cozimento do espinafre na hora, e é assim que você obtém um molho verde vivo, estilo restaurante, em vez de um sem graça."
+  },
+  "rus": {
+   "intro": "Палак Панир — это вегетарианская кухня Северной Индии в лучшем виде. Шпинат быстро бланшируют, чтобы он сохранил ярко-изумрудный цвет, затем пюрируют с зелёным чили и тушат на медленном огне с нежными кубиками панира. Финальный штрих — касури метхи, сливки и чесночная тадка, и готово.",
+   "ing": [
+    "Свежие листья шпината (палак) очищенные 500g",
+    "Свежий панир, нарезанный кубиками 250g",
+    "Мелко нарезанный лук 1 большой",
+    "Томатное пюре 0.5 стакана",
+    "Паста из имбиря и чеснока 1.5 tbsp",
+    "Мелко нарезанный свежий чеснок для тадки 1 tbsp",
+    "Зелёный чили 2",
+    "Свежие сливки 2 tbsp",
+    "Деси гхи 3 tbsp",
+    "Касури метхи 1 tsp",
+    "Соль 1 tsp"
+   ],
+   "steps": [
+    "Бланшируйте листья шпината и зелёный чили в кипящей воде ровно 2 минуты. Затем сразу опустите их в ледяную воду, чтобы зелень осталась яркой.",
+    "Хорошо откиньте на дуршлаг и взбейте шпинат в гладкое, шелковистое пюре.",
+    "Разогрейте 2 tbsp гхи в кадай. Обжарьте нарезанный лук до прозрачности, добавьте пасту из имбиря и чеснока и томатное пюре и готовьте 5 минут.",
+    "Влейте пюре из шпината и соль. Тушите на средне-слабом огне 6 минут. Не накрывайте полностью, иначе цвет потускнеет.",
+    "Аккуратно добавьте кубики панира и измельчённый касури метхи. Тушите 3 минуты.",
+    "В маленькой сковороде для тадки разогрейте 1 tbsp гхи с пластинками нарезанного чеснока до золотистости. Вылейте шипящую тадку на шпинат.",
+    "Завершите завитушкой свежих сливок и подавайте с масляным нааном или рисом джира."
+   ],
+   "faq": [
+    [
+     "В чём секрет лучшего Палак Панира в стиле дхаба?",
+     "Честно говоря, в терпении. Следуйте технике и времени отдыха, используйте свежие ингредиенты и сохраняйте баланс между шпинатом и паниром, как написано в методе."
+    ],
+    [
+     "Могу ли я приготовить Палак Панир в стиле дхаба заранее или заморозить остатки?",
+     "Да. Остатки хранятся в герметичном контейнере в холодильнике до 3–4 дней. Разогревайте осторожно, на слабом огне или в духовке, чтобы текстура осталась правильной."
+    ],
+    [
+     "Могу ли я добавить белок или изменить овощи в Палак Панире в стиле дхаба?",
+     "Конечно. Это универсальное блюдо. Вы можете добавить тофу, панир, нут или сезонные овощи и при этом сохранить подлинную основу специй нетронутой."
+    ],
+    [
+     "Какая самая распространённая ошибка при приготовлении Палак Панира в стиле дхаба?",
+     "Спешка. Либо огонь слишком сильный, либо этап отдыха пропущен. Готовьте при рекомендованной температуре и дайте вкусам как следует соединиться."
+    ],
+    [
+     "Какие блюда или гарниры лучше всего сочетаются с Палак Паниром в стиле дхаба?",
+     "Он прекрасно сочетается с традиционными региональными гарнирами, рисом на пару, лепёшками или свежим салатом. Всем, что немного срезает насыщенность."
+    ],
+    [
+     "Как разогреть Палак Панир в стиле дхаба, чтобы он не высох?",
+     "Разогревайте осторожно на средне-слабом огне с небольшим количеством воды или бульона, накрыв крышкой, чтобы пар вернул влагу."
+    ]
+   ],
+   "notes": [
+    "Обжаривайте лук медленно до равномерного орехово-золотистого цвета; неравномерно подгоревший лук делает соус карри горьким.",
+    "Бхунай (обжаривание масалы до отделения масла) — это обязательный этап, который развивает настоящую глубину и смягчает сырую остроту специй.",
+    "Используйте куски мяса на кости для соусов, так как костный мозг и желатин дают богатое, шелковистое тело, которого нет у мяса без кости."
+   ],
+   "mistakes": [
+    "Добавление холодной воды из-под крана в кипящее карри; всегда используйте тёплую или кипящую воду, чтобы температура приготовления оставалась стабильной.",
+    "Чрезмерное помешивание нежного тушёного мяса в конце, из-за чего приготовленные кусочки распадаются в соусе."
+   ],
+   "variations": [
+    "Особенно бархатисто: вмешайте 2 tbsp жирных сливок или пасты из кешью в соус в последние 5 минут тушения.",
+    "Отрегулируйте остроту: надрежьте целые зелёные чили для ароматного запаха без усиления резкой жгучести."
+   ],
+   "storage": "Карри на следующий день становится ещё вкуснее, так как специи проникают в соус. Храните в холодильнике герметично до 4 дней. Разогревайте медленно в закрытой кастрюле на средне-слабом огне с небольшим количеством горячей воды.",
+   "tip": "Эта ледяная ванна имеет значение. Она мгновенно останавливает приготовление шпината, и именно так вы получаете яркий зелёный соус в ресторанном стиле вместо тусклого."
+  },
+  "zh": {
+   "intro": "Palak Paneer 是北印度素食烹饪的巅峰之作。菠菜快速焯水以保持那鲜亮的翠绿色，然后与青辣椒打成泥，与柔软的paneer块小火慢炖。最后加入kasuri methi、奶油和蒜香tadka，就完成了。",
+   "ing": [
+    "新鲜菠菜叶（palak）洗净 500g",
+    "新鲜paneer切成块 250g",
+    "细切的洋葱 1 个大的",
+    "番茄泥 0.5 杯",
+    "姜蒜泥 1.5 tbsp",
+    "细切的新鲜大蒜（用于tadka）1 tbsp",
+    "青辣椒 2",
+    "新鲜奶油 2 tbsp",
+    "Desi ghee 3 tbsp",
+    "Kasuri methi 1 tsp",
+    "盐 1 tsp"
+   ],
+   "steps": [
+    "将菠菜叶和青辣椒在沸水中恰好焯 2 分钟。然后立即浸入冰水中，使绿色保持鲜亮。",
+    "沥干水分，将菠菜打成顺滑细腻的泥。",
+    "在kadai中加热 2 tbsp ghee。将切好的洋葱炒至半透明，加入姜蒜泥和番茄泥，煮 5 分钟。",
+    "倒入菠菜泥和盐。用中小火慢炖 6 分钟。不要完全盖住，否则颜色会变暗。",
+    "轻轻加入paneer块和碾碎的kasuri methi。慢炖 3 分钟。",
+    "在一个小调味锅中，用 1 tbsp ghee 加热切好的蒜片至金黄。将滋滋作响的tadka浇在菠菜上。",
+    "最后淋上新鲜奶油，配黄油naan或jeera饭食用。"
+   ],
+   "faq": [
+    [
+     "制作最好的Dhaba Style Palak Paneer的秘诀是什么？",
+     "说实话，是耐心。遵循技巧和静置时间，使用新鲜食材，并按照方法中写的那样保持菠菜和paneer之间的平衡。"
+    ],
+    [
+     "我可以提前准备Dhaba Style Palak Paneer或冷冻剩菜吗？",
+     "可以。剩菜在密封容器中在冰箱里可保存 3 到 4 天。轻轻加热，用小火或在烤箱中，使口感保持恰当。"
+    ],
+    [
+     "我可以在Dhaba Style Palak Paneer中添加蛋白质或定制蔬菜吗？",
+     "当然。这是一道多用途的菜。你可以加入豆腐、paneer、鹰嘴豆或时令蔬菜，同时保持正宗香料基底完整。"
+    ],
+    [
+     "烹饪Dhaba Style Palak Paneer时最常见的错误是什么？",
+     "匆忙。要么火太高，要么跳过了静置步骤。按照推荐温度烹饪，让味道充分融合。"
+    ],
+    [
+     "什么菜或配菜最配Dhaba Style Palak Paneer？",
+     "它与传统地区配菜、蒸米饭、扁面包或新鲜沙拉搭配非常好。任何能稍微中和浓郁口感的东西。"
+    ],
+    [
+     "我应该如何重新加热Dhaba Style Palak Paneer以免变干？",
+     "用中小火轻轻加热，加一点水或高汤，盖上盖子，让蒸汽把水分带回来。"
+    ]
+   ],
+   "notes": [
+    "慢慢把洋葱炒至均匀的榛子金黄色；烧焦不均的洋葱会让咖喱酱变苦。",
+    "Bhunai（将masala炒至油分离）是不可妥协的一步，它能发展出真正的深度，并缓和生香料的辛辣。",
+    "酱汁使用带骨肉块，因为骨髓和明胶能带来丰富丝滑的质地，这是无骨肉所缺乏的。"
+   ],
+   "mistakes": [
+    "往炖着的咖喱里加冷自来水；始终使用温水或沸水以保持烹饪温度稳定。",
+    "在最后过度搅拌嫩炖肉，这会把煮好的肉块撕碎到酱汁中。"
+   ],
+   "variations": [
+    "额外丝滑：在最后 5 分钟慢炖时将 2 tbsp 浓奶油或腰果酱拌入酱汁。",
+    "调整辣度：将整根青辣椒剖开，获得芬芳香气而不增加尖锐的辣味。"
+   ],
+   "storage": "咖喱第二天味道更好，因为香料渗入酱汁。密封冷藏最多 4 天。在盖着的锅中用中小火加一点热水慢慢加热。",
+   "tip": "冰水浴很重要。它能立即停止菠菜烹饪，这样你就能得到鲜艳的餐厅风格绿色酱汁，而不是暗淡的。"
+  },
+  "ja": {
+   "intro": "Palak Paneer は北インドのベジタリアン料理の真骨頂です。ほうれん草をさっと湯がいて鮮やかなエメラルドグリーンを保ち、青唐辛子と一緒にピューレにして、柔らかいパニールの角切りと一緒にゆっくり煮込みます。最後に kasuri methi、生クリーム、にんにくのタドカを加えれば完成です。",
+   "ing": [
+    "新鮮なほうれん草の葉（palak）洗ったもの 500g",
+    "角切りにした新鮮なパニール 250g",
+    "細かく刻んだ玉ねぎ 1 個（大）",
+    "トマトピューレ 0.5 カップ",
+    "しょうがにんにくペースト 1.5 tbsp",
+    "タドカ用の細かく刻んだ新鮮なにんにく 1 tbsp",
+    "青唐辛子 2",
+    "生クリーム 2 tbsp",
+    "Desi ghee 3 tbsp",
+    "Kasuri methi 1 tsp",
+    "塩 1 tsp"
+   ],
+   "steps": [
+    "ほうれん草の葉と青唐辛子を沸騰したお湯でちょうど 2 分湯がきます。その後すぐに氷水に浸して緑色を鮮やかに保ちます。",
+    "よく水を切って、ほうれん草をなめらかでシルキーなピューレにします。",
+    "kadai で 2 tbsp の ghee を熱します。刻んだ玉ねぎを透き通るまで炒め、しょうがにんにくペーストとトマトピューレを加えて 5 分煮ます。",
+    "ほうれん草ピューレと塩を注ぎます。中弱火で 6 分煮込みます。完全に蓋をしないでください、色がくすんでしまいます。",
+    "パニールの角切りと砕いた kasuri methi をそっと加えます。3 分煮込みます。",
+    "小さなタドカ用の鍋で、刻んだにんにくスライスと一緒に 1 tbsp の ghee を黄金色になるまで熱します。ジュージューいうタドカをほうれん草にかけます。",
+    "生クリームを渦巻き状に回しかけて仕上げ、バターナンやジーラライスと一緒にどうぞ。"
+   ],
+   "faq": [
+    [
+     "最高の Dhaba Style Palak Paneer を作る秘訣は何ですか？",
+     "正直なところ、忍耐です。テクニックと休ませる時間を守り、新鮮な食材を使い、方法に書かれている通りにほうれん草とパニールのバランスを保ってください。"
+    ],
+    [
+     "Dhaba Style Palak Paneer を前もって作ったり、残りを冷凍したりできますか？",
+     "はい。残りは密閉容器に入れて冷蔵庫で 3 から 4 日持ちます。弱火かオーブンでゆっくり温め直して、食感を保ってください。"
+    ],
+    [
+     "Dhaba Style Palak Paneer にタンパク質を加えたり野菜をカスタマイズできますか？",
+     "もちろんです。汎用性の高い料理です。豆腐、パニール、ひよこ豆、季節の野菜を加えても、本格的なスパイスベースはそのまま保てます。"
+    ],
+    [
+     "Dhaba Style Palak Paneer を作る時に避けるべき最も一般的な間違いは何ですか？",
+     "急ぐことです。火が強すぎるか、休ませるステップを飛ばしてしまいます。推奨温度で調理し、風味がしっかりなじむようにしてください。"
+    ],
+    [
+     "Dhaba Style Palak Paneer にはどんな料理や付け合わせが合いますか？",
+     "伝統的な地方の付け合わせ、蒸しご飯、フラットブレッド、新鮮なサラダとよく合います。濃厚さを少し和らげるものなら何でも。"
+    ],
+    [
+     "Dhaba Style Palak Paneer を乾かさずに温め直すにはどうすればいいですか？",
+     "中弱火で少しの水かスープを加え、蓋をして蒸気で水分を戻しながらゆっくり温め直してください。"
+    ]
+   ],
+   "notes": [
+    "玉ねぎを均一なヘーゼルナッツ色の黄金色になるまでゆっくり炒めます。不均一に焦げた玉ねぎはカレーのグレービーを苦くします。",
+    "Bhunai（油が分離するまでマサラを炒めること）は、本当の深みを生み出し生のスパイスの辛さを和らげる、譲れないステップです。",
+    "グレービーには骨付き肉を使ってください。骨髄とゼラチンが、骨なし肉にはない豊かでシルキーなコクを与えます。"
+   ],
+   "mistakes": [
+    "煮込んでいるカレーに冷たい水道水を加えること。調理温度を安定させるため、常に温水か沸騰したお湯を使ってください。",
+    "最後の方で柔らかく煮込んだ肉をかき混ぜすぎること。調理された肉片がソースの中で崩れてしまいます。"
+   ],
+   "variations": [
+    "よりベルベットのように：最後の 5 分の煮込み中に 2 tbsp の生クリームかカシューペーストをグレービーに混ぜます。",
+    "辛さを調整：青唐辛子を丸ごと切り開いて、鋭い辛さを上げずに香り高い香りを出します。"
+   ],
+   "storage": "カレーは翌日さらに美味しくなります。スパイスがグレービーに染み込むからです。密閉して冷蔵庫で 4 日まで保存できます。中弱火で蓋をした鍋で、熱湯を少し加えてゆっくり温め直してください。",
+   "tip": "その氷水浴が重要です。ほうれん草の調理を即座に止め、くすんだグレービーではなく鮮やかなレストランスタイルの緑のグレービーが得られます。"
+  },
+  "de": {
+   "intro": "Palak Paneer ist nordindische vegetarische Küche in Bestform. Der Spinat wird kurz blanchiert, damit er seine leuchtend smaragdgrüne Farbe behält, dann mit grünen Chilis püriert und sanft mit weichen Paneerwürfeln geköchelt. Ein Finish aus Kasuri Methi, Sahne und einem knisternden Knoblauch-Tadka, und schon ist es fertig.",
+   "ing": [
+    "Frische Spinatblätter (Palak) gereinigt 500g",
+    "Frischer Paneer in Würfel geschnitten 250g",
+    "Fein gehackte Zwiebeln 1 große",
+    "Tomatenpüree 0.5 Tasse",
+    "Ingwer-Knoblauch-Paste 1.5 tbsp",
+    "Fein gehackter frischer Knoblauch für Tadka 1 tbsp",
+    "Grüne Chilis 2",
+    "Frische Sahne 2 tbsp",
+    "Desi Ghee 3 tbsp",
+    "Kasuri Methi 1 tsp",
+    "Salz 1 tsp"
+   ],
+   "steps": [
+    "Blanchieren Sie die Spinatblätter und grünen Chilis genau 2 Minuten in kochendem Wasser. Tauchen Sie sie dann direkt in eiskaltes Wasser, damit das Grün leuchtend bleibt.",
+    "Gut abtropfen lassen und den Spinat zu einem glatten, seidigen Püree mixen.",
+    "Erhitzen Sie 2 tbsp Ghee in einem Kadai. Braten Sie die gehackten Zwiebeln glasig an, fügen Sie die Ingwer-Knoblauch-Paste und das Tomatenpüree hinzu und kochen Sie 5 Minuten.",
+    "Gießen Sie das Spinatpüree und das Salz hinzu. Köcheln Sie 6 Minuten bei mittlerer bis niedriger Hitze. Decken Sie es nicht vollständig ab, sonst wird die Farbe matt.",
+    "Fügen Sie vorsichtig die Paneerwürfel und das zerdrückte Kasuri Methi hinzu. 3 Minuten köcheln lassen.",
+    "Erhitzen Sie in einer kleinen Tadka-Pfanne 1 tbsp Ghee mit den gehackten Knoblauchscheiben, bis sie golden sind. Gießen Sie das knisternde Tadka über den Spinat.",
+    "Mit einem Wirbel frischer Sahne vollenden und mit Butter-Naan oder Jeera-Reis servieren."
+   ],
+   "faq": [
+    [
+     "Was ist das Geheimnis für das beste Dhaba Style Palak Paneer?",
+     "Ehrlich gesagt, Geduld. Befolgen Sie die Technik und die Ruhezeiten, verwenden Sie frische Zutaten und halten Sie das Gleichgewicht zwischen Spinat und Paneer wie in der Methode geschrieben."
+    ],
+    [
+     "Kann ich Dhaba Style Palak Paneer im Voraus zubereiten oder Reste einfrieren?",
+     "Ja. Reste halten sich in einem luftdichten Behälter im Kühlschrank bis zu 3 bis 4 Tage. Erwärmen Sie sanft, bei niedriger Hitze oder im Ofen, damit die Textur stimmt."
+    ],
+    [
+     "Kann ich Protein hinzufügen oder das Gemüse im Dhaba Style Palak Paneer anpassen?",
+     "Absolut. Es ist ein vielseitiges Gericht. Sie können Tofu, Paneer, Kichererbsen oder saisonales Gemüse hinzufügen und die authentische Gewürzbasis trotzdem intakt halten."
+    ],
+    [
+     "Was ist der häufigste Fehler, den man beim Kochen von Dhaba Style Palak Paneer vermeiden sollte?",
+     "Hetzen. Entweder ist die Hitze zu hoch oder der Ruheschritt wird übersprungen. Kochen Sie es bei der empfohlenen Temperatur und lassen Sie die Aromen richtig zusammenkommen."
+    ],
+    [
+     "Welche Gerichte oder Beilagen passen am besten zu Dhaba Style Palak Paneer?",
+     "Es passt wunderbar zu traditionellen regionalen Beilagen, gedämpftem Reis, Fladenbroten oder einem frischen Salat. Alles, was die Reichhaltigkeit ein wenig durchbricht."
+    ],
+    [
+     "Wie sollte ich Dhaba Style Palak Paneer aufwärmen, damit es nicht austrocknet?",
+     "Erwärmen Sie es sanft bei mittlerer bis niedriger Hitze mit einem kleinen Spritzer Wasser oder Brühe, abgedeckt mit einem Deckel, damit der Dampf die Feuchtigkeit zurückbringt."
+    ]
+   ],
+   "notes": [
+    "Braten Sie Zwiebeln langsam, bis sie gleichmäßig haselnussgolden sind; ungleichmäßig verkohlte Zwiebeln machen die Curry-Sauce bitter.",
+    "Bhunai (das Anbraten der Masala, bis sich das Öl trennt) ist der nicht verhandelbare Schritt, der wahre Tiefe entwickelt und die rohe Schärfe der Gewürze mildert.",
+    "Verwenden Sie Fleischstücke mit Knochen für Saucen, da Mark und Gelatine einen reichen, seidigen Körper ergeben, den knochenloses Fleisch nicht hat."
+   ],
+   "mistakes": [
+    "Kaltes Leitungswasser zum köchelnden Curry geben; verwenden Sie immer warmes oder kochendes Wasser, um die Kochtemperatur stabil zu halten.",
+    "Zartes geschmortes Fleisch gegen Ende zu viel umrühren, was gekochte Stücke in der Sauce zerreißt."
+   ],
+   "variations": [
+    "Extra samtig: Rühren Sie 2 tbsp schwere Sahne oder Cashewpaste während der letzten 5 Minuten des Köchelns in die Sauce.",
+    "Schärfe anpassen: Ganze grüne Chilis aufschlitzen für duftendes Aroma, ohne die scharfe Hitze zu erhöhen."
+   ],
+   "storage": "Currys schmecken am nächsten Tag noch besser, da die Gewürze in die Sauce einziehen. Luftdicht bis zu 4 Tage im Kühlschrank aufbewahren. Langsam in einem abgedeckten Topf bei mittlerer bis niedriger Hitze mit einem Spritzer heißem Wasser aufwärmen.",
+   "tip": "Dieses Eiswasserbad ist wichtig. Es stoppt das Kochen des Spinats sofort, und so bekommen Sie eine lebendige, restaurantartige grüne Sauce statt einer matten."
+  },
+  "tr": {
+   "intro": "Palak Paneer, Kuzey Hint vejetaryen mutfağının en iyi halidir. Ispanak, parlak zümrüt yeşili rengini koruması için hızlıca haşlanır, sonra yeşil biberlerle püre yapılır ve yumuşak paneer küpleriyle nazikçe pişirilir. Kasuri methi, krema ve cızırdayan bir sarımsak tadkası ile bitirilir ve hazırdır.",
+   "ing": [
+    "Taze ıspanak yaprakları (palak) temizlenmiş 500g",
+    "Küpler halinde kesilmiş taze paneer 250g",
+    "İnce doğranmış soğan 1 büyük",
+    "Domates püresi 0.5 su bardağı",
+    "Zencefil sarımsak ezmesi 1.5 tbsp",
+    "Tadka için ince doğranmış taze sarımsak 1 tbsp",
+    "Yeşil biber 2",
+    "Taze krema 2 tbsp",
+    "Desi ghee 3 tbsp",
+    "Kasuri methi 1 tsp",
+    "Tuz 1 tsp"
+   ],
+   "steps": [
+    "Ispanak yapraklarını ve yeşil biberleri kaynar suda tam olarak 2 dakika haşlayın. Sonra yeşilin parlak kalması için hemen buzlu suya daldırın.",
+    "İyice süzün ve ıspanağı pürüzsüz, ipeksi bir püre haline getirin.",
+    "Bir kadai içinde 2 tbsp ghee ısıtın. Doğranmış soğanları şeffaflaşana kadar kavurun, zencefil-sarımsak ezmesini ve domates püresini ekleyin ve 5 dakika pişirin.",
+    "Ispanak püresini ve tuzu dökün. Orta-düşük ateşte 6 dakika pişirin. Tamamen kapatmayın, yoksa renk soluklaşır.",
+    "Paneer küplerini ve ezilmiş kasuri methiyi nazikçe ekleyin. 3 dakika pişirin.",
+    "Küçük bir tadka tavasında, doğranmış sarımsak dilimleriyle 1 tbsp ghee altın rengi olana kadar ısıtın. Cızırdayan tadkayı ıspanağın üzerine dökün.",
+    "Bir tutam taze krema ile bitirin ve tereyağlı naan veya jeera pilavı ile servis edin."
+   ],
+   "faq": [
+    [
+     "En iyi Dhaba Style Palak Paneer yapmanın sırrı nedir?",
+     "Dürüst olmak gerekirse, sabır. Tekniği ve dinlenme sürelerini izleyin, taze malzemeler kullanın ve yöntemde yazıldığı gibi ıspanak ve paneer arasındaki dengeyi koruyun."
+    ],
+    [
+     "Dhaba Style Palak Paneer'i önceden hazırlayabilir veya artıkları dondurabilir miyim?",
+     "Evet. Artıklar hava geçirmez bir kapta buzdolabında 3 ila 4 gün dayanır. Dokunun doğru kalması için düşük ateşte veya fırında nazikçe ısıtın."
+    ],
+    [
+     "Dhaba Style Palak Paneer'e protein ekleyebilir veya sebzeleri özelleştirebilir miyim?",
+     "Kesinlikle. Çok yönlü bir yemektir. Tofu, paneer, nohut veya mevsim sebzeleri ekleyebilir ve yine de otantik baharat tabanını sağlam tutabilirsiniz."
+    ],
+    [
+     "Dhaba Style Palak Paneer pişirirken kaçınılması gereken en yaygın hata nedir?",
+     "Acele etmek. Ya ısı çok yüksektir ya da dinlenme adımı atlanır. Önerilen sıcaklıkta pişirin ve lezzetlerin düzgünce bir araya gelmesine izin verin."
+    ],
+    [
+     "Dhaba Style Palak Paneer ile hangi yemekler veya garnitürler en iyi eşleşir?",
+     "Geleneksel bölgesel garnitürler, buharda pişmiş pirinç, yassı ekmekler veya taze bir salata ile güzel gider. Zenginliği biraz kesen her şey."
+    ],
+    [
+     "Dhaba Style Palak Paneer'i kurumaması için nasıl ısıtmalıyım?",
+     "Orta-düşük ateşte az miktarda su veya et suyu ile nazikçe ısıtın, buharın nemi geri getirmesi için bir kapakla kapatın."
+    ]
+   ],
+   "notes": [
+    "Soğanları eşit şekilde fındık altın rengi olana kadar yavaşça kavurun; eşit olmayan şekilde yanmış soğanlar köri sosunu acılaştırır.",
+    "Bhunai (masalayı yağ ayrılana kadar kavurmak), gerçek derinliği geliştiren ve çiğ baharat keskinliğini yumuşatan pazarlık edilemez adımdır.",
+    "Soslar için kemikli et parçaları kullanın çünkü ilik ve jelatin, kemiksiz etin sahip olmadığı zengin, ipeksi bir gövde verir."
+   ],
+   "mistakes": [
+    "Kaynayan köriye soğuk musluk suyu eklemek; pişirme sıcaklığını sabit tutmak için her zaman ılık veya kaynar su kullanın.",
+    "Sonuna doğru yumuşak pişmiş eti aşırı karıştırmak, bu da pişmiş parçaları sosta parçalar."
+   ],
+   "variations": [
+    "Ekstra kadifemsi: Pişirmenin son 5 dakikasında sosa 2 tbsp ağır krema veya kaju ezmesi çırpın.",
+    "Baharatı ayarlayın: Keskin ateşi yükseltmeden kokulu aroma için bütün yeşil biberleri yarın."
+   ],
+   "storage": "Köriler ertesi gün daha da lezzetli olur çünkü baharatlar sosa nüfuz eder. Hava geçirmez şekilde 4 güne kadar buzdolabında saklayın. Orta-düşük ateşte kapaklı bir tencerede sıcak su sıçratmasıyla yavaşça ısıtın.",
+   "tip": "O buzlu su banyosu önemlidir. Ispanağın pişmesini anında durdurur ve soluk bir sos yerine canlı, restoran tarzı yeşil bir sos elde etmenizi sağlar."
+  },
+  "bn": {
+   "intro": "Palak Paneer হল উত্তর ভারতীয় নিরামিষ রান্নার সেরা রূপ। পালং শাক দ্রুত ব্লাঞ্চ করা হয় যাতে এর উজ্জ্বল পান্না সবুজ রঙ বজায় থাকে, তারপর সবুজ মরিচের সাথে পিউরি করে নরম পনিরের কিউবের সাথে আস্তে আস্তে সিদ্ধ করা হয়। কাসুরি মেথি, ক্রিম এবং একটি ঝাঁঝালো রসুনের তড়কা দিয়ে শেষ করা হয়, এবং হয়ে গেল।",
+   "ing": [
+    "তাজা পালং পাতা (পালাক) পরিষ্কার করা 500g",
+    "তাজা পনির কিউব করে কাটা 250g",
+    "মিহি করে কাটা পেঁয়াজ 1 বড়",
+    "টমেটো পিউরি 0.5 কাপ",
+    "আদা রসুনের পেস্ট 1.5 tbsp",
+    "তড়কার জন্য মিহি করে কাটা তাজা রসুন 1 tbsp",
+    "সবুজ মরিচ 2",
+    "তাজা ক্রিম 2 tbsp",
+    "দেশি ঘি 3 tbsp",
+    "কাসুরি মেথি 1 tsp",
+    "লবণ 1 tsp"
+   ],
+   "steps": [
+    "পালং পাতা এবং সবুজ মরিচ ফুটন্ত জলে ঠিক 2 মিনিট ব্লাঞ্চ করুন। তারপর সেগুলিকে সরাসরি বরফ-ঠান্ডা জলে ডুবিয়ে দিন যাতে সবুজ রঙ উজ্জ্বল থাকে।",
+    "ভালো করে ঝরিয়ে পালং শাককে মসৃণ, রেশমি পিউরিতে ব্লেন্ড করুন।",
+    "একটি কড়াইতে 2 tbsp ঘি গরম করুন। কাটা পেঁয়াজ স্বচ্ছ হওয়া পর্যন্ত ভাজুন, আদা-রসুনের পেস্ট এবং টমেটো পিউরি যোগ করুন এবং 5 মিনিট রান্না করুন।",
+    "পালং পিউরি এবং লবণ ঢালুন। মাঝারি-কম আঁচে 6 মিনিট সিদ্ধ করুন। সম্পূর্ণ ঢাকবেন না, নাহলে রঙ মলিন হয়ে যাবে।",
+    "আস্তে আস্তে পনিরের কিউব এবং গুঁড়ো কাসুরি মেথি যোগ করুন। 3 মিনিট সিদ্ধ করুন।",
+    "একটি ছোট তড়কা প্যানে, কাটা রসুনের কুচির সাথে 1 tbsp ঘি সোনালী হওয়া পর্যন্ত গরম করুন। ঝাঁঝালো তড়কা পালং শাকের উপর ঢালুন।",
+    "তাজা ক্রিমের একটি ঘূর্ণি দিয়ে শেষ করুন এবং মাখন নান বা জিরা রাইসের সাথে পরিবেশন করুন।"
+   ],
+   "faq": [
+    [
+     "সেরা Dhaba Style Palak Paneer বানানোর রহস্য কী?",
+     "সত্যি বলতে, এটি ধৈর্য। কৌশল এবং বিশ্রামের সময় অনুসরণ করুন, তাজা উপকরণ ব্যবহার করুন, এবং পদ্ধতিতে লেখা অনুযায়ী পালং শাক এবং পনিরের মধ্যে ভারসাম্য বজায় রাখুন।"
+    ],
+    [
+     "আমি কি Dhaba Style Palak Paneer আগাম প্রস্তুত করতে বা অবশিষ্টাংশ হিমায়িত করতে পারি?",
+     "হ্যাঁ। অবশিষ্টাংশ বায়ুরোধী পাত্রে ফ্রিজে 3 থেকে 4 দিন পর্যন্ত থাকে। আস্তে আস্তে, কম আঁচে বা ওভেনে পুনরায় গরম করুন যাতে গঠন ঠিক থাকে।"
+    ],
+    [
+     "আমি কি Dhaba Style Palak Paneer-এ প্রোটিন যোগ করতে বা সবজি কাস্টমাইজ করতে পারি?",
+     "অবশ্যই। এটি একটি বহুমুখী খাবার। আপনি তোফু, পনির, ছোলা বা মৌসুমী সবজি যোগ করতে পারেন এবং তবুও খাঁটি মসলার ভিত্তি অক্ষত রাখতে পারেন।"
+    ],
+    [
+     "Dhaba Style Palak Paneer রান্না করার সময় এড়ানোর সবচেয়ে সাধারণ ভুল কোনটি?",
+     "তাড়াহুড়া। হয় তাপ খুব বেশি বা বিশ্রামের ধাপ বাদ দেওয়া হয়। প্রস্তাবিত তাপমাত্রায় রান্না করুন এবং স্বাদগুলিকে ঠিকভাবে একত্রিত হতে দিন।"
+    ],
+    [
+     "Dhaba Style Palak Paneer-এর সাথে কোন খাবার বা সাইড সবচেয়ে ভালো যায়?",
+     "এটি ঐতিহ্যবাহী আঞ্চলিক সাইড, ভাপে রান্না করা ভাত, ফ্ল্যাটব্রেড বা তাজা সালাদের সাথে চমৎকার যায়। যা কিছু সমৃদ্ধি কিছুটা কাটে।"
+    ],
+    [
+     "Dhaba Style Palak Paneer শুকিয়ে না যাওয়ার জন্য কীভাবে পুনরায় গরম করা উচিত?",
+     "মাঝারি-কম আঁচে সামান্য পানি বা ঝোলের ছিটে দিয়ে আস্তে আস্তে পুনরায় গরম করুন, ঢাকনা দিয়ে ঢেকে যাতে বাষ্প আর্দ্রতা ফিরিয়ে আনে।"
+    ]
+   ],
+   "notes": [
+    "পেঁয়াজ ধীরে ধীরে সমানভাবে হ্যাজেলনাট সোনালী হওয়া পর্যন্ত ভাজুন; অসমভাবে পোড়া পেঁয়াজ কারির গ্রেভিকে তিতা করে তোলে।",
+    "ভুনাই (তেল আলাদা না হওয়া পর্যন্ত মসলা ভাজা) হল অপরিহার্য ধাপ যা সত্যিকারের গভীরতা বিকাশ করে এবং কাঁচা মসলার ঝাঁঝ নরম করে।",
+    "গ্রেভির জন্য হাড়সহ মাংসের টুকরো ব্যবহার করুন কারণ মজ্জা এবং জেলাটিন সমৃদ্ধ, রেশমি ঘনত্ব দেয় যা হাড়ছাড়া মাংসে নেই।"
+   ],
+   "mistakes": [
+    "সিদ্ধ হওয়া কারিতে ঠান্ডা কলের পানি যোগ করা; রান্নার তাপমাত্রা স্থির রাখতে সর্বদা গরম বা ফুটন্ত পানি ব্যবহার করুন।",
+    "শেষের দিকে নরম সিদ্ধ মাংস অতিরিক্ত নাড়া, যা রান্না করা টুকরোগুলিকে সসে ছিন্নভিন্ন করে।"
+   ],
+   "variations": [
+    "অতিরিক্ত মখমলি: সিদ্ধ হওয়ার শেষ 5 মিনিটের মধ্যে গ্রেভিতে 2 tbsp ভারী ক্রিম বা কাজু পেস্ট মেশান।",
+    "মসলা সামঞ্জস্য করুন: তীক্ষ্ণ ঝাঁঝ না বাড়িয়ে সুগন্ধি ঘ্রাণের জন্য আস্ত সবুজ মরিচ চিরে দিন।"
+   ],
+   "storage": "কারি পরের দিন আরও ভালো লাগে কারণ মসলা গ্রেভিতে মিশে যায়। বায়ুরোধী করে 4 দিন পর্যন্ত ফ্রিজে রাখুন। মাঝারি-কম আঁচে ঢাকা পাত্রে গরম পানির ছিটে দিয়ে ধীরে ধীরে পুনরায় গরম করুন।",
+   "tip": "সেই বরফের পানির স্নান গুরুত্বপূর্ণ। এটি পালং শাকের রান্না তাৎক্ষণিকভাবে থামায়, এবং এভাবেই আপনি মলিন গ্রেভির বদলে প্রাণবন্ত, রেস্তোরাঁ-স্টাইল সবুজ গ্রেভি পান।"
+  }
+ },
+ "lang_new": {
+  "es": [
+   "Palak Paneer estilo dhaba",
+   "Sedosa salsa de espinaca verde esmeralda especiada cocida a fuego lento con cubos frescos de queso cottage y terminada con un tadka de ajo chisporroteante.",
+   "Cubos frescos de paneer en salsa de espinaca verde vibrante templada con ajo con una cucharada de mantequilla con el logotipo de ZaikaWorlds"
+  ],
+  "fr": [
+   "Palak Paneer style dhaba",
+   "Sauce veloutée aux épinards vert émeraude épicée, mijotée avec des cubes frais de fromage cottage et terminée par un tadka à l'ail grésillant.",
+   "Cubes frais de paneer dans une sauce aux épinards vert vif parfumée à l'ail avec une noix de beurre et le logo ZaikaWorlds"
+  ],
+  "ar": [
+   "بالاك بانير على طريقة الدابا",
+   "صلصة سبانخ خضراء زمردية مخملية متبلة مطهوة مع مكعبات جبن قريش طازجة وتنتهي بتادكا ثوم ساخن.",
+   "مكعبات بانير طازجة في صلصة سبانخ خضراء نابضة بالحياة متبلة بالثوم مع قطعة زبدة وشعار ZaikaWorlds"
+  ],
+  "pt": [
+   "Palak Paneer estilo dhaba",
+   "Molho aveludado de espinafre verde-esmeralda temperado, cozido com cubos frescos de queijo cottage e finalizado com um tadka de alho fervendo.",
+   "Cubos frescos de paneer em molho de espinafre verde vibrante temperado com alho com um pedaço de manteiga e o logotipo ZaikaWorlds"
+  ],
+  "rus": [
+   "Палак Панир в стиле дхаба",
+   "Бархатистый пряный изумрудно-зелёный шпинатный соус, тушённый со свежими кубиками творожного сыра и завершённый шипящей чесночной тадкой.",
+   "Свежие кубики панира в ярко-зелёном шпинатном соусе с чесночной заправкой, кусочком масла и логотипом ZaikaWorlds"
+  ],
+  "zh": [
+   "Dhaba Style Palak Paneer",
+   "天鹅绒般的香料翠绿菠菜酱，与新鲜农家奶酪块一起慢炖，最后浇上滋滋作响的蒜香tadka。",
+   "新鲜paneer块在鲜亮的蒜香菠菜酱中，配黄油块和ZaikaWorlds标志"
+  ],
+  "ja": [
+   "Dhaba Style Palak Paneer",
+   "ベルベットのようなスパイスの効いたエメラルドグリーンのほうれん草グレービーを、新鮮なカッテージチーズの角切りと一緒に煮込み、ジュージューいうにんにくタドカで仕上げます。",
+   "鮮やかな緑のにんにく風味ほうれん草グレービーに新鮮なパニールの角切り、バターの塊とZaikaWorldsロゴ付き"
+  ],
+  "de": [
+   "Palak Paneer im Dhaba-Stil",
+   "Samtige, gewürzte smaragdgrüne Spinatsauce, geköchelt mit frischen Hüttenkäsewürfeln und vollendet mit einem knisternden Knoblauch-Tadka.",
+   "Frische Paneerwürfel in leuchtend grüner, mit Knoblauch temperierter Spinatsauce mit einem Butterklecks und ZaikaWorlds-Logo"
+  ],
+  "tr": [
+   "Dhaba Style Palak Paneer",
+   "Taze lor peyniri küpleriyle pişirilmiş ve cızırdayan sarımsak tadkası ile bitirilmiş kadifemsi baharatlı zümrüt yeşili ıspanak sosu.",
+   "Tereyağı parçası ve ZaikaWorlds logosu ile canlı yeşil sarımsaklı ıspanak sosunda taze paneer küpleri"
+  ],
+  "bn": [
+   "Dhaba Style Palak Paneer",
+   "মখমলি মসলাদার পান্না সবুজ পালং গ্রেভি তাজা কটেজ পনিরের কিউবের সাথে সিদ্ধ করে ঝাঁঝালো রসুনের তড়কা দিয়ে শেষ করা।",
+   "মাখনের টুকরো এবং ZaikaWorlds লোগো সহ প্রাণবন্ত সবুজ রসুনের তড়কা দেওয়া পালং গ্রেভিতে তাজা পনিরের কিউব"
+  ]
+ },
+ "lang_data": {
+  "hi": {
+   "name": "ढाबा स्टाइल पालक पनीर",
+   "catLabel": "देसी व्यंजन",
+   "diff": "आसान",
+   "servings": "4 लोगों के लिए",
+   "desc": "मखमली मसालेदार पन्ना हरी पालक ग्रेवी ताज़ा पनीर के टुकड़ों के साथ पकाई गई और गरमागरम लहसुन के तड़के से समाप्त।",
+   "intro": "पालक पनीर उत्तर भारतीय शाकाहारी खाने का बेहतरीन उदाहरण है। पालक को जल्दी से ब्लांच किया जाता है ताकि उसका चमकीला पन्ना हरा रंग बना रहे, फिर उसे हरी मिर्च के साथ पीसकर नरम पनीर के टुकड़ों के साथ धीरे-धीरे पकाया जाता है। अंत में कसूरी मेथी, क्रीम और लहसुन का तड़का, और बस तैयार है।",
+   "ing": [
+    "ताज़ा पालक के पत्ते (पालक) साफ़ किए हुए 500g",
+    "ताज़ा पनीर टुकड़ों में कटा हुआ 250g",
+    "बारीक कटी प्याज़ 1 बड़ी",
+    "टमाटर की प्यूरी 0.5 कप",
+    "अदरक लहसुन का पेस्ट 1.5 tbsp",
+    "तड़के के लिए बारीक कटा ताज़ा लहसुन 1 tbsp",
+    "हरी मिर्च 2",
+    "ताज़ा क्रीम 2 tbsp",
+    "देसी घी 3 tbsp",
+    "कसूरी मेथी 1 tsp",
+    "नमक 1 tsp"
+   ],
+   "steps": [
+    "पालक के पत्तों और हरी मिर्च को उबलते पानी में ठीक 2 मिनट ब्लांच करें। फिर उन्हें तुरंत बर्फ़ जैसे ठंडे पानी में डाल दें ताकि हरा रंग चमकीला रहे।",
+    "अच्छी तरह छानकर पालक को मुलायम, रेशमी प्यूरी में पीस लें।",
+    "एक कड़ाही में 2 tbsp घी गरम करें। कटी प्याज़ को पारदर्शी होने तक भूनें, अदरक-लहसुन का पेस्ट और टमाटर की प्यूरी डालें और 5 मिनट पकाएं।",
+    "पालक की प्यूरी और नमक डालें। मध्यम-धीमी आंच पर 6 मिनट पकाएं। इसे पूरी तरह ढकें नहीं, वरना रंग फीका पड़ जाएगा।",
+    "धीरे से पनीर के टुकड़े और मसली हुई कसूरी मेथी डालें। 3 मिनट पकाएं।",
+    "एक छोटे तड़का पैन में, कटे लहसुन की कतरनों के साथ 1 tbsp घी सुनहरा होने तक गरम करें। गरमागरम तड़का पालक के ऊपर डालें।",
+    "ताज़ा क्रीम की एक घुमावदार धार से समाप्त करें और बटर नान या जीरा राइस के साथ परोसें।"
+   ],
+   "tip": "वह बर्फ़ के पानी का स्नान मायने रखता है। यह पालक को पकना तुरंत रोक देता है, और इसी तरह आपको फीकी ग्रेवी के बजाय जीवंत, रेस्टोरेंट-स्टाइल हरी ग्रेवी मिलती है।",
+   "alt": "जीवंत हरी लहसुन के तड़के वाली पालक ग्रेवी में ताज़ा पनीर के टुकड़े मक्खन के टुकड़े और ZaikaWorlds लोगो के साथ"
+  },
+  "ru": {
+   "name": "Dhaba Style Palak Paneer",
+   "catLabel": "Desi Dishes",
+   "diff": "Aasan",
+   "servings": "4 log",
+   "desc": "Makhmali masaledaar sabz palak gravy taza paneer ke tukdon ke saath pakayi gayi aur garma garam lehsan ke tadke se khatam.",
+   "intro": "Palak Paneer North Indian vegetarian khane ki behtreen misaal hai. Palak ko jaldi se blanch kiya jata hai taake us ka chamkeela sabz rang barqarar rahe, phir use hari mirch ke saath pees kar narm paneer ke tukdon ke saath aahista pakaya jata hai. Aakhir mein kasuri methi, cream aur lehsan ka tadka, aur bas tayyar hai.",
+   "ing": [
+    "Taza palak ke patte (palak) saaf kiye hue 500g",
+    "Taza paneer tukdon mein kata hua 250g",
+    "Bareek kati pyaz 1 bari",
+    "Tamatar ki puree 0.5 cup",
+    "Adrak lehsan ka paste 1.5 tbsp",
+    "Tadke ke liye bareek kata taza lehsan 1 tbsp",
+    "Hari mirch 2",
+    "Taza cream 2 tbsp",
+    "Desi ghee 3 tbsp",
+    "Kasuri methi 1 tsp",
+    "Namak 1 tsp"
+   ],
+   "steps": [
+    "Palak ke patton aur hari mirch ko ubalte pani mein theek 2 minutes blanch karen. Phir unhen foran barf jese thande pani mein daal den taake sabz rang chamkeela rahe.",
+    "Achhi tarah chhan kar palak ko mulayam, reshmi puree mein pees len.",
+    "Ek karahi mein 2 tbsp ghee garam karen. Kati pyaz ko shaffaf hone tak bhunen, adrak-lehsan ka paste aur tamatar ki puree daalen aur 5 minutes pakayen.",
+    "Palak ki puree aur namak daalen. Darmiyani-halki aanch par 6 minutes pakayen. Ise poori tarah dhaken nahi warna rang pheeka par jayega.",
+    "Aahista se paneer ke tukde aur masli hui kasuri methi daalen. 3 minutes pakayen.",
+    "Ek chhote tadka pan mein, kate lehsan ki katranon ke saath 1 tbsp ghee sunehra hone tak garam karen. Garma garam tadka palak ke upar daalen.",
+    "Taza cream ki ek ghumao daar dhaar se khatam karen aur butter naan ya jeera rice ke saath parosen."
+   ],
+   "tip": "Woh barf ke pani ka ghusl mayne rakhta hai. Ye palak ko pakna foran rok deta hai, aur isi tarah aapko pheeki gravy ki bajaye zinda, restaurant-style sabz gravy milti hai.",
+   "alt": "Chamkeeli sabz lehsan tadka wali palak gravy mein taza paneer ke tukde makkhan ke tukde aur ZaikaWorlds logo ke saath"
+  }
+ }
+}

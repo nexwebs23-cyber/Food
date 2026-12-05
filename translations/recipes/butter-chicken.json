@@ -1,0 +1,889 @@
+{
+ "id": "butter-chicken",
+ "extra": {
+  "hi": {
+   "intro": "मुर्ग मखनी की शुरुआत दिल्ली से हुई और यह दुनिया भर में लोकप्रिय हो गई। मैरिनेट किया हुआ चिकन ब्रॉयलर के नीचे धुएंदार चार लेता है, फिर छने हुए टमाटर, मक्खन, काजू पेस्ट और कुचली हुई मेथी के पत्तों की मखमली सॉस में सिमर होता है।",
+   "ing": [
+    "बोनलेस चिकन थाइज़ (छोटे टुकड़ों में कटी हुई) 750 g",
+    "दही 1/2 कप, कश्मीरी लाल मिर्च पाउडर 2 tbsp, अदरक-लहसुन पेस्ट 2 tbsp",
+    "मक्खन 4 tbsp, गाढ़ी क्रीम 1/2 कप",
+    "पके टमाटर 6 बड़े, प्यूरी करके छाने हुए",
+    "काजू 15, भिगोकर चिकने पेस्ट में पीसे हुए",
+    "कसूरी मेथी (सूखी मेथी के पत्ते) 1 tbsp, हल्की कुचली हुई",
+    "गरम मसाला 1 tsp, शहद या चीनी 1 tsp",
+    "नमक स्वादानुसार, तेल 2 tbsp"
+   ],
+   "steps": [
+    "चिकन को दही, 1 tbsp कश्मीरी मिर्च, 1 tbsp अदरक-लहसुन और नमक में कम से कम 30 मिनट मैरिनेट करें।",
+    "चिकन को 2 tbsp तेल के साथ गरम कड़ाही में सेकें जब तक सभी किनारों पर अच्छी तरह चार न हो जाए, लगभग 8-10 मिनट। अलग रख दें।",
+    "एक सॉसपैन में 2 tbsp मक्खन पिघलाएं। बचा हुआ अदरक-लहसुन पेस्ट डालें और 1 मिनट भूनें।",
+    "टमाटर प्यूरी डालें और मीडियम आंच पर 12-15 मिनट सिमर करें जब तक कच्ची महक गायब न हो जाए और तेल ऊपर न आ जाए।",
+    "चिकना काजू पेस्ट और 1/2 कप पानी मिलाएं। 5 मिनट सिमर करें जब तक भरपूर और क्रीमी न हो जाए।",
+    "सेका हुआ चिकन, बचा हुआ मक्खन, गरम मसाला और शहद डालें। 6 मिनट पकाएं।",
+    "गाढ़ी क्रीम और कुचली हुई कसूरी मेथी मिलाएं। धीमी आंच पर 2 मिनट सिमर करें, फिर आंच बंद कर दें।",
+    "लहसुन मक्खन नान या खुशबूदार बासमती चावल के साथ गरम परोसें।"
+   ],
+   "faq": [
+    [
+     "बटर चिकन और चिकन टिक्का मसाला में क्या अंतर है?",
+     "बटर चिकन (मुर्ग मखनी) में रेशमी, चिकनी, हल्की मीठी टमाटर सॉस होती है जिसमें मक्खन और गाढ़ी क्रीम होती है। चिकन टिक्का मसाला में शिमला मिर्च के साथ गाढ़ी, गूदेदार, तीखी प्याज़-टमाटर ग्रेवी होती है।"
+    ],
+    [
+     "मुझे वह अत्यंत चिकनी रेस्टोरेंट ग्रेवी बनावट कैसे मिलेगी?",
+     "पकी हुई टमाटर-काजू-प्याज़ ग्रेवी को हाई-स्पीड ब्लेंडर में प्यूरी करें, फिर उसे बारीक छलनी से सीधे पैन में डालें। छानने से सभी बीज और टमाटर के छिलके निकल जाते हैं।"
+    ],
+    [
+     "क्या मैं बिना काजू के बटर चिकन बना सकता हूं?",
+     "हां। आप काजू की जगह छिले हुए बादाम, सूरजमुखी के बीज ले सकते हैं, या बस ज़्यादा गाढ़ी क्रीम और एक टेबलस्पून खरबूजे के बीज (मगज़) का उपयोग कर सकते हैं।"
+    ],
+    [
+     "क्या चिकन पर तंदूरी चार ज़रूरी है?",
+     "हां। मैरिनेट किए चिकन टुकड़ों को ओवन या कास्ट-आयरन कड़ाही में हल्का चार होने तक ब्रॉयल या ग्रिल करने से ग्रेवी में सिमर होने से पहले वह खास धुएंदार तंदूर गहराई मिलती है।"
+    ],
+    [
+     "टमाटर की ज़्यादा खटास को मैं कैसे संतुलित करूं?",
+     "टमाटर की अम्लता को संतुलित करने के लिए 1 से 2 चम्मच शहद, चीनी, या गुड़ डालें, साथ में एक कुचला हुआ टेबलस्पून कसूरी मेथी (सूखी मेथी के पत्ते) डालें।"
+    ],
+    [
+     "क्या मैं बटर चिकन फ्रीज़ कर सकता हूं?",
+     "बटर चिकन 2 महीने तक शानदार तरीके से फ्रीज़ होता है। इसे धीमी आंच पर हल्के से गरम करें, गरम दूध या क्रीम की छींट मिलाकर इसकी मखमली चमक वापस लाएं।"
+    ]
+   ],
+   "notes": [
+    "प्याज़ को धीरे-धीरे समान रूप से हेज़लनट सुनहरा होने तक भूनें; असमान रूप से चार हुए प्याज़ करी ग्रेवी को कड़वा बना देते हैं।",
+    "भुनाई (मसाले को तेल अलग होने तक भूनना) वह अनिवार्य चरण है जो असली गहराई विकसित करता है और कच्चे मसालों की तीखापन को नरम करता है।",
+    "ग्रेवी के लिए हड्डी वाले मांस के टुकड़ों का उपयोग करें क्योंकि मैरो और जिलेटिन भरपूर, रेशमी बनावट देते हैं जो बोनलेस मांस में नहीं होती।"
+   ],
+   "mistakes": [
+    "सिमर होती करी में ठंडा नल का पानी डालना; पकाने का तापमान स्थिर रखने के लिए हमेशा गरम या उबलता पानी उपयोग करें।",
+    "अंत में नरम ब्रेज़्ड मांस को ज़्यादा चलाना, जिससे पके टुकड़े सॉस में टूट जाते हैं।"
+   ],
+   "variations": [
+    "अतिरिक्त मखमली: सिमर के अंतिम 5 मिनट के दौरान ग्रेवी में 2 tbsp गाढ़ी क्रीम या काजू पेस्ट मिलाएं।",
+    "तीखापन समायोजित करें: तेज़ तीखी गर्मी बढ़ाए बिना खुशबूदार महक के लिए साबुत हरी मिर्च चीरी हुई डालें।"
+   ],
+   "storage": "करी अगले दिन और भी स्वादिष्ट लगती है क्योंकि मसाले ग्रेवी में घुल जाते हैं। एयरटाइट करके 4 दिनों तक फ्रिज में रखें। गरम पानी की छींट के साथ ढके हुए बर्तन में मीडियम-लो आंच पर धीरे-धीरे गरम करें।",
+   "tip": "सूखी कसूरी मेथी को सिमर होती सॉस में डालने से पहले अपनी हथेलियों के बीच कुचलें ताकि इसकी महक निकल जाए।"
+  },
+  "ru": {
+   "intro": "Murgh Makhani ki shuruaat Delhi se hui aur ye duniya bhar mein mashhoor ho gayi. Marinate kiya hua chicken broiler ke neeche dhuwendar char leta hai, phir chhane hue tamatar, makkhan, kaju paste aur kuchli hui methi ke patton ki makhmali sauce mein simmer hota hai.",
+   "ing": [
+    "Boneless chicken thighs (chote tukdon mein kati hui) 750 g",
+    "Dahi 1/2 cup, Kashmiri laal mirch powder 2 tbsp, adrak-lehsun paste 2 tbsp",
+    "Makkhan 4 tbsp, gaadhi cream 1/2 cup",
+    "Pakay tamatar 6 bade, puree karke chhane hue",
+    "Kaju 15, bhigo kar chikne paste mein peese hue",
+    "Kasuri methi (sookhi methi ke pattay) 1 tbsp, halki kuchli hui",
+    "Garam masala 1 tsp, shehad ya cheeni 1 tsp",
+    "Namak zaiqay ke mutabiq, tel 2 tbsp"
+   ],
+   "steps": [
+    "Chicken ko dahi, 1 tbsp Kashmiri mirch, 1 tbsp adrak-lehsun aur namak mein kam az kam 30 minute marinate karen.",
+    "Chicken ko 2 tbsp tel ke saath garam karahi mein seken jab tak tamam kinaron par achi tarah char na ho jaye, taqreeban 8-10 minute. Alag rakh den.",
+    "Aik saucepan mein 2 tbsp makkhan pighlayen. Bacha hua adrak-lehsun paste daalen aur 1 minute bhoonen.",
+    "Tamatar puree daalen aur medium aanch par 12-15 minute simmer karen jab tak kachi mehak ghayab na ho jaye aur tel upar na aa jaye.",
+    "Chikna kaju paste aur 1/2 cup paani milayen. 5 minute simmer karen jab tak bharpoor aur creamy na ho jaye.",
+    "Seka hua chicken, bacha hua makkhan, garam masala aur shehad daalen. 6 minute pakayen.",
+    "Gaadhi cream aur kuchli hui kasuri methi milayen. Halki aanch par 2 minute simmer karen, phir aanch band kar den.",
+    "Lehsun makkhan naan ya khushbudar basmati chawal ke saath garam serve karen."
+   ],
+   "faq": [
+    [
+     "Butter Chicken aur Chicken Tikka Masala mein kya farq hai?",
+     "Butter chicken (Murgh Makhani) mein reshmi, chikni, halki meethi tamatar sauce hoti hai jisme makkhan aur gaadhi cream hoti hai. Chicken Tikka Masala mein shimla mirch ke saath gaadhi, goodaydar, teekhi pyaaz-tamatar gravy hoti hai."
+    ],
+    [
+     "Mujhe woh ultra-smooth restaurant gravy texture kaise milegi?",
+     "Paki hui tamatar-kaju-pyaaz gravy ko high-speed blender mein puree karen, phir use bareek chalni se seedha pan mein daalen. Chhanne se tamam beej aur tamatar ke chilke nikal jate hain."
+    ],
+    [
+     "Kya mein baghair kaju ke butter chicken bana sakta hun?",
+     "Haan. Aap kaju ki jagah chhile hue badam, sunflower seeds le sakte hain, ya bas zyada gaadhi cream aur aik tablespoon kharbooze ke beej (magaz) istemal kar sakte hain."
+    ],
+    [
+     "Kya chicken par tandoori char zaroori hai?",
+     "Haan. Marinate kiye chicken tukdon ko oven ya cast-iron karahi mein halka char hone tak broil ya grill karne se gravy mein simmer hone se pehle woh khaas dhuwendar tandoor gehrai milti hai."
+    ],
+    [
+     "Tamatar ki zyada khatas ko mein kaise balance karun?",
+     "Tamatar ki acidity ko balance karne ke liye 1 se 2 teaspoon shehad, cheeni, ya gur daalen, saath mein aik kuchla hua tablespoon kasuri methi (sookhi methi ke pattay) daalen."
+    ],
+    [
+     "Kya mein butter chicken freeze kar sakta hun?",
+     "Butter chicken 2 mahine tak shandaar tareeqay se freeze hota hai. Ise halki aanch par narmi se garam karen, garam doodh ya cream ki chheent mila kar iski makhmali chamak wapas layen."
+    ]
+   ],
+   "notes": [
+    "Pyaaz ko dheere dheere barabar hazelnut sunahra hone tak bhoonen; ghair barabar char hue pyaaz curry gravy ko karwa bana dete hain.",
+    "Bhunai (masalay ko tel alag hone tak bhoonna) woh lazmi marhala hai jo asli gehrai develop karta hai aur kache masalon ki teekhapan ko naram karta hai.",
+    "Gravy ke liye haddi walay gosht ke tukde istemal karen kyunke marrow aur gelatin bharpoor, reshmi body dete hain jo boneless gosht mein nahi hoti."
+   ],
+   "mistakes": [
+    "Simmer hoti curry mein thanda nal ka paani daalna; pakane ka temperature stable rakhne ke liye hamesha garam ya ubalta paani istemal karen.",
+    "Aakhir mein naram braised gosht ko zyada chalana, jis se pakay tukde sauce mein toot jate hain."
+   ],
+   "variations": [
+    "Extra makhmali: simmer ke aakhri 5 minute ke doran gravy mein 2 tbsp gaadhi cream ya kaju paste milayen.",
+    "Teekhapan adjust karen: tez teekhi garmi badhaye baghair khushbudar mehak ke liye sabut hari mirch cheeri hui daalen."
+   ],
+   "storage": "Curry agle din aur bhi mazaydar lagti hai kyunke masalay gravy mein ghul jate hain. Airtight karke 4 din tak fridge mein rakhen. Garam paani ki chheent ke saath dhake hue bartan mein medium-low aanch par dheere dheere garam karen.",
+   "tip": "Sookhi kasuri methi ko simmer hoti sauce mein daalne se pehle apni hatheliyon ke beech kuchlen taake iski mehak nikal jaye."
+  }
+ },
+ "extra_new": {
+  "es": {
+   "intro": "El Murgh Makhani se originó en Delhi y se hizo popular en todo el mundo. El pollo marinado adquiere un chamuscado ahumado bajo el grill antes de cocerse a fuego lento en una salsa aterciopelada de tomates colados, mantequilla, pasta de anacardos y hojas de fenogreco trituradas.",
+   "ing": [
+    "Muslos de pollo deshuesados (cortados en trozos pequeños) 750 g",
+    "Yogur 1/2 taza, chile rojo de Cachemira en polvo 2 cucharadas, pasta de jengibre y ajo 2 cucharadas",
+    "Mantequilla 4 cucharadas, crema espesa 1/2 taza",
+    "Tomates maduros 6 grandes, triturados y colados",
+    "Anacardos 15, remojados y licuados hasta obtener una pasta suave",
+    "Kasuri methi (hojas secas de fenogreco) 1 cucharada, ligeramente trituradas",
+    "Garam masala 1 cucharadita, miel o azúcar 1 cucharadita",
+    "Sal al gusto, aceite 2 cucharadas"
+   ],
+   "steps": [
+    "Marina el pollo en yogur, 1 cucharada de chile de Cachemira, 1 cucharada de jengibre y ajo, y sal durante al menos 30 minutos.",
+    "Sella el pollo en una sartén caliente con 2 cucharadas de aceite hasta que esté bien chamuscado por todos los bordes, unos 8-10 minutos. Reserva.",
+    "En una cacerola, derrite 2 cucharadas de mantequilla. Añade el resto de la pasta de jengibre y ajo y sofríe durante 1 minuto.",
+    "Vierte el puré de tomate y cuece a fuego lento a fuego medio durante 12-15 minutos hasta que desaparezca el olor crudo y el aceite salga a la superficie.",
+    "Incorpora la pasta suave de anacardos y 1/2 taza de agua. Cuece a fuego lento 5 minutos hasta que esté rica y cremosa.",
+    "Añade los trozos de pollo sellados, el resto de la mantequilla, el garam masala y la miel. Cocina durante 6 minutos.",
+    "Incorpora la crema espesa y el kasuri methi triturado. Cuece a fuego lento bajo durante 2 minutos y luego apaga el fuego.",
+    "Sirve caliente con naan de mantequilla y ajo o arroz basmati fragante."
+   ],
+   "faq": [
+    [
+     "¿Cuál es la diferencia entre el pollo a la mantequilla y el pollo tikka masala?",
+     "El pollo a la mantequilla (Murgh Makhani) tiene una salsa de tomate sedosa, suave y ligeramente dulce con mantequilla y crema espesa. El pollo tikka masala tiene una salsa de cebolla y tomate más espesa, con trozos y más picante, con pimientos."
+    ],
+    [
+     "¿Cómo consigo esa textura de salsa de restaurante ultrasuave?",
+     "Tritura la salsa cocida de tomate, anacardos y cebolla en una licuadora de alta velocidad y luego pásala por un colador de malla fina directamente a la sartén. Colar elimina todas las semillas y pieles de tomate."
+    ],
+    [
+     "¿Puedo hacer pollo a la mantequilla sin anacardos?",
+     "Sí. Puedes cambiar los anacardos por almendras blanqueadas, semillas de girasol o simplemente usar más crema espesa y una cucharada de semillas de melón (magaz)."
+    ],
+    [
+     "¿Es necesario el chamuscado tandoori en el pollo?",
+     "Sí. Asar a la parrilla o al grill los trozos de pollo marinados en un horno o sartén de hierro fundido hasta que estén ligeramente chamuscados da esa profundidad ahumada característica del tandoor antes de que se cuezan en la salsa."
+    ],
+    [
+     "¿Cómo equilibro la acidez excesiva de los tomates?",
+     "Añade 1 a 2 cucharaditas de miel, azúcar o panela, junto con una cucharada triturada de kasuri methi (hojas secas de fenogreco), para equilibrar la acidez de los tomates."
+    ],
+    [
+     "¿Puedo congelar el pollo a la mantequilla?",
+     "El pollo a la mantequilla se congela maravillosamente hasta 2 meses. Recalienta suavemente a fuego bajo, incorporando un chorro de leche o crema caliente para recuperar su brillo aterciopelado."
+    ]
+   ],
+   "notes": [
+    "Dora las cebollas lentamente hasta que estén uniformemente doradas como avellana; las cebollas chamuscadas de forma desigual vuelven amarga la salsa del curry.",
+    "El bhunai (sofreír el masala hasta que el aceite se separe) es el paso innegociable que desarrolla la verdadera profundidad y suaviza la pungencia de las especias crudas.",
+    "Usa trozos de carne con hueso para las salsas, ya que la médula y la gelatina aportan un cuerpo rico y sedoso que la carne deshuesada no tiene."
+   ],
+   "mistakes": [
+    "Añadir agua fría del grifo al curry hirviendo; usa siempre agua caliente o hirviendo para mantener estable la temperatura de cocción.",
+    "Remover en exceso la carne tierna guisada hacia el final, lo que deshace los trozos cocidos en la salsa."
+   ],
+   "variations": [
+    "Extra aterciopelado: incorpora 2 cucharadas de crema espesa o pasta de anacardos a la salsa durante los últimos 5 minutos de cocción a fuego lento.",
+    "Ajusta el picante: parte chiles verdes enteros para un aroma fragante sin aumentar el picor intenso."
+   ],
+   "storage": "Los curries saben aún mejor al día siguiente, ya que las especias se infunden en la salsa. Refrigera en recipiente hermético hasta 4 días. Recalienta lentamente en una olla tapada a fuego medio-bajo con un chorro de agua caliente.",
+   "tip": "Tritura el kasuri methi seco entre las palmas antes de añadirlo a la salsa hirviendo para liberar su aroma."
+  },
+  "fr": {
+   "intro": "Le Murgh Makhani est né à Delhi et est devenu populaire dans le monde entier. Le poulet mariné prend un grillé fumé sous le gril avant de mijoter dans une sauce veloutée de tomates filtrées, de beurre, de pâte de noix de cajou et de feuilles de fenugrec écrasées.",
+   "ing": [
+    "Hauts de cuisse de poulet désossés (coupés en morceaux de la taille d'une bouchée) 750 g",
+    "Yaourt 1/2 tasse, poudre de piment rouge du Cachemire 2 cuillères à soupe, pâte de gingembre et d'ail 2 cuillères à soupe",
+    "Beurre 4 cuillères à soupe, crème épaisse 1/2 tasse",
+    "Tomates mûres 6 grandes, réduites en purée et filtrées",
+    "Noix de cajou 15, trempées et mixées en pâte lisse",
+    "Kasuri methi (feuilles de fenugrec séchées) 1 cuillère à soupe, légèrement écrasées",
+    "Garam masala 1 cuillère à café, miel ou sucre 1 cuillère à café",
+    "Sel selon le goût, huile 2 cuillères à soupe"
+   ],
+   "steps": [
+    "Fais mariner le poulet dans le yaourt, 1 cuillère à soupe de piment du Cachemire, 1 cuillère à soupe de gingembre et d'ail, et le sel pendant au moins 30 minutes.",
+    "Saisis le poulet dans une poêle chaude avec 2 cuillères à soupe d'huile jusqu'à ce qu'il soit bien grillé sur tous les bords, environ 8-10 minutes. Réserve.",
+    "Dans une casserole, fais fondre 2 cuillères à soupe de beurre. Ajoute le reste de la pâte de gingembre et d'ail et fais revenir 1 minute.",
+    "Verse la purée de tomates et laisse mijoter à feu moyen pendant 12-15 minutes jusqu'à ce que l'odeur crue disparaisse et que l'huile remonte à la surface.",
+    "Incorpore la pâte de noix de cajou lisse et 1/2 tasse d'eau. Laisse mijoter 5 minutes jusqu'à ce que ce soit riche et crémeux.",
+    "Ajoute les morceaux de poulet saisis, le reste du beurre, le garam masala et le miel. Fais cuire 6 minutes.",
+    "Incorpore la crème épaisse et le kasuri methi écrasé. Laisse mijoter à feu doux pendant 2 minutes, puis éteins le feu.",
+    "Sers chaud avec un naan au beurre et à l'ail ou du riz basmati parfumé."
+   ],
+   "faq": [
+    [
+     "Quelle est la différence entre le poulet au beurre et le poulet tikka masala ?",
+     "Le poulet au beurre (Murgh Makhani) a une sauce tomate soyeuse, lisse et légèrement sucrée avec du beurre et de la crème épaisse. Le poulet tikka masala a une sauce oignon-tomate plus épaisse, plus grossière et plus épicée, avec des poivrons."
+    ],
+    [
+     "Comment obtenir cette texture de sauce de restaurant ultra-lisse ?",
+     "Réduis la sauce cuite tomate-cajou-oignon en purée dans un mixeur à haute vitesse, puis verse-la à travers un tamis fin directement dans la poêle. Le filtrage enlève toutes les graines et les peaux de tomate."
+    ],
+    [
+     "Puis-je faire du poulet au beurre sans noix de cajou ?",
+     "Oui. Tu peux remplacer les noix de cajou par des amandes blanchies, des graines de tournesol, ou simplement utiliser plus de crème épaisse et une cuillère à soupe de graines de melon (magaz)."
+    ],
+    [
+     "Le grillé tandoori sur le poulet est-il nécessaire ?",
+     "Oui. Griller les morceaux de poulet marinés au four ou dans une poêle en fonte jusqu'à ce qu'ils soient légèrement grillés donne cette profondeur fumée signature du tandoor avant qu'ils ne mijotent dans la sauce."
+    ],
+    [
+     "Comment équilibrer l'acidité excessive des tomates ?",
+     "Ajoute 1 à 2 cuillères à café de miel, de sucre ou de jaggery, ainsi qu'une cuillère à soupe de kasuri methi écrasé (feuilles de fenugrec séchées), pour équilibrer l'acidité des tomates."
+    ],
+    [
+     "Puis-je congeler le poulet au beurre ?",
+     "Le poulet au beurre se congèle merveilleusement jusqu'à 2 mois. Réchauffe-le doucement à feu doux, en incorporant un filet de lait ou de crème chaude pour retrouver son éclat velouté."
+    ]
+   ],
+   "notes": [
+    "Fais dorer les oignons lentement jusqu'à ce qu'ils soient uniformément dorés noisette ; des oignons grillés de façon inégale rendent la sauce du curry amère.",
+    "Le bhunai (faire revenir le masala jusqu'à ce que l'huile se sépare) est l'étape non négociable qui développe la vraie profondeur et adoucit le piquant des épices crues.",
+    "Utilise des morceaux de viande avec os pour les sauces, car la moelle et la gélatine donnent un corps riche et soyeux qui manque à la viande désossée."
+   ],
+   "mistakes": [
+    "Ajouter de l'eau froide du robinet au curry qui mijote ; utilise toujours de l'eau chaude ou bouillante pour garder la température de cuisson stable.",
+    "Trop remuer la viande braisée tendre vers la fin, ce qui déchiquette les morceaux cuits dans la sauce."
+   ],
+   "variations": [
+    "Extra velouté : incorpore 2 cuillères à soupe de crème épaisse ou de pâte de noix de cajou dans la sauce pendant les 5 dernières minutes de mijotage.",
+    "Ajuste le piquant : fends des piments verts entiers pour un arôme parfumé sans augmenter la chaleur piquante."
+   ],
+   "storage": "Les currys ont encore meilleur goût le lendemain car les épices infusent dans la sauce. Réfrigère hermétiquement jusqu'à 4 jours. Réchauffe lentement dans une marmite couverte à feu moyen-doux avec un filet d'eau chaude.",
+   "tip": "Écrase le kasuri methi séché entre tes paumes avant de l'ajouter à la sauce qui mijote pour libérer son arôme."
+  },
+  "ar": {
+   "intro": "نشأ المورغ ماخاني في دلهي وأصبح شائعاً في جميع أنحاء العالم. يكتسب الدجاج المتبل تحميراً مدخناً تحت الشواية قبل أن يُطهى على نار هادئة في صلصة مخملية من الطماطم المصفاة والزبدة ومعجون الكاجو وأوراق الحلبة المطحونة.",
+   "ing": [
+    "أفخاذ دجاج بدون عظم (مقطعة إلى قطع بحجم اللقمة) 750 g",
+    "زبادي 1/2 كوب، مسحوق الفلفل الأحمر الكشميري 2 ملعقة كبيرة، معجون الزنجبيل والثوم 2 ملعقة كبيرة",
+    "زبدة 4 ملعقة كبيرة، كريمة ثقيلة 1/2 كوب",
+    "طماطم ناضجة 6 كبيرة، مهروسة ومصفاة",
+    "كاجو 15، منقوع ومطحون إلى معجون ناعم",
+    "كاسوري ميثي (أوراق الحلبة المجففة) 1 ملعقة كبيرة، مطحونة قليلاً",
+    "جارام ماسالا 1 ملعقة صغيرة، عسل أو سكر 1 ملعقة صغيرة",
+    "ملح حسب الذوق، زيت 2 ملعقة كبيرة"
+   ],
+   "steps": [
+    "تبّل الدجاج في الزبادي و1 ملعقة كبيرة من الفلفل الكشميري و1 ملعقة كبيرة من الزنجبيل والثوم والملح لمدة لا تقل عن 30 دقيقة.",
+    "حمّر الدجاج في مقلاة ساخنة مع 2 ملعقة كبيرة من الزيت حتى يتفحم جيداً من جميع الحواف، حوالي 8-10 دقائق. ضعه جانباً.",
+    "في قدر، ذوّب 2 ملعقة كبيرة من الزبدة. أضف ما تبقى من معجون الزنجبيل والثوم وقلّبه لمدة 1 دقيقة.",
+    "اسكب هريس الطماطم واتركه على نار متوسطة لمدة 12-15 دقيقة حتى تختفي الرائحة النيئة ويظهر الزيت على السطح.",
+    "اخلط معجون الكاجو الناعم و1/2 كوب ماء. اتركه على نار هادئة 5 دقائق حتى يصبح غنياً وكريمياً.",
+    "أضف قطع الدجاج المحمرة وما تبقى من الزبدة والجارام ماسالا والعسل. اطهها لمدة 6 دقائق.",
+    "قلّب الكريمة الثقيلة والكاسوري ميثي المطحون. اتركه على نار هادئة لمدة 2 دقيقة، ثم أطفئ النار.",
+    "قدّمه ساخناً مع نان بزبدة الثوم أو أرز بسمتي عطري."
+   ],
+   "faq": [
+    [
+     "ما الفرق بين دجاج الزبدة ودجاج تيكا ماسالا؟",
+     "دجاج الزبدة (مورغ ماخاني) له صلصة طماطم حريرية وناعمة وحلوة قليلاً مع الزبدة والكريمة الثقيلة. دجاج تيكا ماسالا له مرق بصل وطماطم أكثر سماكة وقطعاً وأكثر توابلاً مع الفلفل الحلو."
+    ],
+    [
+     "كيف أحصل على قوام مرق المطعم فائق النعومة؟",
+     "اهرس مرق الطماطم والكاجو والبصل المطهو في خلاط عالي السرعة، ثم اسكبه عبر مصفاة شبكية دقيقة مباشرة في المقلاة. التصفية تزيل كل البذور وقشور الطماطم."
+    ],
+    [
+     "هل يمكنني عمل دجاج الزبدة بدون كاجو؟",
+     "نعم. يمكنك استبدال الكاجو باللوز المقشر أو بذور دوار الشمس، أو ببساطة استخدام المزيد من الكريمة الثقيلة وملعقة كبيرة من بذور البطيخ (ماجاز)."
+    ],
+    [
+     "هل تحمير التندوري على الدجاج ضروري؟",
+     "نعم. شوي قطع الدجاج المتبلة في فرن أو مقلاة حديد زهر حتى تتفحم قليلاً يمنح ذلك العمق المدخن المميز للتندور قبل أن تُطهى في المرق."
+    ],
+    [
+     "كيف أوازن الحموضة الزائدة من الطماطم؟",
+     "أضف 1 إلى 2 ملعقة صغيرة من العسل أو السكر أو الجاجري، إلى جانب ملعقة كبيرة مطحونة من الكاسوري ميثي (أوراق الحلبة المجففة)، لموازنة حموضة الطماطم."
+    ],
+    [
+     "هل يمكنني تجميد دجاج الزبدة؟",
+     "يتجمد دجاج الزبدة بشكل رائع لمدة تصل إلى 2 شهر. أعد تسخينه بلطف على نار هادئة، مع خفق رشة من الحليب الدافئ أو الكريمة لاستعادة لمعانه المخملي."
+    ]
+   ],
+   "notes": [
+    "حمّر البصل ببطء حتى يصبح ذهبياً بلون البندق بشكل متساوٍ؛ البصل المتفحم بشكل غير متساوٍ يجعل مرق الكاري مراً.",
+    "البوناي (قلي الماسالا حتى ينفصل الزيت) هي الخطوة غير القابلة للتفاوض التي تطور العمق الحقيقي وتخفف حدة التوابل النيئة.",
+    "استخدم قطع اللحم بالعظم للمرق لأن النخاع والجيلاتين يمنحان قواماً غنياً وحريرياً يفتقر إليه اللحم بدون عظم."
+   ],
+   "mistakes": [
+    "إضافة ماء الصنبور البارد إلى الكاري الذي يغلي؛ استخدم دائماً الماء الدافئ أو المغلي للحفاظ على ثبات درجة حرارة الطهي.",
+    "الإفراط في تقليب اللحم المطهو الطري قرب النهاية، مما يفتت القطع المطهوة في الصلصة."
+   ],
+   "variations": [
+    "مخملي إضافي: اخلط 2 ملعقة كبيرة من الكريمة الثقيلة أو معجون الكاجو في المرق خلال آخر 5 دقائق من الطهي على نار هادئة.",
+    "اضبط التوابل: اشق الفلفل الأخضر الكامل لرائحة عطرية دون رفع الحرارة الحادة."
+   ],
+   "storage": "تكون الكاريات ألذ في اليوم التالي حيث تتغلغل التوابل في المرق. احفظها في الثلاجة بإحكام لمدة تصل إلى 4 أيام. أعد تسخينها ببطء في قدر مغطى على نار متوسطة إلى هادئة مع رشة من الماء الساخن.",
+   "tip": "اطحن الكاسوري ميثي المجفف بين راحتي يديك قبل إضافته إلى الصلصة التي تغلي لإطلاق رائحته."
+  },
+  "pt": {
+   "intro": "O Murgh Makhani originou-se em Délhi e tornou-se popular no mundo todo. O frango marinado ganha um chamuscado defumado sob o grill antes de cozinhar em fogo baixo em um molho aveludado de tomates coados, manteiga, pasta de castanha-de-caju e folhas de feno-grego trituradas.",
+   "ing": [
+    "Coxas de frango desossadas (cortadas em pedaços pequenos) 750 g",
+    "Iogurte 1/2 xícara, pimenta vermelha da Caxemira em pó 2 colheres de sopa, pasta de gengibre e alho 2 colheres de sopa",
+    "Manteiga 4 colheres de sopa, creme de leite espesso 1/2 xícara",
+    "Tomates maduros 6 grandes, batidos e coados",
+    "Castanhas-de-caju 15, de molho e batidas até virar uma pasta lisa",
+    "Kasuri methi (folhas secas de feno-grego) 1 colher de sopa, levemente trituradas",
+    "Garam masala 1 colher de chá, mel ou açúcar 1 colher de chá",
+    "Sal a gosto, óleo 2 colheres de sopa"
+   ],
+   "steps": [
+    "Marine o frango no iogurte, 1 colher de sopa de pimenta da Caxemira, 1 colher de sopa de gengibre e alho e sal por pelo menos 30 minutos.",
+    "Sele o frango em uma frigideira quente com 2 colheres de sopa de óleo até chamuscar bem em todas as bordas, cerca de 8-10 minutos. Reserve.",
+    "Em uma panela, derreta 2 colheres de sopa de manteiga. Adicione o restante da pasta de gengibre e alho e refogue por 1 minuto.",
+    "Despeje o purê de tomate e cozinhe em fogo médio por 12-15 minutos até o cheiro cru desaparecer e o óleo subir à superfície.",
+    "Misture a pasta lisa de castanha-de-caju e 1/2 xícara de água. Cozinhe em fogo baixo por 5 minutos até ficar rico e cremoso.",
+    "Adicione os pedaços de frango selados, o restante da manteiga, o garam masala e o mel. Cozinhe por 6 minutos.",
+    "Misture o creme de leite espesso e o kasuri methi triturado. Cozinhe em fogo baixo por 2 minutos e desligue o fogo.",
+    "Sirva quente com naan de manteiga e alho ou arroz basmati aromático."
+   ],
+   "faq": [
+    [
+     "Qual é a diferença entre frango na manteiga e frango tikka masala?",
+     "O frango na manteiga (Murgh Makhani) tem um molho de tomate sedoso, liso e levemente doce com manteiga e creme de leite espesso. O frango tikka masala tem um molho de cebola e tomate mais espesso, mais pedaçudo e mais picante, com pimentões."
+    ],
+    [
+     "Como consigo aquela textura de molho de restaurante ultralisa?",
+     "Bata o molho cozido de tomate, castanha-de-caju e cebola em um liquidificador de alta velocidade e passe por uma peneira fina direto para a frigideira. Coar remove todas as sementes e peles de tomate."
+    ],
+    [
+     "Posso fazer frango na manteiga sem castanha-de-caju?",
+     "Sim. Você pode trocar as castanhas-de-caju por amêndoas branqueadas, sementes de girassol ou simplesmente usar mais creme de leite espesso e uma colher de sopa de sementes de melão (magaz)."
+    ],
+    [
+     "O chamuscado tandoori no frango é necessário?",
+     "Sim. Grelhar os pedaços de frango marinados no forno ou em uma frigideira de ferro fundido até chamuscarem levemente dá aquela profundidade defumada característica do tandoor antes de cozinharem no molho."
+    ],
+    [
+     "Como equilibro a acidez excessiva dos tomates?",
+     "Adicione 1 a 2 colheres de chá de mel, açúcar ou rapadura, junto com uma colher de sopa triturada de kasuri methi (folhas secas de feno-grego), para equilibrar a acidez dos tomates."
+    ],
+    [
+     "Posso congelar o frango na manteiga?",
+     "O frango na manteiga congela maravilhosamente por até 2 meses. Reaqueça suavemente em fogo baixo, misturando um fio de leite morno ou creme para recuperar o brilho aveludado."
+    ]
+   ],
+   "notes": [
+    "Doure as cebolas lentamente até ficarem uniformemente douradas cor de avelã; cebolas chamuscadas de forma desigual deixam o molho do curry amargo.",
+    "O bhunai (refogar o masala até o óleo separar) é o passo inegociável que desenvolve a verdadeira profundidade e suaviza a pungência das especiarias cruas.",
+    "Use pedaços de carne com osso para molhos, pois o tutano e a gelatina dão um corpo rico e sedoso que a carne desossada não tem."
+   ],
+   "mistakes": [
+    "Adicionar água fria da torneira ao curry fervendo; use sempre água quente ou fervendo para manter a temperatura de cozimento estável.",
+    "Mexer demais a carne macia cozida no final, o que desfia os pedaços cozidos no molho."
+   ],
+   "variations": [
+    "Extra aveludado: misture 2 colheres de sopa de creme de leite espesso ou pasta de castanha-de-caju no molho durante os últimos 5 minutos de fervura.",
+    "Ajuste a picância: corte pimentas verdes inteiras para um aroma perfumado sem aumentar o ardor forte."
+   ],
+   "storage": "Os curries ficam ainda mais saborosos no dia seguinte, pois as especiarias infundem no molho. Refrigere hermeticamente por até 4 dias. Reaqueça lentamente em uma panela tampada em fogo médio-baixo com um fio de água quente.",
+   "tip": "Triture o kasuri methi seco entre as palmas antes de adicioná-lo ao molho fervendo para liberar seu aroma."
+  },
+  "rus": {
+   "intro": "Мург Махани родом из Дели и стал популярен во всём мире. Маринованная курица получает дымную корочку под грилем, прежде чем томиться в бархатистом соусе из процеженных томатов, сливочного масла, пасты из кешью и измельчённых листьев пажитника.",
+   "ing": [
+    "Куриные бёдра без костей (нарезанные кусочками на один укус) 750 g",
+    "Йогурт 1/2 стакана, кашмирский красный перец в порошке 2 ст. ложки, имбирно-чесночная паста 2 ст. ложки",
+    "Сливочное масло 4 ст. ложки, жирные сливки 1/2 стакана",
+    "Спелые томаты 6 крупных, пюрированные и процеженные",
+    "Орехи кешью 15, замоченные и взбитые в гладкую пасту",
+    "Касури мети (сушёные листья пажитника) 1 ст. ложка, слегка измельчённые",
+    "Гарам масала 1 ч. ложка, мёд или сахар 1 ч. ложка",
+    "Соль по вкусу, масло 2 ст. ложки"
+   ],
+   "steps": [
+    "Маринуйте курицу в йогурте, 1 ст. ложке кашмирского перца, 1 ст. ложке имбирно-чесночной пасты и соли не менее 30 минут.",
+    "Обжарьте курицу на горячей сковороде с 2 ст. ложками масла, пока края хорошо не поджарятся, около 8-10 минут. Отложите.",
+    "В кастрюле растопите 2 ст. ложки сливочного масла. Добавьте оставшуюся имбирно-чесночную пасту и обжаривайте 1 минуту.",
+    "Влейте томатное пюре и томите на среднем огне 12-15 минут, пока не исчезнет сырой запах и масло не выступит на поверхности.",
+    "Вмешайте гладкую пасту из кешью и 1/2 стакана воды. Томите 5 минут, пока соус не станет насыщенным и кремовым.",
+    "Добавьте обжаренные кусочки курицы, оставшееся сливочное масло, гарам масалу и мёд. Готовьте 6 минут.",
+    "Вмешайте жирные сливки и измельчённое касури мети. Томите на слабом огне 2 минуты, затем выключите огонь.",
+    "Подавайте тёплым с наном с чесночным маслом или ароматным рисом басмати."
+   ],
+   "faq": [
+    [
+     "В чём разница между курицей в сливочном соусе и курицей тикка масала?",
+     "У курицы в сливочном соусе (Мург Махани) шёлковистый, гладкий, слегка сладкий томатный соус со сливочным маслом и жирными сливками. У курицы тикка масала более густой, кусочками, более острый луково-томатный соус со сладким перцем."
+    ],
+    [
+     "Как получить ту ультрагладкую ресторанную текстуру соуса?",
+     "Пюрируйте приготовленный соус из томатов, кешью и лука в мощном блендере, затем процедите его через мелкое сито прямо в сковороду. Процеживание удаляет все семена и кожицу томатов."
+    ],
+    [
+     "Можно ли приготовить курицу в сливочном соусе без кешью?",
+     "Да. Можно заменить кешью очищенным миндалём, семенами подсолнечника или просто использовать больше жирных сливок и столовую ложку семян дыни (мага́з)."
+    ],
+    [
+     "Нужна ли курице корочка тандури?",
+     "Да. Обжаривание маринованных кусочков курицы в духовке или чугунной сковороде до лёгкой корочки даёт ту фирменную дымную глубину тандура, прежде чем они будут томиться в соусе."
+    ],
+    [
+     "Как сбалансировать чрезмерную кислотность томатов?",
+     "Добавьте 1-2 чайные ложки мёда, сахара или джаггери вместе со столовой ложкой измельчённого касури мети (сушёных листьев пажитника), чтобы сбалансировать кислотность томатов."
+    ],
+    [
+     "Можно ли заморозить курицу в сливочном соусе?",
+     "Курица в сливочном соусе прекрасно замораживается до 2 месяцев. Разогревайте осторожно на слабом огне, вмешивая немного тёплого молока или сливок, чтобы вернуть бархатистый блеск."
+    ]
+   ],
+   "notes": [
+    "Медленно подрумянивайте лук до равномерного орехово-золотистого цвета; неравномерно поджаренный лук делает соус карри горьким.",
+    "Бхунаи (обжаривание масалы до отделения масла) — обязательный шаг, который создаёт настоящую глубину и смягчает резкость сырых специй.",
+    "Используйте для соусов мясо на кости, так как костный мозг и желатин дают насыщенную шёлковистую плотность, которой нет у мяса без костей."
+   ],
+   "mistakes": [
+    "Добавлять холодную водопроводную воду в кипящее карри; всегда используйте тёплую или кипящую воду, чтобы температура приготовления оставалась стабильной.",
+    "Слишком активно перемешивать нежное тушёное мясо к концу, что разрывает приготовленные кусочки в соусе."
+   ],
+   "variations": [
+    "Особенно бархатисто: вмешайте 2 ст. ложки жирных сливок или пасты из кешью в соус в последние 5 минут томления.",
+    "Регулируйте остроту: разрежьте целые зелёные чили для ароматного запаха без повышения резкой остроты."
+   ],
+   "storage": "Карри на следующий день ещё вкуснее, так как специи пропитывают соус. Храните герметично в холодильнике до 4 дней. Разогревайте медленно в закрытой кастрюле на средне-слабом огне с небольшим количеством горячей воды.",
+   "tip": "Растирайте сушёное касури мети между ладонями перед добавлением в кипящий соус, чтобы высвободить его аромат."
+  },
+  "zh": {
+   "intro": "黄油鸡（Murgh Makhani）起源于德里，风靡全球。腌制好的鸡肉先在烤箱上层烤出烟熏焦香，再在过滤番茄、黄油、腰果酱和碎葫芦巴叶制成的天鹅绒般酱汁中慢炖。",
+   "ing": [
+    "去骨鸡腿肉（切成小块）750 g",
+    "酸奶 1/2 杯，克什米尔红辣椒粉 2 汤匙，姜蒜泥 2 汤匙",
+    "黄油 4 汤匙，浓奶油 1/2 杯",
+    "熟番茄 6 个大，制成泥并过滤",
+    "腰果 15 颗，浸泡后打成顺滑酱",
+    "卡苏里梅蒂（干葫芦巴叶）1 汤匙，轻揉碎",
+    "加拉姆马萨拉 1 茶匙，蜂蜜或糖 1 茶匙",
+    "盐适量，油 2 汤匙"
+   ],
+   "steps": [
+    "将鸡肉用酸奶、1 汤匙克什米尔辣椒、1 汤匙姜蒜泥和盐腌制至少 30 分钟。",
+    "在热锅中用 2 汤匙油煎鸡肉，煎至各边焦香，约 8-10 分钟。盛出备用。",
+    "在锅中融化 2 汤匙黄油。加入剩余的姜蒜泥，翻炒 1 分钟。",
+    "倒入番茄泥，中火慢炖 12-15 分钟，直到生味消失、油浮出表面。",
+    "搅入顺滑的腰果酱和 1/2 杯水。慢炖 5 分钟，直到浓郁 creamy。",
+    "加入煎好的鸡肉块、剩余黄油、加拉姆马萨拉和蜂蜜。煮 6 分钟。",
+    "拌入浓奶油和揉碎的卡苏里梅蒂。小火慢炖 2 分钟，然后关火。",
+    "配蒜香黄油馕或香喷喷的巴斯马蒂米饭趁热食用。"
+   ],
+   "faq": [
+    [
+     "黄油鸡和鸡肉提卡马萨拉有什么区别？",
+     "黄油鸡（Murgh Makhani）的番茄酱丝滑顺滑、微甜，含有黄油和浓奶油。鸡肉提卡马萨拉的洋葱番茄酱更浓稠、更有颗粒感、更辛辣，含有甜椒。"
+    ],
+    [
+     "如何获得那种超顺滑的餐厅酱汁口感？",
+     "将煮好的番茄腰果洋葱酱放入高速搅拌机打成泥，然后通过细网筛直接倒入锅中。过滤可以去除所有种子和番茄皮。"
+    ],
+    [
+     "我可以不放腰果做黄油鸡吗？",
+     "可以。你可以用去皮杏仁、葵花籽代替腰果，或者直接使用更多浓奶油和一汤匙瓜子（magaz）。"
+    ],
+    [
+     "鸡肉需要坦都里焦香吗？",
+     "需要。将腌制好的鸡肉块在烤箱或铸铁锅中烤至微焦，能在酱汁中慢炖之前赋予标志性的烟熏坦都里深度。"
+    ],
+    [
+     "如何平衡番茄过多的酸味？",
+     "加入 1 到 2 茶匙蜂蜜、糖或粗糖，再加一汤匙揉碎的卡苏里梅蒂（干葫芦巴叶），以平衡番茄的酸度。"
+    ],
+    [
+     "我可以冷冻黄油鸡吗？",
+     "黄油鸡冷冻效果极佳，可保存长达 2 个月。用小火轻轻加热，拌入少许温牛奶或奶油，以恢复其天鹅绒般的光泽。"
+    ]
+   ],
+   "notes": [
+    "将洋葱慢慢炒至均匀的榛子金黄色；焦得不均匀的洋葱会使咖喱酱变苦。",
+    "Bhunai（将马萨拉炒至出油）是不可妥协的步骤，能发展出真正的深度并 смяг生香料的辛辣。",
+    "酱汁使用带骨肉块，因为骨髓和明胶能带来去骨肉所缺乏的浓郁丝滑质感。"
+   ],
+   "mistakes": [
+    "往炖煮的咖喱中加冷自来水；始终使用温水或开水以保持烹饪温度稳定。",
+    "在最后过度搅拌嫩炖肉，会使熟肉块在酱汁中散开。"
+   ],
+   "variations": [
+    "更丝滑：在慢炖的最后 5 分钟内，将 2 汤匙浓奶油或腰果酱拌入酱汁。",
+    "调整辣度：将整根青辣椒切开，以获得芳香而不增加尖锐辣味。"
+   ],
+   "storage": "咖喱第二天更美味，因为香料渗入酱汁。密封冷藏最多 4 天。在盖盖的锅中用中低火加少许热水慢慢加热。",
+   "tip": "将干卡苏里梅蒂在加入炖煮的酱汁前用手掌揉碎，以释放其香气。"
+  },
+  "ja": {
+   "intro": "ムルグ・マカニはデリーで生まれ、世界中で人気になりました。マリネした鶏肉はブロイラーの下でスモーキーな焦げ目をつけ、裏ごししたトマト、バター、カシューナッツペースト、砕いたフェヌグリークの葉のベルベットのようなソースで煮込みます。",
+   "ing": [
+    "骨なし鶏もも肉（一口大に切ったもの）750 g",
+    "ヨーグルト 1/2 カップ、カシミール赤唐辛子パウダー 2 大さじ、生姜にんにくペースト 2 大さじ",
+    "バター 4 大さじ、生クリーム 1/2 カップ",
+    "熟したトマト 大きいもの 6 個、ピューレにして裏ごし",
+    "カシューナッツ 15 粒、浸してなめらかなペーストにブレンド",
+    "カスリメティ（乾燥フェヌグリークの葉）1 大さじ、軽く砕いたもの",
+    "ガラムマサラ 1 小さじ、はちみつまたは砂糖 1 小さじ",
+    "塩 適量、油 2 大さじ"
+   ],
+   "steps": [
+    "鶏肉をヨーグルト、カシミール唐辛子 1 大さじ、生姜にんにく 1 大さじ、塩で少なくとも 30 分マリネします。",
+    "熱したフライパンに油 2 大さじで鶏肉を焼き、すべての縁がよく焦げるまで約 8-10 分焼きます。取り置きます。",
+    "鍋にバター 2 大さじを溶かします。残りの生姜にんにくペーストを加え、1 分炒めます。",
+    "トマトピューレを注ぎ、中火で 12-15 分煮込み、生の匂いが消えて油が表面に浮くまで煮ます。",
+    "なめらかなカシューナッツペーストと水 1/2 カップを混ぜます。濃厚でクリーミーになるまで 5 分煮込みます。",
+    "焼いた鶏肉、残りのバター、ガラムマサラ、はちみつを加えます。6 分調理します。",
+    "生クリームと砕いたカスリメティを混ぜます。弱火で 2 分煮込み、火を止めます。",
+    "ガーリックバターナンまたは香り高いバスマティライスと一緒に温かいうちに召し上がれ。"
+   ],
+   "faq": [
+    [
+     "バターチキンとチキンティッカマサラの違いは何ですか？",
+     "バターチキン（ムルグ・マカニ）は、バターと生クリーム入りの、絹のようになめらかでほんのり甘いトマトソースです。チキンティッカマサラは、ピーマン入りの、より濃厚で具だくさんでスパイシーな玉ねぎトマトグレイビーです。"
+    ],
+    [
+     "あの超なめらかなレストランのグレイビーの食感はどうすれば得られますか？",
+     "調理したトマト・カシュー・玉ねぎのグレイビーを高速ブレンダーでピューレにし、細かい網のふるいを通して直接フライパンに注ぎます。裏ごしすると種とトマトの皮がすべて取り除かれます。"
+    ],
+    [
+     "カシューナッツなしでバターチキンを作れますか？",
+     "はい。カシューナッツを湯むきアーモンド、ひまわりの種に替えるか、生クリームを増やしてメロンの種（マガズ）大さじ 1 杯を使うだけでも構いません。"
+    ],
+    [
+     "鶏肉のタンドーリの焦げ目は必要ですか？",
+     "はい。マリネした鶏肉をオーブンまたは鋳鉄のフライパンで軽く焦げるまでグリルすると、グレイビーで煮込む前にタンドールの特徴的なスモーキーな深みが得られます。"
+    ],
+    [
+     "トマトの過剰な酸味はどうバランスを取ればいいですか？",
+     "はちみつ、砂糖、またはジャガリーを 1 から 2 小さじ加え、砕いたカスリメティ（乾燥フェヌグリークの葉）大さじ 1 杯と一緒に加えて、トマトの酸味のバランスを取ります。"
+    ],
+    [
+     "バターチキンを冷凍できますか？",
+     "バターチキンは最大 2 か月まで素晴らしく冷凍できます。弱火で優しく温め直し、温かい牛乳またはクリームを少し混ぜてベルベットのような艶を取り戻してください。"
+    ]
+   ],
+   "notes": [
+    "玉ねぎは均一にヘーゼルナッツ色になるまでゆっくり炒めます。不均一に焦げた玉ねぎはカレーグレイビーを苦くします。",
+    "ブーナイ（油が分離するまでマサラを炒めること）は、本当の深みを生み出し、生スパイスの辛みを和らげる譲れないステップです。",
+    "グレイビーには骨付き肉を使いましょう。骨髄とゼラチンが、骨なし肉にはない濃厚で絹のようなコクを与えます。"
+   ],
+   "mistakes": [
+    "煮込んでいるカレーに冷たい水道水を加えること。調理温度を安定させるため、常に温水または沸騰した水を使いましょう。",
+    "最後の方で柔らかい煮込み肉を混ぜすぎること。調理した肉がソースの中で崩れてしまいます。"
+   ],
+   "variations": [
+    "さらにベルベットのように：煮込みの最後の 5 分間に生クリームまたはカシューナッツペースト 2 大さじをグレイビーに混ぜます。",
+    "辛さを調整：鋭い辛さを上げずに香りを出すため、青唐辛子を丸ごと切ります。"
+   ],
+   "storage": "カレーは翌日さらに美味しくなります。スパイスがグレイビーに染み込むからです。密閉して冷蔵庫で最大 4 日保存します。蓋をした鍋で中火から弱火で、熱い水を少し加えてゆっくり温め直してください。",
+   "tip": "乾燥カスリメティは煮込んでいるソースに加える前に両手のひらで砕いて香りを出しましょう。"
+  },
+  "de": {
+   "intro": "Murgh Makhani entstand in Delhi und wurde weltweit beliebt. Mariniertes Hähnchen bekommt unter dem Grill eine rauchige Bräunung, bevor es in einer samtigen Sauce aus passierten Tomaten, Butter, Cashewpaste und zerdrückten Bockshornkleeblättern köchelt.",
+   "ing": [
+    "Hähnchenschenkel ohne Knochen (in mundgerechte Stücke geschnitten) 750 g",
+    "Joghurt 1/2 Tasse, Kaschmir-Chilipulver 2 EL, Ingwer-Knoblauch-Paste 2 EL",
+    "Butter 4 EL, Sahne 1/2 Tasse",
+    "Reife Tomaten 6 große, püriert und passiert",
+    "Cashewnüsse 15, eingeweicht und zu glatter Paste püriert",
+    "Kasuri Methi (getrocknete Bockshornkleeblätter) 1 EL, leicht zerdrückt",
+    "Garam Masala 1 TL, Honig oder Zucker 1 TL",
+    "Salz nach Geschmack, Öl 2 EL"
+   ],
+   "steps": [
+    "Das Hähnchen in Joghurt, 1 EL Kaschmir-Chili, 1 EL Ingwer-Knoblauch und Salz mindestens 30 Minuten marinieren.",
+    "Das Hähnchen in einer heißen Pfanne mit 2 EL Öl anbraten, bis es an allen Rändern schön gebräunt ist, etwa 8-10 Minuten. Beiseite stellen.",
+    "In einem Topf 2 EL Butter schmelzen. Die restliche Ingwer-Knoblauch-Paste hinzufügen und 1 Minute anbraten.",
+    "Das Tomatenpüree hineingießen und bei mittlerer Hitze 12-15 Minuten köcheln lassen, bis der rohe Geruch verschwindet und das Öl an die Oberfläche steigt.",
+    "Die glatte Cashewpaste und 1/2 Tasse Wasser einrühren. 5 Minuten köcheln lassen, bis es reichhaltig und cremig ist.",
+    "Die angebratenen Hähnchenstücke, die restliche Butter, Garam Masala und Honig hinzufügen. 6 Minuten garen.",
+    "Die Sahne und das zerdrückte Kasuri Methi einrühren. Bei niedriger Hitze 2 Minuten köcheln lassen, dann die Hitze ausschalten.",
+    "Warm mit Knoblauchbutter-Naan oder duftendem Basmatireis servieren."
+   ],
+   "faq": [
+    [
+     "Was ist der Unterschied zwischen Butter Chicken und Chicken Tikka Masala?",
+     "Butter Chicken (Murgh Makhani) hat eine seidige, glatte, mild süße Tomatensauce mit Butter und Sahne. Chicken Tikka Masala hat eine dickere, stückigere, schärfere Zwiebel-Tomaten-Sauce mit Paprika."
+    ],
+    [
+     "Wie bekomme ich diese ultra-glatte Restaurant-Saucen-Textur?",
+     "Pürieren Sie die gekochte Tomaten-Cashew-Zwiebel-Sauce in einem Hochleistungsmixer und gießen Sie sie dann durch ein feines Sieb direkt in die Pfanne. Durch das Passieren werden alle Kerne und Tomatenschalen entfernt."
+    ],
+    [
+     "Kann ich Butter Chicken ohne Cashewnüsse machen?",
+     "Ja. Sie können die Cashewnüsse durch blanchierte Mandeln, Sonnenblumenkerne ersetzen oder einfach mehr Sahne und einen Esslöffel Melonenkerne (Magaz) verwenden."
+    ],
+    [
+     "Ist die Tandoori-Bräunung auf dem Hähnchen nötig?",
+     "Ja. Die marinierten Hähnchenstücke im Ofen oder in einer gusseisernen Pfanne zu grillen, bis sie leicht gebräunt sind, gibt diese charakteristische rauchige Tandoor-Tiefe, bevor sie in der Sauce köcheln."
+    ],
+    [
+     "Wie gleiche ich übermäßige Säure der Tomaten aus?",
+     "Fügen Sie 1 bis 2 Teelöffel Honig, Zucker oder Jaggery hinzu, zusammen mit einem zerdrückten Esslöffel Kasuri Methi (getrocknete Bockshornkleeblätter), um die Säure der Tomaten auszugleichen."
+    ],
+    [
+     "Kann ich Butter Chicken einfrieren?",
+     "Butter Chicken lässt sich wunderbar bis zu 2 Monate einfrieren. Wärmen Sie es sanft bei niedriger Hitze auf und rühren Sie einen Spritzer warme Milch oder Sahne ein, um seinen samtigen Glanz zurückzubringen."
+    ]
+   ],
+   "notes": [
+    "Braten Sie Zwiebeln langsam, bis sie gleichmäßig haselnussgolden sind; ungleichmäßig gebräunte Zwiebeln machen die Curry-Sauce bitter.",
+    "Bhunai (das Anbraten des Masalas, bis sich das Öl trennt) ist der unverzichtbare Schritt, der echte Tiefe entwickelt und die Schärfe roher Gewürze mildert.",
+    "Verwenden Sie Fleischstücke mit Knochen für Saucen, da Mark und Gelatine einen reichen, seidigen Körper ergeben, der knochenlosem Fleisch fehlt."
+   ],
+   "mistakes": [
+    "Kaltes Leitungswasser in köchelndes Curry geben; verwenden Sie immer warmes oder kochendes Wasser, um die Gartemperatur stabil zu halten.",
+    "Zartes geschmortes Fleisch gegen Ende zu stark umrühren, was die gegarten Stücke in der Sauce zerreißt."
+   ],
+   "variations": [
+    "Extra samtig: Rühren Sie 2 EL Sahne oder Cashewpaste während der letzten 5 Minuten des Köchelns in die Sauce.",
+    "Schärfe anpassen: Schneiden Sie ganze grüne Chilis für duftendes Aroma, ohne die scharfe Hitze zu erhöhen."
+   ],
+   "storage": "Currys schmecken am nächsten Tag noch besser, da die Gewürze in die Sauce ziehen. Luftdicht bis zu 4 Tage kühlen. Langsam in einem abgedeckten Topf bei mittlerer bis niedriger Hitze mit einem Spritzer heißem Wasser aufwärmen.",
+   "tip": "Zerdrücken Sie getrocknetes Kasuri Methi zwischen Ihren Handflächen, bevor Sie es zur köchelnden Sauce geben, um sein Aroma freizusetzen."
+  },
+  "tr": {
+   "intro": "Murgh Makhani Delhi'de ortaya çıktı ve dünya çapında popüler oldu. Marine edilmiş tavuk, ızgara altında dumanlı bir kızarma alır, ardından süzülmüş domates, tereyağı, kaju ezmesi ve ezilmiş çemen otu yapraklarından oluşan kadifemsi bir sosta kısık ateşte pişer.",
+   "ing": [
+    "Kemiksiz tavuk butları (lokmalık parçalar halinde kesilmiş) 750 g",
+    "Yoğurt 1/2 su bardağı, Keşmir kırmızı biber tozu 2 yemek kaşığı, zencefil-sarımsak ezmesi 2 yemek kaşığı",
+    "Tereyağı 4 yemek kaşığı, krema 1/2 su bardağı",
+    "Olgun domatesler 6 büyük, püre yapılıp süzülmüş",
+    "Kaju 15, ıslatılıp pürüzsüz bir ezmeye karıştırılmış",
+    "Kasuri methi (kuru çemen otu yaprakları) 1 yemek kaşığı, hafifçe ezilmiş",
+    "Garam masala 1 çay kaşığı, bal veya şeker 1 çay kaşığı",
+    "Tatmak için tuz, yağ 2 yemek kaşığı"
+   ],
+   "steps": [
+    "Tavuğu yoğurt, 1 yemek kaşığı Keşmir biberi, 1 yemek kaşığı zencefil-sarımsak ve tuzda en az 30 dakika marine edin.",
+    "Tavuğu 2 yemek kaşığı yağ ile sıcak bir tavada, tüm kenarları güzelce kızarana kadar, yaklaşık 8-10 dakika mühürleyin. Kenara alın.",
+    "Bir tencerede 2 yemek kaşığı tereyağını eritin. Kalan zencefil-sarımsak ezmesini ekleyin ve 1 dakika soteleyin.",
+    "Domates püresini dökün ve çiğ koku kaybolup yağ yüzeye çıkana kadar orta ateşte 12-15 dakika kısık ateşte pişirin.",
+    "Pürüzsüz kaju ezmesini ve 1/2 su bardağı suyu karıştırın. Zengin ve kremamsı olana kadar 5 dakika kısık ateşte pişirin.",
+    "Mühürlenmiş tavuk parçalarını, kalan tereyağını, garam masalayı ve balı ekleyin. 6 dakika pişirin.",
+    "Kremayı ve ezilmiş kasuri methiyi karıştırın. Kısık ateşte 2 dakika pişirin, ardından ateşi kapatın.",
+    "Sarımsaklı tereyağlı naan veya aromatik basmati pirinci ile sıcak servis edin."
+   ],
+   "faq": [
+    [
+     "Tereyağlı tavuk ile tavuk tikka masala arasındaki fark nedir?",
+     "Tereyağlı tavuk (Murgh Makhani), tereyağı ve krema ile ipeksi, pürüzsüz, hafif tatlı bir domates sosuna sahiptir. Tavuk tikka masala, dolmalık biberli, daha koyu, daha parçalı, daha baharatlı bir soğan-domates sosuna sahiptir."
+    ],
+    [
+     "O ultra pürüzsüz restoran sosu dokusunu nasıl elde ederim?",
+     "Pişmiş domates-kaju-soğan sosunu yüksek hızlı bir blenderda püre yapın, ardından ince gözenekli bir süzgeçten doğrudan tavaya dökün. Süzmek tüm çekirdekleri ve domates kabuklarını çıkarır."
+    ],
+    [
+     "Kajusuz tereyağlı tavuk yapabilir miyim?",
+     "Evet. Kajuyu haşlanmış badem, ay çekirdeği ile değiştirebilir veya sadece daha fazla krema ve bir yemek kaşığı kavun çekirdeği (magaz) kullanabilirsiniz."
+    ],
+    [
+     "Tavukta tandır kızarması gerekli mi?",
+     "Evet. Marine edilmiş tavuk parçalarını fırında veya döküm tavada hafifçe kızarana kadar ızgara yapmak, sosta pişmeden önce o karakteristik dumanlı tandır derinliğini verir."
+    ],
+    [
+     "Domateslerden gelen aşırı ekşiliği nasıl dengelerim?",
+     "Domateslerin asiditesini dengelemek için 1 ila 2 çay kaşığı bal, şeker veya gur ekleyin, ayrıca ezilmiş bir yemek kaşığı kasuri methi (kuru çemen otu yaprakları) ekleyin."
+    ],
+    [
+     "Tereyağlı tavuğu dondurabilir miyim?",
+     "Tereyağlı tavuk 2 aya kadar harika donar. Kadifemsi parlaklığını geri getirmek için ılık süt veya krema sıçratıp kısık ateşte nazikçe ısıtın."
+    ]
+   ],
+   "notes": [
+    "Soğanları eşit şekilde fındık altını olana kadar yavaşça kavurun; eşit olmayan şekilde kızarmış soğanlar köri sosunu acı yapar.",
+    "Bhunai (masalayı yağ ayrılana kadar sotelemek), gerçek derinliği geliştiren ve çiğ baharat keskinliğini yumuşatan vazgeçilmez adımdır.",
+    "Soslar için kemikli et parçaları kullanın, çünkü ilik ve jelatin, kemiksiz etin sahip olmadığı zengin, ipeksi bir gövde verir."
+   ],
+   "mistakes": [
+    "Kaynayan köriye soğuk musluk suyu eklemek; pişirme sıcaklığını sabit tutmak için her zaman ılık veya kaynar su kullanın.",
+    "Sonlara doğru yumuşak haşlanmış eti aşırı karıştırmak, bu da pişmiş parçaları sosun içinde parçalar."
+   ],
+   "variations": [
+    "Ekstra kadifemsi: kısık ateşte pişirmenin son 5 dakikasında sosa 2 yemek kaşığı krema veya kaju ezmesi karıştırın.",
+    "Baharatı ayarlayın: keskin ateşi yükseltmeden aromatik koku için bütün yeşil biberleri kesin."
+   ],
+   "storage": "Köriler ertesi gün daha da lezzetli olur, çünkü baharatlar sosa işler. Hava geçirmez şekilde 4 güne kadar buzdolabında saklayın. Kapalı bir tencerede orta-kısık ateşte sıcak su sıçratıp yavaşça ısıtın.",
+   "tip": "Kuru kasuri methiyi kaynayan sosa eklemeden önce avuçlarınız arasında ezin, böylece aroması açığa çıksın."
+  },
+  "bn": {
+   "intro": "মুরঘ মাখানি দিল্লিতে উদ্ভূত হয়েছে এবং বিশ্বব্যাপী জনপ্রিয় হয়েছে। ম্যারিনেট করা মুরগি ব্রয়লারের নিচে ধোঁয়াটে পোড়া ভাব পায়, তারপর ছাঁকা টমেটো, মাখন, কাজু পেস্ট এবং গুঁড়ো মেথি পাতার মখমলি সসে সিমার হয়।",
+   "ing": [
+    "হাড়হীন মুরগির থাই (ছোট টুকরো করে কাটা) 750 g",
+    "দই 1/2 কাপ, কাশ্মীরি লাল মরিচ গুঁড়ো 2 টেবিল চামচ, আদা-রসুন পেস্ট 2 টেবিল চামচ",
+    "মাখন 4 টেবিল চামচ, ঘন ক্রিম 1/2 কাপ",
+    "পাকা টমেটো 6 বড়, পিউরি করে ছাঁকা",
+    "কাজু 15, ভিজিয়ে মসৃণ পেস্টে ব্লেন্ড করা",
+    "কাসুরি মেথি (শুকনো মেথি পাতা) 1 টেবিল চামচ, হালকা গুঁড়ো করা",
+    "গরম মসলা 1 চা চামচ, মধু বা চিনি 1 চা চামচ",
+    "স্বাদ অনুযায়ী লবণ, তেল 2 টেবিল চামচ"
+   ],
+   "steps": [
+    "মুরগি দই, 1 টেবিল চামচ কাশ্মীরি মরিচ, 1 টেবিল চামচ আদা-রসুন এবং লবণে কমপক্ষে 30 মিনিট ম্যারিনেট করুন।",
+    "2 টেবিল চামচ তেল দিয়ে গরম কড়াইয়ে মুরগি সেঁকুন যতক্ষণ না সব কিনারায় সুন্দরভাবে পোড়া হয়, প্রায় 8-10 মিনিট। সরিয়ে রাখুন।",
+    "একটি সসপ্যানে 2 টেবিল চামচ মাখন গলান। অবশিষ্ট আদা-রসুন পেস্ট যোগ করুন এবং 1 মিনিট ভাজুন।",
+    "টমেটো পিউরি ঢালুন এবং মাঝারি আঁচে 12-15 মিনিট সিমার করুন যতক্ষণ না কাঁচা গন্ধ দূর হয় এবং তেল উপরে আসে।",
+    "মসৃণ কাজু পেস্ট এবং 1/2 কাপ পানি মেশান। 5 মিনিট সিমার করুন যতক্ষণ না সমৃদ্ধ ও ক্রিমি হয়।",
+    "সেঁকা মুরগির টুকরো, অবশিষ্ট মাখন, গরম মসলা এবং মধু যোগ করুন। 6 মিনিট রান্না করুন।",
+    "ঘন ক্রিম এবং গুঁড়ো কাসুরি মেথি মেশান। কম আঁচে 2 মিনিট সিমার করুন, তারপর আঁচ বন্ধ করুন।",
+    "রসুন মাখন নান বা সুগন্ধি বাসমতী চালের সাথে গরম পরিবেশন করুন।"
+   ],
+   "faq": [
+    [
+     "বাটার চিকেন এবং চিকেন টিক্কা মাসালার মধ্যে পার্থক্য কী?",
+     "বাটার চিকেন (মুরঘ মাখানি)-এ মাখন ও ঘন ক্রিম সহ রেশমি, মসৃণ, হালকা মিষ্টি টমেটো সস থাকে। চিকেন টিক্কা মাসালায় ক্যাপসিকাম সহ ঘন, টুকরোযুক্ত, বেশি মসলাদার পেঁয়াজ-টমেটো গ্রেভি থাকে।"
+    ],
+    [
+     "সেই অতি-মসৃণ রেস্তোরাঁ গ্রেভি গঠন কীভাবে পাব?",
+     "রান্না করা টমেটো-কাজু-পেঁয়াজ গ্রেভি হাই-স্পিড ব্লেন্ডারে পিউরি করুন, তারপর সূক্ষ্ম জালের ছাঁকনি দিয়ে সরাসরি প্যানে ঢালুন। ছাঁকলে সব বীজ ও টমেটোর খোসা বেরিয়ে যায়।"
+    ],
+    [
+     "আমি কি কাজু ছাড়া বাটার চিকেন তৈরি করতে পারি?",
+     "হ্যাঁ। আপনি কাজুর বদলে খোসা ছাড়ানো বাদাম, সূর্যমুখীর বীজ নিতে পারেন, বা শুধু বেশি ঘন ক্রিম এবং এক টেবিল চামচ তরমুজের বীজ (মগজ) ব্যবহার করতে পারেন।"
+    ],
+    [
+     "মুরগিতে তন্দুরি পোড়া ভাব কি প্রয়োজনীয়?",
+     "হ্যাঁ। ম্যারিনেট করা মুরগির টুকরো ওভেন বা কাস্ট-আয়রন কড়াইয়ে হালকা পোড়া হওয়া পর্যন্ত ব্রয়ল বা গ্রিল করলে গ্রেভিতে সিমার হওয়ার আগে সেই বৈশিষ্ট্যপূর্ণ ধোঁয়াটে তন্দুর গভীরতা পাওয়া যায়।"
+    ],
+    [
+     "টমেটোর অতিরিক্ত টকভাব কীভাবে ভারসাম্য করব?",
+     "টমেটোর অম্লতা ভারসাম্য করতে 1 থেকে 2 চা চামচ মধু, চিনি বা গুড় যোগ করুন, সাথে এক টেবিল চামচ গুঁড়ো কাসুরি মেথি (শুকনো মেথি পাতা) যোগ করুন।"
+    ],
+    [
+     "আমি কি বাটার চিকেন ফ্রিজ করতে পারি?",
+     "বাটার চিকেন 2 মাস পর্যন্ত চমৎকারভাবে ফ্রিজ হয়। কম আঁচে আলতো করে গরম করুন, গরম দুধ বা ক্রিমের ছিটে মিশিয়ে এর মখমলি চমক ফিরিয়ে আনুন।"
+    ]
+   ],
+   "notes": [
+    "পেঁয়াজ ধীরে ধীরে সমানভাবে হ্যাজেলনাট সোনালি হওয়া পর্যন্ত ভাজুন; অসমভাবে পোড়া পেঁয়াজ কারি গ্রেভিকে তিতা করে তোলে।",
+    "ভুনাই (তেল আলাদা না হওয়া পর্যন্ত মসলা ভাজা) হলো অনিবার্য ধাপ যা আসল গভীরতা তৈরি করে এবং কাঁচা মসলার ঝাঁঝ নরম করে।",
+    "গ্রেভির জন্য হাড়সহ মাংসের টুকরো ব্যবহার করুন কারণ মজ্জা ও জেলাটিন সমৃদ্ধ, রেশমি গঠন দেয় যা হাড়হীন মাংসে থাকে না।"
+   ],
+   "mistakes": [
+    "সিমার হওয়া কারিতে ঠান্ডা কলের পানি যোগ করা; রান্নার তাপমাত্রা স্থির রাখতে সবসময় গরম বা ফুটন্ত পানি ব্যবহার করুন।",
+    "শেষের দিকে নরম ব্রেজড মাংস বেশি নাড়া, যা রান্না করা টুকরোগুলো সসে ভেঙে ফেলে।"
+   ],
+   "variations": [
+    "অতিরিক্ত মখমলি: সিমারের শেষ 5 মিনিটের মধ্যে গ্রেভিতে 2 টেবিল চামচ ঘন ক্রিম বা কাজু পেস্ট মেশান।",
+    "ঝাল সামঞ্জস্য করুন: তীব্র ঝাঁঝ না বাড়িয়ে সুগন্ধি গন্ধের জন্য গোটা কাঁচা মরিচ চিরে দিন।"
+   ],
+   "storage": "কারি পরের দিন আরও সুস্বাদু লাগে কারণ মসলা গ্রেভিতে মিশে যায়। বায়ুরোধী করে 4 দিন পর্যন্ত ফ্রিজে রাখুন। গরম পানির ছিটে দিয়ে ঢাকা পাত্রে মাঝারি-কম আঁচে ধীরে ধীরে গরম করুন।",
+   "tip": "শুকনো কাসুরি মেথি সিমার হওয়া সসে যোগ করার আগে হাতের তালুর মধ্যে গুঁড়ো করুন যাতে এর গন্ধ বেরিয়ে আসে।"
+  }
+ },
+ "lang_new": {
+  "es": [
+   "Murgh Makhani (Pollo a la Mantequilla)",
+   "Trozos de pollo con especias tandoori cocidos a fuego lento en una suave salsa de tomate, anacardos y mantequilla con fragante kasuri methi.",
+   "Murgh Makhani aterciopelado, pollo a la mantequilla en karahi de cobre con naan y logo de ZaikaWorlds"
+  ],
+  "fr": [
+   "Murgh Makhani (Poulet au Beurre)",
+   "Morceaux de poulet aux épices tandoori mijotés dans une sauce lisse de tomates, de noix de cajou et de beurre avec du kasuri methi parfumé.",
+   "Murgh Makhani velouté, poulet au beurre dans un karahi en cuivre avec naan et logo ZaikaWorlds"
+  ],
+  "ar": [
+   "مورغ ماخاني (دجاج بالزبدة)",
+   "قطع دجاج بتوابل التندوري مطهوة على نار هادئة في صلصة ناعمة من الطماطم والكاجو والزبدة مع الكاسوري ميثي العطري.",
+   "مورغ ماخاني مخملي، دجاج بالزبدة في كراهي نحاسية مع النان وشعار ZaikaWorlds"
+  ],
+  "pt": [
+   "Murgh Makhani (Frango na Manteiga)",
+   "Pedaços de frango com especiarias tandoori cozidos em fogo baixo em um molho liso de tomate, castanha-de-caju e manteiga com kasuri methi aromático.",
+   "Murgh Makhani aveludado, frango na manteiga em karahi de cobre com naan e logo da ZaikaWorlds"
+  ],
+  "rus": [
+   "Мург Махани (Курица в сливочном соусе)",
+   "Кусочки курицы со специями тандури, томлённые в гладком соусе из томатов, кешью и сливочного масла с ароматным касури мети.",
+   "Бархатистый Мург Махани, курица в сливочном соусе в медной карахи с наном и логотипом ZaikaWorlds"
+  ],
+  "zh": [
+   "黄油鸡（Murgh Makhani）",
+   "坦都里香料鸡肉块在顺滑的番茄、腰果和黄油酱汁中慢炖，配芳香的卡苏里梅蒂。",
+   "铜锅中的天鹅绒般黄油鸡配馕和 ZaikaWorlds 标志"
+  ],
+  "ja": [
+   "ムルグ・マカニ（バターチキン）",
+   "タンドリースパイスの鶏肉を、香り高いカスリメティ入りのなめらかなトマト、カシューナッツ、バターのソースで煮込んだもの。",
+   "銅のカラヒに入ったベルベットのようなムルグ・マカニ バターチキン、ナンと ZaikaWorlds ロゴ付き"
+  ],
+  "de": [
+   "Murgh Makhani (Butter Chicken)",
+   "Hähnchenstücke mit Tandoori-Gewürzen, geköchelt in einer glatten Tomaten-, Cashew- und Buttersauce mit duftendem Kasuri Methi.",
+   "Samtiges Murgh Makhani Butter Chicken in Kupfer-Karahi mit Naan und ZaikaWorlds-Logo"
+  ],
+  "tr": [
+   "Murgh Makhani (Tereyağlı Tavuk)",
+   "Tandır baharatlı tavuk parçaları, aromatik kasuri methi ile pürüzsüz domates, kaju ve tereyağı sosunda kısık ateşte pişirilir.",
+   "Bakır karahide naan ve ZaikaWorlds logosu ile kadifemsi Murgh Makhani Tereyağlı Tavuk"
+  ],
+  "bn": [
+   "মুরঘ মাখানি (বাটার চিকেন)",
+   "তন্দুরি মসলার মুরগির টুকরো মসৃণ টমেটো, কাজু ও মাখন সসে সুগন্ধি কাসুরি মেথি দিয়ে সিমার করা।",
+   "তামার কড়াইয়ে নান ও ZaikaWorlds লোগো সহ মখমলি মুরঘ মাখানি বাটার চিকেন"
+  ]
+ },
+ "lang_data": {
+  "hi": {
+   "name": "मुर्ग मखनी (बटर चिकन)",
+   "catLabel": "देसी खाना",
+   "diff": "मध्यम",
+   "servings": "4 लोगों के लिए",
+   "desc": "तंदूरी मसालों वाले चिकन के टुकड़े चिकनी टमाटर, काजू और मक्खन सॉस में खुशबूदार कसूरी मेथी के साथ सिमर किए हुए।",
+   "intro": "मुर्ग मखनी की शुरुआत दिल्ली से हुई और यह दुनिया भर में लोकप्रिय हो गई। मैरिनेट किया हुआ चिकन ब्रॉयलर के नीचे धुएंदार चार लेता है, फिर छने हुए टमाटर, मक्खन, काजू पेस्ट और कुचली हुई मेथी के पत्तों की मखमली सॉस में सिमर होता है।",
+   "ing": [
+    "बोनलेस चिकन थाइज़ (छोटे टुकड़ों में कटी हुई) 750 g",
+    "दही 1/2 कप, कश्मीरी लाल मिर्च पाउडर 2 tbsp, अदरक-लहसुन पेस्ट 2 tbsp",
+    "मक्खन 4 tbsp, गाढ़ी क्रीम 1/2 कप",
+    "पके टमाटर 6 बड़े, प्यूरी करके छाने हुए",
+    "काजू 15, भिगोकर चिकने पेस्ट में पीसे हुए",
+    "कसूरी मेथी (सूखी मेथी के पत्ते) 1 tbsp, हल्की कुचली हुई",
+    "गरम मसाला 1 tsp, शहद या चीनी 1 tsp",
+    "नमक स्वादानुसार, तेल 2 tbsp"
+   ],
+   "steps": [
+    "चिकन को दही, 1 tbsp कश्मीरी मिर्च, 1 tbsp अदरक-लहसुन और नमक में कम से कम 30 मिनट मैरिनेट करें।",
+    "चिकन को 2 tbsp तेल के साथ गरम कड़ाही में सेकें जब तक सभी किनारों पर अच्छी तरह चार न हो जाए, लगभग 8-10 मिनट। अलग रख दें।",
+    "एक सॉसपैन में 2 tbsp मक्खन पिघलाएं। बचा हुआ अदरक-लहसुन पेस्ट डालें और 1 मिनट भूनें।",
+    "टमाटर प्यूरी डालें और मीडियम आंच पर 12-15 मिनट सिमर करें जब तक कच्ची महक गायब न हो जाए और तेल ऊपर न आ जाए।",
+    "चिकना काजू पेस्ट और 1/2 कप पानी मिलाएं। 5 मिनट सिमर करें जब तक भरपूर और क्रीमी न हो जाए।",
+    "सेका हुआ चिकन, बचा हुआ मक्खन, गरम मसाला और शहद डालें। 6 मिनट पकाएं।",
+    "गाढ़ी क्रीम और कुचली हुई कसूरी मेथी मिलाएं। धीमी आंच पर 2 मिनट सिमर करें, फिर आंच बंद कर दें।",
+    "लहसुन मक्खन नान या खुशबूदार बासमती चावल के साथ गरम परोसें।"
+   ],
+   "tip": "सूखी कसूरी मेथी को सिमर होती सॉस में डालने से पहले अपनी हथेलियों के बीच कुचलें ताकि इसकी महक निकल जाए।",
+   "alt": "तांबे की कड़ाही में नान और ZaikaWorlds लोगो के साथ मखमली मुर्ग मखनी बटर चिकन"
+  },
+  "ru": {
+   "name": "Murgh Makhani (Butter Chicken)",
+   "catLabel": "Desi Khane",
+   "diff": "Darmiyana",
+   "servings": "4 log",
+   "desc": "Tandoori masalon walay chicken ke tukde chikni tamatar, kaju aur makkhan sauce mein khushbudar kasuri methi ke saath simmer kiye hue.",
+   "intro": "Murgh Makhani ki shuruaat Delhi se hui aur ye duniya bhar mein mashhoor ho gayi. Marinate kiya hua chicken broiler ke neeche dhuwendar char leta hai, phir chhane hue tamatar, makkhan, kaju paste aur kuchli hui methi ke patton ki makhmali sauce mein simmer hota hai.",
+   "ing": [
+    "Boneless chicken thighs (chote tukdon mein kati hui) 750 g",
+    "Dahi 1/2 cup, Kashmiri laal mirch powder 2 tbsp, adrak-lehsun paste 2 tbsp",
+    "Makkhan 4 tbsp, gaadhi cream 1/2 cup",
+    "Pakay tamatar 6 bade, puree karke chhane hue",
+    "Kaju 15, bhigo kar chikne paste mein peese hue",
+    "Kasuri methi (sookhi methi ke pattay) 1 tbsp, halki kuchli hui",
+    "Garam masala 1 tsp, shehad ya cheeni 1 tsp",
+    "Namak zaiqay ke mutabiq, tel 2 tbsp"
+   ],
+   "steps": [
+    "Chicken ko dahi, 1 tbsp Kashmiri mirch, 1 tbsp adrak-lehsun aur namak mein kam az kam 30 minute marinate karen.",
+    "Chicken ko 2 tbsp tel ke saath garam karahi mein seken jab tak tamam kinaron par achi tarah char na ho jaye, taqreeban 8-10 minute. Alag rakh den.",
+    "Aik saucepan mein 2 tbsp makkhan pighlayen. Bacha hua adrak-lehsun paste daalen aur 1 minute bhoonen.",
+    "Tamatar puree daalen aur medium aanch par 12-15 minute simmer karen jab tak kachi mehak ghayab na ho jaye aur tel upar na aa jaye.",
+    "Chikna kaju paste aur 1/2 cup paani milayen. 5 minute simmer karen jab tak bharpoor aur creamy na ho jaye.",
+    "Seka hua chicken, bacha hua makkhan, garam masala aur shehad daalen. 6 minute pakayen.",
+    "Gaadhi cream aur kuchli hui kasuri methi milayen. Halki aanch par 2 minute simmer karen, phir aanch band kar den.",
+    "Lehsun makkhan naan ya khushbudar basmati chawal ke saath garam serve karen."
+   ],
+   "tip": "Sookhi kasuri methi ko simmer hoti sauce mein daalne se pehle apni hatheliyon ke beech kuchlen taake iski mehak nikal jaye.",
+   "alt": "Tambay ki karahi mein naan aur ZaikaWorlds logo ke saath makhmali Murgh Makhani Butter Chicken"
+  }
+ }
+}
