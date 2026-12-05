@@ -112,6 +112,176 @@
       "source": "/recipe/guacamole/",
       "destination": "/recipe/mexican-beef-tacos",
       "permanent": true
+    },
+    {
+      "source": "/recipe/chole-bhature",
+      "destination": "/recipe/amritsari-chole-bhature",
+      "permanent": true
+    },
+    {
+      "source": "/recipe/chole-bhature/",
+      "destination": "/recipe/amritsari-chole-bhature",
+      "permanent": true
+    },
+    {
+      "source": "/:lang/recipe/chole-bhature",
+      "destination": "/:lang/recipe/amritsari-chole-bhature",
+      "permanent": true
+    },
+    {
+      "source": "/:lang/recipe/chole-bhature/",
+      "destination": "/:lang/recipe/amritsari-chole-bhature",
+      "permanent": true
+    },
+    {
+      "source": "/recipe/chicken-tikka",
+      "destination": "/recipe/tikka",
+      "permanent": true
+    },
+    {
+      "source": "/recipe/chicken-tikka/",
+      "destination": "/recipe/tikka",
+      "permanent": true
+    },
+    {
+      "source": "/:lang/recipe/chicken-tikka",
+      "destination": "/:lang/recipe/tikka",
+      "permanent": true
+    },
+    {
+      "source": "/:lang/recipe/chicken-tikka/",
+      "destination": "/:lang/recipe/tikka",
+      "permanent": true
+    },
+    {
+      "source": "/recipe/chicken-curry",
+      "destination": "/recipe/karahi",
+      "permanent": true
+    },
+    {
+      "source": "/recipe/chicken-curry/",
+      "destination": "/recipe/karahi",
+      "permanent": true
+    },
+    {
+      "source": "/:lang/recipe/chicken-curry",
+      "destination": "/:lang/recipe/karahi",
+      "permanent": true
+    },
+    {
+      "source": "/:lang/recipe/chicken-curry/",
+      "destination": "/:lang/recipe/karahi",
+      "permanent": true
+    },
+    {
+      "source": "/recipe/fried-rice",
+      "destination": "/recipe/biryani",
+      "permanent": true
+    },
+    {
+      "source": "/recipe/fried-rice/",
+      "destination": "/recipe/biryani",
+      "permanent": true
+    },
+    {
+      "source": "/:lang/recipe/fried-rice",
+      "destination": "/:lang/recipe/biryani",
+      "permanent": true
+    },
+    {
+      "source": "/:lang/recipe/fried-rice/",
+      "destination": "/:lang/recipe/biryani",
+      "permanent": true
+    },
+    {
+      "source": "/recipe/egg-fried-rice",
+      "destination": "/recipe/biryani",
+      "permanent": true
+    },
+    {
+      "source": "/recipe/egg-fried-rice/",
+      "destination": "/recipe/biryani",
+      "permanent": true
+    },
+    {
+      "source": "/:lang/recipe/egg-fried-rice",
+      "destination": "/:lang/recipe/biryani",
+      "permanent": true
+    },
+    {
+      "source": "/:lang/recipe/egg-fried-rice/",
+      "destination": "/:lang/recipe/biryani",
+      "permanent": true
+    },
+    {
+      "source": "/recipe/masala-dosa",
+      "destination": "/recipe/aloo-paratha",
+      "permanent": true
+    },
+    {
+      "source": "/recipe/masala-dosa/",
+      "destination": "/recipe/aloo-paratha",
+      "permanent": true
+    },
+    {
+      "source": "/:lang/recipe/masala-dosa",
+      "destination": "/:lang/recipe/aloo-paratha",
+      "permanent": true
+    },
+    {
+      "source": "/:lang/recipe/masala-dosa/",
+      "destination": "/:lang/recipe/aloo-paratha",
+      "permanent": true
+    },
+    {
+      "source": "/recipe/mexican-pico-de-gallo",
+      "destination": "/recipe/authentic-guacamole",
+      "permanent": true
+    },
+    {
+      "source": "/recipe/mexican-pico-de-gallo/",
+      "destination": "/recipe/authentic-guacamole",
+      "permanent": true
+    },
+    {
+      "source": "/:lang/recipe/mexican-pico-de-gallo",
+      "destination": "/:lang/recipe/authentic-guacamole",
+      "permanent": true
+    },
+    {
+      "source": "/:lang/recipe/mexican-pico-de-gallo/",
+      "destination": "/:lang/recipe/authentic-guacamole",
+      "permanent": true
+    },
+    {
+      "source": "/recipe/hawaiian-macaroni-salad",
+      "destination": "/recipe/baked-mac-and-cheese",
+      "permanent": true
+    },
+    {
+      "source": "/recipe/hawaiian-macaroni-salad/",
+      "destination": "/recipe/baked-mac-and-cheese",
+      "permanent": true
+    },
+    {
+      "source": "/:lang/recipe/hawaiian-macaroni-salad",
+      "destination": "/:lang/recipe/baked-mac-and-cheese",
+      "permanent": true
+    },
+    {
+      "source": "/:lang/recipe/hawaiian-macaroni-salad/",
+      "destination": "/:lang/recipe/baked-mac-and-cheese",
+      "permanent": true
+    },
+    {
+      "source": "/:lang/recipe/guacamole",
+      "destination": "/:lang/recipe/mexican-beef-tacos",
+      "permanent": true
+    },
+    {
+      "source": "/:lang/recipe/guacamole/",
+      "destination": "/:lang/recipe/mexican-beef-tacos",
+      "permanent": true
     }
   ],
   "rewrites": [
