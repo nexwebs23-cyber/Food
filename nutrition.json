@@ -1320,5 +1320,65 @@
     "proteinContent": 29.4,
     "fatContent": 15.6,
     "carbohydrateContent": 36.8
+  },
+  "turkish-menemen": {
+    "calories": 240,
+    "proteinContent": 13.5,
+    "fatContent": 16.2,
+    "carbohydrateContent": 10.4
+  },
+  "japanese-tamagoyaki": {
+    "calories": 195,
+    "proteinContent": 12.8,
+    "fatContent": 11.4,
+    "carbohydrateContent": 9.6
+  },
+  "chinese-scallion-pancakes": {
+    "calories": 285,
+    "proteinContent": 6.4,
+    "fatContent": 11.2,
+    "carbohydrateContent": 39.8
+  },
+  "greek-spanakopita-triangles": {
+    "calories": 215,
+    "proteinContent": 6.8,
+    "fatContent": 13.4,
+    "carbohydrateContent": 17.2
+  },
+  "moroccan-harira-soup": {
+    "calories": 275,
+    "proteinContent": 12.6,
+    "fatContent": 6.4,
+    "carbohydrateContent": 42.8
+  },
+  "lebanese-toum-garlic-sauce": {
+    "calories": 145,
+    "proteinContent": 0.4,
+    "fatContent": 15.8,
+    "carbohydrateContent": 1.6
+  },
+  "korean-kimchi-fried-rice": {
+    "calories": 430,
+    "proteinContent": 14.2,
+    "fatContent": 15.6,
+    "carbohydrateContent": 57.4
+  },
+  "mexican-elote-street-corn": {
+    "calories": 260,
+    "proteinContent": 6.8,
+    "fatContent": 14.5,
+    "carbohydrateContent": 27.6
+  },
+  "indian-paneer-bhurji": {
+    "calories": 310,
+    "proteinContent": 16.4,
+    "fatContent": 22.8,
+    "carbohydrateContent": 10.2
+  },
+  "pakistani-aloo-keema": {
+    "calories": 395,
+    "proteinContent": 26.8,
+    "fatContent": 21.4,
+    "carbohydrateContent": 23.6
   }
 }
