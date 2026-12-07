@@ -1,0 +1,875 @@
+{
+ "id": "chicken-malai-boti",
+ "extra": {
+  "hi": {
+   "intro": "मलाई बोटी एक पाकिस्तानी बारबेक्यू पसंदीदा है जो अपने हल्के, मलाईदार स्वाद के लिए जाना जाता है। चिकन की जाँघ या छाती के टुकड़े ताज़ा क्रीम, गाढ़े दही, लहसुन, सफ़ेद मिर्च और भुने जीरे में भिगोए जाते हैं, फिर हल्का जला हुआ और रसदार होने तक ग्रिल किए जाते हैं।",
+   "ing": [
+    "बिना हड्डी का चिकन ब्रेस्ट या जाँघें टुकड़ों में कटी हुई 750g",
+    "ताज़ा गाढ़ी डेयरी क्रीम 1/2 कप",
+    "लटका दही या गाढ़ा दही 1/2 कप",
+    "अदरक-लहसुन का पेस्ट 1 1/2 tbsp",
+    "हरी मिर्च का पेस्ट 1 tbsp",
+    "सफ़ेद मिर्च पाउडर 1 tsp, काली मिर्च 1/2 tsp",
+    "भुना जीरा पाउडर 1 tsp, गरम मसाला पाउडर 1/2 tsp",
+    "नींबू का रस 2 tbsp, ब्रश करने के लिए पिघला मक्खन, नमक 1 tsp"
+   ],
+   "steps": [
+    "चिकन के टुकड़ों को पेपर टॉवल से पूरी तरह सुखा लें।",
+    "एक बड़े कटोरे में, भारी क्रीम, दही, अदरक-लहसुन का पेस्ट, हरी मिर्च का पेस्ट, नींबू का रस, सफ़ेद मिर्च, जीरा, गरम मसाला और नमक को एक साथ फेंटें।",
+    "चिकन को मैरिनेड में अच्छी तरह लपेटें। ढककर कम से कम 3-4 घंटे फ्रिज में रखें, या यदि आप इसे वास्तव में नरम चाहते हैं तो रात भर रखें।",
+    "मैरिनेट किए चिकन को सीखों पर पिरोएं, टुकड़ों के बीच थोड़ी जगह छोड़ें ताकि वे समान रूप से पकें।",
+    "गरम कोयलों पर ग्रिल करें, या मध्यम-तेज़ आंच पर कास्ट-आयरन ग्रिल पैन का उपयोग करें, 12-14 मिनट तक। सीखों को घुमाते रहें।",
+    "अंतिम 2 मिनट के दौरान पिघले मक्खन से उदारतापूर्वक ब्रश करें। इससे आपको चमकदार सुनहरा जला हुआ रूप मिलता है।",
+    "इसे पुदीना-धनिया चटनी, कटी लाल प्याज़ और गरम तंदूरी नान के साथ गरमागरम परोसें।"
+   ],
+   "faq": [
+    [
+     "सबसे अच्छी क्रीमी चिकन मलाई बोटी बनाने का राज़ क्या है?",
+     "सच कहूँ तो, यह धैर्य है। विधि का पालन करें और आराम के समय में जल्दबाज़ी न करें, ताज़ा सामग्री का उपयोग करें, और सब कुछ विधि के अनुसार संतुलित रखें।"
+    ],
+    [
+     "क्या मैं क्रीमी चिकन मलाई बोटी पहले से बना सकता हूँ या बचे हुए को जमा सकता हूँ?",
+     "हाँ। बचा हुआ खाना एयरटाइट डिब्बे में फ्रिज में 3 से 4 दिन तक रहता है। धीमी आंच पर या ओवन में धीरे-धीरे गरम करें ताकि बनावट सही रहे।"
+    ],
+    [
+     "क्या मैं क्रीमी चिकन मलाई बोटी का शाकाहारी या हल्का संस्करण बना सकता हूँ?",
+     "हाँ, आप मांस को सख्त टोफू, मशरूम, पनीर या मिश्रित सब्ज़ियों से बदल सकते हैं। बस पकाने का समय समायोजित करें ताकि कुछ भी ज़्यादा न पके।"
+    ],
+    [
+     "क्रीमी चिकन मलाई बोटी बनाते समय सबसे आम गलती कौन सी है जिससे बचना चाहिए?",
+     "जल्दबाज़ी। या तो आंच बहुत तेज़ होती है या आराम का चरण छूट जाता है। सुझाए गए तापमान पर पकाएं और स्वादों को ठीक से जमने दें।"
+    ],
+    [
+     "क्रीमी चिकन मलाई बोटी के साथ कौन से व्यंजन या साइड सबसे अच्छे लगते हैं?",
+     "यह पारंपरिक क्षेत्रीय साइड्स, उबले चावल, रोटियों या ताज़ा सलाद के साथ बहुत अच्छा लगता है। कुछ भी जो भारीपन को थोड़ा काट दे।"
+    ],
+    [
+     "क्रीमी चिकन मलाई बोटी को दोबारा कैसे गरम करूँ ताकि यह सूखे नहीं?",
+     "इसे मध्यम-धीमी आंच पर थोड़े से पानी या शोरबे के छींटे के साथ धीरे-धीरे गरम करें, ढक्कन से ढककर ताकि भाप नमी वापस ले आए।"
+    ]
+   ],
+   "notes": [
+    "मांस को कम से कम 3 घंटे या रात भर मैरिनेट करें; दही और अम्लीय पपीता या खट्टे फल क्रीमी चिकन मलाई बोटी में गहरे रेशों को नरम करते हैं।",
+    "मांस को सीखों पर समान रूप से पिरोएं, टुकड़ों को बहुत कसकर न दबाएं ताकि गर्मी सभी तरफ समान रूप से फैले।",
+    "ग्रिलिंग के अंतिम 2 मिनट के दौरान पिघले घी या मक्खन से ब्रश करें ताकि रस अंदर बंद हो और जली हुई परत बने।"
+   ],
+   "mistakes": [
+    "कोयलों के राख होने से पहले सीधे भड़कती खुली लपटों पर पकाना, जिससे बाहर जला हुआ हो जाता है जबकि मांस अंदर कच्चा रहता है।",
+    "ग्रिलिंग के बाद 5 मिनट का आराम छोड़ना, जिससे रस प्लेट पर बह जाता है।"
+   ],
+   "variations": [
+    "ओवन ब्रोइल विधि: असली धुएँदार जले हुए रूप के लिए दरवाज़ा थोड़ा खुला रखकर 240°C पर फ़ॉइल से ढके तार रैक के ऊपर शीर्ष रैक पर ब्रोइल करें।",
+    "एयर फ्रायर: 200°C पर 12-14 मिनट पकाएं, बीच में पलटें और एक बार ब्रश करें।"
+   ],
+   "storage": "एयरटाइट कांच के डिब्बे में फ्रिज में 3 दिन तक रखें। गरम सूखे तवे पर तेल की एक बूंद के साथ 2 मिनट गरम करें ताकि झनझनाहट वापस आए।",
+   "tip": "चिकन की जाँघ के टुकड़ों का उपयोग करने से रसदार मलाई बोटी मिलती है जो सीधे कोयले की गर्मी पर भी नरम रहती है।"
+  },
+  "ru": {
+   "intro": "Malai Boti ek Pakistani barbecue pasandeeda hai jo apne halke, malaidaar zaiqe ke liye jana jata hai. Chicken ki raan ya chhati ke tukde taza cream, garhe dahi, lehsan, safed mirch aur bhune jeere mein bhigoye jate hain, phir halka jala hua aur raseela hone tak grill kiye jate hain.",
+   "ing": [
+    "Bina haddi ka chicken breast ya raanen tukdon mein kati hui 750g",
+    "Taza garhi dairy cream 1/2 cup",
+    "Latka dahi ya garha dahi 1/2 cup",
+    "Adrak-lehsan ka paste 1 1/2 tbsp",
+    "Hari mirch ka paste 1 tbsp",
+    "Safed mirch powder 1 tsp, kaali mirch 1/2 tsp",
+    "Bhuna jeera powder 1 tsp, garam masala powder 1/2 tsp",
+    "Neembu ka ras 2 tbsp, brush karne ke liye pighla makkhan, namak 1 tsp"
+   ],
+   "steps": [
+    "Chicken ke tukdon ko paper towel se poori tarah sukha len.",
+    "Ek bare katore mein, heavy cream, dahi, adrak-lehsan ka paste, hari mirch ka paste, neembu ka ras, safed mirch, jeera, garam masala aur namak ko ek saath phenten.",
+    "Chicken ko marinade mein achhi tarah lapeten. Dhak kar kam se kam 3-4 ghante fridge mein rakhen, ya agar aap ise waqai narm chahte hain to raat bhar rakhen.",
+    "Marinate kiye chicken ko seekhon par piroyen, tukdon ke darmiyan thodi jagah chhoren taake woh barabar paken.",
+    "Garam koylon par grill karen, ya darmiyani-tez aanch par cast-iron grill pan ka istemal karen, 12-14 minutes tak. Seekhon ko ghumate rahen.",
+    "Aakhri 2 minutes ke dauran pighle makkhan se dil khol kar brush karen. Is se aapko chamakdaar sunehra jala hua roop milta hai.",
+    "Ise pudina-dhaniya chutney, kati laal pyaz aur garam tandoori naan ke saath garma garam parosen."
+   ],
+   "faq": [
+    [
+     "Sab se achhi Creamy Chicken Malai Boti banane ka raaz kya hai?",
+     "Sach kahun to, ye sabr hai. Tareeqe ki pabandi karen aur aaram ke waqton mein jaldbaazi na karen, taza ajza istemal karen, aur sab kuch tareeqe ke mutabiq mutawazin rakhen."
+    ],
+    [
+     "Kya main Creamy Chicken Malai Boti pehle se bana sakta hoon ya bache hue ko jama sakta hoon?",
+     "Ji haan. Bacha hua khana airtight dibbe mein fridge mein 3 se 4 din tak rehta hai. Halki aanch par ya oven mein aahista garam karen taake banawat sahi rahe."
+    ],
+    [
+     "Kya main Creamy Chicken Malai Boti ka vegetarian ya halka version bana sakta hoon?",
+     "Ji haan, aap gosht ko sakht tofu, mushroom, paneer ya mili juli sabziyon se badal sakte hain. Bas pakane ka waqt adjust karen taake kuch bhi zyada na pake."
+    ],
+    [
+     "Creamy Chicken Malai Boti banate waqt sab se aam ghalti konsi hai jis se bachna chahiye?",
+     "Jaldbaazi. Ya to aanch bohat tez hoti hai ya aaram ka marhala chhoot jata hai. Tajweez karda temperature par pakayen aur zaiqon ko theek se jamne den."
+    ],
+    [
+     "Creamy Chicken Malai Boti ke saath konse khane ya sides sab se achhe lagte hain?",
+     "Ye riwayati ilaqai sides, uble chawal, rotiyon ya taza salad ke saath bohat achha lagta hai. Kuch bhi jo bharipan ko thoda kaat de."
+    ],
+    [
+     "Creamy Chicken Malai Boti ko dobara kese garam karun taake ye sookhe nahi?",
+     "Ise darmiyani-halki aanch par thode se pani ya shorbe ke chheente ke saath aahista garam karen, dhakkan se dhak kar taake bhaap nami wapas le aaye."
+    ]
+   ],
+   "notes": [
+    "Gosht ko kam se kam 3 ghante ya raat bhar marinate karen; dahi aur tezabi papita ya khatte phal Creamy Chicken Malai Boti mein gehre reshon ko narm karte hain.",
+    "Gosht ko seekhon par barabar piroyen, tukdon ko bohat kas kar na dabayen taake garmi sab taraf barabar phaile.",
+    "Grilling ke aakhri 2 minutes ke dauran pighle ghee ya makkhan se brush karen taake ras andar band ho aur jali hui parat bane."
+   ],
+   "mistakes": [
+    "Koylon ke raakh hone se pehle seedhe bharakti khuli lapton par pakana, jis se bahar jala hua ho jata hai jabke gosht andar kaccha rehta hai.",
+    "Grilling ke baad 5 minutes ka aaram chhorna, jis se ras plate par beh jata hai."
+   ],
+   "variations": [
+    "Oven broil tareeqa: asli dhuein daar jale hue roop ke liye darwaza thoda khula rakh kar 240°C par foil se dhake taar rack ke upar top rack par broil karen.",
+    "Air fryer: 200°C par 12-14 minutes pakayen, beech mein palten aur ek baar brush karen."
+   ],
+   "storage": "Airtight kaanch ke dibbe mein fridge mein 3 din tak rakhen. Garam sookhe tawe par tel ki ek boond ke saath 2 minutes garam karen taake jhanjhanahat wapas aaye.",
+   "tip": "Chicken ki raan ke tukdon ka istemal karne se raseeli malai boti milti hai jo seedhe koylay ki garmi par bhi narm rehti hai."
+  }
+ },
+ "extra_new": {
+  "es": {
+   "intro": "El Malai Boti es un favorito de la barbacoa pakistaní conocido por su sabor suave y cremoso. Los cubos de muslo o pechuga de pollo se remojan en crema fresca, yogur espeso, ajo, pimienta blanca y comino tostado, luego se asan hasta que estén ligeramente chamuscados y jugosos.",
+   "ing": [
+    "Pechuga o muslos de pollo sin hueso cortados en cubos 750g",
+    "Crema láctea espesa fresca 1/2 taza",
+    "Yogur colado o cuajada espesa 1/2 taza",
+    "Pasta de jengibre y ajo 1 1/2 tbsp",
+    "Pasta de chile verde 1 tbsp",
+    "Pimienta blanca en polvo 1 tsp, pimienta negra 1/2 tsp",
+    "Comino tostado en polvo 1 tsp, garam masala en polvo 1/2 tsp",
+    "Jugo de limón 2 tbsp, mantequilla derretida para pincelar, sal 1 tsp"
+   ],
+   "steps": [
+    "Seca los cubos de pollo completamente con papel de cocina.",
+    "En un tazón grande, bate la crema espesa, el yogur, la pasta de jengibre y ajo, la pasta de chile verde, el jugo de limón, la pimienta blanca, el comino, el garam masala y la sal.",
+    "Cubre bien el pollo con la marinada. Tapa y refrigera al menos 3-4 horas, o toda la noche si lo quieres realmente tierno.",
+    "Ensarta el pollo marinado en brochetas, dejando un poco de espacio entre las piezas para que se cocinen uniformemente.",
+    "Asa sobre brasas calientes, o usa una sartén grill de hierro fundido a fuego medio-alto, durante 12-14 minutos. Sigue girando las brochetas.",
+    "Pincela generosamente con mantequilla derretida durante los últimos 2 minutos. Eso te da el chamuscado dorado brillante.",
+    "Sírvelo humeante con chutney de menta y cilantro, cebollas rojas en rodajas y naan tandoori caliente."
+   ],
+   "faq": [
+    [
+     "¿Cuál es el secreto para hacer el mejor Malai Boti de pollo cremoso?",
+     "Honestamente, es la paciencia. Sigue la técnica y no apresures los tiempos de reposo, usa ingredientes frescos y mantén todo equilibrado como lo establece el método."
+    ],
+    [
+     "¿Puedo preparar el Malai Boti de pollo cremoso con antelación o congelar las sobras?",
+     "Sí. Las sobras se conservan en un recipiente hermético en la nevera hasta 3 a 4 días. Recalienta suavemente a fuego bajo o en el horno para que la textura se mantenga bien."
+    ],
+    [
+     "¿Puedo hacer una versión vegetariana o más ligera del Malai Boti de pollo cremoso?",
+     "Sí, puedes cambiar la carne por tofu firme, champiñones, paneer o verduras mixtas. Solo ajusta los tiempos de cocción para que nada se cocine de más."
+    ],
+    [
+     "¿Cuál es el error más común que hay que evitar al cocinar Malai Boti de pollo cremoso?",
+     "Las prisas. O el fuego está demasiado alto o se salta el paso de reposo. Cocina a la temperatura recomendada y deja que los sabores se asienten bien."
+    ],
+    [
+     "¿Qué platos o guarniciones combinan mejor con el Malai Boti de pollo cremoso?",
+     "Va de maravilla con guarniciones regionales tradicionales, arroz al vapor, panes planos o una ensalada fresca. Cualquier cosa que corte un poco la riqueza."
+    ],
+    [
+     "¿Cómo debo recalentar el Malai Boti de pollo cremoso para que no se seque?",
+     "Recaliéntalo suavemente a fuego medio-bajo con un pequeño chorro de agua o caldo, tapado con una tapa para que el vapor devuelva la humedad."
+    ]
+   ],
+   "notes": [
+    "Marina la carne al menos 3 horas o toda la noche; el yogur y la papaya ácida o los cítricos ablandan las fibras más profundas en el Malai Boti de pollo cremoso.",
+    "Ensarta la carne en brochetas uniformemente sin apretar demasiado las piezas para que el calor circule uniformemente por todos los lados.",
+    "Pincela con ghee o mantequilla derretida durante los últimos 2 minutos de asado para sellar los jugos y desarrollar una costra chamuscada."
+   ],
+   "mistakes": [
+    "Cocinar directamente sobre llamas abiertas rugientes antes de que las brasas se hayan convertido en ceniza, lo que quema el exterior mientras la carne queda cruda por dentro.",
+    "Saltarse el reposo de 5 minutos después de asar, lo que hace que los jugos se escapen en la fuente."
+   ],
+   "variations": [
+    "Método de asado al horno: asa en la rejilla superior sobre una rejilla forrada con papel de aluminio a 240°C con la puerta ligeramente entreabierta para un chamuscado ahumado auténtico.",
+    "Freidora de aire: cocina a 200°C durante 12-14 minutos, girando a la mitad y pincelando una vez."
+   ],
+   "storage": "Guarda refrigerado en un recipiente de vidrio hermético hasta 3 días. Recalienta en una plancha o tawa caliente y seca con una gota de aceite durante 2 minutos para restaurar el chisporroteo.",
+   "tip": "Usar trozos de muslo de pollo da un malai boti más jugoso que se mantiene tierno incluso sobre el calor directo del carbón."
+  },
+  "fr": {
+   "intro": "Le Malai Boti est un favori du barbecue pakistanais connu pour sa saveur douce et crémeuse. Des cubes de cuisse ou de poitrine de poulet trempent dans de la crème fraîche, du yaourt épais, de l'ail, du poivre blanc et du cumin rôti, puis grillent jusqu'à être légèrement grillés et juteux.",
+   "ing": [
+    "Poitrine ou cuisses de poulet désossées coupées en cubes 750g",
+    "Crème laitière épaisse fraîche 1/2 tasse",
+    "Yaourt égoutté ou caillé épais 1/2 tasse",
+    "Pâte de gingembre et d'ail 1 1/2 tbsp",
+    "Pâte de piment vert 1 tbsp",
+    "Poivre blanc en poudre 1 tsp, poivre noir 1/2 tsp",
+    "Cumin rôti en poudre 1 tsp, garam masala en poudre 1/2 tsp",
+    "Jus de citron 2 tbsp, beurre fondu pour badigeonner, sel 1 tsp"
+   ],
+   "steps": [
+    "Séchez complètement les cubes de poulet avec du papier absorbant.",
+    "Dans un grand bol, fouettez ensemble la crème épaisse, le yaourt, la pâte de gingembre et d'ail, la pâte de piment vert, le jus de citron, le poivre blanc, le cumin, le garam masala et le sel.",
+    "Enrobez bien le poulet de marinade. Couvrez et réfrigérez au moins 3-4 heures, ou toute la nuit si vous le voulez vraiment tendre.",
+    "Enfilez le poulet mariné sur des brochettes, en laissant un peu d'espace entre les morceaux pour qu'ils cuisent uniformément.",
+    "Grillez sur des braises chaudes, ou utilisez une poêle à griller en fonte à feu moyen-vif, pendant 12-14 minutes. Continuez à tourner les brochettes.",
+    "Badigeonnez généreusement de beurre fondu pendant les 2 dernières minutes. Cela vous donne la grillade dorée brillante.",
+    "Servez-le fumant avec du chutney menthe-coriandre, des oignons rouges émincés et du naan tandoori chaud."
+   ],
+   "faq": [
+    [
+     "Quel est le secret pour réussir le meilleur Malai Boti de poulet crémeux ?",
+     "Honnêtement, c'est la patience. Suivez la technique et ne précipitez pas les temps de repos, utilisez des ingrédients frais et gardez tout équilibré comme la méthode l'indique."
+    ],
+    [
+     "Puis-je préparer le Malai Boti de poulet crémeux à l'avance ou congeler les restes ?",
+     "Oui. Les restes se conservent dans un récipient hermétique au réfrigérateur jusqu'à 3 à 4 jours. Réchauffez doucement à feu doux ou au four pour que la texture reste bonne."
+    ],
+    [
+     "Puis-je faire une version végétarienne ou plus légère du Malai Boti de poulet crémeux ?",
+     "Oui, vous pouvez remplacer la viande par du tofu ferme, des champignons, du paneer ou des légumes mélangés. Ajustez simplement les temps de cuisson pour que rien ne soit trop cuit."
+    ],
+    [
+     "Quelle est l'erreur la plus courante à éviter en cuisinant le Malai Boti de poulet crémeux ?",
+     "Se précipiter. Soit le feu est trop fort, soit l'étape de repos est sautée. Cuisez à la température recommandée et laissez les saveurs bien se poser."
+    ],
+    [
+     "Quels plats ou accompagnements vont le mieux avec le Malai Boti de poulet crémeux ?",
+     "Il va à merveille avec des accompagnements régionaux traditionnels, du riz vapeur, des pains plats ou une salade fraîche. Tout ce qui tranche un peu avec la richesse."
+    ],
+    [
+     "Comment réchauffer le Malai Boti de poulet crémeux pour qu'il ne se dessèche pas ?",
+     "Réchauffez-le doucement à feu moyen-doux avec un petit filet d'eau ou de bouillon, couvert d'un couvercle pour que la vapeur ramène l'humidité."
+    ]
+   ],
+   "notes": [
+    "Faites mariner la viande au moins 3 heures ou toute la nuit ; le yaourt et la papaye acide ou les agrumes attendrissent les fibres plus profondes dans le Malai Boti de poulet crémeux.",
+    "Enfilez la viande sur des brochettes uniformément sans trop serrer les morceaux pour que la chaleur circule uniformément de tous les côtés.",
+    "Badigeonnez de ghee ou de beurre fondu pendant les 2 dernières minutes de grillade pour sceller les jus et développer une croûte grillée."
+   ],
+   "mistakes": [
+    "Cuire directement sur des flammes vives rugissantes avant que les braises ne soient devenues cendres, ce qui brûle l'extérieur pendant que la viande reste crue à l'intérieur.",
+    "Sauter le repos de 5 minutes après la grillade, ce qui fait que les jus s'écoulent dans le plat."
+   ],
+   "variations": [
+    "Méthode au four : faites griller sur la grille supérieure sur une grille tapissée de papier aluminium à 240°C avec la porte légèrement entrouverte pour une grillade fumée authentique.",
+    "Friteuse à air : cuisez à 200°C pendant 12-14 minutes, en retournant à mi-cuisson et en badigeonnant une fois."
+   ],
+   "storage": "Conservez au réfrigérateur dans un récipient en verre hermétique jusqu'à 3 jours. Réchauffez sur une plaque ou un tawa chaud et sec avec une goutte d'huile pendant 2 minutes pour restaurer le grésillement.",
+   "tip": "Utiliser des morceaux de cuisse de poulet donne un malai boti plus juteux qui reste tendre même sur la chaleur directe du charbon."
+  },
+  "ar": {
+   "intro": "مالاي بوتي هو المفضل في الشواء الباكستاني المعروف بنكهته الكريمية الخفيفة. تُنقع مكعبات فخذ أو صدر الدجاج في الكريمة الطازجة والزبادي السميك والثوم والفلفل الأبيض والكمون المحمص، ثم تُشوى حتى تصبح متفحمة قليلاً وعصارية.",
+   "ing": [
+    "صدر أو أفخاذ دجاج بدون عظم مقطعة إلى مكعبات 750g",
+    "كريمة ألبان سميكة طازجة 1/2 كوب",
+    "زبادي معلق أو خثارة سميكة 1/2 كوب",
+    "معجون الزنجبيل والثوم 1 1/2 tbsp",
+    "معجون الفلفل الأخضر الحار 1 tbsp",
+    "مسحوق الفلفل الأبيض 1 tsp، فلفل أسود 1/2 tsp",
+    "مسحوق الكمون المحمص 1 tsp، مسحوق الغارام ماسالا 1/2 tsp",
+    "عصير الليمون 2 tbsp، زبدة مذابة للدهن، ملح 1 tsp"
+   ],
+   "steps": [
+    "جفف مكعبات الدجاج تمامًا بمناشف ورقية.",
+    "في وعاء كبير، اخفق الكريمة الثقيلة والزبادي ومعجون الزنجبيل والثوم ومعجون الفلفل الأخضر الحار وعصير الليمون والفلفل الأبيض والكمون والغارام ماسالا والملح معًا.",
+    "غطِّ الدجاج جيدًا بالتتبيلة. غطِّه وضعه في الثلاجة لمدة 3-4 ساعات على الأقل، أو طوال الليل إذا كنت تريده طريًا حقًا.",
+    "ضع الدجاج المتبل على أسياخ، مع ترك مسافة صغيرة بين القطع حتى تُطهى بالتساوي.",
+    "اشوِ على الفحم الساخن، أو استخدم مقلاة شواء من الحديد الزهر على نار متوسطة عالية، لمدة 12-14 دقيقة. استمر في تدوير الأسياخ.",
+    "ادهن بسخاء بالزبدة المذابة خلال آخر 2 دقائق. هذا يمنحك التفحم الذهبي اللامع.",
+    "قدّمه ساخنًا مع صلصة النعناع والكزبرة وشرائح البصل الأحمر ونان التندوري الساخن."
+   ],
+   "faq": [
+    [
+     "ما هو سر تحضير أفضل مالاي بوتي دجاج كريمي؟",
+     "بصراحة، إنه الصبر. اتبع التقنية ولا تتسرع في أوقات الراحة، واستخدم مكونات طازجة، وحافظ على توازن كل شيء كما توضح الطريقة."
+    ],
+    [
+     "هل يمكنني تحضير مالاي بوتي دجاج كريمي مسبقًا أو تجميد البقايا؟",
+     "نعم. تبقى البقايا في وعاء محكم الإغلاق في الثلاجة لمدة تصل إلى 3 إلى 4 أيام. أعد تسخينها بلطف على نار منخفضة أو في الفرن حتى يبقى القوام صحيحًا."
+    ],
+    [
+     "هل يمكنني صنع نسخة نباتية أو أخف من مالاي بوتي دجاج كريمي؟",
+     "نعم، يمكنك استبدال اللحم بالتوفو الصلب أو الفطر أو البانير أو الخضروات المشكلة. فقط اضبط أوقات الطهي حتى لا يُطهى أي شيء أكثر من اللازم."
+    ],
+    [
+     "ما هو الخطأ الأكثر شيوعًا الذي يجب تجنبه عند طبخ مالاي بوتي دجاج كريمي؟",
+     "التسرع. إما أن تكون الحرارة مرتفعة جدًا أو يتم تخطي خطوة الراحة. اطبخ على درجة الحرارة الموصى بها ودع النكهات تستقر بشكل صحيح."
+    ],
+    [
+     "ما هي الأطباق أو الأطباق الجانبية التي تناسب مالاي بوتي دجاج كريمي بشكل أفضل؟",
+     "يتناسب بشكل رائع مع الأطباق الجانبية الإقليمية التقليدية أو الأرز المطهو على البخار أو الخبز المسطح أو سلطة طازجة. أي شيء يخفف من الغنى قليلاً."
+    ],
+    [
+     "كيف يجب أن أعيد تسخين مالاي بوتي دجاج كريمي حتى لا يجف؟",
+     "أعد تسخينه بلطف على نار متوسطة منخفضة مع رشة صغيرة من الماء أو المرق، مغطى بغطاء حتى يعيد البخار الرطوبة."
+    ]
+   ],
+   "notes": [
+    "تبّل اللحم لمدة 3 ساعات على الأقل أو طوال الليل؛ فالزبادي والبابايا الحمضية أو الحمضيات تطرّي الألياف الأعمق في مالاي بوتي دجاج كريمي.",
+    "ضع اللحم على أسياخ بالتساوي دون حزم القطع بإحكام شديد حتى تدور الحرارة بشكل موحد على جميع الجوانب.",
+    "ادهن بالسمن أو الزبدة المذابة خلال آخر 2 دقائق من الشواء لحبس العصارة وتطوير قشرة متفحمة."
+   ],
+   "mistakes": [
+    "الطهي مباشرة على ألسنة لهب مفتوحة هادرة قبل أن يتحول الفحم إلى رماد، مما يحرق الخارج بينما يبقى اللحم نيئًا في الداخل.",
+    "تخطي راحة 5 دقائق بعد الشواء، مما يتسبب في نزيف العصارة على الطبق."
+   ],
+   "variations": [
+    "طريقة الشواء في الفرن: اشوِ على الرف العلوي فوق رف سلكي مبطن بورق الألمنيوم عند 240°C مع فتح الباب قليلاً للحصول على تفحم مدخن أصيل.",
+    "المقلاة الهوائية: اطبخ عند 200°C لمدة 12-14 دقيقة، مع التقليب في المنتصف والدهن مرة واحدة."
+   ],
+   "storage": "خزّن في الثلاجة في وعاء زجاجي محكم الإغلاق لمدة تصل إلى 3 أيام. أعد تسخينه على صاج أو تاوا ساخن جاف مع قطرة زيت لمدة 2 دقائق لاستعادة الأزيز.",
+   "tip": "استخدام قطع فخذ الدجاج يمنح مالاي بوتي أكثر عصارة يبقى طريًا حتى على حرارة الفحم المباشرة."
+  },
+  "pt": {
+   "intro": "Malai Boti é um favorito do churrasco paquistanês conhecido por seu sabor suave e cremoso. Cubos de coxa ou peito de frango ficam de molho em creme de leite fresco, iogurte espesso, alho, pimenta branca e cominho torrado, depois são grelhados até ficarem levemente chamuscados e suculentos.",
+   "ing": [
+    "Peito ou coxas de frango sem osso cortados em cubos 750g",
+    "Creme de leite fresco espesso 1/2 xícara",
+    "Iogurte coado ou coalhada espessa 1/2 xícara",
+    "Pasta de gengibre e alho 1 1/2 tbsp",
+    "Pasta de pimenta verde 1 tbsp",
+    "Pimenta branca em pó 1 tsp, pimenta-do-reino 1/2 tsp",
+    "Cominho torrado em pó 1 tsp, garam masala em pó 1/2 tsp",
+    "Suco de limão 2 tbsp, manteiga derretida para pincelar, sal 1 tsp"
+   ],
+   "steps": [
+    "Seque os cubos de frango completamente com papel toalha.",
+    "Em uma tigela grande, bata o creme de leite fresco, o iogurte, a pasta de gengibre e alho, a pasta de pimenta verde, o suco de limão, a pimenta branca, o cominho, o garam masala e o sal.",
+    "Cubra bem o frango com a marinada. Cubra e leve à geladeira por pelo menos 3-4 horas, ou durante a noite se quiser bem macio.",
+    "Espete o frango marinado em espetos, deixando um pequeno espaço entre os pedaços para cozinharem uniformemente.",
+    "Grelhe sobre brasas quentes, ou use uma frigideira grill de ferro fundido em fogo médio-alto, por 12-14 minutos. Continue virando os espetos.",
+    "Pincele generosamente com manteiga derretida durante os últimos 2 minutos. Isso dá o chamuscado dourado brilhante.",
+    "Sirva fumegante com chutney de hortelã e coentro, cebolas roxas fatiadas e naan tandoori quente."
+   ],
+   "faq": [
+    [
+     "Qual é o segredo para fazer o melhor Malai Boti de frango cremoso?",
+     "Honestamente, é paciência. Siga a técnica e não apresse os tempos de descanso, use ingredientes frescos e mantenha tudo equilibrado como o método estabelece."
+    ],
+    [
+     "Posso preparar o Malai Boti de frango cremoso com antecedência ou congelar as sobras?",
+     "Sim. As sobras duram em um recipiente hermético na geladeira por até 3 a 4 dias. Reaqueça delicadamente em fogo baixo ou no forno para que a textura continue certa."
+    ],
+    [
+     "Posso fazer uma versão vegetariana ou mais leve do Malai Boti de frango cremoso?",
+     "Sim, você pode trocar a carne por tofu firme, cogumelos, paneer ou vegetais mistos. Apenas ajuste os tempos de cozimento para nada cozinhar demais."
+    ],
+    [
+     "Qual é o erro mais comum a evitar ao cozinhar Malai Boti de frango cremoso?",
+     "Pressa. Ou o fogo está alto demais ou a etapa de descanso é pulada. Cozinhe na temperatura recomendada e deixe os sabores assentarem direito."
+    ],
+    [
+     "Quais pratos ou acompanhamentos combinam melhor com o Malai Boti de frango cremoso?",
+     "Ele combina lindamente com acompanhamentos regionais tradicionais, arroz no vapor, pães achatados ou uma salada fresca. Qualquer coisa que corte um pouco a riqueza."
+    ],
+    [
+     "Como devo reaquecer o Malai Boti de frango cremoso para não ressecar?",
+     "Reaqueça delicadamente em fogo médio-baixo com um pequeno respingo de água ou caldo, coberto com uma tampa para que o vapor traga a umidade de volta."
+    ]
+   ],
+   "notes": [
+    "Marine a carne por pelo menos 3 horas ou durante a noite; iogurte e mamão ácido ou cítricos amaciam as fibras mais profundas no Malai Boti de frango cremoso.",
+    "Espete a carne uniformemente sem apertar demais os pedaços para que o calor circule uniformemente por todos os lados.",
+    "Pincele com ghee ou manteiga derretida durante os últimos 2 minutos de grelha para selar os sucos e desenvolver uma crosta chamuscada."
+   ],
+   "mistakes": [
+    "Cozinhar diretamente sobre chamas abertas rugindo antes que as brasas virem cinza, o que queima o exterior enquanto a carne permanece crua por dentro.",
+    "Pular o descanso de 5 minutos após grelhar, fazendo os sucos escorrerem no prato."
+   ],
+   "variations": [
+    "Método de grelhar no forno: grelhe na prateleira superior sobre uma grade forrada com papel alumínio a 240°C com a porta ligeiramente entreaberta para um chamuscado defumado autêntico.",
+    "Air fryer: cozinhe a 200°C por 12-14 minutos, virando na metade e pincelando uma vez."
+   ],
+   "storage": "Guarde refrigerado em um recipiente de vidro hermético por até 3 dias. Reaqueça em uma chapa ou tawa quente e seca com uma gota de óleo por 2 minutos para restaurar o chiado.",
+   "tip": "Usar pedaços de coxa de frango dá um malai boti mais suculento que permanece macio mesmo sobre o calor direto do carvão."
+  },
+  "rus": {
+   "intro": "Малай Боти — пакистанский фаворит барбекю, известный своим мягким сливочным вкусом. Кубики куриного бедра или грудки вымачиваются в свежих сливках, густом йогурте, чесноке, белом перце и жареном тмине, затем жарятся на гриле до лёгкой корочки и сочности.",
+   "ing": [
+    "Куриная грудка или бёдра без костей, нарезанные кубиками 750g",
+    "Свежие густые молочные сливки 1/2 стакана",
+    "Отвешенный йогурт или густой творог 1/2 стакана",
+    "Паста из имбиря и чеснока 1 1/2 tbsp",
+    "Паста из зелёного чили 1 tbsp",
+    "Порошок белого перца 1 tsp, чёрный перец 1/2 tsp",
+    "Порошок жареного тмина 1 tsp, порошок гарам масала 1/2 tsp",
+    "Лимонный сок 2 tbsp, растопленное масло для смазывания, соль 1 tsp"
+   ],
+   "steps": [
+    "Полностью обсушите кубики курицы бумажными полотенцами.",
+    "В большой миске взбейте густые сливки, йогурт, пасту из имбиря и чеснока, пасту из зелёного чили, лимонный сок, белый перец, тмин, гарам масалу и соль.",
+    "Хорошо покройте курицу маринадом. Накройте и поставьте в холодильник минимум на 3-4 часа или на ночь, если хотите действительно нежно.",
+    "Нанижите маринованную курицу на шампуры, оставив немного места между кусочками, чтобы они готовились равномерно.",
+    "Жарьте на горячих углях или используйте чугунную сковороду-гриль на средне-сильном огне 12-14 минут. Продолжайте переворачивать шампуры.",
+    "Щедро смажьте растопленным маслом в последние 2 минуты. Это даст вам глянцевую золотистую корочку.",
+    "Подавайте дымящимся с чатни из мяты и кориандра, нарезанным красным луком и горячим нааном тандури."
+   ],
+   "faq": [
+    [
+     "В чём секрет лучшего сливочного куриного Малай Боти?",
+     "Честно говоря, в терпении. Следуйте технике и не торопите время отдыха, используйте свежие ингредиенты и сохраняйте всё сбалансированным, как изложено в методе."
+    ],
+    [
+     "Могу ли я приготовить сливочное куриное Малай Боти заранее или заморозить остатки?",
+     "Да. Остатки хранятся в герметичном контейнере в холодильнике до 3–4 дней. Разогревайте осторожно на слабом огне или в духовке, чтобы текстура осталась правильной."
+    ],
+    [
+     "Могу ли я сделать вегетарианскую или более лёгкую версию сливочного куриного Малай Боти?",
+     "Да, вы можете заменить мясо твёрдым тофу, грибами, паниром или смешанными овощами. Просто скорректируйте время приготовления, чтобы ничего не переготовилось."
+    ],
+    [
+     "Какая самая распространённая ошибка при приготовлении сливочного куриного Малай Боти?",
+     "Спешка. Либо огонь слишком сильный, либо этап отдыха пропущен. Готовьте при рекомендованной температуре и дайте вкусам как следует устояться."
+    ],
+    [
+     "Какие блюда или гарниры лучше всего сочетаются со сливочным куриным Малай Боти?",
+     "Он прекрасно сочетается с традиционными региональными гарнирами, рисом на пару, лепёшками или свежим салатом. Всем, что немного срезает насыщенность."
+    ],
+    [
+     "Как разогреть сливочное куриное Малай Боти, чтобы оно не высохло?",
+     "Разогревайте осторожно на средне-слабом огне с небольшим количеством воды или бульона, накрыв крышкой, чтобы пар вернул влагу."
+    ]
+   ],
+   "notes": [
+    "Маринуйте мясо минимум 3 часа или ночь; йогурт и кислая папайя или цитрусовые размягчают более глубокие волокна в сливочном курином Малай Боти.",
+    "Нанизывайте мясо на шампуры равномерно, не упаковывая кусочки слишком плотно, чтобы тепло циркулировало равномерно со всех сторон.",
+    "Смазывайте растопленным гхи или маслом в последние 2 минуты жарки, чтобы запечатать соки и создать поджаристую корочку."
+   ],
+   "mistakes": [
+    "Готовка прямо над ревущим открытым пламенем до того, как угли покроются пеплом, из-за чего внешняя часть подгорает, а мясо внутри остаётся сырым.",
+    "Пропуск 5-минутного отдыха после жарки, из-за чего соки вытекают на блюдо."
+   ],
+   "variations": [
+    "Метод запекания в духовке: запекайте на верхней решётке над решёткой, застеленной фольгой, при 240°C с слегка приоткрытой дверцей для подлинной дымной корочки.",
+    "Аэрофритюрница: готовьте при 200°C 12-14 минут, перевернув в середине и смазав один раз."
+   ],
+   "storage": "Храните в холодильнике в герметичном стеклянном контейнере до 3 дней. Разогрейте на горячей сухой сковороде или таве с каплей масла 2 минуты, чтобы вернуть шипение.",
+   "tip": "Использование кусочков куриного бедра даёт более сочное малай боти, которое остаётся нежным даже на прямом жаре угля."
+  },
+  "zh": {
+   "intro": "Malai Boti 是巴基斯坦烧烤的最爱，以其温和奶油味而闻名。鸡腿或鸡胸肉块浸泡在新鲜奶油、浓酸奶、大蒜、白胡椒和烤孜然中，然后烤至轻微焦香多汁。",
+   "ing": [
+    "无骨鸡胸肉或鸡腿切成块 750g",
+    "新鲜浓乳制品奶油 1/2 杯",
+    "悬挂酸奶或浓凝乳 1/2 杯",
+    "姜蒜泥 1 1/2 tbsp",
+    "青辣椒酱 1 tbsp",
+    "白胡椒粉 1 tsp，黑胡椒 1/2 tsp",
+    "烤孜然粉 1 tsp，garam masala粉 1/2 tsp",
+    "柠檬汁 2 tbsp，涂抹用融化黄油，盐 1 tsp"
+   ],
+   "steps": [
+    "用纸巾将鸡块完全拍干。",
+    "在一个大碗中，将浓奶油、酸奶、姜蒜泥、青辣椒酱、柠檬汁、白胡椒、孜然、garam masala和盐搅拌在一起。",
+    "将鸡肉均匀裹上腌料。盖上盖子冷藏至少 3-4 小时，如果你想要它真的嫩，可以过夜。",
+    "将腌好的鸡肉穿在串上，块之间留一点空间以便均匀烹饪。",
+    "在热炭上烤，或用中高火的铸铁烤盘烤 12-14 分钟。不断转动串。",
+    "在最后 2 分钟慷慨地刷上融化黄油。这会给你光泽的金色焦香。",
+    "趁热配薄荷香菜酸辣酱、切片红洋葱和热tandoori naan食用。"
+   ],
+   "faq": [
+    [
+     "制作最好的Creamy Chicken Malai Boti的秘诀是什么？",
+     "说实话，是耐心。遵循技巧，不要匆忙静置时间，使用新鲜食材，并按照方法保持一切平衡。"
+    ],
+    [
+     "我可以提前准备Creamy Chicken Malai Boti或冷冻剩菜吗？",
+     "可以。剩菜在密封容器中在冰箱里可保存 3 到 4 天。用小火或在烤箱中轻轻加热，使口感保持恰当。"
+    ],
+    [
+     "我可以制作Creamy Chicken Malai Boti的素食或更清淡版本吗？",
+     "可以，你可以用硬豆腐、蘑菇、paneer或混合蔬菜代替肉。只需调整烹饪时间以免过度烹饪。"
+    ],
+    [
+     "烹饪Creamy Chicken Malai Boti时最常见的错误是什么？",
+     "匆忙。要么火太高，要么跳过了静置步骤。按照推荐温度烹饪，让味道充分沉淀。"
+    ],
+    [
+     "什么菜或配菜最配Creamy Chicken Malai Boti？",
+     "它与传统地区配菜、蒸米饭、扁面包或新鲜沙拉搭配非常好。任何能稍微中和浓郁口感的东西。"
+    ],
+    [
+     "我应该如何重新加热Creamy Chicken Malai Boti以免变干？",
+     "用中小火轻轻加热，加一点水或高汤，盖上盖子，让蒸汽把水分带回来。"
+    ]
+   ],
+   "notes": [
+    "将肉腌制至少 3 小时或过夜；酸奶和酸性木瓜或柑橘能软化Creamy Chicken Malai Boti中更深层的纤维。",
+    "将肉均匀穿在串上，不要把块塞得太紧，以便热量均匀地在所有侧面循环。",
+    "在烧烤的最后 2 分钟用融化的ghee或黄油涂抹，以锁住汁液并形成焦香外皮。"
+   ],
+   "mistakes": [
+    "在炭火变灰之前直接在咆哮的明火上烹饪，这会烧焦外部而内部肉仍是生的。",
+    "跳过烧烤后的 5 分钟静置，导致汁液流到盘子上。"
+   ],
+   "variations": [
+    "烤箱烤制法：在 240°C 的顶层架上，在铺有铝箔的线架上烤，门微开，以获得正宗的烟熏焦香。",
+    "空气炸锅：在 200°C 下烹饪 12-14 分钟，中途翻面并涂抹一次。"
+   ],
+   "storage": "在密封玻璃容器中冷藏最多 3 天。在热的干烤盘或tawa上加一滴油加热 2 分钟以恢复滋滋声。",
+   "tip": "使用鸡腿肉块能得到更多汁的malai boti，即使在直接炭火上也能保持嫩。"
+  },
+  "ja": {
+   "intro": "Malai Boti はマイルドでクリーミーな風味で知られるパキスタンのバーベキューの人気メニューです。鶏もも肉や胸肉の角切りを生クリーム、濃いヨーグルト、にんにく、白こしょう、ローストクミンに浸し、軽く焦げ目がついてジューシーになるまでグリルします。",
+   "ing": [
+    "角切りにした骨なし鶏胸肉またはもも肉 750g",
+    "新鮮な濃い乳製品クリーム 1/2 カップ",
+    "水切りヨーグルトまたは濃いカード 1/2 カップ",
+    "しょうがにんにくペースト 1 1/2 tbsp",
+    "青唐辛子ペースト 1 tbsp",
+    "白こしょうパウダー 1 tsp、黒こしょう 1/2 tsp",
+    "ローストクミンパウダー 1 tsp、garam masala パウダー 1/2 tsp",
+    "レモン汁 2 tbsp、塗る用の溶かしバター、塩 1 tsp"
+   ],
+   "steps": [
+    "鶏肉の角切りをペーパータオルで完全に乾かします。",
+    "大きなボウルで、生クリーム、ヨーグルト、しょうがにんにくペースト、青唐辛子ペースト、レモン汁、白こしょう、クミン、garam masala、塩を混ぜ合わせます。",
+    "鶏肉にマリネードをよくまぶします。蓋をして少なくとも 3-4 時間冷蔵するか、本当に柔らかくしたい場合は一晩置きます。",
+    "マリネした鶏肉を串に刺し、均一に調理できるよう肉片の間に少し隙間を残します。",
+    "熱い炭火でグリルするか、中強火の鋳鉄グリルパンを使って 12-14 分グリルします。串を回し続けてください。",
+    "最後の 2 分に溶かしバターをたっぷり塗ります。それが光沢のある黄金色の焦げ目を与えます。",
+    "ミントコリアンダーチャツネ、スライスした赤玉ねぎ、熱いタンドリーナンと一緒に熱々をどうぞ。"
+   ],
+   "faq": [
+    [
+     "最高の Creamy Chicken Malai Boti を作る秘訣は何ですか？",
+     "正直なところ、忍耐です。テクニックに従い、休ませる時間を急がず、新鮮な食材を使い、方法が示す通りにすべてをバランスよく保ってください。"
+    ],
+    [
+     "Creamy Chicken Malai Boti を前もって作ったり、残りを冷凍したりできますか？",
+     "はい。残りは密閉容器に入れて冷蔵庫で 3 から 4 日持ちます。弱火かオーブンでゆっくり温め直して、食感を保ってください。"
+    ],
+    [
+     "Creamy Chicken Malai Boti のベジタリアン版や軽い版を作れますか？",
+     "はい、肉を固い豆腐、きのこ、パニール、ミックス野菜に替えることができます。調理時間を調整して何も過熱しないようにしてください。"
+    ],
+    [
+     "Creamy Chicken Malai Boti を作る時に避けるべき最も一般的な間違いは何ですか？",
+     "急ぐことです。火が強すぎるか、休ませるステップを飛ばしてしまいます。推奨温度で調理し、風味がしっかり落ち着くようにしてください。"
+    ],
+    [
+     "Creamy Chicken Malai Boti にはどんな料理や付け合わせが合いますか？",
+     "伝統的な地方の付け合わせ、蒸しご飯、フラットブレッド、新鮮なサラダとよく合います。濃厚さを少し和らげるものなら何でも。"
+    ],
+    [
+     "Creamy Chicken Malai Boti を乾かさずに温め直すにはどうすればいいですか？",
+     "中弱火で少しの水かスープを加え、蓋をして蒸気で水分を戻しながらゆっくり温め直してください。"
+    ]
+   ],
+   "notes": [
+    "肉を少なくとも 3 時間または一晩マリネします。ヨーグルトと酸性のパパイヤや柑橘類が Creamy Chicken Malai Boti のより深い繊維を柔らかくします。",
+    "肉を串に均一に刺し、肉片を詰めすぎないでください。熱がすべての側面に均一に循環します。",
+    "グリルの最後の 2 分に溶かした ghee かバターを塗って、肉汁を閉じ込め焦げた皮を作ります。"
+   ],
+   "mistakes": [
+    "炭が灰になる前に轟く直火で直接調理すること。外側が焦げる一方で中は生のままです。",
+    "グリル後の 5 分の休ませを飛ばすこと。肉汁が皿に流れ出てしまいます。"
+   ],
+   "variations": [
+    "オーブンブロイル法：本格的なスモーキーな焦げ目のために、ドアを少し開けて 240°C でホイルを敷いたワイヤーラックの上のトップラックでブロイルします。",
+    "エアフライヤー：200°C で 12-14 分調理し、途中で裏返して一度塗ります。"
+   ],
+   "storage": "密閉ガラス容器に入れて冷蔵庫で 3 日まで保存できます。熱い乾いたグリドルかタワで油を一滴垂らして 2 分温め直し、ジュージュー音を戻します。",
+   "tip": "鶏もも肉を使うと、よりジューシーなマライボティが得られ、直火の炭火でも柔らかさを保ちます。"
+  },
+  "de": {
+   "intro": "Malai Boti ist ein pakistanischer Barbecue-Favorit, bekannt für seinen milden, cremigen Geschmack. Würfel aus Hähnchenschenkel oder -brust ziehen in frischer Sahne, dickem Joghurt, Knoblauch, weißem Pfeffer und geröstetem Kreuzkümmel, dann grillen sie, bis sie leicht angekohlt und saftig sind.",
+   "ing": [
+    "Hähnchenbrust oder -schenkel ohne Knochen in Würfel geschnitten 750g",
+    "Frische dicke Milchsahne 1/2 Tasse",
+    "Abgehängter Joghurt oder dicker Quark 1/2 Tasse",
+    "Ingwer-Knoblauch-Paste 1 1/2 tbsp",
+    "Grüne Chili-Paste 1 tbsp",
+    "Weißes Pfefferpulver 1 tsp, schwarzer Pfeffer 1/2 tsp",
+    "Geröstetes Kreuzkümmelpulver 1 tsp, Garam Masala Pulver 1/2 tsp",
+    "Zitronensaft 2 tbsp, geschmolzene Butter zum Bestreichen, Salz 1 tsp"
+   ],
+   "steps": [
+    "Tupfen Sie die Hähnchenwürfel mit Papiertüchern vollständig trocken.",
+    "In einer großen Schüssel die schwere Sahne, den Joghurt, die Ingwer-Knoblauch-Paste, die grüne Chili-Paste, den Zitronensaft, den weißen Pfeffer, den Kreuzkümmel, das Garam Masala und das Salz verquirlen.",
+    "Bedecken Sie das Hähnchen gut mit der Marinade. Abdecken und mindestens 3-4 Stunden kühlen, oder über Nacht, wenn Sie es wirklich zart wollen.",
+    "Fädeln Sie das marinierte Hähnchen auf Spieße und lassen Sie etwas Platz zwischen den Stücken, damit sie gleichmäßig garen.",
+    "Grillen Sie über heißen Kohlen oder verwenden Sie eine gusseiserne Grillpfanne bei mittlerer bis hoher Hitze 12-14 Minuten. Drehen Sie die Spieße weiter.",
+    "Bestreichen Sie großzügig mit geschmolzener Butter während der letzten 2 Minuten. Das gibt Ihnen die glänzende goldene Verkohlung.",
+    "Servieren Sie es dampfend heiß mit Minz-Koriander-Chutney, geschnittenen roten Zwiebeln und heißem Tandoori-Naan."
+   ],
+   "faq": [
+    [
+     "Was ist das Geheimnis für das beste cremige Hähnchen Malai Boti?",
+     "Ehrlich gesagt, Geduld. Befolgen Sie die Technik und hetzen Sie die Ruhezeiten nicht, verwenden Sie frische Zutaten und halten Sie alles so ausgewogen, wie die Methode es vorgibt."
+    ],
+    [
+     "Kann ich cremiges Hähnchen Malai Boti im Voraus zubereiten oder Reste einfrieren?",
+     "Ja. Reste halten sich in einem luftdichten Behälter im Kühlschrank bis zu 3 bis 4 Tage. Erwärmen Sie sanft bei niedriger Hitze oder im Ofen, damit die Textur stimmt."
+    ],
+    [
+     "Kann ich eine vegetarische oder leichtere Version von cremigem Hähnchen Malai Boti machen?",
+     "Ja, Sie können das Fleisch durch festen Tofu, Pilze, Paneer oder gemischtes Gemüse ersetzen. Passen Sie einfach die Kochzeiten an, damit nichts übergart."
+    ],
+    [
+     "Was ist der häufigste Fehler, den man beim Kochen von cremigem Hähnchen Malai Boti vermeiden sollte?",
+     "Hetzen. Entweder ist die Hitze zu hoch oder der Ruheschritt wird übersprungen. Kochen Sie bei der empfohlenen Temperatur und lassen Sie die Aromen richtig zur Ruhe kommen."
+    ],
+    [
+     "Welche Gerichte oder Beilagen passen am besten zu cremigem Hähnchen Malai Boti?",
+     "Es passt wunderbar zu traditionellen regionalen Beilagen, gedämpftem Reis, Fladenbroten oder einem frischen Salat. Alles, was die Reichhaltigkeit ein wenig durchbricht."
+    ],
+    [
+     "Wie sollte ich cremiges Hähnchen Malai Boti aufwärmen, damit es nicht austrocknet?",
+     "Erwärmen Sie es sanft bei mittlerer bis niedriger Hitze mit einem kleinen Spritzer Wasser oder Brühe, abgedeckt mit einem Deckel, damit der Dampf die Feuchtigkeit zurückbringt."
+    ]
+   ],
+   "notes": [
+    "Marinieren Sie Fleisch mindestens 3 Stunden oder über Nacht; Joghurt und saure Papaya oder Zitrusfrüchte machen tiefere Fasern im cremigen Hähnchen Malai Boti zart.",
+    "Fädeln Sie Fleisch gleichmäßig auf Spieße, ohne die Stücke zu eng zu packen, damit die Hitze gleichmäßig auf allen Seiten zirkuliert.",
+    "Bestreichen Sie mit geschmolzenem Ghee oder Butter während der letzten 2 Minuten des Grillens, um Säfte einzuschließen und eine verkohlte Kruste zu entwickeln."
+   ],
+   "mistakes": [
+    "Direkt über brüllenden offenen Flammen kochen, bevor die Kohlen verascht sind, was das Äußere verkohlt, während das Fleisch innen roh bleibt.",
+    "Die 5-minütige Ruhe nach dem Grillen überspringen, wodurch Säfte auf der Platte ausbluten."
+   ],
+   "variations": [
+    "Ofen-Broil-Methode: Broilen Sie auf dem obersten Rost über einem mit Folie ausgelegten Drahtrost bei 240°C mit leicht angelehnter Tür für authentische rauchige Verkohlung.",
+    "Heißluftfritteuse: Bei 200°C 12-14 Minuten garen, auf halbem Weg wenden und einmal bestreichen."
+   ],
+   "storage": "Gekühlt in einem luftdichten Glasbehälter bis zu 3 Tage aufbewahren. Auf einer heißen trockenen Grillplatte oder Tawa mit einem Tropfen Öl 2 Minuten aufwärmen, um das Zischen wiederherzustellen.",
+   "tip": "Die Verwendung von Hähnchenschenkelstücken ergibt saftigeres Malai Boti, das selbst über direkter Kohlehitze zart bleibt."
+  },
+  "tr": {
+   "intro": "Malai Boti, hafif, kremamsı tadıyla bilinen bir Pakistan barbekü favorisidir. Tavuk budu veya göğsü küpleri taze krema, koyu yoğurt, sarımsak, beyaz biber ve kavrulmuş kimyonda bekletilir, sonra hafifçe kömürleşmiş ve sulu olana kadar ızgara yapılır.",
+   "ing": [
+    "Küpler halinde kesilmiş kemiksiz tavuk göğsü veya butları 750g",
+    "Taze koyu süt kreması 1/2 su bardağı",
+    "Süzülmüş yoğurt veya koyu lor 1/2 su bardağı",
+    "Zencefil-sarımsak ezmesi 1 1/2 tbsp",
+    "Yeşil biber ezmesi 1 tbsp",
+    "Beyaz biber tozu 1 tsp, karabiber 1/2 tsp",
+    "Kavrulmuş kimyon tozu 1 tsp, garam masala tozu 1/2 tsp",
+    "Limon suyu 2 tbsp, sürmek için eritilmiş tereyağı, tuz 1 tsp"
+   ],
+   "steps": [
+    "Tavuk küplerini kağıt havluyla tamamen kurulayın.",
+    "Büyük bir kapta ağır kremayı, yoğurdu, zencefil-sarımsak ezmesini, yeşil biber ezmesini, limon suyunu, beyaz biberi, kimyonu, garam masalayı ve tuzu çırpın.",
+    "Tavuğu marinada iyice bulayın. Kapatın ve en az 3-4 saat buzdolabında bekletin veya gerçekten yumuşak isterseniz gece boyunca bekletin.",
+    "Marine edilmiş tavuğu şişlere dizin, eşit pişmeleri için parçalar arasında biraz boşluk bırakın.",
+    "Sıcak kömürlerin üzerinde ızgara yapın veya orta-yüksek ateşte dökme demir ızgara tavası kullanın, 12-14 dakika. Şişleri çevirmeye devam edin.",
+    "Son 2 dakika boyunca eritilmiş tereyağı ile cömertçe sürün. Bu size parlak altın kömürleşmeyi verir.",
+    "Nane-kişniş chutney, dilimlenmiş kırmızı soğan ve sıcak tandır naan ile cızırdayan sıcak servis edin."
+   ],
+   "faq": [
+    [
+     "En iyi Kremalı Tavuk Malai Boti yapmanın sırrı nedir?",
+     "Dürüst olmak gerekirse, sabır. Tekniği izleyin ve dinlenme sürelerini acele etmeyin, taze malzemeler kullanın ve her şeyi yöntemin belirttiği gibi dengeli tutun."
+    ],
+    [
+     "Kremalı Tavuk Malai Boti'yi önceden hazırlayabilir veya artıkları dondurabilir miyim?",
+     "Evet. Artıklar hava geçirmez bir kapta buzdolabında 3 ila 4 gün dayanır. Dokunun doğru kalması için düşük ateşte veya fırında nazikçe ısıtın."
+    ],
+    [
+     "Kremalı Tavuk Malai Boti'nin vejetaryen veya daha hafif bir versiyonunu yapabilir miyim?",
+     "Evet, eti sert tofu, mantar, paneer veya karışık sebzelerle değiştirebilirsiniz. Hiçbir şeyin fazla pişmemesi için pişirme sürelerini ayarlayın."
+    ],
+    [
+     "Kremalı Tavuk Malai Boti pişirirken kaçınılması gereken en yaygın hata nedir?",
+     "Acele etmek. Ya ısı çok yüksektir ya da dinlenme adımı atlanır. Önerilen sıcaklıkta pişirin ve lezzetlerin düzgünce yerleşmesine izin verin."
+    ],
+    [
+     "Kremalı Tavuk Malai Boti ile hangi yemekler veya garnitürler en iyi eşleşir?",
+     "Geleneksel bölgesel garnitürler, buharda pişmiş pirinç, yassı ekmekler veya taze bir salata ile güzel gider. Zenginliği biraz kesen her şey."
+    ],
+    [
+     "Kremalı Tavuk Malai Boti'yi kurumaması için nasıl ısıtmalıyım?",
+     "Orta-düşük ateşte az miktarda su veya et suyu ile nazikçe ısıtın, buharın nemi geri getirmesi için bir kapakla kapatın."
+    ]
+   ],
+   "notes": [
+    "Eti en az 3 saat veya gece boyunca marine edin; yoğurt ve asidik papaya veya turunçgiller Kremalı Tavuk Malai Boti'de daha derin lifleri yumuşatır.",
+    "Eti şişlere eşit şekilde dizin, ısının tüm taraflarda eşit dolaşması için parçaları çok sıkı paketlemeyin.",
+    "Izgaranın son 2 dakikasında eritilmiş ghee veya tereyağı ile sürerek suları hapsedin ve kömürleşmiş bir kabuk geliştirin."
+   ],
+   "mistakes": [
+    "Kömürler kül olmadan önce doğrudan gürleyen açık alevlerde pişirmek, bu da dışını kömürleştirirken et içeride çiğ kalır.",
+    "Izgaradan sonra 5 dakikalık dinlenmeyi atlamak, suların tabakta akmasına neden olur."
+   ],
+   "variations": [
+    "Fırında ızgara yöntemi: Otantik dumanlı kömürleşme için kapı hafif aralıkken 240°C'de folyo kaplı tel ızgara üzerinde üst rafta ızgara yapın.",
+    "Air fryer: 200°C'de 12-14 dakika pişirin, yarıda çevirin ve bir kez sürün."
+   ],
+   "storage": "Hava geçirmez cam kapta buzdolabında 3 güne kadar saklayın. Cızırtıyı geri getirmek için sıcak kuru ızgara veya tavada bir damla yağ ile 2 dakika ısıtın.",
+   "tip": "Tavuk budu parçaları kullanmak, doğrudan kömür ısısında bile yumuşak kalan daha sulu malai boti verir."
+  },
+  "bn": {
+   "intro": "Malai Boti একটি পাকিস্তানি বারবিকিউ প্রিয় যা এর হালকা, ক্রিমি স্বাদের জন্য পরিচিত। মুরগির উরু বা বুকের কিউব তাজা ক্রিম, ঘন দই, রসুন, সাদা গোলমরিচ এবং ভাজা জিরায় ভিজিয়ে রাখা হয়, তারপর হালকা পোড়া এবং রসালো হওয়া পর্যন্ত গ্রিল করা হয়।",
+   "ing": [
+    "হাড়ছাড়া মুরগির বুক বা উরু কিউব করে কাটা 750g",
+    "তাজা ঘন দুগ্ধ ক্রিম 1/2 কাপ",
+    "ঝুলানো দই বা ঘন দই 1/2 কাপ",
+    "আদা-রসুনের পেস্ট 1 1/2 tbsp",
+    "সবুজ মরিচের পেস্ট 1 tbsp",
+    "সাদা গোলমরিচ গুঁড়ো 1 tsp, কালো গোলমরিচ 1/2 tsp",
+    "ভাজা জিরা গুঁড়ো 1 tsp, গরম মসলা গুঁড়ো 1/2 tsp",
+    "লেবুর রস 2 tbsp, ব্রাশ করার জন্য গলিত মাখন, লবণ 1 tsp"
+   ],
+   "steps": [
+    "মুরগির কিউবগুলিকে কাগজের তোয়ালে দিয়ে সম্পূর্ণ শুকিয়ে নিন।",
+    "একটি বড় বাটিতে, ভারী ক্রিম, দই, আদা-রসুনের পেস্ট, সবুজ মরিচের পেস্ট, লেবুর রস, সাদা গোলমরিচ, জিরা, গরম মসলা এবং লবণ একসাথে ফেটান।",
+    "মুরগিকে মেরিনেডে ভালো করে মাখান। ঢেকে কমপক্ষে 3-4 ঘণ্টা ফ্রিজে রাখুন, বা সত্যিই নরম চাইলে সারারাত রাখুন।",
+    "মেরিনেট করা মুরগিকে শিকে গাঁথুন, টুকরোগুলির মধ্যে একটু জায়গা রেখে যাতে সমানভাবে রান্না হয়।",
+    "গরম কয়লার উপর গ্রিল করুন, বা মাঝারি-উচ্চ আঁচে কাস্ট-আয়রন গ্রিল প্যান ব্যবহার করুন, 12-14 মিনিট। শিকগুলি ঘোরাতে থাকুন।",
+    "শেষ 2 মিনিটে গলিত মাখন দিয়ে উদারভাবে ব্রাশ করুন। এটি আপনাকে চকচকে সোনালী পোড়া ভাব দেয়।",
+    "পুদিনা-ধনে চাটনি, কাটা লাল পেঁয়াজ এবং গরম তন্দুরি নান দিয়ে গরম গরম পরিবেশন করুন।"
+   ],
+   "faq": [
+    [
+     "সেরা Creamy Chicken Malai Boti বানানোর রহস্য কী?",
+     "সত্যি বলতে, এটি ধৈর্য। কৌশল অনুসরণ করুন এবং বিশ্রামের সময় তাড়াহুড়া করবেন না, তাজা উপকরণ ব্যবহার করুন, এবং পদ্ধতি অনুযায়ী সবকিছু ভারসাম্যপূর্ণ রাখুন।"
+    ],
+    [
+     "আমি কি Creamy Chicken Malai Boti আগাম প্রস্তুত করতে বা অবশিষ্টাংশ হিমায়িত করতে পারি?",
+     "হ্যাঁ। অবশিষ্টাংশ বায়ুরোধী পাত্রে ফ্রিজে 3 থেকে 4 দিন পর্যন্ত থাকে। কম আঁচে বা ওভেনে আস্তে আস্তে গরম করুন যাতে গঠন ঠিক থাকে।"
+    ],
+    [
+     "আমি কি Creamy Chicken Malai Boti-এর নিরামিষ বা হালকা সংস্করণ বানাতে পারি?",
+     "হ্যাঁ, আপনি মাংসকে শক্ত তোফু, মাশরুম, পনির বা মিশ্র সবজি দিয়ে বদলাতে পারেন। শুধু রান্নার সময় সামঞ্জস্য করুন যাতে কিছুই বেশি রান্না না হয়।"
+    ],
+    [
+     "Creamy Chicken Malai Boti রান্না করার সময় এড়ানোর সবচেয়ে সাধারণ ভুল কোনটি?",
+     "তাড়াহুড়া। হয় তাপ খুব বেশি বা বিশ্রামের ধাপ বাদ দেওয়া হয়। প্রস্তাবিত তাপমাত্রায় রান্না করুন এবং স্বাদগুলিকে ঠিকভাবে বসতে দিন।"
+    ],
+    [
+     "Creamy Chicken Malai Boti-এর সাথে কোন খাবার বা সাইড সবচেয়ে ভালো যায়?",
+     "এটি ঐতিহ্যবাহী আঞ্চলিক সাইড, ভাপে রান্না করা ভাত, ফ্ল্যাটব্রেড বা তাজা সালাদের সাথে চমৎকার যায়। যা কিছু সমৃদ্ধি কিছুটা কাটে।"
+    ],
+    [
+     "Creamy Chicken Malai Boti শুকিয়ে না যাওয়ার জন্য কীভাবে পুনরায় গরম করা উচিত?",
+     "মাঝারি-কম আঁচে সামান্য পানি বা ঝোলের ছিটে দিয়ে আস্তে আস্তে পুনরায় গরম করুন, ঢাকনা দিয়ে ঢেকে যাতে বাষ্প আর্দ্রতা ফিরিয়ে আনে।"
+    ]
+   ],
+   "notes": [
+    "মাংস কমপক্ষে 3 ঘণ্টা বা সারারাত মেরিনেট করুন; দই এবং অম্লীয় পেঁপে বা সাইট্রাস Creamy Chicken Malai Boti-তে গভীর তন্তু নরম করে।",
+    "মাংসকে শিকে সমানভাবে গাঁথুন, টুকরোগুলিকে খুব শক্ত করে চাপবেন না যাতে তাপ সব দিকে সমানভাবে সঞ্চালিত হয়।",
+    "গ্রিলিংয়ের শেষ 2 মিনিটে গলিত ঘি বা মাখন দিয়ে ব্রাশ করুন যাতে রস ভিতরে বন্ধ হয় এবং পোড়া আবরণ তৈরি হয়।"
+   ],
+   "mistakes": [
+    "কয়লা ছাই হওয়ার আগে সরাসরি গর্জনকারী খোলা আগুনে রান্না করা, যা বাইরেটা পুড়িয়ে দেয় যখন মাংস ভিতরে কাঁচা থাকে।",
+    "গ্রিলিংয়ের পর 5 মিনিটের বিশ্রাম বাদ দেওয়া, যার ফলে রস প্লেটে বেরিয়ে যায়।"
+   ],
+   "variations": [
+    "ওভেন ব্রয়েল পদ্ধতি: খাঁটি ধোঁয়াটে পোড়ার জন্য দরজা সামান্য খোলা রেখে 240°C-এ ফয়েল-ঢাকা তারের র্যাকের উপর শীর্ষ র্যাকে ব্রয়েল করুন।",
+    "এয়ার ফ্রায়ার: 200°C-এ 12-14 মিনিট রান্না করুন, মাঝখানে উল্টে একবার ব্রাশ করুন।"
+   ],
+   "storage": "বায়ুরোধী কাচের পাত্রে ফ্রিজে 3 দিন পর্যন্ত রাখুন। গরম শুকনো তাওয়ায় এক ফোঁটা তেল দিয়ে 2 মিনিট গরম করুন যাতে ঝনঝনানি ফিরে আসে।",
+   "tip": "মুরগির উরুর টুকরো ব্যবহার করলে রসালো মালাই বোটি পাওয়া যায় যা সরাসরি কয়লার তাপেও নরম থাকে।"
+  }
+ },
+ "lang_new": {
+  "es": [
+   "Malai Boti de pollo cremoso",
+   "Tiernos cubos de pollo sin hueso marinados en crema fresca, yogur, chiles verdes, pimienta blanca y comino tostado.",
+   "Brochetas de Malai Boti de pollo cremoso a la parrilla con cilantro fresco y el logotipo de ZaikaWorlds"
+  ],
+  "fr": [
+   "Malai Boti de poulet crémeux",
+   "Tendres cubes de poulet désossés marinés dans de la crème fraîche, du yaourt, des piments verts, du poivre blanc et du cumin rôti.",
+   "Brochettes de Malai Boti de poulet crémeux grillées avec de la coriandre fraîche et le logo ZaikaWorlds"
+  ],
+  "ar": [
+   "مالاي بوتي دجاج كريمي",
+   "مكعبات دجاج طرية بدون عظم متبلة في الكريمة الطازجة والزبادي والفلفل الأخضر الحار والفلفل الأبيض والكمون المحمص.",
+   "أسياخ مالاي بوتي دجاج كريمي مشوية مع كزبرة طازجة وشعار ZaikaWorlds"
+  ],
+  "pt": [
+   "Malai Boti de frango cremoso",
+   "Cubos macios de frango sem osso marinados em creme de leite fresco, iogurte, pimentas verdes, pimenta branca e cominho torrado.",
+   "Espetos de Malai Boti de frango cremoso grelhados com coentro fresco e o logotipo ZaikaWorlds"
+  ],
+  "rus": [
+   "Сливочное куриное Малай Боти",
+   "Нежные кубики курицы без костей, маринованные в свежих сливках, йогурте, зелёном чили, белом перце и жареном тмине.",
+   "Шампуры сливочного куриного Малай Боти на гриле со свежим кориандром и логотипом ZaikaWorlds"
+  ],
+  "zh": [
+   "Creamy Chicken Malai Boti",
+   "嫩无骨鸡块腌制在新鲜奶油、酸奶、青辣椒、白胡椒和烤孜然中。",
+   "烤Creamy Chicken Malai Boti串配新鲜香菜和ZaikaWorlds标志"
+  ],
+  "ja": [
+   "Creamy Chicken Malai Boti",
+   "生クリーム、ヨーグルト、青唐辛子、白こしょう、ローストクミンでマリネした柔らかい骨なし鶏肉の角切り。",
+   "新鮮なコリアンダーとZaikaWorldsロゴ付きのグリルした Creamy Chicken Malai Boti 串"
+  ],
+  "de": [
+   "Cremiges Hähnchen Malai Boti",
+   "Zarte Hähnchenwürfel ohne Knochen, mariniert in frischer Sahne, Joghurt, grünen Chilis, weißem Pfeffer und geröstetem Kreuzkümmel.",
+   "Gegrillte cremige Hähnchen Malai Boti Spieße mit frischem Koriander und ZaikaWorlds-Logo"
+  ],
+  "tr": [
+   "Kremalı Tavuk Malai Boti",
+   "Taze krema, yoğurt, yeşil biber, beyaz biber ve kavrulmuş kimyonda marine edilmiş yumuşak kemiksiz tavuk küpleri.",
+   "Taze kişniş ve ZaikaWorlds logosu ile ızgara Kremalı Tavuk Malai Boti şişleri"
+  ],
+  "bn": [
+   "Creamy Chicken Malai Boti",
+   "তাজা ক্রিম, দই, সবুজ মরিচ, সাদা গোলমরিচ এবং ভাজা জিরায় মেরিনেট করা নরম হাড়ছাড়া মুরগির কিউব।",
+   "তাজা ধনে এবং ZaikaWorlds লোগো সহ গ্রিল করা Creamy Chicken Malai Boti শিক"
+  ]
+ },
+ "lang_data": {
+  "hi": {
+   "name": "क्रीमी चिकन मलाई बोटी",
+   "catLabel": "बारबेक्यू",
+   "diff": "आसान",
+   "servings": "4 लोगों के लिए",
+   "desc": "नरम बिना हड्डी के चिकन के टुकड़े ताज़ा क्रीम, दही, हरी मिर्च, सफ़ेद मिर्च और भुने जीरे में मैरिनेट किए गए।",
+   "intro": "मलाई बोटी एक पाकिस्तानी बारबेक्यू पसंदीदा है जो अपने हल्के, मलाईदार स्वाद के लिए जाना जाता है। चिकन की जाँघ या छाती के टुकड़े ताज़ा क्रीम, गाढ़े दही, लहसुन, सफ़ेद मिर्च और भुने जीरे में भिगोए जाते हैं, फिर हल्का जला हुआ और रसदार होने तक ग्रिल किए जाते हैं।",
+   "ing": [
+    "बिना हड्डी का चिकन ब्रेस्ट या जाँघें टुकड़ों में कटी हुई 750g",
+    "ताज़ा गाढ़ी डेयरी क्रीम 1/2 कप",
+    "लटका दही या गाढ़ा दही 1/2 कप",
+    "अदरक-लहसुन का पेस्ट 1 1/2 tbsp",
+    "हरी मिर्च का पेस्ट 1 tbsp",
+    "सफ़ेद मिर्च पाउडर 1 tsp, काली मिर्च 1/2 tsp",
+    "भुना जीरा पाउडर 1 tsp, गरम मसाला पाउडर 1/2 tsp",
+    "नींबू का रस 2 tbsp, ब्रश करने के लिए पिघला मक्खन, नमक 1 tsp"
+   ],
+   "steps": [
+    "चिकन के टुकड़ों को पेपर टॉवल से पूरी तरह सुखा लें।",
+    "एक बड़े कटोरे में, भारी क्रीम, दही, अदरक-लहसुन का पेस्ट, हरी मिर्च का पेस्ट, नींबू का रस, सफ़ेद मिर्च, जीरा, गरम मसाला और नमक को एक साथ फेंटें।",
+    "चिकन को मैरिनेड में अच्छी तरह लपेटें। ढककर कम से कम 3-4 घंटे फ्रिज में रखें, या यदि आप इसे वास्तव में नरम चाहते हैं तो रात भर रखें।",
+    "मैरिनेट किए चिकन को सीखों पर पिरोएं, टुकड़ों के बीच थोड़ी जगह छोड़ें ताकि वे समान रूप से पकें।",
+    "गरम कोयलों पर ग्रिल करें, या मध्यम-तेज़ आंच पर कास्ट-आयरन ग्रिल पैन का उपयोग करें, 12-14 मिनट तक। सीखों को घुमाते रहें।",
+    "अंतिम 2 मिनट के दौरान पिघले मक्खन से उदारतापूर्वक ब्रश करें। इससे आपको चमकदार सुनहरा जला हुआ रूप मिलता है।",
+    "इसे पुदीना-धनिया चटनी, कटी लाल प्याज़ और गरम तंदूरी नान के साथ गरमागरम परोसें।"
+   ],
+   "tip": "चिकन की जाँघ के टुकड़ों का उपयोग करने से रसदार मलाई बोटी मिलती है जो सीधे कोयले की गर्मी पर भी नरम रहती है।",
+   "alt": "ग्रिल्ड क्रीमी चिकन मलाई बोटी सीखें ताज़ा धनिया और ZaikaWorlds लोगो के साथ"
+  },
+  "ru": {
+   "name": "Creamy Chicken Malai Boti",
+   "catLabel": "BBQ",
+   "diff": "Aasan",
+   "servings": "4 log",
+   "desc": "Narm bina haddi ke chicken ke tukde taza cream, dahi, hari mirch, safed mirch aur bhune jeere mein marinate kiye gaye.",
+   "intro": "Malai Boti ek Pakistani barbecue pasandeeda hai jo apne halke, malaidaar zaiqe ke liye jana jata hai. Chicken ki raan ya chhati ke tukde taza cream, garhe dahi, lehsan, safed mirch aur bhune jeere mein bhigoye jate hain, phir halka jala hua aur raseela hone tak grill kiye jate hain.",
+   "ing": [
+    "Bina haddi ka chicken breast ya raanen tukdon mein kati hui 750g",
+    "Taza garhi dairy cream 1/2 cup",
+    "Latka dahi ya garha dahi 1/2 cup",
+    "Adrak-lehsan ka paste 1 1/2 tbsp",
+    "Hari mirch ka paste 1 tbsp",
+    "Safed mirch powder 1 tsp, kaali mirch 1/2 tsp",
+    "Bhuna jeera powder 1 tsp, garam masala powder 1/2 tsp",
+    "Neembu ka ras 2 tbsp, brush karne ke liye pighla makkhan, namak 1 tsp"
+   ],
+   "steps": [
+    "Chicken ke tukdon ko paper towel se poori tarah sukha len.",
+    "Ek bare katore mein, heavy cream, dahi, adrak-lehsan ka paste, hari mirch ka paste, neembu ka ras, safed mirch, jeera, garam masala aur namak ko ek saath phenten.",
+    "Chicken ko marinade mein achhi tarah lapeten. Dhak kar kam se kam 3-4 ghante fridge mein rakhen, ya agar aap ise waqai narm chahte hain to raat bhar rakhen.",
+    "Marinate kiye chicken ko seekhon par piroyen, tukdon ke darmiyan thodi jagah chhoren taake woh barabar paken.",
+    "Garam koylon par grill karen, ya darmiyani-tez aanch par cast-iron grill pan ka istemal karen, 12-14 minutes tak. Seekhon ko ghumate rahen.",
+    "Aakhri 2 minutes ke dauran pighle makkhan se dil khol kar brush karen. Is se aapko chamakdaar sunehra jala hua roop milta hai.",
+    "Ise pudina-dhaniya chutney, kati laal pyaz aur garam tandoori naan ke saath garma garam parosen."
+   ],
+   "tip": "Chicken ki raan ke tukdon ka istemal karne se raseeli malai boti milti hai jo seedhe koylay ki garmi par bhi narm rehti hai.",
+   "alt": "Grilled Creamy Chicken Malai Boti seekhen taza dhaniya aur ZaikaWorlds logo ke saath"
+  }
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "id": "classic-gingerbread-cookies",
+ "name": "Classic Holiday Gingerbread Cookies",
+ "desc": "Spiced holiday gingerbread cookies with crisp edges, soft centers, dark molasses, and simple royal icing.",
+ "alt": "Decorated Christmas gingerbread cookies with royal icing snowflakes trees and gingerbread men",
+ "cat": "meetha",
+ "catLabel_en": "Dessert",
+ "servings": "24 cookies",
+ "diff_en": "Easy",
+ "time": 40,
+ "extra_en": {
+  "desc": "Spiced holiday gingerbread cookies with crisp edges, soft centers, dark molasses, and simple royal icing.",
+  "intro": "Nothing smells more like holiday baking than a fresh tray of gingerbread cookies. Dark molasses, ground ginger, cinnamon, and a pinch of cloves give them rich warmth and color. They roll out smoothly, hold their cutout shapes in the oven, and stay nicely soft in the middle. Pipe simple royal icing over top once they are completely cool.",
+  "ing": [
+   "All-purpose flour 3.5 cups (440g), baking soda 1 tsp, fine salt 0.5 tsp",
+   "Ground ginger 1 tbsp, ground cinnamon 2 tsp, ground cloves 0.5 tsp, ground nutmeg 0.5 tsp",
+   "Unsalted butter softened 0.75 cup (170g)",
+   "Dark brown sugar packed 0.75 cup (150g)",
+   "Large egg at room temperature 1",
+   "Dark molasses (or black treacle) 0.5 cup (160g)",
+   "Pure vanilla extract 1 tsp",
+   "Royal Icing: Powdered sugar 2 cups, meringue powder 1.5 tbsp, warm water 3 to 4 tbsp"
+  ],
+  "steps": [
+   "In a large bowl, whisk together flour, baking soda, salt, ground ginger, cinnamon, cloves, and nutmeg; set aside.",
+   "In a stand mixer, beat softened butter and brown sugar on medium speed for 2 minutes until light and fluffy.",
+   "Beat in the egg, dark molasses, and vanilla extract until completely smooth and emulsified.",
+   "Gradually add the dry flour mixture on low speed, mixing just until a soft, cohesive dough forms.",
+   "Divide dough into 2 discs, wrap tightly in plastic wrap, and chill in refrigerator for at least 3 hours (or overnight) until firm.",
+   "Preheat oven to 350°F (175°C) and line 2 large baking sheets with parchment paper.",
+   "Roll chilled dough on a lightly floured surface to 1/4-inch thickness; cut into gingerbread men, snowflakes, and holiday shapes with cookie cutters.",
+   "Bake for 8 to 10 minutes until edges are lightly set; cool on pans for 5 minutes, then transfer to a wire rack to cool completely before piping with royal icing."
+  ],
+  "tip": "Chill the cut dough shapes in the fridge for 10 minutes right before baking. Cold butter keeps the cookies from spreading in the oven so your shapes stay neat and sharp.",
+  "alt": "Decorated Christmas gingerbread cookies with royal icing snowflakes trees and gingerbread men",
+  "faq": [
+   [
+    "Why did my gingerbread cookies spread and lose their shape in the oven?",
+    "The dough was too warm before baking. Always chill the cut dough shapes in the fridge for 10 minutes right before sliding them into the hot oven."
+   ],
+   [
+    "Can I make the gingerbread cookie dough in advance?",
+    "Yes! Raw gingerbread dough can be wrapped tightly and kept refrigerated for up to 5 days, or frozen for up to 2 months. Thaw in the fridge overnight before rolling."
+   ],
+   [
+    "How do I make soft and chewy gingerbread instead of crunchy cookies?",
+    "Roll the dough slightly thicker (1/4-inch to 1/3-inch) and pull the cookies out of the oven at the 8-minute mark when edges are just set."
+   ],
+   [
+    "How long do decorated gingerbread cookies stay fresh?",
+    "Stored in an airtight tin at room temperature, decorated gingerbread cookies stay wonderfully fresh, fragrant, and crisp for up to 3 weeks."
+   ],
+   [
+    "Can I freeze decorated gingerbread cookies?",
+    "Yes. Layer completely dried cookies between sheets of parchment paper in an airtight freezer container and freeze for up to 3 months."
+   ],
+   [
+    "What is the best icing for detailed cookie decorating?",
+    "Royal icing made with powdered sugar and meringue powder is ideal because it pipes cleanly and dries into a hard, smudge-proof matte finish."
+   ]
+  ],
+  "notes": [
+   "Use full-fat dairy and fresh whole spices for authentic richness in Classic Holiday Gingerbread Cookies.",
+   "Measure sweetening carefully; taste hot mixtures slightly warmer than room temperature as perceived sweetness drops upon cooling.",
+   "Use heavy-bottomed cookware to prevent scorching milk solids or sugar syrups."
+  ],
+  "mistakes": [
+   "Cooking over rushing high heat; Classic Holiday Gingerbread Cookies requires gentle simmering so sugar dissolves cleanly without burning.",
+   "Under-chilling before slicing or serving, which causes desserts to lose crisp or set structure."
+  ],
+  "variations": [
+   "Cardamom & saffron boost: steep crushed saffron threads in 2 tbsp warm milk and fold in at the end.",
+   "Nut substitute: swap almonds or pistachios with toasted cashews or chopped walnuts according to taste."
+  ],
+  "storage": "Store in an airtight container in the refrigerator for up to 4 days. Serve chilled or gently bring to room temperature before enjoying."
+ }
+}

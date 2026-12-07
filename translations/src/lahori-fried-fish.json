@@ -1,0 +1,76 @@
+{
+ "id": "lahori-fried-fish",
+ "name": "Crispy Lahori Fried Fish",
+ "desc": "Crispy spiced freshwater fish fillets marinated in carom seeds (ajwain), garlic, red chillies, and lemon juice, coated in an airy spiced gram-flour batter and deep-fried.",
+ "alt": "Crispy Lahori Fried Fish with chaat masala and ZaikaWorlds logo",
+ "cat": "fish",
+ "catLabel_en": "Fish Dishes",
+ "servings": "4 people",
+ "diff_en": "Easy",
+ "time": 30,
+ "extra_en": {
+  "faq": [
+   [
+    "What is the secret to making the best Crispy Lahori Fried Fish?",
+    "It's following the proper technique and the resting times. Use fresh ingredients, keep everything balanced, and stick to the step-by-step method."
+   ],
+   [
+    "Can I prepare Crispy Lahori Fried Fish in advance or freeze leftovers?",
+    "Yes. Leftover Crispy Lahori Fried Fish keeps in an airtight container in the fridge for up to 3 to 4 days. Reheat it gently on low heat, or in the oven, to keep its original texture."
+   ],
+   [
+    "Can I make a vegetarian or lighter version of Crispy Lahori Fried Fish?",
+    "Yes. You can swap the meat for firm tofu, mushrooms, paneer, or mixed vegetables. Just adjust the cooking times so they don't overcook."
+   ],
+   [
+    "What is the most common mistake to avoid when cooking Crispy Lahori Fried Fish?",
+    "Rushing the heat, or skipping the resting. Cooking at the recommended temperature lets the flavours come together properly."
+   ],
+   [
+    "What dishes or sides pair best with Crispy Lahori Fried Fish?",
+    "Crispy Lahori Fried Fish goes well with traditional regional sides, steamed rice, flatbreads, or fresh salads that set off its rich profile."
+   ],
+   [
+    "How should I reheat Crispy Lahori Fried Fish so it does not dry out?",
+    "Reheat it gently over medium-low heat with a small splash of water or broth, covered with a lid to trap the steam and bring back the moisture."
+   ]
+  ],
+  "desc": "Crispy spiced freshwater fish fillets marinated in carom seeds (ajwain), garlic, red chillies, and lemon juice, coated in an airy spiced gram-flour batter and deep-fried.",
+  "intro": "Lahori Fried Fish is a winter street-food legend from Gawalmandi in Lahore. It's loved for its feather-light, crunchy exterior and the steaming, moist fish flakes inside, seasoned with aromatic ajwain and crushed spices.",
+  "ing": [
+   "White fish fillets (Rohu, Sole, or Cod) cut into thick slices 750 g",
+   "Gram flour (besan) 1 cup, rice flour 2 tbsp (for extra crunch)",
+   "Carom seeds (ajwain) 1 tbsp crushed between palms",
+   "Ginger-garlic paste 2 tbsp, lemon juice 3 tbsp",
+   "Crushed red chilli flakes 1 tbsp, roasted coriander powder 1 tbsp, cumin powder 1 tsp",
+   "Turmeric 1/2 tsp, chaat masala 1 tsp, salt to taste",
+   "Mustard oil or vegetable oil for deep frying"
+  ],
+  "steps": [
+   "Wash and thoroughly dry the fish pieces with kitchen towels.",
+   "Marinate the fish with lemon juice, ginger-garlic paste, crushed ajwain, turmeric, and 1 tsp salt for 20 minutes.",
+   "In a bowl, mix the gram flour, rice flour, chilli flakes, coriander powder, cumin, and a little cold water to form a smooth, thick coating batter.",
+   "Coat each marinated fish piece evenly in the batter.",
+   "Heat oil in a wok or deep fryer to 180°C (350°F).",
+   "Gently slide the fish pieces into the hot oil in batches without crowding. Fry for 4-5 minutes until crisp and golden brown.",
+   "Drain on a wire rack so they stay crunchy.",
+   "Dust straight away with spicy chaat masala and serve hot with sweet-and-sour tamarind chutney and onion rings."
+  ],
+  "tip": "Double-frying for 1 minute on high heat right before serving gives you that signature street-vendor ultra-crunchy shell.",
+  "alt": "Crispy Lahori Fried Fish with chaat masala and ZaikaWorlds logo",
+  "notes": [
+   "Use the freshest produce and authentic regional seasonings for the truest expression of Crispy Lahori Fried Fish.",
+   "Season in thoughtful layers during each cooking phase rather than dumping all salt and spices at the end.",
+   "Rest cooked proteins on a clean cutting board for 5-10 minutes before carving to allow juices to redistribute."
+  ],
+  "mistakes": [
+   "Overcrowding the skillet or baking tray, which leads to steaming rather than high-heat browning.",
+   "Using pre-ground dull spices instead of grinding or blooming fresh whole spices in hot oil."
+  ],
+  "variations": [
+   "Alternative protein or vegetarian option: adapt with paneer, tofu, or seasonal vegetables adjusted for shorter cooking time.",
+   "Lighter touch: reduce cooking oil or butter by one third without compromising core seasoning balance."
+  ],
+  "storage": "Keep leftovers in an airtight container in the refrigerator for up to 3 days. Reheat gently in a covered skillet or oven until heated through."
+ }
+}

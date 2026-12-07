@@ -1,0 +1,73 @@
+{
+ "id": "roast-prime-rib",
+ "name": "Classic Roast Prime Rib",
+ "desc": "Bone-in standing rib roast with a garlic herb crust, slow-roasted and rested for a juicy, perfectly pink interior.",
+ "alt": "Bone-in prime rib roast with herb crust on a carving board",
+ "cat": "world-food",
+ "catLabel_en": "World Food",
+ "servings": "8",
+ "diff_en": "Medium",
+ "time": 180,
+ "extra_en": {
+  "desc": "Bone-in standing rib roast with a garlic herb crust, slow-roasted and rested for a juicy, perfectly pink interior.",
+  "intro": "Prime rib is the American Christmas centrepiece. A standing rib roast with the bones in looks spectacular on the table, and the low-and-slow roasting method is forgiving once you understand temperatures. The herb crust creates a great bark on the outside while the inside stays juicy and pink. Use a meat thermometer for best results as oven temperatures vary. Rest it properly and it will be the best thing on the table.",
+  "ing": [
+   "3kg bone-in standing rib roast (3 ribs)",
+   "6 garlic cloves, minced",
+   "2 tbsp fresh rosemary, finely chopped",
+   "2 tbsp fresh thyme leaves",
+   "3 tbsp olive oil",
+   "1 tbsp coarse salt",
+   "1 tsp black pepper",
+   "1 tbsp Dijon mustard"
+  ],
+  "steps": [
+   "Take the beef out of the fridge 2 hours before roasting so it comes to room temperature. Pat dry with paper towel.",
+   "Mix together the garlic, rosemary, thyme, olive oil, Dijon mustard, salt and pepper to make a paste. Rub this all over the beef, pressing it into the meat.",
+   "Preheat the oven to 230C (210C fan). Place the roast bone-side down in a large roasting tin. Roast at high heat for 20 minutes to form a crust.",
+   "Reduce the heat to 150C (130C fan) and continue roasting for approximately 2 hours, or until an instant-read thermometer inserted into the thickest part reads 52C for medium-rare.",
+   "Remove from the oven, tent loosely with foil, and rest for at least 30 minutes before carving. The temperature will rise to around 57C."
+  ],
+  "tip": "The resting time is not optional. Carve it too early and all the juices run out. A full 30 minutes of rest is what takes a good roast to a great one.",
+  "alt": "Bone-in prime rib roast with herb crust on a carving board",
+  "faq": [
+   [
+    "What temperature should prime rib be for medium-rare?",
+    "Pull it from the oven at 52C (125F). After resting for 30 minutes it will reach 57C (135F), which is medium-rare."
+   ],
+   [
+    "Do I need to tie the roast?",
+    "If the butcher has not already tied it, tie it at 2cm intervals to keep the shape compact and even during roasting."
+   ],
+   [
+    "Can I prepare the herb crust the night before?",
+    "Yes. Rub the crust on, cover loosely, and refrigerate overnight. The dry rub actually improves the crust. Bring to room temperature before roasting."
+   ],
+   [
+    "How long does prime rib take per kilogram?",
+    "At 150C, roughly 40 to 45 minutes per kilogram for medium-rare. Always use a thermometer rather than timing alone."
+   ],
+   [
+    "What do I do with the drippings?",
+    "Make a simple jus by deglazing the hot roasting tin with beef stock, scraping up the brown bits, and simmering for 5 minutes. Strain and serve alongside."
+   ],
+   [
+    "Can prime rib be reheated?",
+    "Slice it, place in a baking dish with a splash of beef stock, cover tightly with foil, and reheat at 150C for 20 minutes. It reheats well this way."
+   ]
+  ],
+  "notes": [
+   "Buy bone-in standing rib roast. The bones insulate the meat and yield the richest pan drippings for natural jus.",
+   "Coarse kosher sea salt drawn into the meat overnight creates dry surface brine that forms an intensely savory crust."
+  ],
+  "mistakes": [
+   "Roasting cold straight from the fridge. An icy core causes the exterior to overcook before the center warms up.",
+   "Relying purely on clock timing. Roast thickness varies dramatically; always trust a digital probe thermometer pulled at 52°C."
+  ],
+  "variations": [
+   "Horseradish crust: blend grated fresh prepared horseradish into the softened herb butter paste before rubbing.",
+   "Smoked prime rib: reverse sear over applewood or hickory smoke at 110°C until internal 48°C, then blast sear at 240°C."
+  ],
+  "storage": "Cool carving board juices and meat separately. Kept airtight in the fridge for up to 4 days. Reheat slices in foil packets with 2 tbsp beef broth at 140°C for 15 minutes to keep it tender without re-cooking."
+ }
+}

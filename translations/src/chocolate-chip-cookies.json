@@ -1,0 +1,73 @@
+{
+ "id": "chocolate-chip-cookies",
+ "name": "Chewy Chocolate Chip Cookies",
+ "desc": "Bakery-style chewy chocolate chip cookies with crisp caramelized edges, soft centers, pools of dark chocolate, and flaky sea salt.",
+ "alt": "Chewy golden chocolate chip cookies with melted dark chocolate pools and flaky sea salt on parchment",
+ "cat": "desserts",
+ "catLabel_en": "Desserts",
+ "servings": "18",
+ "diff_en": "Easy",
+ "time": 45,
+ "extra_en": {
+  "desc": "Bakery-style chewy chocolate chip cookies with crisp caramelized edges, soft centers, pools of dark chocolate, and flaky sea salt.",
+  "intro": "The difference between a forgettable cookie and the one people ask for the recipe to is brown sugar, melted butter, and restraint in the oven. Using mostly dark brown sugar keeps the centers chewy for days, chopping a real chocolate bar gives you molten pools instead of dry pellets, and pulling the tray out while the centers still look slightly underbaked guarantees they cool into soft perfection.",
+  "ing": [
+   "170g unsalted butter, melted and cooled for 10 minutes",
+   "200g packed dark or light brown sugar",
+   "100g granulated sugar",
+   "1 large egg plus 1 extra egg yolk, at room temperature",
+   "2 tsp pure vanilla extract",
+   "280g all-purpose flour",
+   "1/2 tsp baking soda",
+   "1 tsp fine sea salt",
+   "250g semisweet or dark chocolate, roughly chopped (or chocolate chunks)",
+   "Flaky sea salt for sprinkling on top"
+  ],
+  "steps": [
+   "Whisk the cooled melted butter, brown sugar, and granulated sugar together in a large bowl until smooth and glossy.",
+   "Whisk in the whole egg, extra egg yolk, and vanilla extract for 30 seconds until slightly thickened.",
+   "Add the flour, baking soda, and fine sea salt. Fold gently with a spatula just until almost combined, then fold in the chopped chocolate until no dry flour shows.",
+   "Cover the bowl and chill the dough for at least 30 minutes (or overnight for deeper caramel flavor). Preheat the oven to 175C (155C fan) and line two baking sheets with parchment paper.",
+   "Scoop 2-tablespoon mounds of dough onto the sheets spaced 5cm apart. Bake for 10 to 12 minutes until the edges are golden brown and the centers still look pale and soft. Sprinkle with flaky sea salt and let cool on the hot sheet for 5 minutes before moving to a rack."
+  ],
+  "tip": "Let the cookies sit on the hot baking sheet for 5 minutes after leaving the oven—they finish setting from residual heat without drying out.",
+  "alt": "Chewy golden chocolate chip cookies with melted dark chocolate pools and flaky sea salt on parchment",
+  "faq": [
+   [
+    "Do I really need to chill the cookie dough?",
+    "Even 30 minutes in the fridge firms up the butter so the cookies bake thick and chewy instead of spreading thin and greasy."
+   ],
+   [
+    "Why use chopped chocolate bars instead of chips?",
+    "Baking bars contain more cocoa butter and no stabilizers, so they melt into soft, glossy layers throughout the cookie."
+   ],
+   [
+    "How do I keep chocolate chip cookies soft?",
+    "Store them in an airtight container—tucking a small piece of plain sandwich bread inside the container keeps them bakery-soft for days."
+   ],
+   [
+    "Can I use all light brown sugar?",
+    "Yes, light brown sugar works great; dark brown sugar simply adds a deeper molasses note."
+   ],
+   [
+    "Why did my cookies turn out cakey?",
+    "Too much flour is the usual culprit—weighing 280g on a kitchen scale fixes this every time."
+   ]
+  ],
+  "notes": [
+   "Adding one extra egg yolk adds richness and chewiness without making the cookie cakey.",
+   "Save a few chopped chocolate chunks to press onto the tops of the warm cookies right out of the oven for that bakery look."
+  ],
+  "mistakes": [
+   "Baking until the centers look completely done in the oven, which leads to hard, crunchy cookies once cool.",
+   "Using hot melted butter straight from the stove, which melts the sugar and makes the cookies spread flat.",
+   "Measuring flour by scooping straight from the bag instead of spooning and leveling (or weighing)."
+  ],
+  "variations": [
+   "Brown the butter in a saucepan until nutty and amber before cooling for brown-butter chocolate chip cookies.",
+   "Fold in 80g of toasted chopped walnuts or pecans alongside the chocolate.",
+   "Use a mix of half dark chocolate and half milk chocolate for extra sweetness."
+  ],
+  "storage": "Store in an airtight container at room temperature for up to 5 days. Unbaked dough balls freeze cleanly for 3 months—bake straight from frozen, adding 2 minutes."
+ }
+}

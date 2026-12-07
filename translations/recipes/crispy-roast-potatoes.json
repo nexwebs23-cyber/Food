@@ -1,0 +1,807 @@
+{
+ "id": "crispy-roast-potatoes",
+ "extra": {
+  "hi": {
+   "intro": "ब्रिटिश क्रिसमस डिनर में क्रिस्पी भुने आलू होना ही चाहिए। हर किसी की विधि और फैट को लेकर अपनी राय होती है। हंस की चर्बी (गूस फैट) से सबसे अच्छा स्वाद आता है, लेकिन वनस्पति तेल या बत्तख की चर्बी भी अच्छी तरह काम करती है। असल में दो चीजें मायने रखती हैं: मैदेदार (फ्लोरी) आलू की किस्म का इस्तेमाल और आधा उबालने के बाद सतह को खुरदुरा करना। वे खुरदुरे, चाक जैसे किनारे ही क्रिस्पीपन की वजह हैं।",
+   "ing": [
+    "1.5kg Maris Piper या King Edward आलू, छिले हुए और बड़े टुकड़ों में कटे हुए",
+    "4 tbsp गूस फैट या वनस्पति तेल",
+    "1 लहसुन का गांठ, बिना छिली कलियों में तोड़ा हुआ",
+    "4 ताज़ी रोज़मेरी की टहनियाँ",
+    "परतदार समुद्री नमक",
+    "काली मिर्च"
+   ],
+   "steps": [
+    "ओवन को 220C (200C पंखा) पर पहले से गरम करें। गूस फैट या तेल के साथ एक बड़ी रोस्टिंग टिन को ओवन में गरम होने के लिए रखें।",
+    "एक बड़े बर्तन में अच्छी तरह नमक मिला पानी उबालें। आलू के टुकड़े डालें और 8 से 10 मिनट तक आधा उबालें जब तक बाहर का हिस्सा नरम होना शुरू न हो जाए। अच्छी तरह छान लें।",
+    "आलू को खाली बर्तन में वापस डालें और ढक्कन लगाकर 10 सेकंड तक ज़ोर से हिलाएं। इससे किनारे खुरदुरे हो जाते हैं। नमक और काली मिर्च से सीज़न करें।",
+    "बहुत सावधानी से आलू को गरम फैट में डालें। हर टुकड़े को कोट करने के लिए पलटें और कटे हुए हिस्से को नीचे की ओर रखकर एक ही परत में सजाएं। ऊपर से लहसुन और रोज़मेरी छिड़कें।",
+    "45 से 55 मिनट तक भूनें, बीच में एक बार पलटते हुए, जब तक गहरे सुनहरे और हर तरफ से क्रिस्पी न हो जाएं। पेपर टॉवल पर 2 मिनट तक निकालें, परतदार नमक से सीज़न करें और तुरंत परोसें।"
+   ],
+   "tip": "जब आलू डालें तो फैट धुआं उठने जितना गरम होना चाहिए। अगर फैट पर्याप्त गरम न हो तो आलू उसे सोख लेते हैं और क्रिस्पी होने के बजाय चिकने हो जाते हैं। आलू डालने से पहले फैट को ओवन में कम से कम 10 मिनट तक गरम करें।",
+   "faq": [
+    [
+     "भूनने के लिए सबसे अच्छा आलू कौन सा है?",
+     "Maris Piper और King Edward ब्रिटिश मानक हैं। ये मैदेदार और स्टार्च से भरपूर होते हैं, जिससे अंदर से फूले हुए और बाहर से क्रिस्पी बनते हैं। मोमी आलू उतने क्रिस्पी नहीं होते।"
+    ],
+    [
+     "भुने आलू के लिए सबसे अच्छा फैट कौन सा है?",
+     "गूस फैट से सबसे अच्छा स्वाद और क्रिस्पीपन आता है। बत्तख की चर्बी दूसरा बेहतरीन विकल्प है। अच्छा वनस्पति तेल भी अच्छी तरह काम करता है और इन्हें वीगन रखता है।"
+    ],
+    [
+     "मेरे भुने आलू क्रिस्पी क्यों नहीं होते?",
+     "आमतौर पर फैट पर्याप्त गरम नहीं था, आलू आधा उबालने के बाद पर्याप्त खुरदुरे नहीं किए गए, या ट्रे में भीड़ थी। इन्हें जगह दें ताकि वे भाप में पकने के बजाय भुनें।"
+    ],
+    [
+     "क्या मैं इन्हें एक दिन पहले आधा उबाल सकती हूँ?",
+     "हाँ। आधा उबालें, खुरदुरा करें और पूरी तरह ठंडा करें। इन्हें रात भर फ्रिज में बिना ढके रखें। सतह और सूख जाती है जिससे अगले दिन ये और बेहतर क्रिस्पी होते हैं।"
+    ],
+    [
+     "भुने आलू को कितना समय लगता है?",
+     "220C पर 45 से 55 मिनट सामान्य है। बीच में एक बार पलटें और जल्दबाजी न करें। ये गहरे सुनहरे होने चाहिए, हल्के नहीं।"
+    ],
+    [
+     "क्या मैं भुने आलू फ्रीज़ कर सकती हूँ?",
+     "इन्हें आधा उबालने और खुरदुरा करने के बाद, भूनने से पहले फ्रीज़ करें। ट्रे पर फैलाकर फ्रीज़ करें, फिर बैग में डालें। फ्रीज़न हालत में 220C पर 55 से 60 मिनट तक भूनें।"
+    ]
+   ],
+   "notes": [
+    "Maris Piper, King Edward या Russet जैसे उच्च स्टार्च वाले मैदेदार आलू ज़रूरी हैं। मोमी सलाद आलू कभी शीशे जैसे क्रिस्पी नहीं होंगे।",
+    "गूस फैट या बीफ़ ड्रिपिंग से शानदार क्रिस्पी परत बनती है, लेकिन बत्तख की चर्बी या उच्च स्मोक पॉइंट वाला सूरजमुखी तेल भी साफ़ तौर पर काम करता है।"
+   ],
+   "mistakes": [
+    "कम आधा उबालना। आलू को बाहरी किनारों के आसपास कांटे से नरम होने तक पकाना चाहिए ताकि खुरदुरा करने पर गाढ़ा स्टार्च पेस्ट बने।",
+    "आलू को गुनगुने फैट में डालना। रोस्टिंग पैन का फैट आलू डालने से पहले धुआं उठने जितना गरम होना चाहिए।"
+   ],
+   "variations": [
+    "लहसुन-रोज़मेरी कोंफ़ी: अंतिम 5 मिनट में भुने आलू को बारीक कटी ताज़ी रोज़मेरी, थाइम और कसा हुआ ताज़ा लहसुन के साथ मिलाएं।",
+    "मसालेदार रोस्टीज़: आधा उबले आलू को गरम ड्रिपिंग में डालने से पहले 1/2 tsp हल्दी, स्मोक्ड पेपरिका और समुद्री नमक में मिलाएं।"
+   ],
+   "storage": "गरम भुने आलू को ढकें नहीं, वरना फँसी हुई भाप परत को नरम कर देती है। बचे हुए आलू को वायर रैक पर बिना ढके फ्रिज में 3 दिन तक रखें। एयर फ्रायर में 200°C पर 6 मिनट तक फिर से क्रिस्पी करें।"
+  },
+  "ru": {
+   "intro": "British Christmas dinner mein crispy bhunay aloo lazmi hain. Har kisi ki method aur fat ko lekar apni raaye hoti hai. Goose fat se sab se acha zaiqa aata hai lekin vegetable oil ya duck fat dono achi tarah kaam karte hain. Asal mein do cheezain matter karti hain: floury aloo ki qisam ka istemal aur parboil karne ke baad surface ko rough karna. Woh rough, chalky kinare hi crispiness ki wajah hain.",
+   "ing": [
+    "1.5kg Maris Piper ya King Edward aloo, chilay hue aur baray tukron mein katay hue",
+    "4 tbsp goose fat ya vegetable oil",
+    "1 lehsun ka ganth, baghair chiley kaliyon mein tora hua",
+    "4 taza rosemary ki tehniyan",
+    "Flaky sea salt",
+    "Kaali mirch"
+   ],
+   "steps": [
+    "Oven ko 220C (200C fan) par pehle se garam karen. Goose fat ya oil ke saath ek bari roasting tin ko oven mein garam honay ke liye rakhen.",
+    "Ek baray bartan mein achi tarah namak mila paani ubalen. Aloo ke tukray dalen aur 8 se 10 minute tak parboil karen jab tak bahar ka hissa naram hona shuru na ho jaye. Achi tarah chaan len.",
+    "Aloo ko khali bartan mein wapas dalen aur dhakkan laga kar 10 second tak zor se hilayen. Is se kinare rough ho jate hain. Namak aur kaali mirch se season karen.",
+    "Bohat ehtiyat se aloo ko garam fat mein dalen. Har tukray ko coat karne ke liye palten aur katay hue hisse ko neeche ki taraf rakh kar ek hi layer mein sajayen. Upar se lehsun aur rosemary chhidken.",
+    "45 se 55 minute tak bhoonen, beech mein ek baar paltatay hue, jab tak gehray sunehray aur har taraf se crispy na ho jayen. Paper towel par 2 minute tak nikalen, flaky salt se season karen aur foran serve karen."
+   ],
+   "tip": "Jab aloo dalen to fat dhuaan uthne jitna garam hona chahiye. Agar fat kafi garam na ho to aloo usay sokh lete hain aur crispy honay ke bajaye greasy ho jate hain. Aloo dalne se pehle fat ko oven mein kam az kam 10 minute tak garam karen.",
+   "faq": [
+    [
+     "Bhoonne ke liye sab se acha aloo konsa hai?",
+     "Maris Piper aur King Edward British standard hain. Yeh floury aur starch se bharpoor hotay hain, jis se andar se fluffy aur bahar se crispy bante hain. Waxy aloo utne crispy nahi hotay."
+    ],
+    [
+     "Bhunay aloo ke liye sab se acha fat konsa hai?",
+     "Goose fat se sab se acha zaiqa aur crispiness aati hai. Duck fat doosra behtreen option hai. Acha vegetable oil bhi achi tarah kaam karta hai aur inhen vegan rakhta hai."
+    ],
+    [
+     "Mere bhunay aloo crispy kyun nahi hotay?",
+     "Aam tor par fat kafi garam nahi tha, aloo parboil karne ke baad kafi rough nahi kiye gaye, ya tray mein bheer thi. Inhen jagah den taake yeh steam honay ke bajaye bhunen."
+    ],
+    [
+     "Kya mein inhen ek din pehle parboil kar sakti hoon?",
+     "Haan. Parboil karen, rough karen aur mukammal thanda karen. Inhen raat bhar fridge mein baghair dhakay rakhen. Surface aur sookh jati hai jis se aglay din yeh aur behtar crispy hotay hain."
+    ],
+    [
+     "Bhunay aloo ko kitna waqt lagta hai?",
+     "220C par 45 se 55 minute aam hai. Beech mein ek baar palten aur jaldbaazi na karen. Yeh gehray sunehray honay chahiye, halkay nahi."
+    ],
+    [
+     "Kya mein bhunay aloo freeze kar sakti hoon?",
+     "Inhen parboil karne aur rough karne ke baad, bhoonne se pehle freeze karen. Tray par phaila kar freeze karen, phir bag mein dalen. Frozen halat mein 220C par 55 se 60 minute tak bhoonen."
+    ]
+   ],
+   "notes": [
+    "Maris Piper, King Edward ya Russet jaisay high-starch floury aloo zaroori hain. Waxy salad aloo kabhi glass-crispy nahi hongay.",
+    "Goose fat ya beef dripping se shandaar crispy crust banta hai, lekin duck fat ya high-smoke-point sunflower oil bhi saaf tor par kaam karta hai."
+   ],
+   "mistakes": [
+    "Kam parboil karna. Aloo ko bahari kinaron ke aas paas fork-tender honay tak pakana chahiye taake rough karne par gaadha starch paste banay.",
+    "Aloo ko gungunay fat mein dalna. Roasting pan ka fat aloo dalne se pehle dhuaan uthne jitna garam hona chahiye."
+   ],
+   "variations": [
+    "Lehsun-rosemary confit: aakhri 5 minute mein bhunay aloo ko bareek kati taza rosemary, thyme aur kasay hue taza lehsun ke saath milayen.",
+    "Masaledar roasties: parboil kiye aloo ko garam dripping mein dalne se pehle 1/2 tsp haldi, smoked paprika aur sea salt mein milayen."
+   ],
+   "storage": "Garam bhunay aloo ko dhaken nahi, warna phansi hui bhaap crust ko naram kar deti hai. Bachay hue aloo ko wire rack par baghair dhakay fridge mein 3 din tak rakhen. Air fryer mein 200°C par 6 minute tak dobara crispy karen."
+  }
+ },
+ "extra_new": {
+  "es": {
+   "intro": "Las patatas asadas crujientes son imprescindibles en una cena de Navidad británica. Todo el mundo tiene una opinión sobre el método y la grasa. La grasa de ganso da el mejor sabor, pero el aceite vegetal o la grasa de pato también funcionan bien. Las dos cosas que realmente importan son usar una variedad de patata harinosa y raspar la superficie después de precocerlas. Esos bordes ásperos y calcáreos son de donde viene lo crujiente.",
+   "ing": [
+    "1.5kg de patatas Maris Piper o King Edward, peladas y cortadas en trozos grandes",
+    "4 cucharadas de grasa de ganso o aceite vegetal",
+    "1 cabeza de ajo, separada en dientes sin pelar",
+    "4 ramitas de romero fresco",
+    "Sal marina en escamas",
+    "Pimienta negra"
+   ],
+   "steps": [
+    "Precalienta el horno a 220C (200C con ventilador). Pon una bandeja grande para asar con la grasa de ganso o el aceite en el horno para que se caliente.",
+    "Lleva a ebullición una olla grande con agua bien salada. Añade los trozos de patata y precuece de 8 a 10 minutos hasta que el exterior empiece a ablandarse. Escurre bien.",
+    "Devuelve las patatas a la olla vacía y sacúdela con fuerza con la tapa puesta durante 10 segundos. Esto raspa los bordes. Sazona con sal y pimienta.",
+    "Con mucho cuidado, echa las patatas en la grasa caliente. Dales la vuelta para cubrir cada una y colócalas con el corte hacia abajo en una sola capa. Esparce el ajo y el romero por encima.",
+    "Asa de 45 a 55 minutos, dándoles la vuelta una vez a mitad de cocción, hasta que estén bien doradas y crujientes por todas partes. Escurre sobre papel de cocina durante 2 minutos, sazona con sal en escamas y sirve inmediatamente."
+   ],
+   "tip": "La grasa debe estar humeante cuando entren las patatas. Si la grasa no está lo bastante caliente, las patatas la absorben y quedan grasientas en lugar de crujientes. Calienta la grasa en el horno al menos 10 minutos antes de añadir las patatas.",
+   "faq": [
+    [
+     "¿Cuál es la mejor patata para asar?",
+     "Maris Piper y King Edward son el estándar británico. Son harinosas y ricas en almidón, lo que da un interior esponjoso y un exterior crujiente. Las patatas cerosas no quedan tan crujientes."
+    ],
+    [
+     "¿Qué grasa es mejor para las patatas asadas?",
+     "La grasa de ganso da el mejor sabor y lo más crujiente. La grasa de pato es una segunda opción muy cercana. Un buen aceite vegetal funciona bien y las mantiene veganas."
+    ],
+    [
+     "¿Por qué mis patatas asadas no quedan crujientes?",
+     "Normalmente la grasa no estaba lo bastante caliente, las patatas no se rasparon lo suficiente tras precocerlas, o la bandeja estaba demasiado llena. Dales espacio para que se asen en lugar de cocerse al vapor."
+    ],
+    [
+     "¿Puedo precocerlas el día anterior?",
+     "Sí. Precúecelas, ráspalas y déjalas enfriar por completo. Guárdalas destapadas en la nevera toda la noche. La superficie se seca más, lo que ayuda a que queden más crujientes al día siguiente."
+    ],
+    [
+     "¿Cuánto tardan las patatas asadas?",
+     "A 220C, de 45 a 55 minutos es lo habitual. Dales la vuelta una vez a mitad de cocción y no tengas prisa. Deben quedar bien doradas, no pálidas."
+    ],
+    [
+     "¿Puedo congelar las patatas asadas?",
+     "Congélalas después de precocerlas y rasparlas, antes de asarlas. Extiéndelas en una bandeja para congelarlas y luego mételas en una bolsa. Ásalas desde congeladas a 220C durante 55 a 60 minutos."
+    ]
+   ],
+   "notes": [
+    "Se requieren patatas harinosas ricas en almidón como Maris Piper, King Edward o Russet. Las patatas de ensalada cerosas nunca quedarán crujientes como cristal.",
+    "La grasa de ganso o la grasa de ternera produce una corteza crujiente legendaria, pero la grasa de pato o el aceite de girasol de alto punto de humo también funcionan limpiamente."
+   ],
+   "mistakes": [
+    "Precocer poco. Las patatas deben cocerse hasta estar tiernas al tenedor en los bordes exteriores para que al rasparlas se forme una pasta de almidón espesa.",
+    "Poner las patatas en grasa tibia. La grasa de la bandeja debe estar humeante antes de que las patatas toquen la bandeja."
+   ],
+   "variations": [
+    "Confit de ajo y romero: mezcla las patatas asadas con romero fresco finamente picado, tomillo y ajo fresco rallado en los últimos 5 minutos.",
+    "Patatas asadas especiadas: mezcla las patatas precocidas con 1/2 cucharadita de cúrcuma, pimentón ahumado y sal marina antes de echarlas en la grasa caliente."
+   ],
+   "storage": "No tapes las patatas asadas calientes o el vapor atrapado ablanda la corteza. Refrigera las sobras destapadas sobre una rejilla durante 3 días. Vuelve a ponerlas crujientes en una freidora de aire a 200°C durante 6 minutos."
+  },
+  "fr": {
+   "intro": "Les pommes de terre rôties croustillantes sont incontournables lors d'un dîner de Noël britannique. Tout le monde a un avis sur la méthode et la graisse. La graisse d'oie donne le meilleur goût, mais l'huile végétale ou la graisse de canard fonctionnent aussi très bien. Les deux choses qui comptent vraiment sont d'utiliser une variété de pomme de terre farineuse et de rendre la surface rugueuse après la précuisson. Ce sont ces bords rugueux et crayeux qui donnent le croustillant.",
+   "ing": [
+    "1.5kg de pommes de terre Maris Piper ou King Edward, pelées et coupées en gros morceaux",
+    "4 c. à soupe de graisse d'oie ou d'huile végétale",
+    "1 tête d'ail, séparée en gousses non pelées",
+    "4 brins de romarin frais",
+    "Fleur de sel",
+    "Poivre noir"
+   ],
+   "steps": [
+    "Préchauffez le four à 220C (200C chaleur tournante). Mettez un grand plat à rôtir avec la graisse d'oie ou l'huile au four pour le chauffer.",
+    "Portez à ébullition une grande casserole d'eau bien salée. Ajoutez les morceaux de pomme de terre et précuisez 8 à 10 minutes jusqu'à ce que l'extérieur commence juste à ramollir. Égouttez bien.",
+    "Remettez les pommes de terre dans la casserole vide et secouez-la vigoureusement avec le couvercle pendant 10 secondes. Cela rend les bords rugueux. Assaisonnez de sel et de poivre.",
+    "Versez très délicatement les pommes de terre dans la graisse chaude. Tournez-les pour bien les enrober et disposez-les face coupée vers le bas en une seule couche. Parsemez d'ail et de romarin.",
+    "Faites rôtir 45 à 55 minutes, en les retournant une fois à mi-cuisson, jusqu'à ce qu'elles soient bien dorées et croustillantes partout. Égouttez sur du papier absorbant pendant 2 minutes, assaisonnez de fleur de sel et servez immédiatement."
+   ],
+   "tip": "La graisse doit être fumante quand les pommes de terre entrent. Si la graisse n'est pas assez chaude, les pommes de terre l'absorbent et deviennent grasses au lieu de croustillantes. Chauffez la graisse au four au moins 10 minutes avant d'ajouter les pommes de terre.",
+   "faq": [
+    [
+     "Quelle est la meilleure pomme de terre pour rôtir ?",
+     "Maris Piper et King Edward sont la référence britannique. Elles sont farineuses et riches en amidon, ce qui donne un intérieur moelleux et un extérieur croustillant. Les pommes de terre cireuses ne croustillent pas aussi bien."
+    ],
+    [
+     "Quelle graisse est la meilleure pour les pommes de terre rôties ?",
+     "La graisse d'oie donne le meilleur goût et le meilleur croustillant. La graisse de canard arrive juste derrière. Une bonne huile végétale fonctionne bien et les garde vegan."
+    ],
+    [
+     "Pourquoi mes pommes de terre rôties ne sont-elles pas croustillantes ?",
+     "En général, la graisse n'était pas assez chaude, les pommes de terre n'ont pas été assez rendues rugueuses après la précuisson, ou le plat était trop rempli. Laissez-leur de l'espace pour qu'elles rôtissent au lieu de cuire à la vapeur."
+    ],
+    [
+     "Puis-je les précuire la veille ?",
+     "Oui. Précuisez-les, rendez-les rugueuses et laissez-les refroidir complètement. Gardez-les à découvert au réfrigérateur toute la nuit. La surface sèche davantage, ce qui les aide à mieux croustiller le lendemain."
+    ],
+    [
+     "Combien de temps prennent les pommes de terre rôties ?",
+     "À 220C, 45 à 55 minutes est typique. Retournez-les une fois à mi-cuisson et ne les précipitez pas. Elles doivent être bien dorées, pas pâles."
+    ],
+    [
+     "Puis-je congeler les pommes de terre rôties ?",
+     "Congelez-les après la précuisson et le frottement, avant de les rôtir. Étalez-les sur une plaque pour les congeler, puis mettez-les en sachet. Faites-les rôtir congelées à 220C pendant 55 à 60 minutes."
+    ]
+   ],
+   "notes": [
+    "Des pommes de terre farineuses riches en amidon comme Maris Piper, King Edward ou Russet sont nécessaires. Les pommes de terre à salade cireuses ne deviendront jamais croustillantes comme du verre.",
+    "La graisse d'oie ou le gras de bœuf produit une croûte croustillante légendaire, mais la graisse de canard ou l'huile de tournesol à haut point de fumée fonctionne aussi proprement."
+   ],
+   "mistakes": [
+    "Précuisson insuffisante. Les pommes de terre doivent être cuites jusqu'à être tendres à la fourchette sur les bords extérieurs pour que le frottement crée une épaisse pâte d'amidon.",
+    "Mettre les pommes de terre dans une graisse tiède. La graisse du plat doit être fumante avant que les pommes de terre ne touchent le plat."
+   ],
+   "variations": [
+    "Confit ail-romarin : mélangez les pommes de terre rôties avec du romarin frais finement haché, du thym et de l'ail frais râpé dans les 5 dernières minutes.",
+    "Pommes de terre épicées : mélangez les pommes de terre précuites avec 1/2 c. à café de curcuma, du paprika fumé et du sel marin avant de les mettre dans la graisse chaude."
+   ],
+   "storage": "Ne couvrez pas les pommes de terre rôties chaudes, sinon la vapeur emprisonnée ramollit la croûte. Réfrigérez les restes à découvert sur une grille pendant 3 jours. Recroustillez-les dans une friteuse à air à 200°C pendant 6 minutes."
+  },
+  "ar": {
+   "intro": "البطاطس المشوية المقرمشة لا غنى عنها في عشاء عيد الميلاد البريطاني. لكل شخص رأي في الطريقة والدهن. دهن الإوز يعطي أفضل نكهة، لكن الزيت النباتي أو دهن البط يعملان جيداً أيضاً. الشيئان اللذان يهمان حقاً هما استخدام صنف بطاطس دقيقي وتخشين السطح بعد السلق الجزئي. تلك الحواف الخشنة الطباشيرية هي مصدر القرمشة.",
+   "ing": [
+    "1.5kg بطاطس Maris Piper أو King Edward، مقشرة ومقطعة إلى قطع كبيرة",
+    "4 ملاعق كبيرة دهن إوز أو زيت نباتي",
+    "1 رأس ثوم، مفكك إلى فصوص غير مقشرة",
+    "4 أغصان إكليل الجبل الطازج",
+    "ملح بحر رقائقي",
+    "فلفل أسود"
+   ],
+   "steps": [
+    "سخن الفرن مسبقاً إلى 220C (200C بالمروحة). ضع صينية شواء كبيرة فيها دهن الإوز أو الزيت في الفرن لتسخن.",
+    "اغلِ قدراً كبيراً من الماء المملح جيداً. أضف قطع البطاطس واسلقها جزئياً لمدة 8 إلى 10 دقائق حتى يبدأ الخارج في الليونة. صفِّها جيداً.",
+    "أعد البطاطس إلى القدر الفارغ ورجّه بقوة مع الغطاء لمدة 10 ثوانٍ. هذا يخشّن الحواف. تبّل بالملح والفلفل.",
+    "بحذر شديد، اسكب البطاطس في الدهن الساخن. قلّبها لتغطية كل قطعة ورتّبها والوجه المقطوع لأسفل في طبقة واحدة. انثر الثوم وإكليل الجبل فوقها.",
+    "اشوِ لمدة 45 إلى 55 دقيقة، مع التقليب مرة واحدة في المنتصف، حتى تصبح ذهبية داكنة ومقرمشة من كل الجهات. صفِّها على منشفة ورقية لمدة 2 دقيقة، تبّل بالملح الرقائقي وقدّمها فوراً."
+   ],
+   "tip": "يجب أن يكون الدهن ساخناً حتى التدخين عندما تدخل البطاطس. إذا لم يكن الدهن ساخناً بما يكفي، تمتص البطاطس الدهن وتصبح دهنية بدلاً من مقرمشة. سخّن الدهن في الفرن لمدة 10 دقائق على الأقل قبل إضافة البطاطس.",
+   "faq": [
+    [
+     "ما أفضل بطاطس للشواء؟",
+     "Maris Piper و King Edward هما المعيار البريطاني. إنهما دقيقيتان وغنيتان بالنشا، مما يعطي داخلاً هشاً وخارجاً مقرمشاً. البطاطس الشمعية لا تقرمش بنفس الجودة."
+    ],
+    [
+     "ما أفضل دهن للبطاطس المشوية؟",
+     "دهن الإوز يعطي أفضل نكهة وقرمشة. دهن البط يأتي في المرتبة الثانية عن قرب. الزيت النباتي الجيد يعمل جيداً ويبقيها نباتية."
+    ],
+    [
+     "لماذا بطاطسي المشوية ليست مقرمشة؟",
+     "عادة لم يكن الدهن ساخناً بما يكفي، أو لم تُخشَّن البطاطس بما يكفي بعد السلق الجزئي، أو كانت الصينية مزدحمة. امنحها مساحة لتشوى بدلاً من أن تُطهى بالبخار."
+    ],
+    [
+     "هل يمكنني سلقها جزئياً في اليوم السابق؟",
+     "نعم. اسلقها جزئياً، خشّنها، وبردها تماماً. احفظها مكشوفة في الثلاجة طوال الليل. يجف السطح أكثر مما يساعدها على القرمشة بشكل أفضل في اليوم التالي."
+    ],
+    [
+     "كم تستغرق البطاطس المشوية؟",
+     "عند 220C، من 45 إلى 55 دقيقة هو المعتاد. قلّبها مرة واحدة في المنتصف ولا تستعجلها. يجب أن تكون ذهبية داكنة، لا شاحبة."
+    ],
+    [
+     "هل يمكنني تجميد البطاطس المشوية؟",
+     "جمّدها بعد السلق الجزئي والتخشين، قبل الشواء. افردها على صينية لتجميدها، ثم ضعها في كيس. اشوِها مجمدة عند 220C لمدة 55 إلى 60 دقيقة."
+    ]
+   ],
+   "notes": [
+    "يلزم بطاطس دقيقية غنية بالنشا مثل Maris Piper أو King Edward أو Russet. بطاطس السلطة الشمعية لن تصبح أبداً مقرمشة كالزجاج.",
+    "دهن الإوز أو دهن البقر ينتج قشرة مقرمشة أسطورية، لكن دهن البط أو زيت دوار الشمس عالي نقطة التدخين يعمل بنظافة أيضاً."
+   ],
+   "mistakes": [
+    "السلق الجزئي غير الكافي. يجب طهي البطاطس حتى تصبح طرية بالشوكة حول الحواف الخارجية حتى يخلق التخشين معجون نشا سميكاً.",
+    "وضع البطاطس في دهن فاتر. يجب أن يكون دهن صينية الشواء ساخناً حتى التدخين قبل أن تلمس البطاطس الصينية."
+   ],
+   "variations": [
+    "كونفي الثوم وإكليل الجبل: قلّب البطاطس المشوية مع إكليل الجبل الطازج المفروم ناعماً والزعتر والثوم الطازج المبشور في آخر 5 دقائق.",
+    "بطاطس متبلة: قلّب البطاطس المسلوقة جزئياً في 1/2 ملعقة صغيرة كركم وبابريكا مدخنة وملح بحر قبل وضعها في الدهن الساخن."
+   ],
+   "storage": "لا تغطِّ البطاطس المشوية الساخنة وإلا فإن البخار المحبوس يليّن القشرة. احفظ البقايا في الثلاجة مكشوفة على رف سلكي لمدة 3 أيام. أعد قرمشتها في مقلاة هوائية عند 200°C لمدة 6 دقائق."
+  },
+  "pt": {
+   "intro": "As batatas assadas crocantes são indispensáveis num jantar de Natal britânico. Toda a gente tem uma opinião sobre o método e a gordura. A gordura de ganso dá o melhor sabor, mas o óleo vegetal ou a gordura de pato também funcionam bem. As duas coisas que realmente importam são usar uma variedade de batata farinhenta e tornar a superfície áspera depois de pré-cozer. São essas bordas ásperas e calcárias que dão a crocância.",
+   "ing": [
+    "1.5kg de batatas Maris Piper ou King Edward, descascadas e cortadas em pedaços grandes",
+    "4 colheres de sopa de gordura de ganso ou óleo vegetal",
+    "1 cabeça de alho, separada em dentes com casca",
+    "4 raminhos de alecrim fresco",
+    "Sal marinho em flocos",
+    "Pimenta-preta"
+   ],
+   "steps": [
+    "Pré-aqueça o forno a 220C (200C com ventilação). Coloque uma assadeira grande com a gordura de ganso ou o óleo no forno para aquecer.",
+    "Leve ao lume uma panela grande com água bem salgada até ferver. Junte os pedaços de batata e pré-coza por 8 a 10 minutos até o exterior começar a amolecer. Escorra bem.",
+    "Volte a colocar as batatas na panela vazia e agite-a vigorosamente com a tampa por 10 segundos. Isto torna as bordas ásperas. Tempere com sal e pimenta.",
+    "Com muito cuidado, deite as batatas na gordura quente. Vire-as para cobrir cada uma e disponha-as com o corte para baixo numa só camada. Espalhe o alho e o alecrim por cima.",
+    "Asse por 45 a 55 minutos, virando uma vez a meio, até ficarem bem douradas e crocantes por todo o lado. Escorra sobre papel de cozinha por 2 minutos, tempere com sal em flocos e sirva imediatamente."
+   ],
+   "tip": "A gordura tem de estar a fumegar quando as batatas entram. Se a gordura não estiver quente o suficiente, as batatas absorvem-na e ficam gordurosas em vez de crocantes. Aqueça a gordura no forno por pelo menos 10 minutos antes de juntar as batatas.",
+   "faq": [
+    [
+     "Qual é a melhor batata para assar?",
+     "Maris Piper e King Edward são o padrão britânico. São farinhentas e ricas em amido, o que dá um interior fofo e um exterior crocante. As batatas cerosas não ficam tão crocantes."
+    ],
+    [
+     "Que gordura é melhor para batatas assadas?",
+     "A gordura de ganso dá o melhor sabor e crocância. A gordura de pato fica em segundo lugar muito próximo. Um bom óleo vegetal funciona bem e mantém-nas veganas."
+    ],
+    [
+     "Por que as minhas batatas assadas não ficam crocantes?",
+     "Normalmente a gordura não estava quente o suficiente, as batatas não foram tornadas ásperas o suficiente depois de pré-cozer, ou a assadeira estava demasiado cheia. Dê-lhes espaço para assarem em vez de cozerem a vapor."
+    ],
+    [
+     "Posso pré-cozê-las no dia anterior?",
+     "Sim. Pré-coza, torne ásperas e deixe arrefecer completamente. Guarde destapadas no frigorífico durante a noite. A superfície seca mais, o que ajuda a ficarem mais crocantes no dia seguinte."
+    ],
+    [
+     "Quanto tempo levam as batatas assadas?",
+     "A 220C, 45 a 55 minutos é o típico. Vire-as uma vez a meio e não tenha pressa. Devem ficar bem douradas, não pálidas."
+    ],
+    [
+     "Posso congelar batatas assadas?",
+     "Congele-as depois de pré-cozer e tornar ásperas, antes de assar. Espalhe numa assadeira para congelar e depois coloque num saco. Asse ainda congeladas a 220C por 55 a 60 minutos."
+    ]
+   ],
+   "notes": [
+    "São necessárias batatas farinhentas ricas em amido como Maris Piper, King Edward ou Russet. As batatas de salada cerosas nunca ficarão crocantes como vidro.",
+    "A gordura de ganso ou a gordura de vaca produz uma crosta crocante lendária, mas a gordura de pato ou o óleo de girassol de alto ponto de fumo também funciona limpiamente."
+   ],
+   "mistakes": [
+    "Pré-cozer pouco. As batatas precisam de cozer até ficarem tenras ao garfo nas bordas exteriores para que, ao torná-las ásperas, se forme uma pasta de amido espessa.",
+    "Colocar as batatas em gordura morna. A gordura da assadeira tem de estar a fumegar antes de as batatas tocarem na assadeira."
+   ],
+   "variations": [
+    "Confit de alho e alecrim: envolva as batatas assadas em alecrim fresco finamente picado, tomilho e alho fresco ralado nos últimos 5 minutos.",
+    "Batatas assadas temperadas: envolva as batatas pré-cozidas em 1/2 colher de chá de curcuma, paprica fumada e sal marinho antes de as colocar na gordura quente."
+   ],
+   "storage": "Não tape as batatas assadas quentes ou o vapor preso amolece a crosta. Refrigere as sobras destapadas sobre uma grelha por 3 dias. Volte a torná-las crocantes numa fritadeira a ar a 200°C por 6 minutos."
+  },
+  "rus": {
+   "intro": "Хрустящий жареный картофель незаменим на британском рождественском ужине. У каждого есть своё мнение о способе и жире. Гусиный жир даёт лучший вкус, но растительное масло или утиный жир тоже работают хорошо. Две вещи, которые действительно важны, — это использовать рассыпчатый сорт картофеля и сделать поверхность шероховатой после предварительного отваривания. Именно эти грубые, меловые края дают хрустящую корочку.",
+   "ing": [
+    "1.5kg картофеля Maris Piper или King Edward, очищенного и нарезанного крупными кусками",
+    "4 ст. л. гусиного жира или растительного масла",
+    "1 головка чеснока, разделённая на неочищенные зубчики",
+    "4 веточки свежего розмарина",
+    "Морская соль хлопьями",
+    "Чёрный перец"
+   ],
+   "steps": [
+    "Разогрейте духовку до 220C (200C с вентилятором). Поставьте большой противень с гусиным жиром или маслом в духовку, чтобы он нагрелся.",
+    "Доведите большую кастрюлю хорошо подсоленной воды до кипения. Добавьте куски картофеля и отваривайте 8–10 минут, пока снаружи они не начнут размягчаться. Хорошо слейте воду.",
+    "Верните картофель в пустую кастрюлю и энергично встряхивайте её с крышкой в течение 10 секунд. Это делает края шероховатыми. Посолите и поперчите.",
+    "Очень осторожно выложите картофель в горячий жир. Переверните каждый кусок, чтобы покрыть его жиром, и разложите срезом вниз в один слой. Разбросайте сверху чеснок и розмарин.",
+    "Запекайте 45–55 минут, перевернув один раз в середине, пока картофель не станет тёмно-золотистым и хрустящим со всех сторон. Дайте стечь на бумажном полотенце 2 минуты, посыпьте солью хлопьями и сразу подавайте."
+   ],
+   "tip": "Жир должен быть раскалён до дымка, когда картофель отправляется в него. Если жир недостаточно горячий, картофель впитывает его и становится жирным вместо хрустящего. Нагревайте жир в духовке не менее 10 минут, прежде чем добавлять картофель.",
+   "faq": [
+    [
+     "Какой картофель лучше всего для запекания?",
+     "Maris Piper и King Edward — британский стандарт. Они рассыпчатые и богаты крахмалом, что даёт пышную середину и хрустящую корочку. Восковой картофель не становится таким хрустящим."
+    ],
+    [
+     "Какой жир лучше для жареного картофеля?",
+     "Гусиный жир даёт лучший вкус и хруст. Утиный жир — близкий второй вариант. Хорошее растительное масло работает хорошо и сохраняет блюдо веганским."
+    ],
+    [
+     "Почему мой жареный картофель не хрустящий?",
+     "Обычно жир был недостаточно горячим, картофель недостаточно сделали шероховатым после отваривания или противень был переполнен. Дайте ему пространство, чтобы он запекался, а не готовился на пару."
+    ],
+    [
+     "Можно ли отварить его накануне?",
+     "Да. Отварите, сделайте шероховатым и полностью остудите. Храните непокрытым в холодильнике всю ночь. Поверхность высыхает сильнее, что помогает ему лучше хрустеть на следующий день."
+    ],
+    [
+     "Сколько готовится жареный картофель?",
+     "При 220C обычно 45–55 минут. Переверните один раз в середине и не торопитесь. Он должен быть тёмно-золотистым, а не бледным."
+    ],
+    [
+     "Можно ли заморозить жареный картофель?",
+     "Заморозьте его после отваривания и придания шероховатости, перед запеканием. Разложите на противне для заморозки, затем переложите в пакет. Запекайте замороженным при 220C в течение 55–60 минут."
+    ]
+   ],
+   "notes": [
+    "Требуется рассыпчатый картофель с высоким содержанием крахмала, такой как Maris Piper, King Edward или Russet. Восковой салатный картофель никогда не станет хрустящим, как стекло.",
+    "Гусиный жир или говяжий жир даёт легендарную хрустящую корочку, но утиный жир или подсолнечное масло с высокой точкой дымления тоже работают чисто."
+   ],
+   "mistakes": [
+    "Недостаточное отваривание. Картофель нужно варить, пока он не станет мягким при проколе вилкой по внешним краям, чтобы придание шероховатости создало густую крахмальную пасту.",
+    "Класть картофель в тёплый жир. Жир на противне должен быть раскалён до дымка, прежде чем картофель коснётся противня."
+   ],
+   "variations": [
+    "Конфи из чеснока и розмарина: в последние 5 минут смешайте запечённый картофель с мелко нарезанным свежим розмарином, тимьяном и тёртым свежим чесноком.",
+    "Пряный картофель: перед отправкой в горячий жир обваляйте отваренный картофель в 1/2 ч. л. куркумы, копчёной паприки и морской соли."
+   ],
+   "storage": "Не накрывайте горячий жареный картофель, иначе запертый пар размягчит корочку. Храните остатки непокрытыми на решётке в холодильнике 3 дня. Снова сделайте хрустящим в аэрогриле при 200°C в течение 6 минут."
+  },
+  "zh": {
+   "intro": "香脆烤土豆是英式圣诞晚餐不可或缺的一道菜。每个人对做法和用油都有自己的看法。鹅油味道最好，但植物油或鸭油也都很好用。真正重要的两件事是使用粉质土豆品种，以及在预煮后把表面弄粗糙。那些粗糙的、粉笔般的边缘正是酥脆的来源。",
+   "ing": [
+    "1.5kg Maris Piper 或 King Edward 土豆，去皮并切成大块",
+    "4 汤匙鹅油或植物油",
+    "1 头大蒜，掰成未去皮的蒜瓣",
+    "4 枝新鲜迷迭香",
+    "片状海盐",
+    "黑胡椒"
+   ],
+   "steps": [
+    "将烤箱预热至 220C（200C 风扇）。把装有鹅油或油的大烤盘放进烤箱加热。",
+    "将一大锅加足盐的水烧开。加入土豆块，预煮 8 到 10 分钟，直到外层刚开始变软。沥干水分。",
+    "把土豆放回空锅，盖上盖子用力摇晃 10 秒钟。这会让边缘变粗糙。用盐和胡椒调味。",
+    "非常小心地把土豆倒入热油中。翻动使每块都裹上油，切面朝下单层摆放。撒上大蒜和迷迭香。",
+    "烤 45 到 55 分钟，中途翻一次，直到深金黄色且各面酥脆。在厨房纸上沥 2 分钟，撒上片状盐，立即上桌。"
+   ],
+   "tip": "土豆下锅时油必须热到冒烟。如果油不够热，土豆会吸油，变得油腻而不是酥脆。加土豆前先把油在烤箱里加热至少 10 分钟。",
+   "faq": [
+    [
+     "哪种土豆最适合烤？",
+     "Maris Piper 和 King Edward 是英式标准。它们粉质且淀粉含量高，能做出内部蓬松、外部酥脆的效果。蜡质土豆没那么酥脆。"
+    ],
+    [
+     "烤土豆用什么油最好？",
+     "鹅油味道和酥脆度最佳。鸭油紧随其后。好的植物油也很好用，还能保持纯素。"
+    ],
+    [
+     "为什么我的烤土豆不酥脆？",
+     "通常是油不够热、预煮后土豆没有弄得足够粗糙，或者烤盘太挤。给它们留出空间，让它们烤而不是蒸。"
+    ],
+    [
+     "我可以提前一天预煮吗？",
+     "可以。预煮、弄粗糙并完全冷却。整夜不盖盖放在冰箱里。表面会进一步变干，有助于第二天更酥脆。"
+    ],
+    [
+     "烤土豆需要多长时间？",
+     "在 220C 下，45 到 55 分钟是常见的。中途翻一次，不要着急。它们应该是深金黄色，而不是苍白的。"
+    ],
+    [
+     "我可以冷冻烤土豆吗？",
+     "在预煮和弄粗糙之后、烤之前冷冻。摊在烤盘上冷冻，然后装袋。从冷冻状态在 220C 下烤 55 到 60 分钟。"
+    ]
+   ],
+   "notes": [
+    "需要 Maris Piper、King Edward 或 Russet 等高淀粉粉质土豆。蜡质沙拉土豆永远不会变得像玻璃一样酥脆。",
+    "鹅油或牛油能做出传奇般的酥脆外壳，但鸭油或高烟点葵花籽油也同样干净好用。"
+   ],
+   "mistakes": [
+    "预煮不足。土豆需要煮到外缘用叉子能轻松刺入，这样弄粗糙时才能形成浓厚的淀粉糊。",
+    "把土豆放进温热的油里。土豆碰到烤盘之前，烤盘里的油必须热到冒烟。"
+   ],
+   "variations": [
+    "蒜香迷迭香油封：在最后 5 分钟把烤好的土豆与切碎的新鲜迷迭香、百里香和擦碎的新鲜大蒜拌匀。",
+    "香辣烤土豆：预煮好的土豆在放入热油前，先拌入 1/2 茶匙姜黄粉、烟熏辣椒粉和海盐。"
+   ],
+   "storage": "不要盖住热烤土豆，否则 困住的蒸汽会使外壳变软。剩菜不盖盖放在网架上冷藏 3 天。在空气炸锅中以 200°C 重新烤脆 6 分钟。"
+  },
+  "ja": {
+   "intro": "カリカリのローストポテトは、英国のクリスマスディナーに欠かせません。作り方や油については人それぞれ意見があります。ガチョウの油が最も風味が良いですが、植物油や鴨の油でもよくできます。本当に大事なのは2つで、粉質のじゃがいもの品種を使うことと、下ゆでの後に表面を粗くすることです。その粗く白っぽい縁がカリカリ感の源です。",
+   "ing": [
+    "1.5kg の Maris Piper または King Edward じゃがいも（皮をむいて大きめに切る）",
+    "ガチョウの油または植物油 大さじ4",
+    "にんにく 1株（皮付きのまま小房に分ける）",
+    "フレッシュローズマリー 4枝",
+    "フレーク状の海塩",
+    "黒こしょう"
+   ],
+   "steps": [
+    "オーブンを 220C（200C ファン）に予熱します。ガチョウの油または油を入れた大きなロースト用天板をオーブンに入れて熱します。",
+    "大きな鍋に塩をしっかり入れた湯を沸かします。じゃがいもを入れて 8〜10分下ゆでし、外側が少し柔らかくなり始めるまで火を通します。よく水気を切ります。",
+    "じゃがいもを空の鍋に戻し、蓋をして 10秒間激しく振ります。これで縁が粗くなります。塩とこしょうで味付けします。",
+    "とても注意しながらじゃがいもを熱い油に入れます。全体に油が回るよう転がし、切り口を下にして一層に並べます。にんにくとローズマリーを散らします。",
+    "45〜55分ローストし、途中で一度返して、全体が濃い黄金色でカリカリになるまで焼きます。キッチンペーパーの上で 2分油を切り、フレーク塩で味付けしてすぐに出します。"
+   ],
+   "tip": "じゃがいもを入れるとき、油は煙が出るほど熱くなければなりません。油が十分熱くないとじゃがいもが油を吸って、カリカリではなく脂っこくなります。じゃがいもを入れる前に、油をオーブンで少なくとも 10分熱してください。",
+   "faq": [
+    [
+     "ローストに最適なじゃがいもは何ですか？",
+     "Maris Piper と King Edward が英国の標準です。粉質ででんぷんが多く、中はふんわり、外はカリカリになります。ワックス質のじゃがいもはあまりカリカリになりません。"
+    ],
+    [
+     "ローストポテトに最適な油は何ですか？",
+     "ガチョウの油が最も風味とカリカリ感に優れています。鴨の油が次点です。良質な植物油でもよくでき、ヴィーガンのままにできます。"
+    ],
+    [
+     "なぜ私のローストポテトはカリカリにならないのですか？",
+     "通常、油が十分熱くなかった、下ゆでの後にじゃがいもを十分粗くしなかった、または天板が混みすぎていたことが原因です。蒸れるのではなく焼けるよう、スペースを空けてください。"
+    ],
+    [
+     "前日に下ゆでできますか？",
+     "はい。下ゆでし、粗くして、完全に冷まします。蓋をせずに一晩冷蔵庫に入れてください。表面がさらに乾き、翌日よりカリカリになりやすくなります。"
+    ],
+    [
+     "ローストポテトにはどれくらい時間がかかりますか？",
+     "220C で 45〜55分が一般的です。途中で一度返し、急がないでください。白っぽくではなく、濃い黄金色になるべきです。"
+    ],
+    [
+     "ローストポテトを冷凍できますか？",
+     "下ゆでして粗くした後、ローストする前に冷凍してください。天板に広げて冷凍し、その後袋に入れます。冷凍のまま 220C で 55〜60分ローストします。"
+    ]
+   ],
+   "notes": [
+    "Maris Piper、King Edward、Russet のようなでんぷんの多い粉質じゃがいもが必要です。ワックス質のサラダ用じゃがいもは決してガラスのようにカリカリにはなりません。",
+    "ガチョウの油や牛脂は伝説的なカリカリの皮を作りますが、鴨の油や煙点の高いひまわり油でもきれいにできます。"
+   ],
+   "mistakes": [
+    "下ゆで不足。じゃがいもは外側の縁がフォークで刺さるほど柔らかくなるまで火を通す必要があり、そうすることで粗くしたときに濃いでんぷんペーストができます。",
+    "じゃがいもをぬるい油に入れること。じゃがいもが天板に触れる前に、天板の油は煙が出るほど熱くなければなりません。"
+   ],
+   "variations": [
+    "にんにくとローズマリーのコンフィ：最後の 5分で、ローストしたじゃがいもを細かく刻んだフレッシュローズマリー、タイム、すりおろした生にんにくと和えます。",
+    "スパイシーロースト：下ゆでしたじゃがいもを熱い油に入れる前に、ターメリック 小さじ1/2、スモークパプリカ、海塩と和えます。"
+   ],
+   "storage": "熱いローストポテトに蓋をしないでください。閉じ込められた蒸気で皮が柔らかくなります。残りは網の上に蓋をせず冷蔵庫で 3日保存できます。エアフライヤーで 200°C、6分温め直すと再びカリカリになります。"
+  },
+  "de": {
+   "intro": "Knusprige Ofenkartoffeln sind bei einem britischen Weihnachtsessen unverzichtbar. Jeder hat eine Meinung zur Methode und zum Fett. Gänsefett gibt den besten Geschmack, aber Pflanzenöl oder Entenfett funktionieren auch gut. Die zwei Dinge, die wirklich zählen, sind eine mehligkochende Kartoffelsorte und das Aufrauen der Oberfläche nach dem Vorkochen. Diese rauen, kreidigen Ränder sind der Ursprung der Knusprigkeit.",
+   "ing": [
+    "1.5kg Maris Piper oder King Edward Kartoffeln, geschält und in große Stücke geschnitten",
+    "4 EL Gänsefett oder Pflanzenöl",
+    "1 Knoblauchknolle, in ungeschälte Zehen zerlegt",
+    "4 Zweige frischer Rosmarin",
+    "Flockiges Meersalz",
+    "Schwarzer Pfeffer"
+   ],
+   "steps": [
+    "Den Ofen auf 220C (200C Umluft) vorheizen. Ein großes Bratenblech mit dem Gänsefett oder Öl in den Ofen stellen, damit es heiß wird.",
+    "Einen großen Topf gut gesalzenes Wasser zum Kochen bringen. Die Kartoffelstücke hinzufügen und 8 bis 10 Minuten vorkochen, bis die Außenseite gerade weich zu werden beginnt. Gut abtropfen lassen.",
+    "Die Kartoffeln in den leeren Topf zurückgeben und ihn mit Deckel 10 Sekunden kräftig schütteln. Das raut die Ränder auf. Mit Salz und Pfeffer würzen.",
+    "Die Kartoffeln sehr vorsichtig in das heiße Fett geben. Wenden, um jede zu überziehen, und mit der Schnittfläche nach unten in einer einzigen Schicht anordnen. Knoblauch und Rosmarin darüber streuen.",
+    "45 bis 55 Minuten rösten, einmal zur Halbzeit wenden, bis sie tiefgolden und überall knusprig sind. 2 Minuten auf Küchenpapier abtropfen lassen, mit flockigem Salz würzen und sofort servieren."
+   ],
+   "tip": "Das Fett muss rauchend heiß sein, wenn die Kartoffeln hineinkommen. Ist das Fett nicht heiß genug, saugen die Kartoffeln es auf und werden fettig statt knusprig. Erhitzen Sie das Fett im Ofen mindestens 10 Minuten, bevor Sie die Kartoffeln hinzufügen.",
+   "faq": [
+    [
+     "Welche Kartoffel ist die beste zum Rösten?",
+     "Maris Piper und King Edward sind der britische Standard. Sie sind mehlig und stärkereich, was ein fluffiges Inneres und knuspriges Äußeres ergibt. Festkochende Kartoffeln werden nicht so knusprig."
+    ],
+    [
+     "Welches Fett ist am besten für Ofenkartoffeln?",
+     "Gänsefett gibt den besten Geschmack und die beste Knusprigkeit. Entenfett ist ein knappes Zweites. Gutes Pflanzenöl funktioniert gut und hält sie vegan."
+    ],
+    [
+     "Warum werden meine Ofenkartoffeln nicht knusprig?",
+     "Meist war das Fett nicht heiß genug, die Kartoffeln wurden nach dem Vorkochen nicht genug aufgeraut oder das Blech war überfüllt. Geben Sie ihnen Platz, damit sie rösten statt zu dämpfen."
+    ],
+    [
+     "Kann ich sie am Vortag vorkochen?",
+     "Ja. Vorkochen, aufrauen und vollständig abkühlen lassen. Über Nacht unbedeckt im Kühlschrank aufbewahren. Die Oberfläche trocknet weiter aus, was ihnen hilft, am nächsten Tag besser knusprig zu werden."
+    ],
+    [
+     "Wie lange brauchen Ofenkartoffeln?",
+     "Bei 220C sind 45 bis 55 Minuten typisch. Einmal zur Halbzeit wenden und nicht hetzen. Sie sollten tiefgolden sein, nicht blass."
+    ],
+    [
+     "Kann ich Ofenkartoffeln einfrieren?",
+     "Frieren Sie sie nach dem Vorkochen und Aufrauen ein, vor dem Rösten. Auf einem Blech ausbreiten zum Einfrieren, dann eintüten. Gefroren bei 220C 55 bis 60 Minuten rösten."
+    ]
+   ],
+   "notes": [
+    "Stärkereiche mehligkochende Kartoffeln wie Maris Piper, King Edward oder Russet sind erforderlich. Festkochende Salatkartoffeln werden niemals glasknusprig.",
+    "Gänsefett oder Rinderfett ergibt eine legendäre knusprige Kruste, aber Entenfett oder Sonnenblumenöl mit hohem Rauchpunkt funktioniert auch sauber."
+   ],
+   "mistakes": [
+    "Zu kurzes Vorkochen. Kartoffeln müssen gekocht werden, bis sie an den Außenrändern gabelzart sind, damit das Aufrauen eine dicke Stärkepaste erzeugt.",
+    "Kartoffeln in lauwarmes Fett geben. Das Fett im Bratenblech muss rauchend heiß sein, bevor die Kartoffeln das Blech berühren."
+   ],
+   "variations": [
+    "Knoblauch-Rosmarin-Confit: Die gerösteten Kartoffeln in den letzten 5 Minuten mit fein gehacktem frischem Rosmarin, Thymian und geriebenem frischem Knoblauch schwenken.",
+    "Gewürzte Ofenkartoffeln: Die vorgekochten Kartoffeln vor dem heißen Fett in 1/2 TL Kurkuma, geräuchertem Paprika und Meersalz schwenken."
+   ],
+   "storage": "Heiße Ofenkartoffeln nicht abdecken, sonst weicht eingeschlossener Dampf die Kruste auf. Reste unbedeckt auf einem Gitter 3 Tage im Kühlschrank aufbewahren. In der Heißluftfritteuse bei 200°C 6 Minuten wieder knusprig machen."
+  },
+  "tr": {
+   "intro": "Çıtır fırın patates, İngiliz Noel yemeğinde vazgeçilmezdir. Herkesin yöntem ve yağ konusunda bir fikri vardır. Kaz yağı en iyi lezzeti verir ama bitkisel yağ veya ördek yağı da iyi iş görür. Gerçekten önemli olan iki şey, unlu bir patates çeşidi kullanmak ve haşladıktan sonra yüzeyi pürüzlendirmektir. O pürüzlü, tebeşirimsi kenarlar çıtırlığın kaynağıdır.",
+   "ing": [
+    "1.5kg Maris Piper veya King Edward patates, soyulmuş ve büyük parçalar halinde kesilmiş",
+    "4 yemek kaşığı kaz yağı veya bitkisel yağ",
+    "1 baş sarımsak, kabuklu dişlere ayrılmış",
+    "4 dal taze biberiye",
+    "Pul deniz tuzu",
+    "Karabiber"
+   ],
+   "steps": [
+    "Fırını 220C'ye (200C fanlı) önceden ısıtın. Kaz yağı veya yağ içeren büyük bir fırın tepsisini ısınması için fırına koyun.",
+    "Büyük bir tencerede iyice tuzlanmış suyu kaynatın. Patates parçalarını ekleyin ve dışı yumuşamaya başlayana kadar 8 ila 10 dakika haşlayın. İyice süzün.",
+    "Patatesleri boş tencereye geri koyun ve kapağı kapalı olarak 10 saniye kuvvetlice sallayın. Bu kenarları pürüzlendirir. Tuz ve karabiberle tatlandırın.",
+    "Patatesleri çok dikkatli bir şekilde sıcak yağa boşaltın. Her birini kaplamak için çevirin ve kesik yüzü aşağı bakacak şekilde tek katman halinde dizin. Üzerine sarımsak ve biberiyeyi serpin.",
+    "45 ila 55 dakika, yarıda bir kez çevirerek, koyu altın rengi ve her yeri çıtır olana kadar kızartın. Kağıt havlu üzerinde 2 dakika süzdürün, pul tuzla tatlandırın ve hemen servis edin."
+   ],
+   "tip": "Patatesler girdiğinde yağ duman çıkacak kadar sıcak olmalıdır. Yağ yeterince sıcak değilse patatesler yağı emer ve çıtır yerine yağlı olur. Patatesleri eklemeden önce yağı fırında en az 10 dakika ısıtın.",
+   "faq": [
+    [
+     "Kızartma için en iyi patates hangisidir?",
+     "Maris Piper ve King Edward İngiliz standardıdır. Unlu ve nişasta açısından zengindirler, bu da içi puf puf dışı çıtır sonuç verir. Mumsu patatesler o kadar çıtır olmaz."
+    ],
+    [
+     "Fırın patates için en iyi yağ hangisidir?",
+     "Kaz yağı en iyi lezzeti ve çıtırlığı verir. Ördek yağı yakın ikinci sıradadır. İyi bitkisel yağ iyi iş görür ve vegan kalmalarını sağlar."
+    ],
+    [
+     "Fırın patateslerim neden çıtır olmuyor?",
+     "Genellikle yağ yeterince sıcak değildi, patatesler haşlandıktan sonra yeterince pürüzlendirilmedi veya tepsi çok doluydu. Buharda pişmek yerine kızarmaları için onlara alan bırakın."
+    ],
+    [
+     "Bir gün önceden haşlayabilir miyim?",
+     "Evet. Haşlayın, pürüzlendirin ve tamamen soğutun. Gece boyunca buzdolabında üstü açık saklayın. Yüzey daha da kurur, bu da ertesi gün daha iyi çıtır olmalarına yardımcı olur."
+    ],
+    [
+     "Fırın patates ne kadar sürer?",
+     "220C'de 45 ila 55 dakika tipiktir. Yarıda bir kez çevirin ve acele etmeyin. Soluk değil, koyu altın rengi olmalıdırlar."
+    ],
+    [
+     "Fırın patatesi dondurabilir miyim?",
+     "Haşladıktan ve pürüzlendirdikten sonra, kızartmadan önce dondurun. Dondurmak için tepsiye yayın, sonra torbalayın. Donmuş halde 220C'de 55 ila 60 dakika kızartın."
+    ]
+   ],
+   "notes": [
+    "Maris Piper, King Edward veya Russet gibi yüksek nişastalı unlu patatesler gereklidir. Mumsu salata patatesleri asla cam gibi çıtır olmaz.",
+    "Kaz yağı veya sığır yağı efsanevi çıtır kabuk üretir, ancak ördek yağı veya yüksek duman noktalı ayçiçek yağı da temiz bir şekilde iş görür."
+   ],
+   "mistakes": [
+    "Az haşlamak. Patatesler, dış kenarlarda çatalla yumuşak olana kadar pişirilmelidir, böylece pürüzlendirmek kalın nişasta macunu oluşturur.",
+    "Patatesleri ılık yağa koymak. Fırın tepsisindeki yağ, patatesler tepsiye değmeden önce duman çıkacak kadar sıcak olmalıdır."
+   ],
+   "variations": [
+    "Sarımsak-biberiye konfi: Kızarmış patatesleri son 5 dakikada ince kıyılmış taze biberiye, kekik ve rendelenmiş taze sarımsakla harmanlayın.",
+    "Baharatlı fırın patates: Haşlanmış patatesleri sıcak yağa atmadan önce 1/2 çay kaşığı zerdeçal, füme paprika ve deniz tuzuyla harmanlayın."
+   ],
+   "storage": "Sıcak fırın patateslerin üzerini örtmeyin, yoksa hapsolan buhar kabuğu yumuşatır. Artıkları tel ızgara üzerinde üstü açık olarak buzdolabında 3 gün saklayın. Hava fritözünde 200°C'de 6 dakika yeniden çıtır yapın."
+  },
+  "bn": {
+   "intro": "ব্রিটিশ ক্রিসমাস ডিনারে মচমচে ভাজা আলু অপরিহার্য। পদ্ধতি ও চর্বি নিয়ে সবারই মতামত আছে। হাঁসের চর্বি সেরা স্বাদ দেয়, তবে উদ্ভিজ্জ তেল বা হাঁসের চর্বিও ভালো কাজ করে। আসলে দুটি জিনিসই গুরুত্বপূর্ণ: ময়দা জাতীয় (ফ্লোরি) আলুর জাত ব্যবহার করা এবং আংশিক সেদ্ধ করার পর পৃষ্ঠ খসখসে করা। ওই খসখসে, চকের মতো কিনারাই মচমচে ভাবের উৎস।",
+   "ing": [
+    "1.5kg Maris Piper বা King Edward আলু, খোসা ছাড়িয়ে বড় টুকরো করে কাটা",
+    "4 টেবিল চামচ হাঁসের চর্বি বা উদ্ভিজ্জ তেল",
+    "1টি রসুনের গাঁট, খোসাসহ কোয়ায় ভাঙা",
+    "4টি তাজা রোজমেরির ডাল",
+    "ফ্লেকি সামুদ্রিক লবণ",
+    "গোলমরিচ"
+   ],
+   "steps": [
+    "ওভেন 220C (200C ফ্যান) এ প্রিহিট করুন। হাঁসের চর্বি বা তেলসহ একটি বড় রোস্টিং ট্রে ওভেনে গরম হতে দিন।",
+    "একটি বড় পাত্রে ভালো করে লবণ দেওয়া পানি ফুটান। আলুর টুকরো দিয়ে বাইরের অংশ নরম হতে শুরু করা পর্যন্ত 8 থেকে 10 মিনিট আংশিক সেদ্ধ করুন। ভালো করে পানি ঝরিয়ে নিন।",
+    "আলু খালি পাত্রে ফিরিয়ে ঢাকনা দিয়ে 10 সেকেন্ড জোরে ঝাঁকান। এতে কিনারা খসখসে হয়। লবণ ও গোলমরিচ দিয়ে মাখান।",
+    "খুব সাবধানে আলু গরম চর্বিতে ঢালুন। প্রতিটিতে প্রলেপ দিতে উল্টে দিন এবং কাটা দিক নিচে রেখে এক স্তরে সাজান। উপরে রসুন ও রোজমেরি ছড়িয়ে দিন।",
+    "45 থেকে 55 মিনিট ভাজুন, মাঝখানে একবার উল্টে দিয়ে, গাঢ় সোনালি ও সবদিকে মচমচে হওয়া পর্যন্ত। কাগজের তোয়ালের উপর 2 মিনিট রেখে ফ্লেকি লবণ দিয়ে মাখিয়ে সঙ্গে সঙ্গে পরিবেশন করুন।"
+   ],
+   "tip": "আলু দেওয়ার সময় চর্বি ধোঁয়া ওঠার মতো গরম থাকতে হবে। চর্বি যথেষ্ট গরম না হলে আলু তা শোষণ করে মচমচে হওয়ার বদলে তেলতেলে হয়ে যায়। আলু দেওয়ার আগে চর্বি ওভেনে অন্তত 10 মিনিট গরম করুন।",
+   "faq": [
+    [
+     "ভাজার জন্য সেরা আলু কোনটি?",
+     "Maris Piper ও King Edward ব্রিটিশ মান। এগুলো ময়দা জাতীয় ও স্টার্চে ভরপুর, ফলে ভেতরটা ফোলা ও বাইরেটা মচমচে হয়। মোম জাতীয় আলু ততটা মচমচে হয় না।"
+    ],
+    [
+     "ভাজা আলুর জন্য সেরা চর্বি কোনটি?",
+     "হাঁসের চর্বি সেরা স্বাদ ও মচমচে ভাব দেয়। হাঁসের (ডাক) চর্বি কাছাকাছি দ্বিতীয়। ভালো উদ্ভিজ্জ তেলও ভালো কাজ করে এবং ভেগান রাখে।"
+    ],
+    [
+     "আমার ভাজা আলু মচমচে হয় না কেন?",
+     "সাধারণত চর্বি যথেষ্ট গরম ছিল না, আংশিক সেদ্ধের পর আলু যথেষ্ট খসখসে করা হয়নি, বা ট্রেতে ভিড় ছিল। ভাপে সেদ্ধ হওয়ার বদলে ভাজা হওয়ার জন্য জায়গা দিন।"
+    ],
+    [
+     "আগের দিন আংশিক সেদ্ধ করে রাখতে পারি?",
+     "হ্যাঁ। আংশিক সেদ্ধ করে, খসখসে করে সম্পূর্ণ ঠান্ডা করুন। সারারাত ফ্রিজে ঢাকনা ছাড়া রাখুন। পৃষ্ঠ আরও শুকিয়ে যায়, ফলে পরদিন আরও ভালো মচমচে হয়।"
+    ],
+    [
+     "ভাজা আলুতে কতক্ষণ লাগে?",
+     "220C এ 45 থেকে 55 মিনিট স্বাভাবিক। মাঝখানে একবার উল্টে দিন এবং তাড়াহুড়ো করবেন না। এগুলো গাঢ় সোনালি হওয়া উচিত, ফ্যাকাশে নয়।"
+    ],
+    [
+     "ভাজা আলু ফ্রিজ করতে পারি?",
+     "আংশিক সেদ্ধ ও খসখসে করার পর, ভাজার আগে ফ্রিজ করুন। ট্রেতে ছড়িয়ে ফ্রিজ করে তারপর ব্যাগে ভরুন। ফ্রোজেন অবস্থায় 220C এ 55 থেকে 60 মিনিট ভাজুন।"
+    ]
+   ],
+   "notes": [
+    "Maris Piper, King Edward বা Russet এর মতো উচ্চ স্টার্চের ময়দা জাতীয় আলু প্রয়োজন। মোম জাতীয় সালাদের আলু কখনোই কাচের মতো মচমচে হবে না।",
+    "হাঁসের চর্বি বা গরুর চর্বি কিংবদন্তি মচমচে খোসা তৈরি করে, তবে হাঁসের (ডাক) চর্বি বা উচ্চ স্মোক পয়েন্টের সূর্যমুখী তেলও পরিষ্কারভাবে কাজ করে।"
+   ],
+   "mistakes": [
+    "কম আংশিক সেদ্ধ করা। আলু বাইরের কিনারায় কাঁটা দিয়ে নরম হওয়া পর্যন্ত রান্না করতে হবে যাতে খসখসে করলে ঘন স্টার্চের পেস্ট তৈরি হয়।",
+    "কুসুম গরম চর্বিতে আলু দেওয়া। আলু ট্রেতে লাগার আগে রোস্টিং ট্রের চর্বি ধোঁয়া ওঠার মতো গরম থাকতে হবে।"
+   ],
+   "variations": [
+    "রসুন-রোজমেরি কনফি: শেষ 5 মিনিটে ভাজা আলু মিহি কাটা তাজা রোজমেরি, থাইম ও কোরানো তাজা রসুনের সঙ্গে মাখান।",
+    "মশলাদার রোস্টি: আংশিক সেদ্ধ আলু গরম চর্বিতে দেওয়ার আগে 1/2 চা চামচ হলুদ, স্মোকড পাপরিকা ও সামুদ্রিক লবণে মাখান।"
+   ],
+   "storage": "গরম ভাজা আলু ঢাকবেন না, নইলে আটকে থাকা ভাপ খোসা নরম করে দেয়। বাকিটা তারের র্যাকে ঢাকনা ছাড়া ফ্রিজে 3 দিন রাখুন। এয়ার ফ্রায়ারে 200°C এ 6 মিনিট আবার মচমচে করুন।"
+  }
+ },
+ "lang_new": {
+  "es": [
+   "Patatas asadas doradas y crujientes",
+   "Patatas harinosas precocidas hasta quedar esponjosas, raspadas en los bordes y asadas en grasa caliente hasta quedar muy crujientes.",
+   "Patatas asadas doradas y crujientes en una bandeja con romero y sal marina"
+  ],
+  "fr": [
+   "Pommes de terre rôties dorées et croustillantes",
+   "Pommes de terre farineuses précuites jusqu'à être moelleuses, rendues rugueuses sur les bords et rôties dans une graisse chaude jusqu'à être très croustillantes.",
+   "Pommes de terre rôties dorées et croustillantes sur une plaque avec du romarin et du sel marin"
+  ],
+  "ar": [
+   "بطاطس مشوية ذهبية مقرمشة",
+   "بطاطس دقيقية مسلوقة جزئياً حتى تصبح هشة، مخشّنة الحواف ومشوية في دهن ساخن حتى تصبح مقرمشة جداً.",
+   "بطاطس مشوية ذهبية مقرمشة على صينية خبز منثور عليها إكليل الجبل وملح البحر"
+  ],
+  "pt": [
+   "Batatas assadas douradas e crocantes",
+   "Batatas farinhentas pré-cozidas até ficarem fofas, com as bordas ásperas e assadas em gordura quente até ficarem muito crocantes.",
+   "Batatas assadas douradas e crocantes numa assadeira com alecrim e sal marinho"
+  ],
+  "rus": [
+   "Хрустящий золотистый жареный картофель",
+   "Рассыпчатый картофель, отваренный до пышности, с шероховатыми краями, запечённый в горячем жире до хрустящей корочки.",
+   "Хрустящий золотистый жареный картофель на противне с розмарином и морской солью"
+  ],
+  "zh": [
+   "香脆金黄烤土豆",
+   "粉质土豆预煮至蓬松，边缘弄粗糙，在热油中烤至极其酥脆。",
+   "烤盘上撒着迷迭香和海盐的香脆金黄烤土豆"
+  ],
+  "ja": [
+   "カリカリ黄金ローストポテト",
+   "粉質のじゃがいもをふんわりするまで下ゆでし、縁を粗くして、熱い油でカリカリにローストしました。",
+   "ローズマリーと海塩を散らした天板の上のカリカリ黄金ローストポテト"
+  ],
+  "de": [
+   "Knusprige goldene Ofenkartoffeln",
+   "Mehlige Kartoffeln, vorgekocht bis fluffig, an den Rändern aufgeraut und in heißem Fett knusprig geröstet.",
+   "Knusprige goldene Ofenkartoffeln auf einem Blech mit Rosmarin und Meersalz"
+  ],
+  "tr": [
+   "Çıtır Altın Fırın Patates",
+   "Unlu patatesler puf puf olana kadar haşlanmış, kenarları pürüzlendirilmiş ve sıcak yağda çıtır çıtır kızartılmış.",
+   "Fırın tepsisinde biberiye ve deniz tuzu serpilmiş çıtır altın fırın patates"
+  ],
+  "bn": [
+   "মচমচে সোনালি ভাজা আলু",
+   "ময়দা জাতীয় আলু ফোলা হওয়া পর্যন্ত আংশিক সেদ্ধ, কিনারা খসখসে করে গরম চর্বিতে মচমচে করে ভাজা।",
+   "বেকিং ট্রেতে রোজমেরি ও সামুদ্রিক লবণ ছড়ানো মচমচে সোনালি ভাজা আলু"
+  ]
+ },
+ "lang_data": {
+  "hi": {
+   "name": "क्रिस्पी सुनहरे भुने आलू",
+   "catLabel": "वर्ल्ड फूड",
+   "diff": "आसान",
+   "servings": "6 लोगों के लिए",
+   "desc": "मैदेदार आलू फूले होने तक आधे उबाले हुए, किनारों पर खुरदुरे किए हुए और गरम फैट में कुरकुरे होने तक भुने हुए।",
+   "intro": "ब्रिटिश क्रिसमस डिनर में क्रिस्पी भुने आलू होना ही चाहिए। हर किसी की विधि और फैट को लेकर अपनी राय होती है। हंस की चर्बी (गूस फैट) से सबसे अच्छा स्वाद आता है, लेकिन वनस्पति तेल या बत्तख की चर्बी भी अच्छी तरह काम करती है। असल में दो चीजें मायने रखती हैं: मैदेदार (फ्लोरी) आलू की किस्म का इस्तेमाल और आधा उबालने के बाद सतह को खुरदुरा करना। वे खुरदुरे, चाक जैसे किनारे ही क्रिस्पीपन की वजह हैं।",
+   "ing": [
+    "1.5kg Maris Piper या King Edward आलू, छिले हुए और बड़े टुकड़ों में कटे हुए",
+    "4 tbsp गूस फैट या वनस्पति तेल",
+    "1 लहसुन का गांठ, बिना छिली कलियों में तोड़ा हुआ",
+    "4 ताज़ी रोज़मेरी की टहनियाँ",
+    "परतदार समुद्री नमक",
+    "काली मिर्च"
+   ],
+   "steps": [
+    "ओवन को 220C (200C पंखा) पर पहले से गरम करें। गूस फैट या तेल के साथ एक बड़ी रोस्टिंग टिन को ओवन में गरम होने के लिए रखें।",
+    "एक बड़े बर्तन में अच्छी तरह नमक मिला पानी उबालें। आलू के टुकड़े डालें और 8 से 10 मिनट तक आधा उबालें जब तक बाहर का हिस्सा नरम होना शुरू न हो जाए। अच्छी तरह छान लें।",
+    "आलू को खाली बर्तन में वापस डालें और ढक्कन लगाकर 10 सेकंड तक ज़ोर से हिलाएं। इससे किनारे खुरदुरे हो जाते हैं। नमक और काली मिर्च से सीज़न करें।",
+    "बहुत सावधानी से आलू को गरम फैट में डालें। हर टुकड़े को कोट करने के लिए पलटें और कटे हुए हिस्से को नीचे की ओर रखकर एक ही परत में सजाएं। ऊपर से लहसुन और रोज़मेरी छिड़कें।",
+    "45 से 55 मिनट तक भूनें, बीच में एक बार पलटते हुए, जब तक गहरे सुनहरे और हर तरफ से क्रिस्पी न हो जाएं। पेपर टॉवल पर 2 मिनट तक निकालें, परतदार नमक से सीज़न करें और तुरंत परोसें।"
+   ],
+   "tip": "जब आलू डालें तो फैट धुआं उठने जितना गरम होना चाहिए। अगर फैट पर्याप्त गरम न हो तो आलू उसे सोख लेते हैं और क्रिस्पी होने के बजाय चिकने हो जाते हैं। आलू डालने से पहले फैट को ओवन में कम से कम 10 मिनट तक गरम करें।",
+   "alt": "बेकिंग ट्रे पर रोज़मेरी और समुद्री नमक छिड़के हुए क्रिस्पी सुनहरे भुने आलू"
+  },
+  "ru": {
+   "name": "Crispy Sunehray Bhunay Aloo",
+   "catLabel": "World Food",
+   "diff": "Aasan",
+   "servings": "6 log",
+   "desc": "Floury aloo fluffy honay tak parboil kiye hue, kinaron par rough kiye hue aur garam fat mein shatteringly crispy honay tak bhunay hue.",
+   "intro": "British Christmas dinner mein crispy bhunay aloo lazmi hain. Har kisi ki method aur fat ko lekar apni raaye hoti hai. Goose fat se sab se acha zaiqa aata hai lekin vegetable oil ya duck fat dono achi tarah kaam karte hain. Asal mein do cheezain matter karti hain: floury aloo ki qisam ka istemal aur parboil karne ke baad surface ko rough karna. Woh rough, chalky kinare hi crispiness ki wajah hain.",
+   "ing": [
+    "1.5kg Maris Piper ya King Edward aloo, chilay hue aur baray tukron mein katay hue",
+    "4 tbsp goose fat ya vegetable oil",
+    "1 lehsun ka ganth, baghair chiley kaliyon mein tora hua",
+    "4 taza rosemary ki tehniyan",
+    "Flaky sea salt",
+    "Kaali mirch"
+   ],
+   "steps": [
+    "Oven ko 220C (200C fan) par pehle se garam karen. Goose fat ya oil ke saath ek bari roasting tin ko oven mein garam honay ke liye rakhen.",
+    "Ek baray bartan mein achi tarah namak mila paani ubalen. Aloo ke tukray dalen aur 8 se 10 minute tak parboil karen jab tak bahar ka hissa naram hona shuru na ho jaye. Achi tarah chaan len.",
+    "Aloo ko khali bartan mein wapas dalen aur dhakkan laga kar 10 second tak zor se hilayen. Is se kinare rough ho jate hain. Namak aur kaali mirch se season karen.",
+    "Bohat ehtiyat se aloo ko garam fat mein dalen. Har tukray ko coat karne ke liye palten aur katay hue hisse ko neeche ki taraf rakh kar ek hi layer mein sajayen. Upar se lehsun aur rosemary chhidken.",
+    "45 se 55 minute tak bhoonen, beech mein ek baar paltatay hue, jab tak gehray sunehray aur har taraf se crispy na ho jayen. Paper towel par 2 minute tak nikalen, flaky salt se season karen aur foran serve karen."
+   ],
+   "tip": "Jab aloo dalen to fat dhuaan uthne jitna garam hona chahiye. Agar fat kafi garam na ho to aloo usay sokh lete hain aur crispy honay ke bajaye greasy ho jate hain. Aloo dalne se pehle fat ko oven mein kam az kam 10 minute tak garam karen.",
+   "alt": "Baking tray par rosemary aur sea salt chhidkay hue crispy sunehray bhunay aloo"
+  }
+ }
+}

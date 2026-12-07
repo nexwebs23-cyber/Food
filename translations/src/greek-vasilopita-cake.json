@@ -1,0 +1,73 @@
+{
+ "id": "greek-vasilopita-cake",
+ "name": "Greek Vasilopita Cake",
+ "desc": "Traditional Greek New Year's Day butter cake perfumed with fresh orange zest, warm mahleb or vanilla, and dusted with powdered sugar.",
+ "alt": "Greek Vasilopita New Year orange cake dusted with powdered sugar and topped with blanched almonds",
+ "cat": "desserts",
+ "catLabel_en": "Desserts",
+ "servings": "12",
+ "diff_en": "Medium",
+ "time": 70,
+ "extra_en": {
+  "desc": "Traditional Greek New Year's Day butter cake perfumed with fresh orange zest, warm mahleb or vanilla, and dusted with powdered sugar.",
+  "intro": "On New Year's Day in Greece, families gather to cut the Vasilopita—a fragrant, tender orange-scented cake with a clean, foil-wrapped coin baked inside. Whoever finds the coin in their slice is said to receive good fortune for the entire year ahead. Even without the coin, this is an extraordinary winter tea cake: rich with butter, bright with fresh orange juice and zest, and soft enough to stay moist for days.",
+  "ing": [
+   "250g unsalted butter, softened to room temperature",
+   "250g granulated sugar",
+   "4 large eggs, at room temperature",
+   "2 tbsp finely grated fresh orange zest (from 2 oranges)",
+   "120ml freshly squeezed orange juice",
+   "120ml whole milk",
+   "350g all-purpose flour",
+   "2 tsp baking powder and 1/2 tsp fine sea salt",
+   "1 tsp pure vanilla extract (plus 1/2 tsp ground mahleb if available)",
+   "3 tbsp powdered sugar and 30g blanched almonds for topping"
+  ],
+  "steps": [
+   "Preheat the oven to 175C (155C fan). Grease and flour a 24cm (9.5-inch) round springform pan and line the bottom with parchment paper.",
+   "Whisk the flour, baking powder, salt, and mahleb (if using) together in a bowl. In a large bowl, beat the softened butter, sugar, and orange zest together for 4 minutes until pale and fluffy.",
+   "Add the eggs one at a time, beating well after each addition. Stir in the vanilla extract.",
+   "Add the dry flour mixture in three parts, alternating with the orange juice and milk, mixing gently on low speed just until smooth. (If using a lucky coin, wash it well, wrap tightly in foil, and press it into the batter.)",
+   "Pour into the prepared pan, smooth the top, and arrange blanched almonds on top. Bake for 45 to 50 minutes until deeply golden and a skewer comes out clean. Cool completely, then dust generously with powdered sugar."
+  ],
+  "tip": "Rub the fresh orange zest directly into the granulated sugar with your fingertips before creaming with the butter—it releases far more citrus oil.",
+  "alt": "Greek Vasilopita New Year orange cake dusted with powdered sugar and topped with blanched almonds",
+  "faq": [
+   [
+    "What is mahleb and do I need it?",
+    "Mahleb is an aromatic spice made from ground cherry pits used in Greek holiday baking. It is traditional, but the cake is still wonderful with pure vanilla and fresh orange zest."
+   ],
+   [
+    "How do I safely put a coin in Vasilopita?",
+    "Scrub a coin thoroughly with soap and hot water, dry it, and wrap it tightly in a small square of aluminum foil before tucking it into the batter."
+   ],
+   [
+    "Can I bake Vasilopita in a Bundt pan?",
+    "Yes, grease and flour the Bundt pan thoroughly and check for doneness around 45 minutes."
+   ],
+   [
+    "Why did my cake sink in the middle?",
+    "Usually the oven door was opened too early, or the baking powder was expired."
+   ],
+   [
+    "Can I make Vasilopita ahead of New Year's Day?",
+    "Yes, bake it on December 31st, cool completely, wrap well, and dust with powdered sugar right before serving on January 1st."
+   ]
+  ],
+  "notes": [
+   "Wait until the cake is completely cool before dusting with powdered sugar, otherwise the sugar melts into the warm crust.",
+   "Remember to warn everyone at the table about the hidden coin before they bite into their slice."
+  ],
+  "mistakes": [
+   "Using cold eggs or cold milk straight from the fridge, which makes the butter batter curdle.",
+   "Overmixing once the flour goes in, which turns a light pound cake dense and tough.",
+   "Opening the oven door during the first 35 minutes of baking."
+  ],
+  "variations": [
+   "Add 1/2 teaspoon of ground cardamom or cinnamon for extra winter spice if you cannot find mahleb.",
+   "Fold 60g of finely chopped toasted walnuts into the batter.",
+   "Use a paper stencil to dust the new year's numbers onto the powdered sugar top."
+  ],
+  "storage": "Wrap tightly or store under a cake dome at room temperature for up to 4 days; the orange aroma actually deepens on day two."
+ }
+}

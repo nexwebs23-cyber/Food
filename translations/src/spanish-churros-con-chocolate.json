@@ -1,0 +1,81 @@
+{
+ "id": "spanish-churros-con-chocolate",
+ "name": "Spanish Churros con Chocolate",
+ "desc": "Crispy golden ridges of freshly fried Spanish dough piped with a star tip, dusted in aromatic cinnamon sugar, and served with thick velvety hot chocolate dip.",
+ "alt": "Golden fried star-piped Spanish churros coated in cinnamon sugar with thick dark chocolate dip with ZaikaWorlds logo",
+ "cat": "meetha",
+ "catLabel_en": "Dessert",
+ "servings": "6 people",
+ "diff_en": "Easy",
+ "time": 30,
+ "extra_en": {
+  "faq": [
+   [
+    "What is the secret to making the best Spanish Churros con Chocolate?",
+    "Honestly, it's about sticking to the technique and the resting times. Use fresh ingredients, keep everything balanced, and follow the step-by-step method as written."
+   ],
+   [
+    "Can I prepare Spanish Churros con Chocolate in advance or freeze leftovers?",
+    "Yes. Leftovers keep in an airtight container in the fridge for up to 3 to 4 days. Reheat gently on low heat or in the oven so the texture stays right."
+   ],
+   [
+    "Can I add protein or customize the vegetables in Spanish Churros con Chocolate?",
+    "Absolutely. It's a versatile recipe, so you can add tofu, paneer, chickpeas, or seasonal vegetables and still keep the authentic spice base intact."
+   ],
+   [
+    "What is the most common mistake to avoid when cooking Spanish Churros con Chocolate?",
+    "Rushing. Either the heat is too high or the resting step gets skipped. Cook at the recommended temperature and let the flavours come together properly."
+   ],
+   [
+    "What dishes or sides pair best with Spanish Churros con Chocolate?",
+    "It goes beautifully with traditional regional sides, steamed rice, flatbreads, or a fresh salad. Anything that balances the richness a little."
+   ],
+   [
+    "How should I reheat Spanish Churros con Chocolate so it does not dry out?",
+    "Reheat it gently over medium-low heat with a small splash of water or broth, covered with a lid so the steam brings the moisture back."
+   ]
+  ],
+  "desc": "Crispy golden ridges of freshly fried Spanish dough piped with a star tip, dusted in aromatic cinnamon sugar, and served with thick velvety hot chocolate dip.",
+  "intro": "Churros con Chocolate is Spain's most iconic sweet street treat, the kind you find from Madrid chocolaterías to bakeries all over the world. The dough gets piped through a star-shaped nozzle straight into hot oil, so the pastries come out golden with a shatteringly crisp shell and a tender, steaming middle. They're served with rich, glossy Spanish dipping chocolate.",
+  "ing": [
+   "All-purpose flour 1 cup (130g)",
+   "Water 1 cup (240ml)",
+   "Unsalted butter 2 tbsp (30g)",
+   "Granulated sugar 1 tbsp (for dough) + 0.5 cup (for coating)",
+   "Ground cinnamon 1.5 tsp (for coating)",
+   "Baking powder 0.5 tsp, salt 0.5 tsp",
+   "Neutral oil for deep frying (vegetable or canola)",
+   "Dark chocolate (70% cocoa) chopped 150g (5 oz)",
+   "Whole milk 1 cup (240ml)",
+   "Cornstarch 1.5 tsp dissolved in 1 tbsp milk (for thick Spanish chocolate dip)"
+  ],
+  "steps": [
+   "In a shallow plate, mix 0.5 cup sugar with 1.5 tsp ground cinnamon and set it aside for coating.",
+   "In a saucepan, bring the water, butter, 1 tbsp sugar, and salt to a rolling boil over medium-high heat, until the butter melts.",
+   "Take the pan off the heat, dump in all the flour and baking powder at once, and stir hard with a wooden spoon until you get a smooth, shiny dough ball that pulls away cleanly from the sides of the pan.",
+   "Let the dough rest for 5 minutes to cool slightly, then transfer it to a sturdy piping bag fitted with a closed star nozzle (Wilton 1M or 2D).",
+   "Heat 2 inches of oil in a wide pot or Dutch oven to 180°C (360°F).",
+   "Pipe 4 to 5-inch ribbons of dough straight into the hot oil, cutting the dough at the nozzle tip with kitchen scissors or a knife.",
+   "Fry the churros for 3 to 4 minutes, flipping them now and then, until golden-brown and crackling crisp.",
+   "Lift them out with a slotted spoon onto a paper towel for 30 seconds, then roll them straight away in the cinnamon sugar while they're warm, so the crystals stick.",
+   "For the chocolate dip: warm the milk and dissolved cornstarch in a small pot over medium heat, add the chopped dark chocolate, and whisk continuously for 3 minutes, until thick, glossy, and pudding-like.",
+   "Serve the warm, crispy churros stacked high, with cups of warm dipping chocolate."
+  ],
+  "tip": "Roll the churros in cinnamon sugar while they're still hot from the oil. The sugar melts just slightly and sticks tight to those crispy star ridges.",
+  "alt": "Golden fried star-piped Spanish churros coated in cinnamon sugar with thick dark chocolate dip with ZaikaWorlds logo",
+  "notes": [
+   "Use full-fat dairy and fresh whole spices for authentic richness in Spanish Churros con Chocolate.",
+   "Measure sweetening carefully; taste hot mixtures slightly warmer than room temperature as perceived sweetness drops upon cooling.",
+   "Use heavy-bottomed cookware to prevent scorching milk solids or sugar syrups."
+  ],
+  "mistakes": [
+   "Cooking over rushing high heat; Spanish Churros con Chocolate requires gentle simmering so sugar dissolves cleanly without burning.",
+   "Under-chilling before slicing or serving, which causes desserts to lose crisp or set structure."
+  ],
+  "variations": [
+   "Cardamom & saffron boost: steep crushed saffron threads in 2 tbsp warm milk and fold in at the end.",
+   "Nut substitute: swap almonds or pistachios with toasted cashews or chopped walnuts according to taste."
+  ],
+  "storage": "Store in an airtight container in the refrigerator for up to 4 days. Serve chilled or gently bring to room temperature before enjoying."
+ }
+}

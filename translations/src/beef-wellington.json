@@ -1,0 +1,78 @@
+{
+ "id": "beef-wellington",
+ "name": "Traditional Beef Wellington",
+ "desc": "Beef tenderloin wrapped in mushroom duxelles and flaky puff pastry, roasted until golden and sliced to reveal a perfect pink centre.",
+ "alt": "Sliced beef wellington on a wooden board showing pink center and golden pastry crust",
+ "cat": "world-food",
+ "catLabel_en": "World Food",
+ "servings": "4",
+ "diff_en": "Hard",
+ "time": 120,
+ "extra_en": {
+  "desc": "Beef tenderloin wrapped in mushroom duxelles and flaky puff pastry, roasted until golden and sliced to reveal a perfect pink centre.",
+  "intro": "Beef Wellington is the centrepiece Christmas roast in many British homes. The combination of a tender fillet, earthy mushroom paste, salty prosciutto, and shattering puff pastry is genuinely hard to beat. It looks impressive and it really does taste as good as it looks. The key is drying out the duxelles completely before assembling, and not skipping the chill time in the fridge. Take your time with the steps and it comes together well.",
+  "ing": [
+   "800g beef tenderloin fillet, trimmed",
+   "400g chestnut mushrooms, very finely chopped",
+   "6 slices prosciutto crudo",
+   "2 sheets ready-rolled puff pastry",
+   "2 tbsp Dijon mustard",
+   "2 eggs, beaten",
+   "2 shallots, finely diced",
+   "3 garlic cloves, minced",
+   "2 tbsp unsalted butter",
+   "1 tbsp olive oil",
+   "Salt and black pepper"
+  ],
+  "steps": [
+   "Pat the beef dry with paper towel and season generously with salt and pepper. Heat oil in a large frying pan over high heat and sear the beef on all sides for 2 to 3 minutes until browned. Transfer to a board and brush all over with Dijon mustard while still hot. Leave to cool completely.",
+   "Melt the butter in the same pan over medium heat. Fry the shallots and garlic until soft, about 4 minutes. Add the mushrooms, season well, and cook over high heat for 12 to 15 minutes, stirring regularly, until all moisture has evaporated and the mixture is completely dry. Spread out on a plate to cool.",
+   "Lay a sheet of cling film on the counter. Arrange the prosciutto slices in an overlapping row. Spread the cooled duxelles evenly over the prosciutto. Place the beef at the near edge and roll tightly using the cling film to form a compact log. Twist the ends to seal and refrigerate for at least 30 minutes.",
+   "Unroll the beef onto the puff pastry. Roll up, sealing the edge with beaten egg. Trim excess pastry, fold the ends under neatly, and brush the entire surface with egg wash. Score the top lightly with a knife for decoration. Chill for 15 minutes.",
+   "Preheat the oven to 220C (200C fan). Place the Wellington on a lined baking tray and bake for 25 to 30 minutes until the pastry is deep golden. Rest for 10 minutes before slicing."
+  ],
+  "tip": "The duxelles must be bone dry or the pastry goes soggy. Cook the mushrooms until no liquid remains and they look almost paste-like. It takes longer than you think.",
+  "alt": "Sliced beef wellington on a wooden board showing pink center and golden pastry crust",
+  "faq": [
+   [
+    "How do I prevent a soggy bottom on Beef Wellington?",
+    "Two steps keep the bottom crisp: cook all moisture out of the mushroom duxelles until completely dry, and wrap the beef tightly in prosciutto before the pastry to create a moisture barrier."
+   ],
+   [
+    "What cut of beef works best?",
+    "Centre-cut beef tenderloin (chateaubriand) is the standard choice. It has an even thickness which helps it cook uniformly."
+   ],
+   [
+    "Can I assemble it the day before?",
+    "Yes. Sear the beef, wrap it in prosciutto and duxelles, and chill up to 24 hours ahead. Wrap in pastry up to 6 hours before baking."
+   ],
+   [
+    "What internal temperature should I aim for?",
+    "Pull it at 52C (125F) for medium-rare. Carryover heat while resting brings it to 55 to 57C."
+   ],
+   [
+    "Why did my pastry tear in the oven?",
+    "If the pastry is wrapped too tight without chilling, steam can tear it. Chill the wrapped roll for 15 minutes before baking so the butter stays cold."
+   ],
+   [
+    "What sides go well with Beef Wellington?",
+    "Crispy roasted potatoes, glazed carrots, steamed green beans, and a red wine jus are the classic pairings."
+   ]
+  ],
+  "notes": [
+   "Use centre-cut fillet (chateaubriand) of even thickness so the ends cook at the same rate as the middle.",
+   "Chestnut mushrooms have richer, earthier flavour than white button mushrooms and release less watery steam.",
+   "Prosciutto crudo acts as a crucial moisture shield. Overlap slices with no gaps so pastry stays completely dry."
+  ],
+  "mistakes": [
+   "Leaving moisture in the mushroom duxelles. It must be cooked down until completely dry and pasty.",
+   "Wrapping warm meat in pastry. The butter in puff pastry melts instantly on contact, ruining layers.",
+   "Slicing right after baking. The meat juices flood out, making the bottom crust instantly soggy."
+  ],
+  "variations": [
+   "Mushroom substitute: add a splash of white truffle oil or minced black garlic to the duxelles for depth.",
+   "Crepe layer: line the prosciutto with a thin herbed savory crepe before adding duxelles for the ultimate crisp bottom protection."
+  ],
+  "storage": "Assemble wrapped in clingfilm and refrigerate up to 24 hours before baking. Once baked, leftovers keep in the fridge for 2 days. Reheat sliced in an oven at 180°C for 10 minutes; avoid the microwave."
+ }
+}

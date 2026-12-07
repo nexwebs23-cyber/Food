@@ -1,0 +1,78 @@
+{
+ "id": "mutton-pulao",
+ "name": "Mutton Yakhni Pulao",
+ "desc": "Fragrant long-grain basmati rice cooked gently in a deeply spiced slow-simmered bone-in mutton broth (yakhni) with caramelized onions and whole spices.",
+ "alt": "Steaming Pakistani Mutton Yakhni Pulao in an earthenware platter with ZaikaWorlds logo",
+ "cat": "desi",
+ "catLabel_en": "Desi Dishes",
+ "servings": "5 people",
+ "diff_en": "Medium",
+ "time": 75,
+ "extra_en": {
+  "faq": [
+   [
+    "What is the secret to making the best Mutton Yakhni Pulao?",
+    "It's following the proper technique and the resting times. Use fresh ingredients, keep everything balanced, and stick to the step-by-step method."
+   ],
+   [
+    "Can I prepare Mutton Yakhni Pulao in advance or freeze leftovers?",
+    "Yes. Leftover Mutton Yakhni Pulao keeps in an airtight container in the fridge for up to 3 to 4 days. Reheat it gently on low heat, or in the oven, to keep its original texture."
+   ],
+   [
+    "Can I make a vegetarian or lighter version of Mutton Yakhni Pulao?",
+    "Yes. You can swap the meat for firm tofu, mushrooms, paneer, or mixed vegetables. Just adjust the cooking times so they don't overcook."
+   ],
+   [
+    "What is the most common mistake to avoid when cooking Mutton Yakhni Pulao?",
+    "Rushing the heat, or skipping the resting. Cooking at the recommended temperature lets the flavours come together properly."
+   ],
+   [
+    "What dishes or sides pair best with Mutton Yakhni Pulao?",
+    "Mutton Yakhni Pulao goes well with traditional regional sides, steamed rice, flatbreads, or fresh salads that set off its rich profile."
+   ],
+   [
+    "How should I reheat Mutton Yakhni Pulao so it does not dry out?",
+    "Reheat it gently over medium-low heat with a small splash of water or broth, covered with a lid to trap the steam and bring back the moisture."
+   ]
+  ],
+  "desc": "Fragrant long-grain basmati rice cooked gently in a deeply spiced slow-simmered bone-in mutton broth (yakhni) with caramelized onions and whole spices.",
+  "intro": "Mutton Yakhni Pulao is the pride of celebration dining across Pakistan and North India. Unlike intensely spiced biryani, a proper pulao gets its delicate yet deep flavour straight from the slow-extracted yakhni broth, infused with fennel seeds, coriander, ginger, garlic, and whole warm spices.",
+  "ing": [
+   "Bone-in mutton (shoulder or leg) 800 g",
+   "Aged basmati rice 3 cups, washed and soaked 30 mins",
+   "Fennel seeds (saunf) 2 tbsp, whole coriander seeds 2 tbsp",
+   "Onions 3 medium, thinly sliced",
+   "Ginger-garlic paste 2 tbsp, sliced ginger 1 tbsp",
+   "Whole spices: 2 bay leaves, 4 green cardamoms, 1 black cardamom, 1 cinnamon stick, 6 cloves",
+   "Plain yoghurt 1/2 cup, whisked",
+   "Ghee or cooking oil 1/2 cup",
+   "Salt to taste, green chillies 4 slit"
+  ],
+  "steps": [
+   "Make the yakhni first. In a deep stockpot, combine the mutton pieces, 7 cups water, fennel seeds, coriander seeds, sliced ginger, garlic cloves, 1 sliced onion, and salt. Bring it to a boil, skim the surface, cover and simmer on low heat for 50-60 minutes until the meat is tender.",
+   "Strain the broth through a fine mesh sieve into a bowl, and discard the whole spice seeds. Keep the tender mutton pieces aside, and hold on to 5 cups of the clear strained yakhni broth.",
+   "In a wide heavy-bottom pot, heat the ghee and fry the remaining sliced onions until golden brown. Take out 1/3 of the onions for garnish.",
+   "Add ginger-garlic paste, whole spices (bay leaf, cardamoms, cinnamon, cloves), and whisked yoghurt into the pot. Sauté for 3 minutes until the oil separates.",
+   "Add the boiled mutton pieces and green chillies. Fry gently for 4 minutes so the meat gets coated in the aromatics.",
+   "Pour in the 5 cups of strained hot yakhni broth and bring it to a rolling boil. Taste and adjust the salt.",
+   "Gently add the drained soaked basmati rice. Cook uncovered on medium-high heat until 85% of the liquid is absorbed and small crater holes appear on the surface.",
+   "Sprinkle the reserved golden fried onions on top. Seal tightly with foil and a heavy lid, then put it on dum over low heat for 15 minutes. Rest 5 minutes before fluffing gently with a fork."
+  ],
+  "tip": "The secret to a royal pulao is tying the fennel and coriander seeds in a cheesecloth bundle (potli), or straining thoroughly so no grit gets into the rice. And never stir the rice aggressively once it's boiling.",
+  "alt": "Steaming Pakistani Mutton Yakhni Pulao in an earthenware platter with ZaikaWorlds logo",
+  "notes": [
+   "Use well-aged long grain basmati rice; soak for a minimum of 30 minutes to ensure grains elongate without snapping.",
+   "Ensure the cooking broth or salted water tastes noticeably salty like sea water before cooking rice, as starch absorbs seasoning deeply.",
+   "Gently fluff rice with a wide flat spatula from the edges inward to prevent breaking steaming grains."
+  ],
+  "mistakes": [
+   "Opening the sealed lid during the dum or steam-rest phase, allowing trapped aromatic heat to vent out.",
+   "Stirring vigorously while rice is boiling or steaming, which crushes tender grains into mush."
+  ],
+  "variations": [
+   "Protein swap: can be adapted with tender chicken, mutton cuts, or seasonal vegetables with adjusted cooking times.",
+   "Mild heat: reduce whole green chillies by half and balance with extra creamy cooling raita on the side."
+  ],
+  "storage": "Cool down within 1 hour and keep refrigerated in a shallow airtight container for up to 3 days. Reheat covered with 2 tbsp water sprinkled over the top in a pan on low heat until steaming hot."
+ }
+}

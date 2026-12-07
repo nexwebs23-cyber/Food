@@ -1,0 +1,73 @@
+{
+ "id": "fudgy-homemade-brownies",
+ "name": "Fudgy Homemade Brownies",
+ "desc": "Dense, intensely chocolatey fudgy brownies with that signature paper-thin crackly top, made with real dark chocolate and cocoa powder.",
+ "alt": "Thick fudgy homemade dark chocolate brownies with crackly glossy tops stacked on parchment",
+ "cat": "desserts",
+ "catLabel_en": "Desserts",
+ "servings": "16",
+ "diff_en": "Easy",
+ "time": 40,
+ "extra_en": {
+  "desc": "Dense, intensely chocolatey fudgy brownies with that signature paper-thin crackly top, made with real dark chocolate and cocoa powder.",
+  "intro": "If you want brownies with a shiny, paper-thin crackly crust and a dense, truffle-like center, skip the boxed mix forever. The secret to that glossy top is dissolving the sugar properly by whisking it into warm melted butter and eggs until the mixture turns pale and ribbony. Combining both melted dark chocolate and Dutch-process cocoa powder gives you double the chocolate depth without making them cakey.",
+  "ing": [
+   "170g unsalted butter",
+   "200g good-quality dark chocolate (60% to 70% cocoa), finely chopped",
+   "250g granulated sugar",
+   "50g packed light brown sugar",
+   "3 large eggs, at room temperature",
+   "2 tsp pure vanilla extract",
+   "95g all-purpose flour",
+   "45g unsweetened Dutch-process cocoa powder",
+   "1/2 tsp fine sea salt",
+   "1/2 tsp instant espresso powder (optional, deepens chocolate flavor)"
+  ],
+  "steps": [
+   "Preheat the oven to 175C (155C fan). Line a 20x20cm (8x8-inch) square metal baking pan with two crossed strips of parchment paper.",
+   "Melt the butter and chopped dark chocolate together in a heatproof bowl over barely simmering water (or in 20-second microwave bursts), stirring until completely smooth. Let cool for 5 minutes.",
+   "In a large bowl, whisk the eggs, granulated sugar, brown sugar, and vanilla extract vigorously for 2 to 3 minutes until pale, thick, and glossy—this creates the crackly top.",
+   "Pour the warm melted chocolate-butter mixture into the egg mixture and fold gently until combined. Sift the flour, cocoa powder, salt, and espresso powder directly over the bowl and fold just until no dry streaks remain.",
+   "Spread the thick batter evenly into the prepared pan. Bake for 24 to 28 minutes until the edges are set and a toothpick inserted near the center comes out with moist fudge crumbs (never completely dry). Cool completely in the pan before slicing cleanly."
+  ],
+  "tip": "Chill the cooled brownie slab in the fridge for 20 minutes and wipe your sharp knife clean between every cut for razor-sharp bakery squares.",
+  "alt": "Thick fudgy homemade dark chocolate brownies with crackly glossy tops stacked on parchment",
+  "faq": [
+   [
+    "How do you get the shiny crackly top on brownies?",
+    "Whisk the room-temperature eggs and granulated sugar together for a full 2 to 3 minutes until pale and thick so the sugar dissolves completely."
+   ],
+   [
+    "Why did my brownies turn out cakey?",
+    "Too much flour, overmixing after adding flour, or baking too long all push brownies toward cake."
+   ],
+   [
+    "Can I use regular natural cocoa powder instead of Dutch-process?",
+    "Yes, regular unsweetened cocoa powder works fine, though Dutch-process gives a darker color and smoother flavor."
+   ],
+   [
+    "Does the espresso powder make them taste like coffee?",
+    "No—1/2 teaspoon is completely undetectable as coffee; it simply amplifies the dark chocolate flavor."
+   ],
+   [
+    "Can I double this recipe?",
+    "Yes, double all ingredients and bake in a 23x33cm (9x13-inch) metal pan for 28 to 34 minutes."
+   ]
+  ],
+  "notes": [
+   "Use a light-colored metal baking pan rather than glass; glass holds heat longer and often overbakes the edges.",
+   "Do not skip the 2-minute whisking of eggs and sugar—that dissolved sugar meringue is what bakes into the shiny crackle crust."
+  ],
+  "mistakes": [
+   "Overbaking until a toothpick comes out completely dry—by then the brownies are dry and cakey.",
+   "Slicing while still hot, which drags the fudgy center into a mess.",
+   "Adding baking powder—true fudgy brownies need zero chemical leaveners."
+  ],
+  "variations": [
+   "Fold 100g of chocolate chunks or toasted walnuts into the batter right before spreading.",
+   "Drop 6 spoonfuls of salted caramel or cream cheese batter on top and swirl with a knife before baking.",
+   "Finish the baked top with a light pinch of flaky sea salt."
+  ],
+  "storage": "Store airtight at room temperature for 4 days, or in the fridge for up to 1 week (chilled fudgy brownies taste like chocolate truffles)."
+ }
+}

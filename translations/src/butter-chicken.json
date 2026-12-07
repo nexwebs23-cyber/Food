@@ -1,0 +1,77 @@
+{
+ "id": "butter-chicken",
+ "name": "Murgh Makhani (Butter Chicken)",
+ "desc": "Tandoori-spiced chicken pieces simmered in a smooth tomato, cashew, and butter sauce with fragrant kasuri methi.",
+ "alt": "Velvety Murgh Makhani Butter Chicken in copper karahi with naan and ZaikaWorlds logo",
+ "cat": "desi",
+ "catLabel_en": "Desi Dishes",
+ "servings": "4 people",
+ "diff_en": "Medium",
+ "time": 50,
+ "extra_en": {
+  "faq": [
+   [
+    "What is the difference between Butter Chicken and Chicken Tikka Masala?",
+    "Butter chicken (Murgh Makhani) has a silky, smooth, mildly sweet tomato sauce with butter and heavy cream. Chicken Tikka Masala has a thicker, chunkier, spicier onion-tomato gravy with bell peppers."
+   ],
+   [
+    "How do I get that ultra-smooth restaurant gravy texture?",
+    "Puree the cooked tomato-cashew-onion gravy in a high-speed blender, then pour it through a fine-mesh sieve straight into the pan. Straining takes out all the seeds and tomato skins."
+   ],
+   [
+    "Can I make butter chicken without cashews?",
+    "Yes. You can swap the cashews for blanched almonds, sunflower seeds, or simply use more heavy cream and a tablespoon of melon seeds (magaz)."
+   ],
+   [
+    "Is tandoori char on the chicken necessary?",
+    "Yes. Broiling or grilling the marinated chicken pieces in an oven or cast-iron skillet until slightly charred gives that signature smoky tandoor depth before they simmer in the gravy."
+   ],
+   [
+    "How do I balance excessive tartness from tomatoes?",
+    "Add 1 to 2 teaspoons of honey, sugar, or jaggery, along with a crushed tablespoon of kasuri methi (dried fenugreek leaves), to balance the acidity of the tomatoes."
+   ],
+   [
+    "Can I freeze butter chicken?",
+    "Butter chicken freezes wonderfully for up to 2 months. Reheat it gently over low heat, whisking in a splash of warm milk or cream to bring back its velvety sheen."
+   ]
+  ],
+  "desc": "Tandoori-spiced chicken pieces simmered in a smooth tomato, cashew, and butter sauce with fragrant kasuri methi.",
+  "intro": "Murgh Makhani originated in Delhi and became popular worldwide. Marinated chicken gets a smoky char under the broiler before simmering in a velvety sauce of strained tomatoes, butter, cashew paste, and crushed fenugreek leaves.",
+  "ing": [
+   "Boneless chicken thighs (cut into bite-sized pieces) 750 g",
+   "Yoghurt 1/2 cup, Kashmiri red chilli powder 2 tbsp, ginger-garlic paste 2 tbsp",
+   "Butter 4 tbsp, heavy cream 1/2 cup",
+   "Ripe tomatoes 6 large, pureed and strained",
+   "Cashew nuts 15, soaked and blended to a smooth paste",
+   "Kasuri methi (dried fenugreek leaves) 1 tbsp, lightly crushed",
+   "Garam masala 1 tsp, honey or sugar 1 tsp",
+   "Salt to taste, oil 2 tbsp"
+  ],
+  "steps": [
+   "Marinate the chicken in yoghurt, 1 tbsp Kashmiri chilli, 1 tbsp ginger-garlic, and salt for at least 30 minutes.",
+   "Sear the chicken in a hot skillet with 2 tbsp oil until nicely charred on all edges, about 8-10 minutes. Set aside.",
+   "In a saucepan, melt 2 tbsp butter. Add the remaining ginger-garlic paste and sauté for 1 minute.",
+   "Pour in the tomato puree and simmer on medium heat for 12-15 minutes until the raw smell disappears and the oil surfaces.",
+   "Whisk in the smooth cashew paste and 1/2 cup water. Simmer 5 minutes until rich and creamy.",
+   "Add the seared chicken pieces, remaining butter, garam masala, and honey. Cook for 6 minutes.",
+   "Stir in the heavy cream and crushed kasuri methi. Simmer on low for 2 minutes, then turn off the heat.",
+   "Serve warm with garlic butter naan or fragrant basmati rice."
+  ],
+  "tip": "Crush dried kasuri methi between your palms before adding it to the simmering sauce to release its aroma.",
+  "alt": "Velvety Murgh Makhani Butter Chicken in copper karahi with naan and ZaikaWorlds logo",
+  "notes": [
+   "Brown onions slowly until evenly hazelnut golden; unevenly charred onions turn curry gravy bitter.",
+   "Bhunai (sautéing the masala until oil separates) is the non-negotiable step that develops true depth and mellows raw spice pungency.",
+   "Use bone-in meat pieces for gravies as marrow and gelatin yield rich, silky body that boneless meat lacks."
+  ],
+  "mistakes": [
+   "Adding cold tap water to simmering curry; always use warm or boiling water to keep cooking temperature steady.",
+   "Over-stirring tender braised meat towards the end, which shreds cooked pieces into the sauce."
+  ],
+  "variations": [
+   "Extra velvety: whisk 2 tbsp heavy cream or cashew paste into the gravy during the final 5 minutes of simmering.",
+   "Adjust spice: slit whole green chillies for fragrant aroma without raising sharp fiery heat."
+  ],
+  "storage": "Curries taste even better the next day as spices infuse into the gravy. Refrigerate airtight for up to 4 days. Reheat slowly in a covered pot over medium-low heat with a splash of hot water."
+ }
+}

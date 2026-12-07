@@ -1,0 +1,889 @@
+{
+ "id": "lahori-fried-chanay",
+ "extra": {
+  "hi": {
+   "intro": "मुर्ग छोले मूलतः लाहौर के रविवार के नाश्ते की धड़कन हैं। छोले बेकिंग सोडा के साथ तब तक पकाए जाते हैं जब तक वे पूरी तरह नरम न हो जाएं, फिर हड्डी वाले चिकन के साथ काली मिर्च की ग्रेवी में पकाए जाते हैं जो मसूर दाल के पेस्ट से स्वाभाविक रूप से गाढ़ी होती है। अगर आपने इसे लाहौर में खाया है, तो आप जानते हैं।",
+   "ing": [
+    "सफेद छोले (काबुली चना) रात भर भिगोए हुए 2 कप",
+    "हड्डी वाले चिकन के टुकड़े 600g",
+    "लाल मसूर दाल पकी और मैश की हुई 0.5 कप",
+    "बेकिंग सोडा 0.5 tsp",
+    "अदरक लहसुन पेस्ट 2 tbsp",
+    "दरदरी कुचली काली मिर्च 1.5 tbsp",
+    "भुना जीरा पाउडर 1 tbsp",
+    "गरम मसाला 1 tsp",
+    "देसी घी या तेल 0.5 कप",
+    "नमक 1.5 tsp"
+   ],
+   "steps": [
+    "भिगोए हुए छोले बेकिंग सोडा और नमक के साथ तब तक उबालें जब तक वे पूरी तरह नरम और क्रीमी न हो जाएं। छान लें, लेकिन पकाने का शोरबा 1 कप बचाकर रखें।",
+    "एक बर्तन में घी गरम करें, अदरक-लहसुन पेस्ट और चिकन डालें। सुनहरा होने तक 8 मिनट भूनें।",
+    "कुचली काली मिर्च, जीरा पाउडर और गरम मसाला डालें। 2 tbsp पानी के साथ 2 मिनट भूनें।",
+    "मैश की हुई मसूर दाल का पेस्ट, उबले छोले और बचाया हुआ छोले का शोरबा डालें। अच्छी तरह मिलाने के लिए हिलाएं।",
+    "उबाल लाएं, ढकें और सबसे धीमी आंच (दम) पर 20 मिनट तक पकाएं, जब तक घी ऊपर न आ जाए और ग्रेवी गाढ़ी और चमकदार न हो जाए।",
+    "कुरकुरी पूरी, रोगनी नान और कटी कच्ची प्याज़ के साथ गरम परोसें।"
+   ],
+   "tip": "आधा कप उबली लाल मसूर दाल को ग्रेवी में मैश करना लाहौरी हलवाइयों का राज़ है। इससे सॉस को वह भरपूर, चिपकने वाला गाढ़ापन मिलता है।",
+   "faq": [
+    [
+     "सबसे अच्छा लाहौरी मुर्ग छोले बनाने का राज़ क्या है?",
+     "यह तकनीक और आराम के समय का बारीकी से पालन करने के बारे में है। ताज़ी सामग्री, सही संतुलन और चरण-दर-चरण विधि। बस यही है।"
+    ],
+    [
+     "क्या मैं लाहौरी मुर्ग छोले पहले से बना सकती हूँ, या बचा हुआ फ्रीज़ कर सकती हूँ?",
+     "हाँ। बचा हुआ एयरटाइट डिब्बे में फ्रिज में 3 से 4 दिन तक रहता है। बनावट सही रखने के लिए धीमी आंच पर या ओवन में हल्के से दोबारा गरम करें।"
+    ],
+    [
+     "क्या मैं लाहौरी मुर्ग छोले का शाकाहारी या हल्का संस्करण बना सकती हूँ?",
+     "हाँ, मांस की जगह सख्त टोफू, मशरूम, पनीर या मिली-जुली सब्ज़ियाँ लें और पकाने का समय समायोजित करें ताकि कुछ ज़्यादा न पके।"
+    ],
+    [
+     "लाहौरी मुर्ग छोले में सबसे आम गलती कौन सी है जिससे बचना चाहिए?",
+     "आंच में जल्दबाजी या आराम का कदम छोड़ना। सुझाए गए तापमान पर पकाएं और स्वादों को ठीक से घुलने दें।"
+    ],
+    [
+     "लाहौरी मुर्ग छोले के साथ क्या अच्छा लगता है?",
+     "यह पारंपरिक क्षेत्रीय साइड्स, उबले चावल, रोटियों या ताज़े सलाद के साथ अच्छा लगता है। पूरी तो क्लासिक है ही।"
+    ],
+    [
+     "लाहौरी मुर्ग छोले को सूखने से बचाकर कैसे दोबारा गरम करूं?",
+     "मध्यम-धीमी आंच पर थोड़ा पानी या शोरबा छिड़क कर हल्के से गरम करें, ढक्कन से ढक कर ताकि भाप नमी वापस लाए।"
+    ]
+   ],
+   "notes": [
+    "दाल को साफ़ पानी के 3 बदलावों में धोएं जब तक बहता पानी साफ़ न हो जाए ताकि सतह की बची धूल हट जाए।",
+    "अंतिम तड़का (गरम घी, जीरा, लहसुन और साबुत लाल मिर्च का छौंक) ही रेस्टोरेंट-स्टाइल स्वाद की पहचान है।",
+    "नमक केवल दाल के नरम होने के बाद डालें, क्योंकि नमक कुछ दालों के पकने का समय बढ़ा सकता है।"
+   ],
+   "mistakes": [
+    "तड़के की छनछनाहट के दौरान लहसुन या साबुत जीरा जला देना; आंच मध्यम-धीमी रखें और खुशबू आते ही तुरंत डालें।",
+    "पकी दाल को बिना ढके छोड़ देना, जिससे सतह पर मोटी चमड़े जैसी परत बन जाती है।"
+   ],
+   "variations": [
+    "ढाबा स्टाइल: एक छोटे स्टील के कटोरे में 1/2 tsp घी के साथ लाल-गरम कोयले का टुकड़ा रखकर कसे ढक्कन के नीचे 3 मिनट धुआं दें।",
+    "खट्टा ट्विस्ट: परोसने से ठीक पहले ताज़े नींबू के रस की कुछ बूंदें या एक चुटकी अमचूर (सूखा आम पाउडर) डालकर खत्म करें।"
+   ],
+   "storage": "दाल ठंड में काफी गाढ़ी हो जाती है। 4 दिन तक फ्रिज में रखें। दोबारा गरम करते समय 3-4 tbsp उबलता पानी मिलाकर पतला करें और नमक समायोजित करें।"
+  },
+  "ru": {
+   "intro": "Murgh Chanay asal mein Lahore ke Sunday breakfast ki dharkan hai. Chanay baking soda ke saath tab tak pakaye jate hain jab tak woh mukammal naram na ho jayen, phir haddi walay chicken ke saath kaali mirch ki gravy mein pakaye jate hain jo masoor daal ke paste se qudrati tor par gaadhi hoti hai. Agar aap ne isay Lahore mein khaya hai, to aap jante hain.",
+   "ing": [
+    "Safed chanay (kabuli chana) raat bhar bhigoye hue 2 cup",
+    "Chicken haddi walay tukray 600g",
+    "Laal masoor daal paki aur mash ki hui 0.5 cup",
+    "Baking soda 0.5 tsp",
+    "Adrak lehsun paste 2 tbsp",
+    "Dardari kuchli kaali mirch 1.5 tbsp",
+    "Bhuna zeera powder 1 tbsp",
+    "Garam masala 1 tsp",
+    "Desi ghee ya oil 0.5 cup",
+    "Namak 1.5 tsp"
+   ],
+   "steps": [
+    "Bhigoye hue chanay baking soda aur namak ke saath tab tak ubalen jab tak woh mukammal naram aur creamy na ho jayen. Chaan len, lekin pakane ka shorba 1 cup bacha kar rakhen.",
+    "Ek bartan mein ghee garam karen, adrak-lehsun paste aur chicken dalen. Sunehra honay tak 8 minute bhoonen.",
+    "Kuchli kaali mirch, zeera powder aur garam masala dalen. 2 tbsp paani ke saath 2 minute bhoonen.",
+    "Mash ki hui masoor daal ka paste, uble chanay aur bachaya hua chanay ka shorba dalen. Achi tarah milane ke liye hilayen.",
+    "Ubaal layen, dhaken aur sab se dheemi aanch (dum) par 20 minute tak pakayen, jab tak ghee upar na aa jaye aur gravy gaadhi aur chamakdar na ho jaye.",
+    "Crispy puri, rogheni naan aur kati kachi pyaaz ke saath garam serve karen."
+   ],
+   "tip": "Aadha cup ubli laal masoor daal ko gravy mein mash karna Lahori halwaiyon ka raaz hai. Is se sauce ko woh bharpoor, chipakne wala gaadhapan milta hai.",
+   "faq": [
+    [
+     "Sab se acha Lahori Murgh Chanay banane ka raaz kya hai?",
+     "Yeh technique aur aaram ke waqt ki bareeki se pabandi karne ke baare mein hai. Taaza ajza, sahi tawazun aur step-by-step tareeqa. Bas yehi hai."
+    ],
+    [
+     "Kya mein Lahori Murgh Chanay pehle se bana sakti hoon, ya bacha hua freeze kar sakti hoon?",
+     "Haan. Bacha hua airtight dabbe mein fridge mein 3 se 4 din tak rehta hai. Banawat sahi rakhne ke liye dheemi aanch par ya oven mein halke se dobara garam karen."
+    ],
+    [
+     "Kya mein Lahori Murgh Chanay ka vegetarian ya halka version bana sakti hoon?",
+     "Haan, gosht ki jagah sakht tofu, mushrooms, paneer ya mili-juli sabziyan len aur pakane ka waqt adjust karen taake kuch zyada na pakay."
+    ],
+    [
+     "Lahori Murgh Chanay mein sab se aam ghalti konsi hai jis se bachna chahiye?",
+     "Aanch mein jaldbaazi ya aaram ka qadam chhorna. Tajweez karda darja-e-hararat par pakayen aur zaiqon ko theek se ghulne den."
+    ],
+    [
+     "Lahori Murgh Chanay ke saath kya acha lagta hai?",
+     "Yeh riwayati ilaqai sides, uble chawal, rotiyon ya taaza salad ke saath acha lagta hai. Puri to classic hai hi."
+    ],
+    [
+     "Lahori Murgh Chanay ko sookhne se bacha kar kaise dobara garam karoon?",
+     "Darmiyani-dheemi aanch par thoda paani ya shorba chhidak kar halke se garam karen, dhakkan se dhak kar taake bhaap nami wapas laye."
+    ]
+   ],
+   "notes": [
+    "Daal ko saaf paani ke 3 tabdeeliyon mein dhoyen jab tak behta paani saaf na ho jaye taake satah ki bachi dhool hat jaye.",
+    "Aakhri tarka (garam ghee, zeera, lehsun aur sabit laal mirch ka chhaunk) hi restaurant-style zaiqe ki pehchan hai.",
+    "Namak sirf daal ke naram honay ke baad dalen, kyunki namak kuch daalon ke pakne ka waqt barha sakta hai."
+   ],
+   "mistakes": [
+    "Tarke ki chhanchanahat ke dauran lehsun ya sabit zeera jala dena; aanch darmiyani-dheemi rakhen aur khushboo aate hi foran dalen.",
+    "Paki daal ko baghair dhakay chhor dena, jis se satah par moti chamray jaisi parat ban jati hai."
+   ],
+   "variations": [
+    "Dhaba style: ek chotay steel ke katoray mein 1/2 tsp ghee ke saath laal-garam koylay ka tukra rakh kar kasay dhakkan ke neeche 3 minute dhuaan den.",
+    "Khatta twist: serve karne se theek pehle taaza lemon juice ki kuch boonden ya ek chutki amchur (sookha aam powder) daal kar khatam karen."
+   ],
+   "storage": "Daal thand mein kafi gaadhi ho jati hai. 4 din tak fridge mein rakhen. Dobara garam karte waqt 3-4 tbsp ubalta paani mila kar patla karen aur namak adjust karen."
+  }
+ },
+ "extra_new": {
+  "es": {
+   "intro": "El Murgh Chanay es básicamente el corazón del desayuno dominical de Lahore. Los garbanzos se cuecen con bicarbonato hasta quedar completamente tiernos, luego se guisan con pollo con hueso en una salsa de pimienta negra que espesa naturalmente con pasta de lentejas masoor. Si lo has probado en Lahore, ya lo sabes.",
+   "ing": [
+    "Garbanzos blancos (kabuli chana) remojados toda la noche 2 tazas",
+    "Trozos de pollo con hueso 600g",
+    "Lentejas rojas masoor cocidas y machacadas 0.5 taza",
+    "Bicarbonato de sodio 0.5 cucharadita",
+    "Pasta de jengibre y ajo 2 cucharadas",
+    "Pimienta negra molida gruesa 1.5 cucharadas",
+    "Comino tostado en polvo 1 cucharada",
+    "Garam masala 1 cucharadita",
+    "Ghee desi o aceite 0.5 taza",
+    "Sal 1.5 cucharadita"
+   ],
+   "steps": [
+    "Hierve los garbanzos remojados con bicarbonato y sal hasta que estén completamente suaves y cremosos. Escurre, pero reserva 1 taza del caldo de cocción.",
+    "Calienta el ghee en una olla, añade la pasta de jengibre y ajo y el pollo. Sofríe 8 minutos, hasta que esté dorado.",
+    "Añade la pimienta negra molida, el comino en polvo y el garam masala. Sofríe con 2 cucharadas de agua durante 2 minutos.",
+    "Añade la pasta de lentejas masoor machacadas, los garbanzos hervidos y el caldo de garbanzos reservado. Remueve bien para combinar.",
+    "Lleva a ebullición, tapa y cocina a fuego muy bajo (dum) durante 20 minutos, hasta que el ghee suba a la superficie y la salsa quede espesa y brillante.",
+    "Sirve caliente con puri crujiente, naan rogheni y cebolla cruda en rodajas."
+   ],
+   "tip": "Machacar media taza de lentejas rojas hervidas en la salsa es el secreto que usan los halwais de Lahore. Le da a la salsa ese cuerpo rico y adherente.",
+   "faq": [
+    [
+     "¿Cuál es el secreto para hacer el mejor Lahori Murgh Chanay?",
+     "Se trata de seguir la técnica y los tiempos de reposo al detalle. Ingredientes frescos, bien equilibrados, y el método paso a paso. Eso es todo."
+    ],
+    [
+     "¿Puedo hacer Lahori Murgh Chanay con anticipación o congelar las sobras?",
+     "Sí. Las sobras se conservan en un recipiente hermético en la nevera hasta 3 o 4 días. Recalienta suavemente a fuego bajo o en el horno para que la textura se mantenga bien."
+    ],
+    [
+     "¿Puedo hacer una versión vegetariana o más ligera de Lahori Murgh Chanay?",
+     "Sí, cambia la carne por tofu firme, champiñones, paneer o verduras mixtas, y ajusta los tiempos de cocción para que nada se pase."
+    ],
+    [
+     "¿Cuál es el error más común que hay que evitar con el Lahori Murgh Chanay?",
+     "Apresurar el fuego u omitir el paso de reposo. Cocina a la temperatura recomendada y deja que los sabores se integren bien."
+    ],
+    [
+     "¿Qué va bien con el Lahori Murgh Chanay?",
+     "Combina bien con acompañamientos regionales tradicionales, arroz al vapor, panes planos o una ensalada fresca. El puri es el clásico, por supuesto."
+    ],
+    [
+     "¿Cómo recaliento el Lahori Murgh Chanay sin que se seque?",
+     "Recalienta suavemente a fuego medio-bajo con un chorrito de agua o caldo, tapado con una tapa para que el vapor devuelva la humedad."
+    ]
+   ],
+   "notes": [
+    "Enjuaga las lentejas en 3 cambios de agua limpia hasta que el agua salga clara para eliminar el polvo superficial residual.",
+    "El tarka final (temperado de ghee caliente, comino, ajo y chiles rojos enteros) define el sabor característico estilo restaurante.",
+    "Sazona con sal solo después de que las lentejas se hayan ablandado, ya que la sal puede alargar los tiempos de cocción de algunas legumbres."
+   ],
+   "mistakes": [
+    "Quemar el ajo o las semillas enteras de comino durante el chisporroteo del tarka; mantén el fuego medio-bajo y vierte inmediatamente cuando desprenda aroma.",
+    "Dejar la dal cocida destapada, lo que forma una piel gruesa y correosa en la superficie."
+   ],
+   "variations": [
+    "Estilo dhaba: ahúma con un trozo de carbón al rojo vivo colocado en un cuenco pequeño de acero con 1/2 cucharadita de ghee durante 3 minutos bajo una tapa ajustada.",
+    "Toque ácido: termina con un chorro de jugo de limón fresco o una pizca de amchur (polvo de mango seco) justo antes de servir."
+   ],
+   "storage": "Las lentejas espesan considerablemente en frío. Refrigera hasta 4 días. Al recalentar, diluye con 3-4 cucharadas de agua hirviendo y ajusta la sal."
+  },
+  "fr": {
+   "intro": "Le Murgh Chanay est en quelque sorte le cœur du petit-déjeuner du dimanche à Lahore. Les pois chiches sont cuits avec du bicarbonate jusqu'à être complètement tendres, puis mijotés avec du poulet avec os dans une sauce au poivre noir qui épaissit naturellement avec de la pâte de lentilles masoor. Si vous l'avez goûté à Lahore, vous savez.",
+   "ing": [
+    "Pois chiches blancs (kabuli chana) trempés toute la nuit 2 tasses",
+    "Morceaux de poulet avec os 600g",
+    "Lentilles rouges masoor cuites et écrasées 0.5 tasse",
+    "Bicarbonate de soude 0.5 c. à café",
+    "Pâte de gingembre et d'ail 2 c. à soupe",
+    "Poivre noir grossièrement concassé 1.5 c. à soupe",
+    "Cumin grillé en poudre 1 c. à soupe",
+    "Garam masala 1 c. à café",
+    "Ghee desi ou huile 0.5 tasse",
+    "Sel 1.5 c. à café"
+   ],
+   "steps": [
+    "Faites bouillir les pois chiches trempés avec le bicarbonate et le sel jusqu'à ce qu'ils soient complètement tendres et crémeux. Égouttez, mais réservez 1 tasse du bouillon de cuisson.",
+    "Faites chauffer le ghee dans une marmite, ajoutez la pâte de gingembre et d'ail et le poulet. Faites revenir 8 minutes, jusqu'à coloration dorée.",
+    "Ajoutez le poivre noir concassé, le cumin en poudre et le garam masala. Faites revenir avec 2 c. à soupe d'eau pendant 2 minutes.",
+    "Ajoutez la pâte de lentilles masoor écrasées, les pois chiches bouillis et le bouillon de pois chiches réservé. Remuez bien pour mélanger.",
+    "Portez à ébullition, couvrez et laissez mijoter à feu très doux (dum) pendant 20 minutes, jusqu'à ce que le ghee remonte à la surface et que la sauce devienne épaisse et brillante.",
+    "Servez chaud avec du puri croustillant, du naan rogheni et des oignons crus émincés."
+   ],
+   "tip": "Écraser une demi-tasse de lentilles rouges bouillies dans la sauce est le secret des halwais de Lahore. Cela donne à la sauce ce corps riche et nappant.",
+   "faq": [
+    [
+     "Quel est le secret pour réussir le meilleur Lahori Murgh Chanay ?",
+     "Il s'agit de suivre la technique et les temps de repos de près. Des ingrédients frais, bien équilibrés, et la méthode étape par étape. C'est tout."
+    ],
+    [
+     "Puis-je préparer le Lahori Murgh Chanay à l'avance ou congeler les restes ?",
+     "Oui. Les restes se conservent dans un récipient hermétique au réfrigérateur jusqu'à 3 à 4 jours. Réchauffez doucement à feu doux ou au four pour que la texture reste bonne."
+    ],
+    [
+     "Puis-je faire une version végétarienne ou plus légère du Lahori Murgh Chanay ?",
+     "Oui, remplacez la viande par du tofu ferme, des champignons, du paneer ou des légumes mélangés, et ajustez les temps de cuisson pour que rien ne soit trop cuit."
+    ],
+    [
+     "Quelle est l'erreur la plus courante à éviter avec le Lahori Murgh Chanay ?",
+     "Précipiter le feu ou sauter l'étape de repos. Cuisez à la température recommandée et laissez les saveurs bien se mélanger."
+    ],
+    [
+     "Qu'est-ce qui va bien avec le Lahori Murgh Chanay ?",
+     "Il se marie bien avec les accompagnements régionaux traditionnels, le riz vapeur, les pains plats ou une salade fraîche. Le puri est le classique, bien sûr."
+    ],
+    [
+     "Comment réchauffer le Lahori Murgh Chanay sans le dessécher ?",
+     "Réchauffez doucement à feu moyen-doux avec un petit filet d'eau ou de bouillon, couvert d'un couvercle pour que la vapeur ramène l'humidité."
+    ]
+   ],
+   "notes": [
+    "Rincez les lentilles dans 3 changements d'eau propre jusqu'à ce que l'eau soit claire pour éliminer la poussière de surface résiduelle.",
+    "Le tarka final (tempérage de ghee chaud, cumin, ail et piments rouges entiers) définit la saveur signature style restaurant.",
+    "Salez uniquement après que les lentilles ont ramolli, car le sel peut allonger les temps de cuisson de certaines légumineuses."
+   ],
+   "mistakes": [
+    "Brûler l'ail ou les graines de cumin entières pendant le grésillement du tarka ; gardez le feu moyen-doux et versez immédiatement dès que ça parfume.",
+    "Laisser le dal cuit à découvert, ce qui forme une peau épaisse et coriace à la surface."
+   ],
+   "variations": [
+    "Style dhaba : fumez avec un morceau de charbon incandescent placé dans un petit bol en acier avec 1/2 c. à café de ghee pendant 3 minutes sous un couvercle bien fermé.",
+    "Touche acidulée : terminez avec un filet de jus de citron frais ou une pincée d'amchur (poudre de mangue séchée) juste avant de servir."
+   ],
+   "storage": "Les lentilles épaississent considérablement au froid. Réfrigérez jusqu'à 4 jours. Au réchauffage, diluez avec 3-4 cuillères à soupe d'eau bouillante et ajustez le sel."
+  },
+  "ar": {
+   "intro": "مورغ تشاناي هو أساساً قلب إفطار الأحد في لاهور. يُطهى الحمص مع صودا الخبز حتى يصبح طرياً تماماً، ثم يُطهى مع دجاج بالعظم في مرق فلفل أسود يتكاثف طبيعياً بمعجون عدس ماسور. إذا تذوقته في لاهور، فأنت تعرف.",
+   "ing": [
+    "حمص أبيض (كابولي تشانا) منقوع طوال الليل 2 كوب",
+    "قطع دجاج بالعظم 600g",
+    "عدس ماسور أحمر مطبوخ ومهروس 0.5 كوب",
+    "صودا الخبز 0.5 ملعقة صغيرة",
+    "معجون الزنجبيل والثوم 2 ملعقة كبيرة",
+    "فلفل أسود مطحون خشناً 1.5 ملعقة كبيرة",
+    "مسحوق الكمون المحمص 1 ملعقة كبيرة",
+    "جارام ماسالا 1 ملعقة صغيرة",
+    "سمن بلدي أو زيت 0.5 كوب",
+    "ملح 1.5 ملعقة صغيرة"
+   ],
+   "steps": [
+    "اغلِ الحمص المنقوع مع صودا الخبز والملح حتى يصبح طرياً تماماً وكريمياً. صفِّه، لكن احتفظ بـ 1 كوب من مرق الطهي.",
+    "سخّن السمن في قدر، أضف معجون الزنجبيل والثوم والدجاج. قلّب لمدة 8 دقائق حتى يصبح ذهبياً.",
+    "أضف الفلفل الأسود المطحون ومسحوق الكمون والجارام ماسالا. قلّب مع 2 ملعقة كبيرة ماء لمدة 2 دقيقة.",
+    "أضف معجون عدس ماسور المهروس والحمص المسلوق ومرق الحمص المحفوظ. حرّك جيداً للخلط.",
+    "اتركه يغلي، غطِّه واتركه على نار هادئة جداً (دم) لمدة 20 دقيقة، حتى يطفو السمن على السطح ويصبح المرق سميكاً ولامعاً.",
+    "قدّمه ساخناً مع بوري مقرمش ونان روغيني وبصل نيء مقطع."
+   ],
+   "tip": "هرس نصف كوب من العدس الأحمر المسلوق في المرق هو السر الذي يستخدمه حلوانيو لاهور. يمنح الصلصة ذلك القوام الغني الملتصق.",
+   "faq": [
+    [
+     "ما سر تحضير أفضل لاهوري مورغ تشاناي؟",
+     "الأمر يتعلق باتباع التقنية وأوقات الراحة عن قرب. مكونات طازجة، متوازنة بشكل صحيح، والطريقة خطوة بخطوة. هذا كل شيء حقاً."
+    ],
+    [
+     "هل يمكنني تحضير لاهوري مورغ تشاناي مسبقاً أو تجميد البقايا؟",
+     "نعم. تبقى البقايا في وعاء محكم في الثلاجة حتى 3 إلى 4 أيام. أعد تسخينها بلطف على نار هادئة أو في الفرن لتبقى القوام صحيحاً."
+    ],
+    [
+     "هل يمكنني عمل نسخة نباتية أو أخف من لاهوري مورغ تشاناي؟",
+     "نعم، استبدل اللحم بالتوفو الصلب أو الفطر أو البانير أو الخضروات المشكلة، واضبط أوقات الطهي حتى لا يُطهى شيء أكثر من اللازم."
+    ],
+    [
+     "ما الخطأ الأكثر شيوعاً الذي يجب تجنبه مع لاهوري مورغ تشاناي؟",
+     "الاستعجال في النار أو تخطي خطوة الراحة. اطبخ على درجة الحرارة الموصى بها ودع النكهات تمتزج بشكل صحيح."
+    ],
+    [
+     "ما الذي يناسب لاهوري مورغ تشاناي؟",
+     "يناسب الأطباق الجانبية الإقليمية التقليدية والأرز المطهو على البخار والخبز المسطح أو سلطة طازجة. البوري هو الكلاسيكي، بالطبع."
+    ],
+    [
+     "كيف أعيد تسخين لاهوري مورغ تشاناي دون تجفيفه؟",
+     "أعد تسخينه بلطف على نار متوسطة منخفضة مع رشفة صغيرة من الماء أو المرق، مغطى بغطاء حتى يعيد البخار الرطوبة."
+    ]
+   ],
+   "notes": [
+    "اشطف العدس في 3 تغييرات من الماء النظيف حتى يصبح الماء صافياً لإزالة غبار السطح المتبقي.",
+    "التاركا النهائية (تتبيل السمن الساخن والكمون والثوم والفلفل الأحمر الكامل) تحدد النكهة المميزة على طريقة المطاعم.",
+    "تبّل بالملح فقط بعد أن يلين العدس، لأن الملح قد يطيل أوقات طهي بعض البقوليات."
+   ],
+   "mistakes": [
+    "حرق الثوم أو بذور الكمون الكاملة أثناء أزيز التاركا؛ أبقِ النار متوسطة منخفضة واسكب فوراً بمجرد أن تفوح الرائحة.",
+    "ترك الدال المطبوخ مكشوفاً، مما يشكل جلداً سميكاً جلدياً على السطح."
+   ],
+   "variations": [
+    "على طريقة دابا: دخّن بقطعة فحم متوهجة توضع في وعاء صغير من الستيل مع 1/2 ملعقة صغيرة سمن لمدة 3 دقائق تحت غطاء محكم.",
+    "لمسة حامضة: اختم بعصرة ليمون طازج أو رشة أمشور (مسحوق مانجو مجفف) قبل التقديم مباشرة."
+   ],
+   "storage": "يتكاثف العدس بشكل كبير في البرد. احفظه في الثلاجة حتى 4 أيام. عند إعادة التسخين، خففه بـ 3-4 ملاعق كبيرة ماء مغلي واضبط الملح."
+  },
+  "pt": {
+   "intro": "O Murgh Chanay é basicamente o coração do pequeno-almoço de domingo de Lahore. O grão-de-bico é cozido com bicarbonato até ficar completamente tenro, depois estufado com frango com osso num molho de pimenta-preta que engrossa naturalmente com pasta de lentilhas masoor. Se já o provou em Lahore, sabe.",
+   "ing": [
+    "Grão-de-bico branco (kabuli chana) de molho durante a noite 2 chávenas",
+    "Pedaços de frango com osso 600g",
+    "Lentilhas vermelhas masoor cozidas e amassadas 0.5 chávena",
+    "Bicarbonato de sódio 0.5 colher de chá",
+    "Pasta de gengibre e alho 2 colheres de sopa",
+    "Pimenta-preta moída grossa 1.5 colher de sopa",
+    "Cominho torrado em pó 1 colher de sopa",
+    "Garam masala 1 colher de chá",
+    "Ghee desi ou óleo 0.5 chávena",
+    "Sal 1.5 colher de chá"
+   ],
+   "steps": [
+    "Ferva o grão-de-bico de molho com bicarbonato e sal até ficar completamente macio e cremoso. Escorra, mas reserve 1 chávena do caldo de cozedura.",
+    "Aqueça o ghee numa panela, junte a pasta de gengibre e alho e o frango. Refogue por 8 minutos, até dourar.",
+    "Junte a pimenta-preta moída, o cominho em pó e o garam masala. Refogue com 2 colheres de sopa de água por 2 minutos.",
+    "Junte a pasta de lentilhas masoor amassadas, o grão-de-bico fervido e o caldo reservado. Mexa bem para combinar.",
+    "Deixe ferver, tape e cozinhe em lume muito baixo (dum) por 20 minutos, até o ghee subir à superfície e o molho ficar espesso e brilhante.",
+    "Sirva quente com puri crocante, naan rogheni e cebola crua fatiada."
+   ],
+   "tip": "Amassar meia chávena de lentilhas vermelhas fervidas no molho é o segredo que os halwais de Lahore usam. Dá ao molho aquele corpo rico e aderente.",
+   "faq": [
+    [
+     "Qual é o segredo para fazer o melhor Lahori Murgh Chanay?",
+     "Trata-se de seguir a técnica e os tempos de descanso de perto. Ingredientes frescos, devidamente equilibrados, e o método passo a passo. É realmente só isso."
+    ],
+    [
+     "Posso fazer Lahori Murgh Chanay com antecedência ou congelar as sobras?",
+     "Sim. As sobras duram num recipiente hermético no frigorífico até 3 a 4 dias. Reaqueça suavemente em lume baixo ou no forno para a textura se manter certa."
+    ],
+    [
+     "Posso fazer uma versão vegetariana ou mais leve de Lahori Murgh Chanay?",
+     "Sim, troque a carne por tofu firme, cogumelos, paneer ou legumes mistos, e ajuste os tempos de cozedura para nada cozinhar demais."
+    ],
+    [
+     "Qual é o erro mais comum a evitar com Lahori Murgh Chanay?",
+     "Apressar o lume ou saltar o passo de descanso. Cozinhe à temperatura recomendada e deixe os sabores se integrarem bem."
+    ],
+    [
+     "O que combina bem com Lahori Murgh Chanay?",
+     "Combina bem com acompanhamentos regionais tradicionais, arroz no vapor, pães achatados ou uma salada fresca. O puri é o clássico, claro."
+    ],
+    [
+     "Como reaqueço Lahori Murgh Chanay sem ressecar?",
+     "Reaqueça suavemente em lume médio-baixo com um fio de água ou caldo, tapado com uma tampa para o vapor devolver a umidade."
+    ]
+   ],
+   "notes": [
+    "Enxague as lentilhas em 3 trocas de água limpa até a água sair clara para remover a poeira superficial residual.",
+    "O tarka final (temperado de ghee quente, cominho, alho e malaguetas vermelhas inteiras) define o sabor característico estilo restaurante.",
+    "Tempere com sal só depois de as lentilhas amolecerem, pois o sal pode prolongar os tempos de cozedura de certas leguminosas."
+   ],
+   "mistakes": [
+    "Queimar o alho ou as sementes inteiras de cominho durante o chiar do tarka; mantenha o lume médio-baixo e despeje imediatamente quando perfumar.",
+    "Deixar o dal cozido destapado, o que forma uma pele espessa e coriácea na superfície."
+   ],
+   "variations": [
+    "Estilo dhaba: defume com um pedaço de carvão incandescente colocado numa tigela pequena de aço com 1/2 colher de chá de ghee por 3 minutos sob uma tampa apertada.",
+    "Toque ácido: finalize com um esguicho de sumo de limão fresco ou uma pitada de amchur (pó de manga seca) mesmo antes de servir."
+   ],
+   "storage": "As lentilhas engrossam consideravelmente no frio. Refrigere até 4 dias. Ao reaquecer, dilua com 3-4 colheres de sopa de água a ferver e ajuste o sal."
+  },
+  "rus": {
+   "intro": "Мург Чанай — это, по сути, сердце воскресного завтрака в Лахоре. Нут варят с содой, пока он не станет полностью мягким, затем тушат с курицей на кости в соусе из чёрного перца, который естественно густеет от пасты из чечевицы масур. Если вы пробовали это в Лахоре, вы знаете.",
+   "ing": [
+    "Белый нут (кабули чана), замоченный на ночь, 2 стакана",
+    "Куски курицы на кости 600g",
+    "Красная чечевица масур, сваренная и размятая, 0.5 стакана",
+    "Пищевая сода 0.5 ч. л.",
+    "Имбирно-чесночная паста 2 ст. л.",
+    "Крупно молотый чёрный перец 1.5 ст. л.",
+    "Молотый жареный тмин 1 ст. л.",
+    "Гарам масала 1 ч. л.",
+    "Топлёное масло деси или масло 0.5 стакана",
+    "Соль 1.5 ч. л."
+   ],
+   "steps": [
+    "Отварите замоченный нут с содой и солью, пока он не станет полностью мягким и кремовым. Слейте воду, но сохраните 1 стакан бульона от варки.",
+    "Нагрейте гхи в кастрюле, добавьте имбирно-чесночную пасту и курицу. Обжаривайте 8 минут до золотистого цвета.",
+    "Добавьте молотый чёрный перец, тмин и гарам масалу. Обжаривайте с 2 ст. л. воды 2 минуты.",
+    "Добавьте пасту из размятой чечевицы масур, отваренный нут и сохранённый бульон из-под нута. Хорошо перемешайте.",
+    "Доведите до кипения, накройте и тушите на самом слабом огне (дум) 20 минут, пока гхи не всплывёт на поверхность, а соус не станет густым и глянцевым.",
+    "Подавайте горячим с хрустящим пури, нааном рогени и нарезанным сырым луком."
+   ],
+   "tip": "Разминание половины стакана отваренной красной чечевицы в соусе — секрет, который используют лахорские халваи. Это даёт соусу то богатое, обволакивающее тело.",
+   "faq": [
+    [
+     "В чём секрет лучшего Лахори Мург Чанай?",
+     "В том, чтобы внимательно следовать технике и времени отдыха. Свежие ингредиенты, правильно сбалансированные, и пошаговый метод. Вот и всё."
+    ],
+    [
+     "Можно ли приготовить Лахори Мург Чанай заранее или заморозить остатки?",
+     "Да. Остатки хранятся в герметичном контейнере в холодильнике до 3–4 дней. Разогревайте мягко на слабом огне или в духовке, чтобы текстура осталась правильной."
+    ],
+    [
+     "Можно ли сделать вегетарианскую или более лёгкую версию Лахори Мург Чанай?",
+     "Да, замените мясо плотным тофу, грибами, паниром или смешанными овощами и скорректируйте время готовки, чтобы ничего не переварилось."
+    ],
+    [
+     "Какая самая частая ошибка с Лахори Мург Чанай?",
+     "Спешить с огнём или пропускать этап отдыха. Готовьте при рекомендованной температуре и дайте вкусам правильно соединиться."
+    ],
+    [
+     "Что хорошо сочетается с Лахори Мург Чанай?",
+     "Он хорошо сочетается с традиционными региональными гарнирами, рисом на пару, лепёшками или свежим салатом. Пури — классика, конечно."
+    ],
+    [
+     "Как разогреть Лахори Мург Чанай, чтобы он не пересох?",
+     "Разогревайте мягко на средне-слабом огне с небольшим количеством воды или бульона, накрыв крышкой, чтобы пар вернул влагу."
+    ]
+   ],
+   "notes": [
+    "Промывайте чечевицу в 3 сменах чистой воды, пока вода не станет прозрачной, чтобы удалить остаточную поверхностную пыль.",
+    "Финальная тарка (приправа из горячего гхи, тмина, чеснока и целых красных перцев чили) определяет фирменный вкус в ресторанном стиле.",
+    "Солите только после того, как чечевица размягчится, так как соль может удлинить время готовки некоторых бобовых."
+   ],
+   "mistakes": [
+    "Сжигать чеснок или целые семена тмина во время шипения тарка; держите огонь средне-слабым и вливайте сразу, как только появится аромат.",
+    "Оставлять сваренный дал непокрытым, отчего на поверхности образуется толстая кожистая плёнка."
+   ],
+   "variations": [
+    "В стиле дхаба: подымите кусочком раскалённого угля, помещённым в маленькую стальную миску с 1/2 ч. л. гхи, в течение 3 минут под плотной крышкой.",
+    "Кислый акцент: в конце добавьте выжатый свежий лимонный сок или щепотку амчура (сухого мангового порошка) прямо перед подачей."
+   ],
+   "storage": "Чечевица сильно густеет на холоде. Храните в холодильнике до 4 дней. При разогреве разбавьте 3-4 столовыми ложками кипятка и скорректируйте соль."
+  },
+  "zh": {
+   "intro": "Murgh Chanay 基本上是拉合尔周日早餐的心脏。鹰嘴豆加小苏打煮至完全软烂，然后与带骨鸡肉在黑胡椒酱汁中炖煮，酱汁靠 masoor 扁豆泥自然变稠。如果你 在拉合尔吃过，你就懂了。",
+   "ing": [
+    "白鹰嘴豆（kabuli chana）浸泡过夜 2 杯",
+    "带骨鸡肉块 600g",
+    "煮熟压碎的红 masoor 扁豆 0.5 杯",
+    "小苏打 0.5 茶匙",
+    "姜蒜泥 2 汤匙",
+    "粗磨黑胡椒 1.5 汤匙",
+    "烤孜然粉 1 汤匙",
+    "garam masala 综合香料 1 茶匙",
+    "desi ghee 酥油或油 0.5 杯",
+    "盐 1.5 茶匙"
+   ],
+   "steps": [
+    "将泡好的鹰嘴豆加小苏打和盐煮至完全软烂绵密。沥干，但保留 1 杯煮豆汤。",
+    "在锅中加热酥油，加入姜蒜泥和鸡肉。翻炒 8 分钟至金黄。",
+    "加入粗磨黑胡椒、孜然粉和 garam masala。加 2 汤匙水翻炒 2 分钟。",
+    "加入压碎的 masoor 扁豆泥、煮好的鹰嘴豆和保留的鹰嘴豆汤。搅拌均匀。",
+    "煮沸，盖上盖，用最低火（dum）炖 20 分钟，直到酥油浮到表面，酱汁变浓稠有光泽。",
+    "趁热与酥脆的 puri、rogheni naan 和生洋葱片一起上桌。"
+   ],
+   "tip": "把半杯煮熟的红扁豆压入酱汁是拉合尔 halwai 们的秘诀。它让酱汁有那种浓郁、附着的质感。",
+   "faq": [
+    [
+     "做出最佳 Lahori Murgh Chanay 的秘诀是什么？",
+     "在于仔细遵循技巧和静置时间。新鲜食材、恰当平衡和分步方法。就是这样。"
+    ],
+    [
+     "我可以提前做 Lahori Murgh Chanay 或冷冻剩菜吗？",
+     "可以。剩菜在密封容器中冷藏可保存 3 到 4 天。用小火或烤箱轻轻加热，让口感保持恰当。"
+    ],
+    [
+     "我可以做素食或更清淡版的 Lahori Murgh Chanay 吗？",
+     "可以，用老豆腐、蘑菇、paneer 奶酪或混合蔬菜代替肉，并调整烹饪时间以免煮过头。"
+    ],
+    [
+     "做 Lahori Murgh Chanay 最常见的错误是什么？",
+     "火太急或跳过静置步骤。按推荐温度烹饪，让风味恰当融合。"
+    ],
+    [
+     "什么与 Lahori Murgh Chanay 最搭？",
+     "它与传统地方配菜、蒸米饭、扁面包或新鲜沙拉很搭。Puri 当然是经典搭配。"
+    ],
+    [
+     "如何加热 Lahori Murgh Chanay 而不让它变干？",
+     "用中小火加少许水或高汤轻轻加热，盖上盖子让蒸汽带回水分。"
+    ]
+   ],
+   "notes": [
+    "用 3 次清水冲洗扁豆，直到水变清，以去除残留的表面灰尘。",
+    "最后的 tarka（热酥油、孜然、大蒜和整根红辣椒的调味油）定义了标志性的餐厅风味。",
+    "等扁豆变软后再加盐，因为盐会延长某些豆类的烹饪时间。"
+   ],
+   "mistakes": [
+    "在 tarka 滋滋作响时烧焦大蒜或整粒孜然；保持中小火，一有香气立即倒入。",
+    "煮好的 dal 不盖盖放置，表面会形成一层厚厚的皮革状皮。"
+   ],
+   "variations": [
+    "Dhaba 风格：将一块烧红的木炭放在小钢碗中加 1/2 茶匙酥油，在紧盖下熏 3 分钟。",
+    "酸味变化：上桌前挤入新鲜柠檬汁或一小撮 amchur（干芒果粉）收尾。"
+   ],
+   "storage": "扁豆在冷藏时会明显变稠。冷藏可保存 4 天。加热时加 3-4 汤匙开水稀释并调整盐。"
+  },
+  "ja": {
+   "intro": "ムルグ・チャナイは、基本的にラホールの日曜の朝食の心臓部です。ひよこ豆を重曹と一緒に完全に柔らかくなるまで煮てから、骨付き鶏肉と黒こしょうのグレイビーで煮込みます。グレイビーはマスール豆のペーストで自然にとろみがつきます。ラホールで食べたことがあれば分かります。",
+   "ing": [
+    "白ひよこ豆（カブリ・チャナ）一晩浸水 2カップ",
+    "骨付き鶏肉 600g",
+    "煮てつぶした赤マスール豆 0.5カップ",
+    "重曹 小さじ0.5",
+    "生姜・にんにくペースト 大さじ2",
+    "粗く砕いた黒こしょう 大さじ1.5",
+    "炒ったクミンパウダー 大さじ1",
+    "ガラムマサラ 小さじ1",
+    "デシ・ギーまたは油 0.5カップ",
+    "塩 小さじ1.5"
+   ],
+   "steps": [
+    "浸水したひよこ豆を重曹と塩で完全に柔らかくクリーミーになるまで煮ます。水を切りますが、煮汁 1カップを取っておきます。",
+    "鍋でギーを熱し、生姜・にんにくペーストと鶏肉を加えます。黄金色になるまで 8分炒めます。",
+    "砕いた黒こしょう、クミンパウダー、ガラムマサラを加えます。水 大さじ2で 2分炒めます。",
+    "つぶしたマスール豆ペースト、ゆでたひよこ豆、取っておいたひよこ豆の煮汁を加えます。よく混ぜ合わせます。",
+    "沸騰させ、蓋をして最弱火（ダム）で 20分煮込み、ギーが表面に浮き、グレイビーが濃厚でつややかになるまで煮ます。",
+    "カリカリのプリ、ロゲニ・ナン、生玉ねぎのスライスと一緒に熱々で出します。"
+   ],
+   "tip": "ゆでた赤レンズ豆を半カップグレイビーにつぶし入れるのが、ラホールのハルワイたちが使う秘密です。ソースに濃厚で絡みつくコクを与えます。",
+   "faq": [
+    [
+     "最高のラホール風ムルグ・チャナイを作る秘密は何ですか？",
+     "技術と休ませる時間をしっかり守ることです。新鮮な材料、適切なバランス、手順通りの方法。それだけです。"
+    ],
+    [
+     "ラホール風ムルグ・チャナイを前もって作ったり、残りを冷凍したりできますか？",
+     "はい。残りは密閉容器で冷蔵庫に3〜4日保存できます。食感を保つため、弱火かオーブンで優しく温め直してください。"
+    ],
+    [
+     "ラホール風ムルグ・チャナイのベジタリアン版や軽い版を作れますか？",
+     "はい、肉を固い豆腐、きのこ、パニール、ミックス野菜に替え、煮すぎないよう調理時間を調整してください。"
+    ],
+    [
+     "ラホール風ムルグ・チャナイで避けるべき最も一般的な間違いは何ですか？",
+     "火を急いだり休ませる工程を省いたりすることです。推奨温度で調理し、味をきちんとまとめてください。"
+    ],
+    [
+     "ラホール風ムルグ・チャナイに合うものは何ですか？",
+     "伝統的な地方の付け合わせ、蒸しご飯、フラットブレッド、新鮮なサラダとよく合います。もちろんプリが定番です。"
+    ],
+    [
+     "ラホール風ムルグ・チャナイを乾燥させずに温め直すにはどうすればいいですか？",
+     "中弱火で水かスープを少し加えて優しく温め、蓋をして蒸気で水分を戻します。"
+    ]
+   ],
+   "notes": [
+    "レンズ豆をきれいな水で 3回すすぎ、水が澄むまで洗って表面の残りのほこりを取り除きます。",
+    "最後のタルカ（熱いギー、クミン、にんにく、丸ごとの赤唐辛子のテンパリング）がレストラン風の特徴的な味を決めます。",
+    "塩はレンズ豆が柔らかくなってから加えてください。塩は一部の豆類の調理時間を長くすることがあります。"
+   ],
+   "mistakes": [
+    "タルカの音がする間ににんにくやクミンシードを焦がすこと。火を中弱火に保ち、香りが出たらすぐ注いでください。",
+    "煮たダルを蓋をせずに置いておくこと。表面に厚い革のような膜ができます。"
+   ],
+   "variations": [
+    "ダバ風：小さなステンレスの器にギー小さじ1/2と一緒に真っ赤な炭を入れ、しっかりした蓋の下で 3分燻します。",
+    "酸味のアクセント：出す直前に新鮮なレモン汁を絞るか、アムチュール（乾燥マンゴーパウダー）をひとつまみ加えて仕上げます。"
+   ],
+   "storage": "レンズ豆は冷やすとかなり濃くなります。冷蔵で最大 4日保存できます。温め直すときは沸騰したお湯 大さじ3-4で薄め、塩を調整してください。"
+  },
+  "de": {
+   "intro": "Murgh Chanay ist im Grunde das Herz des Sonntagsfrühstücks in Lahore. Kichererbsen werden mit Natron gekocht, bis sie völlig zart sind, dann mit Hähnchen am Knochen in einer schwarzen Pfeffersauce geschmort, die mit Masoor-Linsenpaste natürlich eindickt. Wer es in Lahore gegessen hat, weiß Bescheid.",
+   "ing": [
+    "Weiße Kichererbsen (Kabuli Chana), über Nacht eingeweicht, 2 Tassen",
+    "Hähnchenstücke mit Knochen 600g",
+    "Rote Masoor-Linsen, gekocht und zerdrückt, 0.5 Tasse",
+    "Natron 0.5 TL",
+    "Ingwer-Knoblauch-Paste 2 EL",
+    "Grob gemahlener schwarzer Pfeffer 1.5 EL",
+    "Geröstetes Kreuzkümmelpulver 1 EL",
+    "Garam Masala 1 TL",
+    "Desi Ghee oder Öl 0.5 Tasse",
+    "Salz 1.5 TL"
+   ],
+   "steps": [
+    "Die eingeweichten Kichererbsen mit Natron und Salz kochen, bis sie völlig weich und cremig sind. Abgießen, aber 1 Tasse der Kochbrühe aufheben.",
+    "Ghee in einem Topf erhitzen, Ingwer-Knoblauch-Paste und Hähnchen hinzufügen. 8 Minuten anbraten, bis es goldbraun ist.",
+    "Gemahlenen schwarzen Pfeffer, Kreuzkümmelpulver und Garam Masala hinzufügen. Mit 2 EL Wasser 2 Minuten anbraten.",
+    "Die zerdrückte Masoor-Linsenpaste, die gekochten Kichererbsen und die aufgehobene Kichererbsenbrühe hinzufügen. Gut umrühren.",
+    "Zum Kochen bringen, abdecken und bei niedrigster Hitze (Dum) 20 Minuten köcheln lassen, bis das Ghee an die Oberfläche steigt und die Sauce dick und glänzend wird.",
+    "Heiß mit knusprigem Puri, Rogheni Naan und geschnittenen rohen Zwiebeln servieren."
+   ],
+   "tip": "Eine halbe Tasse gekochte rote Linsen in die Sauce zu zerdrücken ist das Geheimnis der Lahorer Halwais. Es gibt der Sauce diesen reichen, haftenden Körper.",
+   "faq": [
+    [
+     "Was ist das Geheimnis für das beste Lahori Murgh Chanay?",
+     "Es geht darum, die Technik und die Ruhezeiten genau einzuhalten. Frische Zutaten, richtig ausgewogen, und die Schritt-für-Schritt-Methode. Das ist wirklich alles."
+    ],
+    [
+     "Kann ich Lahori Murgh Chanay im Voraus zubereiten oder Reste einfrieren?",
+     "Ja. Reste halten sich in einem luftdichten Behälter im Kühlschrank bis zu 3 bis 4 Tage. Sanft bei niedriger Hitze oder im Ofen aufwärmen, damit die Textur stimmt."
+    ],
+    [
+     "Kann ich eine vegetarische oder leichtere Version von Lahori Murgh Chanay machen?",
+     "Ja, ersetzen Sie das Fleisch durch festen Tofu, Pilze, Paneer oder gemischtes Gemüse und passen Sie die Garzeiten an, damit nichts verkocht."
+    ],
+    [
+     "Was ist der häufigste Fehler bei Lahori Murgh Chanay?",
+     "Die Hitze zu überstürzen oder den Ruheschritt zu überspringen. Kochen Sie bei der empfohlenen Temperatur und lassen Sie die Aromen richtig zusammenkommen."
+    ],
+    [
+     "Was passt gut zu Lahori Murgh Chanay?",
+     "Es passt gut zu traditionellen regionalen Beilagen, gedämpftem Reis, Fladenbroten oder einem frischen Salat. Puri ist natürlich der Klassiker."
+    ],
+    [
+     "Wie wärme ich Lahori Murgh Chanay auf, ohne dass es austrocknet?",
+     "Sanft bei mittlerer bis niedriger Hitze mit einem kleinen Spritzer Wasser oder Brühe aufwärmen, mit einem Deckel abgedeckt, damit der Dampf die Feuchtigkeit zurückbringt."
+    ]
+   ],
+   "notes": [
+    "Linsen in 3 Wechseln sauberen Wassers spülen, bis das Wasser klar abläuft, um restlichen Oberflächenstaub zu entfernen.",
+    "Das abschließende Tarka (Temperieren von heißem Ghee, Kreuzkümmel, Knoblauch und ganzen roten Chilis) definiert den charakteristischen Restaurantgeschmack.",
+    "Erst salzen, nachdem die Linsen weich geworden sind, da Salz die Garzeiten mancher Hülsenfrüchte verlängern kann."
+   ],
+   "mistakes": [
+    "Knoblauch oder ganze Kreuzkümmelsamen während des Tarka-Zischens verbrennen; Hitze mittel-niedrig halten und sofort gießen, sobald es duftet.",
+    "Gekochten Dal unbedeckt stehen lassen, wodurch sich eine dicke, lederartige Haut auf der Oberfläche bildet."
+   ],
+   "variations": [
+    "Dhaba-Stil: Mit einem rotglühenden Kohlestück in einer kleinen Stahlschale mit 1/2 TL Ghee 3 Minuten unter festem Deckel räuchern.",
+    "Säuerliche Note: Mit einem Spritzer frischem Zitronensaft oder einer Prise Amchur (getrocknetes Mangopulver) kurz vor dem Servieren abschließen."
+   ],
+   "storage": "Linsen dicken in der Kälte erheblich ein. Bis zu 4 Tage kühlen. Beim Aufwärmen mit 3-4 EL kochendem Wasser verdünnen und Salz anpassen."
+  },
+  "tr": {
+   "intro": "Murgh Chanay, aslında Lahor'un Pazar kahvaltısının kalbidir. Nohutlar karbonatla tamamen yumuşayana kadar pişirilir, sonra kemikli tavukla, masoor mercimeği ezmesiyle doğal olarak koyulaşan karabiber sosunda pişirilir. Lahor'da yediyseniz bilirsiniz.",
+   "ing": [
+    "Gece boyunca ıslatılmış beyaz nohut (kabuli chana) 2 su bardağı",
+    "Kemikli tavuk parçaları 600g",
+    "Pişmiş ve ezilmiş kırmızı masoor mercimeği 0.5 su bardağı",
+    "Karbonat 0.5 çay kaşığı",
+    "Zencefil sarımsak ezmesi 2 yemek kaşığı",
+    "İri öğütülmüş karabiber 1.5 yemek kaşığı",
+    "Kavrulmuş kimyon tozu 1 yemek kaşığı",
+    "Garam masala 1 çay kaşığı",
+    "Desi ghee veya yağ 0.5 su bardağı",
+    "Tuz 1.5 çay kaşığı"
+   ],
+   "steps": [
+    "Islatılmış nohutları karbonat ve tuzla tamamen yumuşak ve kremsi olana kadar haşlayın. Süzün ama pişirme suyundan 1 su bardağı ayırın.",
+    "Bir tencerede ghee'yi ısıtın, zencefil-sarımsak ezmesini ve tavuğu ekleyin. Altın rengi olana kadar 8 dakika kavurun.",
+    "Öğütülmüş karabiberi, kimyon tozunu ve garam masalayı ekleyin. 2 yemek kaşığı suyla 2 dakika kavurun.",
+    "Ezilmiş masoor mercimeği ezmesini, haşlanmış nohutları ve ayrılmış nohut suyunu ekleyin. Birleştirmek için iyice karıştırın.",
+    "Kaynatın, kapatın ve en kısık ateşte (dum) 20 dakika, ghee yüzeye çıkıp sos koyu ve parlak olana kadar pişirin.",
+    "Çıtır puri, rogheni naan ve dilimlenmiş çiğ soğanla sıcak servis edin."
+   ],
+   "tip": "Yarım su bardağı haşlanmış kırmızı mercimeği sosa ezmek, Lahorlu halwai'lerin kullandığı sırdır. Sosa o zengin, yapışkan gövdeyi verir.",
+   "faq": [
+    [
+     "En iyi Lahori Murgh Chanay'yi yapmanın sırrı nedir?",
+     "Tekniği ve dinlendirme sürelerini yakından takip etmekle ilgilidir. Taze malzemeler, düzgün dengelenmiş ve adım adım yöntem. Gerçekten hepsi bu."
+    ],
+    [
+     "Lahori Murgh Chanay'yi önceden yapabilir veya artıkları dondurabilir miyim?",
+     "Evet. Artıklar hava geçirmez kapta buzdolabında 3 ila 4 gün dayanır. Dokunun doğru kalması için kısık ateşte veya fırında nazikçe ısıtın."
+    ],
+    [
+     "Lahori Murgh Chanay'nin vejetaryen veya daha hafif bir versiyonunu yapabilir miyim?",
+     "Evet, eti sert tofu, mantar, paneer veya karışık sebzelerle değiştirin ve hiçbir şeyin fazla pişmemesi için pişirme sürelerini ayarlayın."
+    ],
+    [
+     "Lahori Murgh Chanay'de kaçınılması gereken en yaygın hata nedir?",
+     "Ateşi aceleye getirmek veya dinlendirme adımını atlamak. Önerilen sıcaklıkta pişirin ve lezzetlerin düzgünce birleşmesini sağlayın."
+    ],
+    [
+     "Lahori Murgh Chanay'ye ne iyi gider?",
+     "Geleneksel bölgesel garnitürler, buharda pişmiş pirinç, yassı ekmekler veya taze salata ile güzel gider. Puri elbette klasiktir."
+    ],
+    [
+     "Lahori Murgh Chanay'yi kurumadan nasıl ısıtırım?",
+     "Orta-kısık ateşte az miktarda su veya et suyuyla nazikçe ısıtın, buharın nemi geri getirmesi için kapakla örtün."
+    ]
+   ],
+   "notes": [
+    "Mercimekleri, akan su berraklaşana kadar 3 kez temiz suyla durulayın; böylece yüzeydeki artık toz gider.",
+    "Son tarka (sıcak ghee, kimyon, sarımsak ve bütün kırmızı biberlerin temperlenmesi) imza niteliğindeki restoran tarzı lezzeti tanımlar.",
+    "Tuzu yalnızca mercimekler yumuşadıktan sonra ekleyin, çünkü tuz bazı bakliyatların pişirme sürelerini uzatabilir."
+   ],
+   "mistakes": [
+    "Tarka cızırtısı sırasında sarımsağı veya bütün kimyon tohumlarını yakmak; ateşi orta-kısık tutun ve kokusu çıkar çıkmaz hemen dökün.",
+    "Pişmiş dal'ı üstü açık bırakmak; yüzeyde kalın, derimsi bir tabaka oluşturur."
+   ],
+   "variations": [
+    "Dhaba tarzı: Küçük bir çelik kasede 1/2 çay kaşığı ghee ile kor halindeki bir kömür parçasıyla sıkı kapak altında 3 dakika tütsüleyin.",
+    "Ekşi dokunuş: Servis etmeden hemen önce taze limon suyu sıkarak veya bir tutam amchur (kuru mango tozu) ile bitirin."
+   ],
+   "storage": "Mercimekler soğukta epey koyulaşır. 4 güne kadar buzdolabında saklayın. Isıtırken 3-4 yemek kaşığı kaynar suyla inceltin ve tuzu ayarlayın."
+  },
+  "bn": {
+   "intro": "মুরগ ছোলা মূলত লাহোরের রবিবারের নাস্তার হৃদস্পন্দন। ছোলা বেকিং সোডা দিয়ে সম্পূর্ণ নরম হওয়া পর্যন্ত রান্না করা হয়, তারপর হাড়সহ মুরগির সঙ্গে গোলমরিচের ঝোলে রান্না হয় যা মসুর ডালের পেস্টে স্বাভাবিকভাবে ঘন হয়। লাহোরে খেয়ে থাকলে আপনি জানেন।",
+   "ing": [
+    "সাদা ছোলা (কাবুলি চানা) সারারাত ভিজিয়ে রাখা 2 কাপ",
+    "হাড়সহ মুরগির টুকরো 600g",
+    "রান্না করে মাখা লাল মসুর ডাল 0.5 কাপ",
+    "বেকিং সোডা 0.5 চা চামচ",
+    "আদা রসুন বাটা 2 টেবিল চামচ",
+    "মোটা করে গুঁড়ো গোলমরিচ 1.5 টেবিল চামচ",
+    "ভাজা জিরা গুঁড়ো 1 টেবিল চামচ",
+    "গরম মশলা 1 চা চামচ",
+    "দেশি ঘি বা তেল 0.5 কাপ",
+    "লবণ 1.5 চা চামচ"
+   ],
+   "steps": [
+    "ভেজানো ছোলা বেকিং সোডা ও লবণ দিয়ে সম্পূর্ণ নরম ও ক্রিমি হওয়া পর্যন্ত সেদ্ধ করুন। পানি ঝরিয়ে নিন, তবে রান্নার ঝোল 1 কাপ রেখে দিন।",
+    "একটি পাত্রে ঘি গরম করুন, আদা-রসুন বাটা ও মুরগি দিন। সোনালি হওয়া পর্যন্ত 8 মিনিট ভাজুন।",
+    "গুঁড়ো গোলমরিচ, জিরা গুঁড়ো ও গরম মশলা দিন। 2 টেবিল চামচ পানি দিয়ে 2 মিনিট ভাজুন।",
+    "মাখা মসুর ডালের পেস্ট, সেদ্ধ ছোলা ও রাখা ছোলার ঝোল দিন। ভালো করে মেশাতে নাড়ুন।",
+    "ফুটিয়ে ঢেকে সবচেয়ে কম আঁচে (দম) 20 মিনিট রান্না করুন, ঘি উপরে উঠে ঝোল ঘন ও চকচকে হওয়া পর্যন্ত।",
+    "মচমচে পুরি, রোগেনি নান ও কাটা কাঁচা পেঁয়াজের সঙ্গে গরম পরিবেশন করুন।"
+   ],
+   "tip": "আধা কাপ সেদ্ধ লাল মসুর ডাল ঝোলে মেখে দেওয়া লাহোরি হালওয়াইদের গোপন রহস্য। এটি সসকে সেই সমৃদ্ধ, লেগে থাকা ঘনত্ব দেয়।",
+   "faq": [
+    [
+     "সেরা লাহোরি মুরগ ছোলা বানানোর রহস্য কী?",
+     "এটি কৌশল ও বিশ্রামের সময় ঘনিষ্ঠভাবে মেনে চলার বিষয়। তাজা উপকরণ, সঠিকভাবে ভারসাম্যপূর্ণ, এবং ধাপে ধাপে পদ্ধতি। আসলেই এটাই।"
+    ],
+    [
+     "লাহোরি মুরগ ছোলা আগে থেকে বানাতে বা বাকিটা ফ্রিজ করতে পারি?",
+     "হ্যাঁ। বাকিটা বায়ুরোধী পাত্রে ফ্রিজে 3 থেকে 4 দিন থাকে। গঠন ঠিক রাখতে কম আঁচে বা ওভেনে আলতো করে আবার গরম করুন।"
+    ],
+    [
+     "লাহোরি মুরগ ছোলার নিরামিষ বা হালকা সংস্করণ বানাতে পারি?",
+     "হ্যাঁ, মাংসের বদলে শক্ত টোফু, মাশরুম, পনির বা মিশ্র সবজি নিন এবং রান্নার সময় ঠিক করুন যাতে কিছু বেশি সেদ্ধ না হয়।"
+    ],
+    [
+     "লাহোরি মুরগ ছোলায় সবচেয়ে সাধারণ ভুল কোনটি যা এড়ানো উচিত?",
+     "আঁচে তাড়াহুড়ো করা বা বিশ্রামের ধাপ বাদ দেওয়া। প্রস্তাবিত তাপমাত্রায় রান্না করুন ও স্বাদ ঠিকমতো মিশতে দিন।"
+    ],
+    [
+     "লাহোরি মুরগ ছোলার সঙ্গে কী ভালো যায়?",
+     "এটি ঐতিহ্যবাহী আঞ্চলিক সাইড, সাদা ভাত, রুটি বা তাজা সালাদের সঙ্গে ভালো যায়। পুরি অবশ্যই ক্লাসিক।"
+    ],
+    [
+     "লাহোরি মুরগ ছোলা শুকিয়ে না যাওয়ার জন্য কীভাবে আবার গরম করব?",
+     "মাঝারি-কম আঁচে অল্প পানি বা ঝোল ছিটিয়ে আলতো করে গরম করুন, ঢাকনা দিয়ে ঢেকে যাতে ভাপ আর্দ্রতা ফিরিয়ে আনে।"
+    ]
+   ],
+   "notes": [
+    "ডাল পরিষ্কার পানির 3 বার বদলে ধুয়ে নিন যতক্ষণ না পানি পরিষ্কার হয়, যাতে পৃষ্ঠের অবশিষ্ট ধুলো দূর হয়।",
+    "শেষের তড়কা (গরম ঘি, জিরা, রসুন ও গোটা লাল মরিচের ফোড়ন) রেস্তোরাঁ-স্টাইল স্বাদের পরিচয় নির্ধারণ করে।",
+    "ডাল নরম হওয়ার পরই লবণ দিন, কারণ লবণ কিছু ডালের রান্নার সময় বাড়িয়ে দিতে পারে।"
+   ],
+   "mistakes": [
+    "তড়কার ছ্যাঁকছ্যাঁক শব্দের সময় রসুন বা গোটা জিরা পুড়িয়ে ফেলা; আঁচ মাঝারি-কম রাখুন ও সুগন্ধ এলেই সঙ্গে সঙ্গে ঢালুন।",
+    "রান্না করা ডাল ঢাকনা ছাড়া রেখে দেওয়া, এতে পৃষ্ঠে মোটা চামড়ার মতো স্তর তৈরি হয়।"
+   ],
+   "variations": [
+    "ধাবা স্টাইল: ছোট স্টিলের বাটিতে 1/2 চা চামচ ঘি সহ লাল-গরম কয়লার টুকরো রেখে শক্ত ঢাকনার নিচে 3 মিনিট ধোঁয়া দিন।",
+    "টক মোড়: পরিবেশনের ঠিক আগে তাজা লেবুর রসের ছিটে বা এক চিমটি আমচুর (শুকনো আমের গুঁড়ো) দিয়ে শেষ করুন।"
+   ],
+   "storage": "ডাল ঠান্ডায় অনেকটা ঘন হয়ে যায়। 4 দিন পর্যন্ত ফ্রিজে রাখুন। আবার গরম করার সময় 3-4 টেবিল চামচ ফুটন্ত পানি মিশিয়ে পাতলা করুন ও লবণ ঠিক করুন।"
+  }
+ },
+ "lang_new": {
+  "es": [
+   "Lahori Murgh Chanay",
+   "Famoso desayuno callejero de Lahore: garbanzos que se deshacen de suaves y pollo cocidos en una salsa muy especiada de pimienta negra, comino y lentejas.",
+   "Garbanzos suaves especiados y pollo guisados con salsa de pimienta negra con el logo de ZaikaWorlds"
+  ],
+  "fr": [
+   "Lahori Murgh Chanay",
+   "Célèbre petit-déjeuner de rue de Lahore : pois chiches fondants et poulet cuits dans une sauce très épicée au poivre noir, cumin et lentilles.",
+   "Pois chiches tendres épicés et poulet mijotés dans une sauce au poivre noir avec le logo ZaikaWorlds"
+  ],
+  "ar": [
+   "لاهوري مورغ تشاناي",
+   "إفطار شارع لاهور الشهير: حمص طري يذوب ودجاج مطهو في مرق متبل بقوة بالفلفل الأسود والكمون والعدس.",
+   "حمص طري متبل ودجاج مطهو بمرق الفلفل الأسود مع شعار ZaikaWorlds"
+  ],
+  "pt": [
+   "Lahori Murgh Chanay",
+   "Famoso pequeno-almoço de rua de Lahore: grão-de-bico que se desfaz de macio e frango cozidos num molho muito temperado de pimenta-preta, cominho e lentilhas.",
+   "Grão-de-bico macio temperado e frango estufados com molho de pimenta-preta com o logotipo ZaikaWorlds"
+  ],
+  "rus": [
+   "Лахори Мург Чанай",
+   "Знаменитый уличный завтрак Лахора: тающий во рту мягкий нут и курица, приготовленные в сильно приправленном соусе из чёрного перца, тмина и чечевицы.",
+   "Мягкий пряный нут и курица, тушённые в соусе из чёрного перца, с логотипом ZaikaWorlds"
+  ],
+  "zh": [
+   "拉合尔鸡肉鹰嘴豆 (Lahori Murgh Chanay)",
+   "著名的拉合尔街头早餐：入口即化的软鹰嘴豆和鸡肉，烹制于重香料的黑胡椒、孜然和扁豆酱汁中。",
+   "用黑胡椒酱汁炖煮的软香鹰嘴豆和鸡肉，带 ZaikaWorlds 标志"
+  ],
+  "ja": [
+   "ラホール風ムルグ・チャナイ",
+   "有名なラホールの屋台朝食：とろけるほど柔らかいひよこ豆と鶏肉を、黒こしょう、クミン、レンズ豆の濃いスパイスグレイビーで煮込んだ一品。",
+   "黒こしょうグレイビーで煮込んだ柔らかいスパイスひよこ豆と鶏肉、ZaikaWorldsロゴ付き"
+  ],
+  "de": [
+   "Lahori Murgh Chanay",
+   "Berühmtes Lahore-Straßenfrühstück: schmelzend weiche Kichererbsen und Hähnchen, gekocht in einer stark gewürzten Sauce aus schwarzem Pfeffer, Kreuzkümmel und Linsen.",
+   "Weiche gewürzte Kichererbsen und Hähnchen, geschmort in schwarzer Pfeffersauce, mit ZaikaWorlds-Logo"
+  ],
+  "tr": [
+   "Lahori Murgh Chanay",
+   "Ünlü Lahor sokak kahvaltısı: ağızda eriyen yumuşak nohut ve tavuk, yoğun baharatlı karabiber, kimyon ve mercimek sosunda pişirilmiş.",
+   "Karabiber sosuyla pişirilmiş yumuşak baharatlı nohut ve tavuk, ZaikaWorlds logolu"
+  ],
+  "bn": [
+   "লাহোরি মুরগ ছোলা",
+   "বিখ্যাত লাহোরের স্ট্রিট-ফুড নাস্তা: গলে যাওয়ার মতো নরম ছোলা ও মুরগি, ঘন মশলাদার গোলমরিচ, জিরা ও ডালের ঝোলে রান্না করা।",
+   "গোলমরিচের ঝোল দিয়ে রান্না করা নরম মশলাদার ছোলা ও মুরগি, ZaikaWorlds লোগোসহ"
+  ]
+ },
+ "lang_data": {
+  "hi": {
+   "name": "लाहौरी मुर्ग छोले",
+   "catLabel": "नाश्ता",
+   "diff": "मध्यम",
+   "servings": "5 लोगों के लिए",
+   "desc": "प्रसिद्ध लाहौर स्ट्रीट-फूड नाश्ता: पिघलने जैसे नरम छोले और चिकन, भारी मसालेदार काली मिर्च, जीरा और दाल की ग्रेवी में पके हुए।",
+   "intro": "मुर्ग छोले मूलतः लाहौर के रविवार के नाश्ते की धड़कन हैं। छोले बेकिंग सोडा के साथ तब तक पकाए जाते हैं जब तक वे पूरी तरह नरम न हो जाएं, फिर हड्डी वाले चिकन के साथ काली मिर्च की ग्रेवी में पकाए जाते हैं जो मसूर दाल के पेस्ट से स्वाभाविक रूप से गाढ़ी होती है। अगर आपने इसे लाहौर में खाया है, तो आप जानते हैं।",
+   "ing": [
+    "सफेद छोले (काबुली चना) रात भर भिगोए हुए 2 कप",
+    "हड्डी वाले चिकन के टुकड़े 600g",
+    "लाल मसूर दाल पकी और मैश की हुई 0.5 कप",
+    "बेकिंग सोडा 0.5 tsp",
+    "अदरक लहसुन पेस्ट 2 tbsp",
+    "दरदरी कुचली काली मिर्च 1.5 tbsp",
+    "भुना जीरा पाउडर 1 tbsp",
+    "गरम मसाला 1 tsp",
+    "देसी घी या तेल 0.5 कप",
+    "नमक 1.5 tsp"
+   ],
+   "steps": [
+    "भिगोए हुए छोले बेकिंग सोडा और नमक के साथ तब तक उबालें जब तक वे पूरी तरह नरम और क्रीमी न हो जाएं। छान लें, लेकिन पकाने का शोरबा 1 कप बचाकर रखें।",
+    "एक बर्तन में घी गरम करें, अदरक-लहसुन पेस्ट और चिकन डालें। सुनहरा होने तक 8 मिनट भूनें।",
+    "कुचली काली मिर्च, जीरा पाउडर और गरम मसाला डालें। 2 tbsp पानी के साथ 2 मिनट भूनें।",
+    "मैश की हुई मसूर दाल का पेस्ट, उबले छोले और बचाया हुआ छोले का शोरबा डालें। अच्छी तरह मिलाने के लिए हिलाएं।",
+    "उबाल लाएं, ढकें और सबसे धीमी आंच (दम) पर 20 मिनट तक पकाएं, जब तक घी ऊपर न आ जाए और ग्रेवी गाढ़ी और चमकदार न हो जाए।",
+    "कुरकुरी पूरी, रोगनी नान और कटी कच्ची प्याज़ के साथ गरम परोसें।"
+   ],
+   "tip": "आधा कप उबली लाल मसूर दाल को ग्रेवी में मैश करना लाहौरी हलवाइयों का राज़ है। इससे सॉस को वह भरपूर, चिपकने वाला गाढ़ापन मिलता है।",
+   "alt": "काली मिर्च की ग्रेवी के साथ पकाए नरम मसालेदार छोले और चिकन, ZaikaWorlds लोगो के साथ"
+  },
+  "ru": {
+   "name": "Lahori Murgh Chanay",
+   "catLabel": "Breakfast",
+   "diff": "Darmiyana",
+   "servings": "5 log",
+   "desc": "Mashhoor Lahore street-food breakfast: pighalne jaisay naram chanay aur chicken, bhaari masaledar kaali mirch, zeera aur daal ki gravy mein pakay hue.",
+   "intro": "Murgh Chanay asal mein Lahore ke Sunday breakfast ki dharkan hai. Chanay baking soda ke saath tab tak pakaye jate hain jab tak woh mukammal naram na ho jayen, phir haddi walay chicken ke saath kaali mirch ki gravy mein pakaye jate hain jo masoor daal ke paste se qudrati tor par gaadhi hoti hai. Agar aap ne isay Lahore mein khaya hai, to aap jante hain.",
+   "ing": [
+    "Safed chanay (kabuli chana) raat bhar bhigoye hue 2 cup",
+    "Chicken haddi walay tukray 600g",
+    "Laal masoor daal paki aur mash ki hui 0.5 cup",
+    "Baking soda 0.5 tsp",
+    "Adrak lehsun paste 2 tbsp",
+    "Dardari kuchli kaali mirch 1.5 tbsp",
+    "Bhuna zeera powder 1 tbsp",
+    "Garam masala 1 tsp",
+    "Desi ghee ya oil 0.5 cup",
+    "Namak 1.5 tsp"
+   ],
+   "steps": [
+    "Bhigoye hue chanay baking soda aur namak ke saath tab tak ubalen jab tak woh mukammal naram aur creamy na ho jayen. Chaan len, lekin pakane ka shorba 1 cup bacha kar rakhen.",
+    "Ek bartan mein ghee garam karen, adrak-lehsun paste aur chicken dalen. Sunehra honay tak 8 minute bhoonen.",
+    "Kuchli kaali mirch, zeera powder aur garam masala dalen. 2 tbsp paani ke saath 2 minute bhoonen.",
+    "Mash ki hui masoor daal ka paste, uble chanay aur bachaya hua chanay ka shorba dalen. Achi tarah milane ke liye hilayen.",
+    "Ubaal layen, dhaken aur sab se dheemi aanch (dum) par 20 minute tak pakayen, jab tak ghee upar na aa jaye aur gravy gaadhi aur chamakdar na ho jaye.",
+    "Crispy puri, rogheni naan aur kati kachi pyaaz ke saath garam serve karen."
+   ],
+   "tip": "Aadha cup ubli laal masoor daal ko gravy mein mash karna Lahori halwaiyon ka raaz hai. Is se sauce ko woh bharpoor, chipakne wala gaadhapan milta hai.",
+   "alt": "Kaali mirch ki gravy ke saath pakaye naram masaledar chanay aur chicken, ZaikaWorlds logo ke saath"
+  }
+ }
+}

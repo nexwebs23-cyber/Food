@@ -1,0 +1,889 @@
+{
+ "id": "classic-gingerbread-cookies",
+ "extra": {
+  "hi": {
+   "intro": "ताज़ा जिंजरब्रेड कुकीज़ की ट्रे से ज़्यादा छुट्टियों की बेकिंग की खुशबू किसी चीज़ से नहीं आती। डार्क गुड़, पिसा अदरक, दालचीनी और एक चुटकी लौंग उन्हें गहरी गर्माहट और रंग देते हैं। वे आसानी से बेलती हैं, ओवन में अपने कटआउट आकार बनाए रखती हैं, और बीच में अच्छी तरह नरम रहती हैं। पूरी तरह ठंडा होने पर ऊपर साधारण रॉयल आइसिंग पाइप करें।",
+   "ing": [
+    "मैदा 3.5 कप (440g), बेकिंग सोडा 1 tsp, बारीक नमक 0.5 tsp",
+    "पिसा अदरक 1 tbsp, पिसी दालचीनी 2 tsp, पिसी लौंग 0.5 tsp, पिसा जायफल 0.5 tsp",
+    "नमक रहित मक्खन नरम किया हुआ 0.75 कप (170g)",
+    "डार्क ब्राउन शुगर दबाकर भरी 0.75 कप (150g)",
+    "बड़ा अंडा कमरे के तापमान पर 1",
+    "डार्क गुड़ (या ब्लैक ट्रिकल) 0.5 कप (160g)",
+    "शुद्ध वनीला एक्सट्रैक्ट 1 tsp",
+    "रॉयल आइसिंग: पिसी चीनी 2 कप, मेरिंग्यू पाउडर 1.5 tbsp, गुनगुना पानी 3 से 4 tbsp"
+   ],
+   "steps": [
+    "एक बड़े कटोरे में मैदा, बेकिंग सोडा, नमक, पिसा अदरक, दालचीनी, लौंग और जायफल एक साथ फेंटें; अलग रख दें।",
+    "स्टैंड मिक्सर में नरम मक्खन और ब्राउन शुगर को मध्यम गति पर 2 मिनट तक हल्का और फूला होने तक फेंटें।",
+    "अंडा, डार्क गुड़ और वनीला एक्सट्रैक्ट पूरी तरह चिकना और मिला होने तक फेंटें।",
+    "सूखा मैदे का मिश्रण धीरे-धीरे धीमी गति पर डालें, बस तब तक मिलाएँ जब तक नरम, एकजुट आटा न बन जाए।",
+    "आटे को 2 डिस्क में बाँटें, प्लास्टिक रैप में कसकर लपेटें, और फ्रिज में कम से कम 3 घंटे (या रात भर) सख्त होने तक ठंडा करें।",
+    "ओवन को 350°F (175°C) पर पहले से गर्म करें और 2 बड़ी बेकिंग शीट पर पार्चमेंट पेपर लगाएँ।",
+    "ठंडे आटे को हल्के मैदे वाली सतह पर 1/4-इंच मोटाई तक बेलें; कुकी कटर से जिंजरब्रेड मैन, स्नोफ्लेक और छुट्टियों के आकार काटें।",
+    "8 से 10 मिनट तक बेक करें जब तक किनारे हल्के से सेट न हो जाएँ; पैन पर 5 मिनट ठंडा करें, फिर रॉयल आइसिंग से पाइप करने से पहले पूरी तरह ठंडा होने के लिए वायर रैक पर रखें।"
+   ],
+   "faq": [
+    [
+     "मेरी जिंजरब्रेड कुकीज़ ओवन में फैलकर आकार क्यों खो बैठीं?",
+     "आटा बेक करने से पहले बहुत गर्म था। कटे आटे के आकारों को गर्म ओवन में डालने से ठीक पहले हमेशा फ्रिज में 10 मिनट ठंडा करें।"
+    ],
+    [
+     "क्या मैं जिंजरब्रेड कुकी का आटा पहले से बना सकता हूँ?",
+     "हाँ! कच्चा जिंजरब्रेड आटा कसकर लपेटकर 5 दिनों तक फ्रिज में, या 2 महीने तक फ्रीज़र में रखा जा सकता है। बेलने से पहले रात भर फ्रिज में पिघलाएँ।"
+    ],
+    [
+     "मैं कुरकुरी की जगह नरम और चबाने वाली जिंजरब्रेड कैसे बनाऊँ?",
+     "आटे को थोड़ा मोटा बेलें (1/4-इंच से 1/3-इंच) और कुकीज़ को 8-मिनट के निशान पर ओवन से निकालें जब किनारे बस सेट हुए हों।"
+    ],
+    [
+     "सजी हुई जिंजरब्रेड कुकीज़ कितने समय तक ताज़ा रहती हैं?",
+     "कमरे के तापमान पर हवा-बंद टिन में रखी सजी हुई जिंजरब्रेड कुकीज़ 3 हफ्तों तक बहुत ताज़ा, खुशबूदार और कुरकुरी रहती हैं।"
+    ],
+    [
+     "क्या मैं सजी हुई जिंजरब्रेड कुकीज़ फ्रीज़ कर सकता हूँ?",
+     "हाँ। पूरी तरह सूखी कुकीज़ को हवा-बंद फ्रीज़र डिब्बे में पार्चमेंट पेपर की शीटों के बीच परत करके 3 महीने तक फ्रीज़ करें।"
+    ],
+    [
+     "विस्तृत कुकी सजावट के लिए सबसे अच्छी आइसिंग कौन सी है?",
+     "पिसी चीनी और मेरिंग्यू पाउडर से बनी रॉयल आइसिंग आदर्श है क्योंकि यह साफ पाइप होती है और सख्त, न फैलने वाली मैट फिनिश में सूखती है।"
+    ]
+   ],
+   "notes": [
+    "क्लासिक हॉलिडे जिंजरब्रेड कुकीज़ में असली गाढ़ेपन के लिए फुल-फैट डेयरी और ताज़े साबुत मसाले इस्तेमाल करें।",
+    "मीठा ध्यान से नापें; गर्म मिश्रणों को कमरे के तापमान से थोड़ा गर्म चखें क्योंकि ठंडा होने पर मिठास कम लगती है।",
+    "दूध के ठोस या चीनी के सिरप को जलने से रोकने के लिए भारी तले वाले बर्तन इस्तेमाल करें।"
+   ],
+   "mistakes": [
+    "तेज़ आँच पर जल्दी पकाना; क्लासिक हॉलिडे जिंजरब्रेड कुकीज़ को हल्का उबाल चाहिए ताकि चीनी बिना जले साफ घुले।",
+    "काटने या परोसने से पहले कम ठंडा करना, जिससे मिठाइयाँ कुरकुरापन या सेट संरचना खो देती हैं।"
+   ],
+   "variations": [
+    "इलायची और केसर बूस्ट: कुचले केसर के धागे 2 tbsp गुनगुने दूध में भिगोकर अंत में मिलाएँ।",
+    "मेवे का विकल्प: स्वाद के अनुसार बादाम या पिस्ता की जगह भुने काजू या कटे अखरोट इस्तेमाल करें।"
+   ],
+   "storage": "फ्रिज में हवा-बंद डिब्बे में 4 दिनों तक रखें। ठंडा परोसें या खाने से पहले हल्के से कमरे के तापमान पर लाएँ।",
+   "tip": "बेक करने से ठीक पहले कटे आटे के आकारों को फ्रिज में 10 मिनट ठंडा करें। ठंडा मक्खन कुकीज़ को ओवन में फैलने से रोकता है ताकि आपके आकार साफ और तेज़ रहें।"
+  },
+  "ru": {
+   "intro": "Taza gingerbread cookies ki tray se zyada chhuttiyon ki baking ki khushbu kisi cheez se nahi aati. Dark gur, pisa adrak, dalchini aur ek chutki laung unhen gehri garmahat aur rang dete hain. Woh asani se belti hain, oven mein apne cutout shape barqarar rakhti hain, aur beech mein achi tarah naram rehti hain. Poori tarah thanda honay par upar saada royal icing pipe karen.",
+   "ing": [
+    "Maida 3.5 cup (440g), baking soda 1 tsp, bareek namak 0.5 tsp",
+    "Pisa adrak 1 tbsp, pisi dalchini 2 tsp, pisi laung 0.5 tsp, pisa jaifal 0.5 tsp",
+    "Namak ke baghair makhan naram kiya hua 0.75 cup (170g)",
+    "Dark brown sugar daba kar bhari 0.75 cup (150g)",
+    "Bara anda kamray ke darja hararat par 1",
+    "Dark gur (ya black treacle) 0.5 cup (160g)",
+    "Khalis vanilla extract 1 tsp",
+    "Royal Icing: pisi cheeni 2 cup, meringue powder 1.5 tbsp, gunguna pani 3 se 4 tbsp"
+   ],
+   "steps": [
+    "Ek baray katoray mein maida, baking soda, namak, pisa adrak, dalchini, laung aur jaifal ek saath phenten; alag rakh den.",
+    "Stand mixer mein naram makhan aur brown sugar ko darmiyani speed par 2 minute tak halka aur phoola honay tak phenten.",
+    "Anda, dark gur aur vanilla extract poori tarah chikna aur mila honay tak phenten.",
+    "Sookha maiday ka mixture aahista aahista halki speed par dalen, bas tab tak milayen jab tak naram, ekjut aata na ban jaye.",
+    "Aatay ko 2 disc mein baanten, plastic wrap mein kas kar lapaiten, aur fridge mein kam se kam 3 ghantay (ya raat bhar) sakht honay tak thanda karen.",
+    "Oven ko 350°F (175°C) par pehle se garam karen aur 2 bari baking sheets par parchment paper lagayen.",
+    "Thanday aatay ko halke maiday wali satah par 1/4-inch motai tak belen; cookie cutters se gingerbread men, snowflakes aur chhuttiyon ke shapes kaaten.",
+    "8 se 10 minute tak bake karen jab tak kinaray halke se set na ho jayen; pans par 5 minute thanda karen, phir royal icing se pipe karne se pehle poori tarah thanda honay ke liye wire rack par rakhen."
+   ],
+   "faq": [
+    [
+     "Meri gingerbread cookies oven mein phail kar shape kyun kho baithin?",
+     "Aata bake karne se pehle bohat garam tha. Katay aatay ke shapes ko garam oven mein dalne se theek pehle hamesha fridge mein 10 minute thanda karen."
+    ],
+    [
+     "Kya mein gingerbread cookie ka aata pehle se bana sakta hun?",
+     "Han! Kacha gingerbread aata kas kar lapait kar 5 din tak fridge mein, ya 2 mahinay tak freezer mein rakha ja sakta hai. Belne se pehle raat bhar fridge mein pighlayen."
+    ],
+    [
+     "Mein kurkuri ki jagah naram aur chabanay wali gingerbread kaise banaun?",
+     "Aatay ko thora mota belen (1/4-inch se 1/3-inch) aur cookies ko 8-minute ke nishan par oven se nikal len jab kinaray bas set hue hon."
+    ],
+    [
+     "Saji hui gingerbread cookies kitne waqt tak taza rehti hain?",
+     "Kamray ke darja hararat par hawa-band tin mein rakhi saji hui gingerbread cookies 3 hafton tak bohat taza, khushbudar aur kurkuri rehti hain."
+    ],
+    [
+     "Kya mein saji hui gingerbread cookies freeze kar sakta hun?",
+     "Han. Poori tarah sookhi cookies ko hawa-band freezer dibbay mein parchment paper ki sheets ke beech teh karke 3 mahinay tak freeze karen."
+    ],
+    [
+     "Tafseeli cookie sajawat ke liye sab se achi icing konsi hai?",
+     "Pisi cheeni aur meringue powder se bani royal icing munasib hai kyunke yeh saaf pipe hoti hai aur sakht, na phailne wali matte finish mein sookhti hai."
+    ]
+   ],
+   "notes": [
+    "Classic Holiday Gingerbread Cookies mein asli garhepan ke liye full-fat dairy aur taza sabut masalay istemal karen.",
+    "Meetha dhyan se naapen; garam mixtures ko kamray ke darja hararat se thora garam chakhen kyunke thanda honay par mithas kam lagti hai.",
+    "Doodh ke thos ya cheeni ke syrup ko jalne se rokne ke liye bhari talay walay bartan istemal karen."
+   ],
+   "mistakes": [
+    "Taiz aanch par jaldi pakana; Classic Holiday Gingerbread Cookies ko halka ubal chahiye takay cheeni baghair jalay saaf ghulay.",
+    "Kaaten ya parosne se pehle kam thanda karna, jisse meethay kurkurapan ya set structure kho dete hain."
+   ],
+   "variations": [
+    "Elaichi aur kesar boost: kuchlay kesar ke dhagay 2 tbsp gungunay doodh mein bhigo kar aakhir mein milayen.",
+    "Meway ka badal: zaiqay ke mutabiq badam ya pista ki jagah bhunay kaju ya katay akhrot istemal karen."
+   ],
+   "storage": "Fridge mein hawa-band dibbay mein 4 din tak rakhen. Thanda parosen ya khane se pehle halke se kamray ke darja hararat par layen.",
+   "tip": "Bake karne se theek pehle katay aatay ke shapes ko fridge mein 10 minute thanda karen. Thanda makhan cookies ko oven mein phailne se rokta hai takay aap ke shapes saaf aur taiz rahen."
+  }
+ },
+ "extra_new": {
+  "es": {
+   "intro": "Nada huele más a repostería festiva que una bandeja recién hecha de galletas de jengibre. La melaza oscura, el jengibre molido, la canela y una pizca de clavo les dan un rico calor y color. Se extienden suavemente, mantienen sus formas recortadas en el horno y quedan muy blandas en el centro. Aplica glaseado real sencillo por encima una vez que estén completamente frías.",
+   "ing": [
+    "Harina común 3.5 tazas (440g), bicarbonato 1 tsp, sal fina 0.5 tsp",
+    "Jengibre molido 1 tbsp, canela molida 2 tsp, clavo molido 0.5 tsp, nuez moscada molida 0.5 tsp",
+    "Mantequilla sin sal ablandada 0.75 taza (170g)",
+    "Azúcar moreno oscuro compactado 0.75 taza (150g)",
+    "Huevo grande a temperatura ambiente 1",
+    "Melaza oscura (o melaza negra) 0.5 taza (160g)",
+    "Extracto puro de vainilla 1 tsp",
+    "Glaseado real: azúcar glas 2 tazas, polvo de merengue 1.5 tbsp, agua tibia 3 a 4 tbsp"
+   ],
+   "steps": [
+    "En un bol grande, bate la harina, el bicarbonato, la sal, el jengibre molido, la canela, el clavo y la nuez moscada; reserva.",
+    "En una batidora de pie, bate la mantequilla ablandada y el azúcar moreno a velocidad media durante 2 minutos hasta que estén claros y esponjosos.",
+    "Bate el huevo, la melaza oscura y el extracto de vainilla hasta que quede completamente suave y emulsionado.",
+    "Añade gradualmente la mezcla seca de harina a velocidad baja, mezclando solo hasta que se forme una masa suave y cohesiva.",
+    "Divide la masa en 2 discos, envuelve bien en film transparente y enfría en la nevera al menos 3 horas (o toda la noche) hasta que esté firme.",
+    "Precalienta el horno a 350°F (175°C) y forra 2 bandejas grandes con papel pergamino.",
+    "Extiende la masa fría sobre una superficie ligeramente enharinada hasta 1/4 de pulgada de grosor; corta hombres de jengibre, copos de nieve y formas festivas con cortadores de galletas.",
+    "Hornea de 8 a 10 minutos hasta que los bordes estén ligeramente firmes; enfría en las bandejas 5 minutos y luego pasa a una rejilla para enfriar por completo antes de aplicar el glaseado real."
+   ],
+   "faq": [
+    [
+     "¿Por qué mis galletas de jengibre se extendieron y perdieron su forma en el horno?",
+     "La masa estaba demasiado caliente antes de hornear. Enfría siempre las formas cortadas en la nevera 10 minutos justo antes de meterlas en el horno caliente."
+    ],
+    [
+     "¿Puedo hacer la masa de galletas de jengibre con antelación?",
+     "¡Sí! La masa cruda de jengibre puede envolverse bien y guardarse en la nevera hasta 5 días, o congelarse hasta 2 meses. Descongela en la nevera toda la noche antes de extender."
+    ],
+    [
+     "¿Cómo hago jengibre suave y masticable en lugar de galletas crujientes?",
+     "Extiende la masa un poco más gruesa (1/4 a 1/3 de pulgada) y saca las galletas del horno a los 8 minutos cuando los bordes apenas estén firmes."
+    ],
+    [
+     "¿Cuánto tiempo se mantienen frescas las galletas de jengibre decoradas?",
+     "Guardadas en una lata hermética a temperatura ambiente, las galletas de jengibre decoradas se mantienen maravillosamente frescas, fragantes y crujientes hasta 3 semanas."
+    ],
+    [
+     "¿Puedo congelar galletas de jengibre decoradas?",
+     "Sí. Coloca las galletas completamente secas entre hojas de papel pergamino en un recipiente hermético para congelador y congela hasta 3 meses."
+    ],
+    [
+     "¿Cuál es el mejor glaseado para decorar galletas con detalle?",
+     "El glaseado real hecho con azúcar glas y polvo de merengue es ideal porque se aplica limpiamente y se seca con un acabado mate duro y resistente a manchas."
+    ]
+   ],
+   "notes": [
+    "Usa lácteos enteros y especias enteras frescas para una riqueza auténtica en las galletas de jengibre festivas clásicas.",
+    "Mide el dulzor con cuidado; prueba las mezclas calientes un poco más calientes que la temperatura ambiente, ya que el dulzor percibido baja al enfriar.",
+    "Usa utensilios de fondo pesado para evitar que los sólidos de leche o los almíbares de azúcar se quemen."
+   ],
+   "mistakes": [
+    "Cocinar con fuego alto apresurado; las galletas de jengibre festivas clásicas requieren un hervor suave para que el azúcar se disuelva limpiamente sin quemarse.",
+    "Enfriar poco antes de cortar o servir, lo que hace que los postres pierdan su estructura crujiente o firme."
+   ],
+   "variations": [
+    "Impulso de cardamomo y azafrán: remoja hebras de azafrán machacadas en 2 tbsp de leche tibia e incorpóralas al final.",
+    "Sustituto de frutos secos: cambia almendras o pistachos por anacardos tostados o nueces picadas según el gusto."
+   ],
+   "storage": "Guarda en un recipiente hermético en la nevera hasta 4 días. Sirve frío o lleva suavemente a temperatura ambiente antes de disfrutar.",
+   "tip": "Enfría las formas cortadas en la nevera 10 minutos justo antes de hornear. La mantequilla fría evita que las galletas se extiendan en el horno para que tus formas queden limpias y definidas."
+  },
+  "fr": {
+   "intro": "Rien ne sent plus la pâtisserie des fêtes qu'une plaque fraîche de biscuits au pain d'épices. La mélasse foncée, le gingembre moulu, la cannelle et une pincée de clou de girofle leur donnent une riche chaleur et couleur. Ils s'étalent facilement, gardent leurs formes découpées au four et restent bien moelleux au centre. Glacez de glaçage royal simple une fois complètement refroidis.",
+   "ing": [
+    "Farine tout usage 3.5 tasses (440g), bicarbonate de soude 1 tsp, sel fin 0.5 tsp",
+    "Gingembre moulu 1 tbsp, cannelle moulue 2 tsp, clou de girofle moulu 0.5 tsp, muscade moulue 0.5 tsp",
+    "Beurre doux ramolli 0.75 tasse (170g)",
+    "Cassonade foncée tassée 0.75 tasse (150g)",
+    "Gros œuf à température ambiante 1",
+    "Mélasse foncée (ou mélasse noire) 0.5 tasse (160g)",
+    "Extrait de vanille pur 1 tsp",
+    "Glaçage royal : sucre glace 2 tasses, poudre de meringue 1.5 tbsp, eau tiède 3 à 4 tbsp"
+   ],
+   "steps": [
+    "Dans un grand bol, fouettez la farine, le bicarbonate, le sel, le gingembre moulu, la cannelle, le clou de girofle et la muscade ; réservez.",
+    "Dans un batteur sur socle, battez le beurre ramolli et la cassonade à vitesse moyenne pendant 2 minutes jusqu'à ce qu'ils soient légers et mousseux.",
+    "Incorporez l'œuf, la mélasse foncée et l'extrait de vanille jusqu'à obtenir un mélange complètement lisse et émulsionné.",
+    "Ajoutez progressivement le mélange de farine sèche à basse vitesse, en mélangeant juste jusqu'à former une pâte douce et cohésive.",
+    "Divisez la pâte en 2 disques, enveloppez bien dans du film plastique et réfrigérez au moins 3 heures (ou toute la nuit) jusqu'à fermeté.",
+    "Préchauffez le four à 350°F (175°C) et tapissez 2 grandes plaques de papier parchemin.",
+    "Étalez la pâte froide sur une surface légèrement farinée à 1/4 de pouce d'épaisseur ; découpez des bonshommes en pain d'épices, des flocons et des formes de fête avec des emporte-pièces.",
+    "Cuisez 8 à 10 minutes jusqu'à ce que les bords soient légèrement pris ; refroidissez sur les plaques 5 minutes, puis transférez sur une grille pour refroidir complètement avant de glacer au glaçage royal."
+   ],
+   "faq": [
+    [
+     "Pourquoi mes biscuits au pain d'épices se sont-ils étalés et ont perdu leur forme au four ?",
+     "La pâte était trop chaude avant la cuisson. Réfrigérez toujours les formes découpées 10 minutes juste avant de les glisser dans le four chaud."
+    ],
+    [
+     "Puis-je préparer la pâte à biscuits au pain d'épices à l'avance ?",
+     "Oui ! La pâte crue peut être bien enveloppée et gardée au réfrigérateur jusqu'à 5 jours, ou congelée jusqu'à 2 mois. Décongelez au réfrigérateur toute la nuit avant d'étaler."
+    ],
+    [
+     "Comment faire du pain d'épices moelleux et tendre plutôt que croustillant ?",
+     "Étalez la pâte un peu plus épaisse (1/4 à 1/3 de pouce) et sortez les biscuits du four à 8 minutes quand les bords sont à peine pris."
+    ],
+    [
+     "Combien de temps les biscuits décorés restent-ils frais ?",
+     "Conservés dans une boîte hermétique à température ambiante, les biscuits décorés restent merveilleusement frais, parfumés et croustillants jusqu'à 3 semaines."
+    ],
+    [
+     "Puis-je congeler des biscuits décorés ?",
+     "Oui. Disposez les biscuits complètement secs entre des feuilles de papier parchemin dans un récipient hermétique de congélation et congelez jusqu'à 3 mois."
+    ],
+    [
+     "Quel est le meilleur glaçage pour décorer les biscuits en détail ?",
+     "Le glaçage royal au sucre glace et poudre de meringue est idéal car il se poche proprement et sèche en une finition mate dure et anti-traces."
+    ]
+   ],
+   "notes": [
+    "Utilisez des produits laitiers entiers et des épices entières fraîches pour une richesse authentique dans les biscuits au pain d'épices des fêtes classiques.",
+    "Mesurez le sucre avec soin ; goûtez les mélanges chauds un peu plus chauds que la température ambiante, car la douceur perçue baisse au refroidissement.",
+    "Utilisez des ustensiles à fond épais pour éviter de brûler les solides du lait ou les sirops de sucre."
+   ],
+   "mistakes": [
+    "Cuire à feu vif précipité ; les biscuits au pain d'épices des fêtes classiques exigent un frémissement doux pour que le sucre fonde proprement sans brûler.",
+    "Refroidir insuffisamment avant de couper ou servir, ce qui fait perdre aux desserts leur structure croustillante ou prise."
+   ],
+   "variations": [
+    "Boost cardamome et safran : faites infuser des filaments de safran écrasés dans 2 tbsp de lait tiède et incorporez à la fin.",
+    "Substitut de noix : remplacez les amandes ou pistaches par des noix de cajou grillées ou des noix hachées selon le goût."
+   ],
+   "storage": "Conservez dans un récipient hermétique au réfrigérateur jusqu'à 4 jours. Servez froid ou ramenez doucement à température ambiante avant de déguster.",
+   "tip": "Réfrigérez les formes découpées 10 minutes juste avant la cuisson. Le beurre froid empêche les biscuits de s'étaler au four pour que vos formes restent nettes et précises."
+  },
+  "ar": {
+   "intro": "لا شيء تفوح منه رائحة خبز العطلات أكثر من صينية طازجة من بسكويت الزنجبيل. الدبس الداكن والزنجبيل المطحون والقرفة ورشة قرنفل تمنحها دفئا ولونا غنيا. تفرد بسلاسة، وتحافظ على أشكالها المقطوعة في الفرن، وتبقى طرية في المنتصف. ضعي التزيين الملكي البسيط فوقها بمجرد أن تبرد تماما.",
+   "ing": [
+    "دقيق متعدد الاستخدامات 3.5 كوب (440g)، صودا الخبز 1 tsp، ملح ناعم 0.5 tsp",
+    "زنجبيل مطحون 1 tbsp، قرفة مطحونة 2 tsp، قرنفل مطحون 0.5 tsp، جوزة الطيب مطحونة 0.5 tsp",
+    "زبدة غير مملحة طرية 0.75 كوب (170g)",
+    "سكر بني داكن مضغوط 0.75 كوب (150g)",
+    "بيضة كبيرة بدرجة حرارة الغرفة 1",
+    "دبس داكن (أو دبس أسود) 0.5 كوب (160g)",
+    "مستخلص فانيليا نقي 1 tsp",
+    "التزيين الملكي: سكر بودرة 2 كوب، مسحوق مرينغ 1.5 tbsp، ماء دافئ 3 إلى 4 tbsp"
+   ],
+   "steps": [
+    "في وعاء كبير، اخفقي الدقيق وصودا الخبز والملح والزنجبيل المطحون والقرفة والقرنفل وجوزة الطيب معا؛ ضعيها جانبا.",
+    "في خلاط قائم، اخفقي الزبدة الطرية والسكر البني على سرعة متوسطة لمدة 2 دقيقة حتى تصبح خفيفة ورقيقة.",
+    "اخفقي البيضة والدبس الداكن ومستخلص الفانيليا حتى يصبح الخليط ناعما ومستحلبا تماما.",
+    "أضيفي خليط الدقيق الجاف تدريجيا على سرعة منخفضة، مع الخلط فقط حتى تتشكل عجينة ناعمة ومتماسكة.",
+    "قسمي العجينة إلى قرصين 2، ولفيها بإحكام في غلاف بلاستيكي، وبرديها في الثلاجة لمدة 3 ساعات على الأقل (أو طوال الليل) حتى تتماسك.",
+    "سخني الفرن مسبقا إلى 350°F (175°C) وبطني صينيتي خبز كبيرتين 2 بورق البرشمان.",
+    "افردي العجينة الباردة على سطح مرشوش بالدقيق قليلا بسمك 1/4 بوصة؛ قطعي رجال الزنجبيل ورقائق الثلج وأشكال العطلات بقوالب البسكويت.",
+    "اخبزي من 8 إلى 10 دقائق حتى تتماسك الحواف قليلا؛ بردي على الصواني 5 دقائق، ثم انقلي إلى رف سلكي لتبرد تماما قبل التزيين الملكي."
+   ],
+   "faq": [
+    [
+     "لماذا انتشر بسكويت الزنجبيل وفقد شكله في الفرن؟",
+     "كانت العجينة دافئة جدا قبل الخبز. بردي دائما أشكال العجينة المقطوعة في الثلاجة 10 دقائق قبل إدخالها الفرن الساخن مباشرة."
+    ],
+    [
+     "هل يمكنني تحضير عجينة بسكويت الزنجبيل مسبقا؟",
+     "نعم! يمكن لف عجينة الزنجبيل النيئة بإحكام وحفظها في الثلاجة حتى 5 أيام، أو تجميدها حتى 2 شهر. ذوبيها في الثلاجة طوال الليل قبل الفرد."
+    ],
+    [
+     "كيف أصنع زنجبيلا طريا ومطاطيا بدلا من بسكويت مقرمش؟",
+     "افردي العجينة أسمك قليلا (1/4 إلى 1/3 بوصة) وأخرجي البسكويت من الفرن عند علامة 8 دقائق عندما تتماسك الحواف بالكاد."
+    ],
+    [
+     "كم من الوقت يبقى بسكويت الزنجبيل المزين طازجا؟",
+     "محفوظا في علبة محكمة بدرجة حرارة الغرفة، يبقى بسكويت الزنجبيل المزين طازجا وعطرا ومقرمشا بشكل رائع حتى 3 أسابيع."
+    ],
+    [
+     "هل يمكنني تجميد بسكويت الزنجبيل المزين؟",
+     "نعم. ضعي البسكويت المجفف تماما بين أوراق البرشمان في علبة تجميد محكمة وجمدي حتى 3 أشهر."
+    ],
+    [
+     "ما أفضل تزيين لتزيين البسكويت بالتفصيل؟",
+     "التزيين الملكي المصنوع من السكر البودرة ومسحوق المرينغ مثالي لأنه يضخ بنظافة ويجف بلمسة نهائية غير لامعة صلبة مقاومة للتلطخ."
+    ]
+   ],
+   "notes": [
+    "استخدمي منتجات ألبان كاملة الدسم وبهارات كاملة طازجة لغنى أصيل في بسكويت الزنجبيل الكلاسيكي للعطلات.",
+    "قيسي التحلية بعناية؛ تذوقي الخلطات الساخنة أدفأ قليلا من درجة حرارة الغرفة لأن الحلاوة المدركة تنخفض عند التبريد.",
+    "استخدمي أواني ثقيلة القاع لمنع احتراق مواد الحليب الصلبة أو شراب السكر."
+   ],
+   "mistakes": [
+    "الطهي على نار عالية متسرعة؛ يتطلب بسكويت الزنجبيل الكلاسيكي للعطلات غليانا خفيفا حتى يذوب السكر بنظافة دون احتراق.",
+    "التبريد غير الكافي قبل التقطيع أو التقديم، مما يجعل الحلويات تفقد قرمشتها أو بنيتها المتماسكة."
+   ],
+   "variations": [
+    "تعزيز الهيل والزعفران: انقعي خيوط الزعفران المسحوقة في 2 tbsp حليب دافئ وقلّبيها في النهاية.",
+    "بديل المكسرات: استبدلي اللوز أو الفستق بالكاجو المحمص أو الجوز المقطع حسب الذوق."
+   ],
+   "storage": "احفظيه في علبة محكمة في الثلاجة حتى 4 أيام. قدميه باردا أو اتركيه يصل بلطف إلى درجة حرارة الغرفة قبل الاستمتاع.",
+   "tip": "بردي أشكال العجينة المقطوعة في الثلاجة 10 دقائق قبل الخبز مباشرة. الزبدة الباردة تمنع البسكويت من الانتشار في الفرن حتى تبقى أشكالك نظيفة وحادة."
+  },
+  "pt": {
+   "intro": "Nada cheira mais a confeitaria festiva do que um tabuleiro fresco de bolachas de gengibre. Melaço escuro, gengibre em pó, canela e uma pitada de cravinho dão-lhes calor e cor ricos. Estendem-se suavemente, mantêm as formas cortadas no forno e ficam bem macias no centro. Aplique cobertura real simples por cima quando estiverem completamente frias.",
+   "ing": [
+    "Farinha comum 3.5 chávenas (440g), bicarbonato de sódio 1 tsp, sal fino 0.5 tsp",
+    "Gengibre em pó 1 tbsp, canela em pó 2 tsp, cravinho em pó 0.5 tsp, noz-moscada em pó 0.5 tsp",
+    "Manteiga sem sal amolecida 0.75 chávena (170g)",
+    "Açúcar mascavo escuro compactado 0.75 chávena (150g)",
+    "Ovo grande à temperatura ambiente 1",
+    "Melaço escuro (ou melaço preto) 0.5 chávena (160g)",
+    "Extrato puro de baunilha 1 tsp",
+    "Cobertura real: açúcar em pó 2 chávenas, pó de merengue 1.5 tbsp, água morna 3 a 4 tbsp"
+   ],
+   "steps": [
+    "Numa tigela grande, bata a farinha, o bicarbonato, o sal, o gengibre em pó, a canela, o cravinho e a noz-moscada; reserve.",
+    "Numa batedeira, bata a manteiga amolecida e o açúcar mascavo em velocidade média por 2 minutos até ficar leve e fofo.",
+    "Bata o ovo, o melaço escuro e o extrato de baunilha até ficar completamente liso e emulsionado.",
+    "Adicione gradualmente a mistura seca de farinha em velocidade baixa, misturando apenas até formar uma massa macia e coesa.",
+    "Divida a massa em 2 discos, envolva bem em película aderente e leve ao frigorífico por pelo menos 3 horas (ou durante a noite) até ficar firme.",
+    "Pré-aqueça o forno a 350°F (175°C) e forre 2 tabuleiros grandes com papel pergaminho.",
+    "Estenda a massa fria numa superfície ligeiramente enfarinhada até 1/4 de polegada de espessura; corte homens de gengibre, flocos de neve e formas festivas com cortadores de bolachas.",
+    "Asse por 8 a 10 minutos até as bordas ficarem ligeiramente firmes; arrefeça nos tabuleiros por 5 minutos e depois transfira para uma grelha para arrefecer completamente antes de aplicar a cobertura real."
+   ],
+   "faq": [
+    [
+     "Porque é que as minhas bolachas de gengibre se espalharam e perderam a forma no forno?",
+     "A massa estava demasiado quente antes de assar. Leve sempre as formas cortadas ao frigorífico por 10 minutos logo antes de as colocar no forno quente."
+    ],
+    [
+     "Posso fazer a massa de bolachas de gengibre com antecedência?",
+     "Sim! A massa crua de gengibre pode ser bem envolvida e guardada no frigorífico até 5 dias, ou congelada até 2 meses. Descongele no frigorífico durante a noite antes de estender."
+    ],
+    [
+     "Como faço gengibre macio e mastigável em vez de bolachas crocantes?",
+     "Estenda a massa um pouco mais grossa (1/4 a 1/3 de polegada) e retire as bolachas do forno aos 8 minutos quando as bordas estiverem apenas firmes."
+    ],
+    [
+     "Quanto tempo as bolachas de gengibre decoradas ficam frescas?",
+     "Guardadas numa lata hermética à temperatura ambiente, as bolachas decoradas ficam maravilhosamente frescas, perfumadas e crocantes até 3 semanas."
+    ],
+    [
+     "Posso congelar bolachas de gengibre decoradas?",
+     "Sim. Coloque bolachas completamente secas entre folhas de papel pergaminho num recipiente hermético de congelador e congele até 3 meses."
+    ],
+    [
+     "Qual é a melhor cobertura para decorar bolachas em detalhe?",
+     "A cobertura real feita com açúcar em pó e pó de merengue é ideal porque aplica limpo e seca numa acabamento mate duro e resistente a manchas."
+    ]
+   ],
+   "notes": [
+    "Use laticínios integrais e especiarias inteiras frescas para riqueza autêntica nas bolachas de gengibre festivas clássicas.",
+    "Meça a doçura com cuidado; prove misturas quentes um pouco mais quentes que a temperatura ambiente, pois a doçura percebida cai ao arrefecer.",
+    "Use utensílios de fundo pesado para evitar queimar sólidos de leite ou xaropes de açúcar."
+   ],
+   "mistakes": [
+    "Cozinhar em fogo alto apressado; as bolachas de gengibre festivas clássicas requerem fervura suave para o açúcar dissolver limpo sem queimar.",
+    "Arrefecer pouco antes de cortar ou servir, o que faz sobremesas perderem estrutura crocante ou firme."
+   ],
+   "variations": [
+    "Impulso de cardamomo e açafrão: macere fios de açafrão esmagados em 2 tbsp de leite morno e incorpore no final.",
+    "Substituto de frutos secos: troque amêndoas ou pistácios por cajus torrados ou nozes picadas conforme o gosto."
+   ],
+   "storage": "Guarde num recipiente hermético no frigorífico até 4 dias. Sirva frio ou leve suavemente à temperatura ambiente antes de desfrutar.",
+   "tip": "Leve as formas cortadas ao frigorífico por 10 minutos logo antes de assar. A manteiga fria evita que as bolachas se espalhem no forno para as formas ficarem limpas e definidas."
+  },
+  "rus": {
+   "intro": "Ничто не пахнет праздничной выпечкой сильнее, чем свежий противень имбирного печенья. Тёмная патока, молотый имбирь, корица и щепотка гвоздики придают им богатое тепло и цвет. Они гладко раскатываются, держат вырезанные формы в духовке и остаются приятно мягкими в середине. Нанесите простую королевскую глазурь сверху, когда полностью остынут.",
+   "ing": [
+    "Мука общего назначения 3.5 стакана (440g), пищевая сода 1 tsp, мелкая соль 0.5 tsp",
+    "Молотый имбирь 1 tbsp, молотая корица 2 tsp, молотая гвоздика 0.5 tsp, молотый мускатный орех 0.5 tsp",
+    "Размягчённое несолёное масло 0.75 стакана (170g)",
+    "Тёмный коричневый сахар плотно упакованный 0.75 стакана (150g)",
+    "Крупное яйцо комнатной температуры 1",
+    "Тёмная патока (или чёрная патока) 0.5 стакана (160g)",
+    "Чистый экстракт ванили 1 tsp",
+    "Королевская глазурь: сахарная пудра 2 стакана, порошок меренги 1.5 tbsp, тёплая вода 3–4 tbsp"
+   ],
+   "steps": [
+    "В большой миске взбейте муку, соду, соль, молотый имбирь, корицу, гвоздику и мускатный орех; отложите.",
+    "В стационарном миксере взбейте размягчённое масло и коричневый сахар на средней скорости 2 минуты до лёгкости и пышности.",
+    "Взбейте яйцо, тёмную патоку и экстракт ванили до полной гладкости и эмульгирования.",
+    "Постепенно добавляйте сухую мучную смесь на низкой скорости, перемешивая только до образования мягкого связного теста.",
+    "Разделите тесто на 2 диска, плотно заверните в плёнку и охладите в холодильнике не менее 3 часов (или на ночь) до твёрдости.",
+    "Разогрейте духовку до 350°F (175°C) и застелите 2 больших противня пергаментной бумагой.",
+    "Раскатайте охлаждённое тесто на слегка присыпанной мукой поверхности до толщины 1/4 дюйма; вырежьте человечков, снежинки и праздничные формы формочками для печенья.",
+    "Выпекайте 8–10 минут, пока края слегка не схватятся; остудите на противнях 5 минут, затем переложите на решётку полностью остыть перед нанесением королевской глазури."
+   ],
+   "faq": [
+    [
+     "Почему моё имбирное печенье растеклось и потеряло форму в духовке?",
+     "Тесто было слишком тёплым перед выпечкой. Всегда охлаждайте вырезанные формы в холодильнике 10 минут прямо перед тем, как отправить в горячую духовку."
+    ],
+    [
+     "Можно ли приготовить тесто для имбирного печенья заранее?",
+     "Да! Сырое имбирное тесто можно плотно завернуть и хранить в холодильнике до 5 дней или заморозить до 2 месяцев. Разморозьте в холодильнике на ночь перед раскатыванием."
+    ],
+    [
+     "Как сделать мягкое и тягучее имбирное печенье вместо хрустящего?",
+     "Раскатайте тесто немного толще (1/4–1/3 дюйма) и вынимайте печенье из духовки на отметке 8 минут, когда края только схватились."
+    ],
+    [
+     "Как долго украшенное имбирное печенье остаётся свежим?",
+     "В герметичной банке при комнатной температуре украшенное имбирное печенье остаётся удивительно свежим, ароматным и хрустящим до 3 недель."
+    ],
+    [
+     "Можно ли заморозить украшенное имбирное печенье?",
+     "Да. Складывайте полностью высохшее печенье между листами пергаментной бумаги в герметичный контейнер для заморозки и замораживайте до 3 месяцев."
+    ],
+    [
+     "Какая глазурь лучше для детального украшения печенья?",
+     "Королевская глазурь из сахарной пудры и порошка меренги идеальна, потому что чисто наносится и высыхает в твёрдую матовую поверхность, устойчивую к смазыванию."
+    ]
+   ],
+   "notes": [
+    "Используйте молочные продукты полной жирности и свежие цельные специи для подлинной насыщенности в классическом праздничном имбирном печенье.",
+    "Тщательно отмеряйте сладость; пробуйте горячие смеси чуть теплее комнатной температуры, так как воспринимаемая сладость падает при охлаждении.",
+    "Используйте посуду с толстым дном, чтобы предотвратить пригорание молочных твёрдых веществ или сахарных сиропов."
+   ],
+   "mistakes": [
+    "Готовка на поспешном сильном огне; классическое праздничное имбирное печенье требует мягкого кипения, чтобы сахар чисто растворялся без пригорания.",
+    "Недостаточное охлаждение перед нарезанием или подачей, из-за чего десерты теряют хрустящую или застывшую структуру."
+   ],
+   "variations": [
+    "Усиление кардамоном и шафраном: замочите растолчённые нити шафрана в 2 tbsp тёплого молока и вмешайте в конце.",
+    "Замена орехов: замените миндаль или фисташки поджаренным кешью или рублеными грецкими орехами по вкусу."
+   ],
+   "storage": "Храните в герметичном контейнере в холодильнике до 4 дней. Подавайте охлаждённым или мягко доведите до комнатной температуры перед употреблением.",
+   "tip": "Охладите вырезанные формы в холодильнике 10 минут прямо перед выпечкой. Холодное масло не даёт печенью растекаться в духовке, чтобы формы оставались аккуратными и чёткими."
+  },
+  "zh": {
+   "intro": "没有什么比一盘新鲜的姜饼更能散发节日烘焙的香味了。黑糖蜜、姜粉、肉桂和一撮丁香赋予它们浓郁的温暖和颜色。它们擀起来顺滑，在烤箱中保持切出的形状，中间保持柔软。完全冷却后在上面挤上简单的皇家糖霜。",
+   "ing": [
+    "通用面粉 3.5 杯 (440g)，小苏打 1 tsp，细盐 0.5 tsp",
+    "姜粉 1 tbsp，肉桂粉 2 tsp，丁香粉 0.5 tsp，肉豆蔻粉 0.5 tsp",
+    "软化的无盐黄油 0.75 杯 (170g)",
+    "压实的深红糖 0.75 杯 (150g)",
+    "室温大鸡蛋 1",
+    "黑糖蜜（或黑糖浆）0.5 杯 (160g)",
+    "纯香草精 1 tsp",
+    "皇家糖霜：糖粉 2 杯，蛋白粉 1.5 tbsp，温水 3 至 4 tbsp"
+   ],
+   "steps": [
+    "在大碗中，将面粉、小苏打、盐、姜粉、肉桂、丁香和肉豆蔻一起搅拌；放在一边。",
+    "在台式搅拌机中，以中速将软化的黄油和红糖搅拌 2 分钟，直到轻盈蓬松。",
+    "加入鸡蛋、黑糖蜜和香草精，搅拌至完全顺滑乳化。",
+    "以低速逐渐加入干面粉混合物，搅拌至刚刚形成柔软、黏合的面团。",
+    "将面团分成 2 个圆盘，紧紧裹上保鲜膜，冷藏至少 3 小时（或过夜）至变硬。",
+    "将烤箱预热至 350°F (175°C)，在 2 个大烤盘上铺烘焙纸。",
+    "将冷藏面团在轻撒面粉的表面擀至 1/4 英寸厚；用饼干模具切出姜饼人、雪花和节日形状。",
+    "烘烤 8 至 10 分钟，直到边缘轻微定型；在烤盘上冷却 5 分钟，然后转移到烤架上完全冷却，再挤皇家糖霜。"
+   ],
+   "faq": [
+    [
+     "为什么我的姜饼在烤箱中摊开并失去形状？",
+     "面团在烘烤前太热了。在放入热烤箱之前，务必将切好的面团形状冷藏 10 分钟。"
+    ],
+    [
+     "我可以提前制作姜饼面团吗？",
+     "可以！生姜饼面团可以紧紧包裹冷藏最多 5 天，或冷冻最多 2 个月。擀开前在冰箱中解冻过夜。"
+    ],
+    [
+     "如何制作柔软有嚼劲的姜饼而不是脆饼干？",
+     "将面团擀得稍厚（1/4 至 1/3 英寸），并在 8 分钟时将饼干从烤箱取出，此时边缘刚刚定型。"
+    ],
+    [
+     "装饰过的姜饼能保持新鲜多久？",
+     "在室温下密封罐中保存，装饰过的姜饼可保持极佳新鲜、芳香和酥脆长达 3 周。"
+    ],
+    [
+     "我可以冷冻装饰过的姜饼吗？",
+     "可以。将完全干燥的饼干分层放在密封冷冻容器中的烘焙纸之间，冷冻最多 3 个月。"
+    ],
+    [
+     "细节饼干装饰的最佳糖霜是什么？",
+     "用糖粉和蛋白粉制成的皇家糖霜是理想的，因为它挤出干净，干燥成坚硬、防抹花的哑光表面。"
+    ]
+   ],
+   "notes": [
+    "使用全脂乳制品和新鲜整香料，为经典节日姜饼带来正宗浓郁。",
+    "仔细测量甜度；品尝比室温稍热的热混合物，因为冷却时感知甜度会下降。",
+    "使用厚底炊具防止乳固体或糖浆烧焦。"
+   ],
+   "mistakes": [
+    "用匆忙大火烹饪；经典节日姜饼需要温和微沸，使糖干净溶解而不烧焦。",
+    "切片或上桌前冷却不足，导致甜点失去酥脆或定型结构。"
+   ],
+   "variations": [
+    "豆蔻和藏红花增强：将压碎的藏红花丝浸泡在 2 tbsp 温牛奶中，最后拌入。",
+    "坚果替代：根据口味用烤腰果或切碎的核桃代替杏仁或开心果。"
+   ],
+   "storage": "在冰箱中密封容器保存最多 4 天。冷食或在享用前轻轻恢复室温。",
+   "tip": "烘烤前将切好的面团形状冷藏 10 分钟。冷黄油可防止饼干在烤箱中摊开，使形状整齐清晰。"
+  },
+  "ja": {
+   "intro": "焼きたてのジンジャーブレッドクッキーのトレイほど、ホリデーベーキングの香りがするものはありません。ダークモラセス、ジンジャーパウダー、シナモン、ひとつまみのクローブが、豊かな温かさと色を与えます。滑らかに伸ばせ、オーブンで切り抜いた形を保ち、中央は柔らかく仕上がります。完全に冷めたら、上にシンプルなロイヤルアイシングを絞ります。",
+   "ing": [
+    "薄力粉 3.5 カップ (440g)、重曹 1 tsp、細かい塩 0.5 tsp",
+    "ジンジャーパウダー 1 tbsp、シナモンパウダー 2 tsp、クローブパウダー 0.5 tsp、ナツメグパウダー 0.5 tsp",
+    "無塩バターを柔らかくしたもの 0.75 カップ (170g)",
+    "ダークブラウンシュガーを詰めたもの 0.75 カップ (150g)",
+    "室温の大きな卵 1",
+    "ダークモラセス（またはブラックトリクル）0.5 カップ (160g)",
+    "純粋なバニラエクストラクト 1 tsp",
+    "ロイヤルアイシング：粉糖 2 カップ、メレンゲパウダー 1.5 tbsp、温水 3〜4 tbsp"
+   ],
+   "steps": [
+    "大きなボウルで、薄力粉、重曹、塩、ジンジャーパウダー、シナモン、クローブ、ナツメグを一緒に泡立てます。脇に置きます。",
+    "スタンドミキサーで、柔らかくしたバターとブラウンシュガーを中速で2分間、軽くふんわりするまで泡立てます。",
+    "卵、ダークモラセス、バニラエクストラクトを完全に滑らかで乳化するまで泡立てます。",
+    "低速で乾燥した粉の混合物を徐々に加え、柔らかくまとまった生地が形成されるまで混ぜます。",
+    "生地を2つの円盤に分け、ラップでしっかり包み、冷蔵庫で少なくとも3時間（または一晩）固くなるまで冷やします。",
+    "オーブンを350°F (175°C) に予熱し、2つの大きなベーキングシートにパーチメント紙を敷きます。",
+    "冷やした生地を軽く粉を振った表面で1/4インチの厚さに伸ばします。クッキー型でジンジャーブレッドマン、雪の結晶、ホリデーの形に切ります。",
+    "端が軽く固まるまで8〜10分焼きます。パンで5分冷まし、ロイヤルアイシングを絞る前にワイヤーラックに移して完全に冷まします。"
+   ],
+   "faq": [
+    [
+     "ジンジャーブレッドクッキーがオーブンで広がって形を失ったのはなぜですか？",
+     "生地が焼く前に温かすぎました。熱いオーブンに入れる直前に、切った生地の形を冷蔵庫で10分冷やしてください。"
+    ],
+    [
+     "ジンジャーブレッドクッキー生地を事前に作れますか？",
+     "はい！生のジンジャーブレッド生地はしっかり包んで最大5日冷蔵、または最大2か月冷凍できます。伸ばす前に冷蔵庫で一晩解凍してください。"
+    ],
+    [
+     "カリカリのクッキーではなく、柔らかく噛みごたえのあるジンジャーブレッドはどう作りますか？",
+     "生地を少し厚く伸ばし（1/4〜1/3インチ）、端がちょうど固まった8分の時点でクッキーをオーブンから取り出します。"
+    ],
+    [
+     "装飾したジンジャーブレッドクッキーはどれくらい新鮮さを保ちますか？",
+     "室温で密閉缶に保存すると、装飾したジンジャーブレッドクッキーは最大3週間、素晴らしく新鮮で香り高くカリカリを保ちます。"
+    ],
+    [
+     "装飾したジンジャーブレッドクッキーを冷凍できますか？",
+     "はい。完全に乾いたクッキーを密閉冷凍容器のパーチメント紙の間に重ね、最大3か月冷凍します。"
+    ],
+    [
+     "細かいクッキー装飾に最適なアイシングは何ですか？",
+     "粉糖とメレンゲパウダーで作るロイヤルアイシングは、きれいに絞れ、硬くにじまないマットな仕上がりに乾くため理想的です。"
+    ]
+   ],
+   "notes": [
+    "クラシックホリデージンジャーブレッドクッキーの本格的な濃厚さのために、全脂肪の乳製品と新鮮なホールスパイスを使います。",
+    "甘さを慎重に測ります。冷めると甘さの感じ方が下がるため、熱い混合物は室温より少し温かい状態で味見します。",
+    "乳固形分や砂糖シロップの焦げを防ぐため、厚底の調理器具を使います。"
+   ],
+   "mistakes": [
+    "急いだ強火で調理すること。クラシックホリデージンジャーブレッドクッキーは、砂糖が焦げずにきれいに溶けるよう穏やかな煮立ちが必要です。",
+    "切る前や出す前に冷やし不足で、デザートがカリカリや固まった構造を失います。"
+   ],
+   "variations": [
+    "カルダモンとサフランのブースト：砕いたサフラン糸を2 tbspの温かい牛乳に浸し、最後に混ぜます。",
+    "ナッツの代用：好みに応じてアーモンドやピスタチオをローストカシューや刻んだクルミに替えます。"
+   ],
+   "storage": "冷蔵庫で密閉容器に最大4日保存します。冷やして出すか、楽しむ前に穏やかに室温に戻します。",
+   "tip": "焼く直前に切った生地の形を冷蔵庫で10分冷やします。冷たいバターはクッキーがオーブンで広がるのを防ぎ、形がきれいでシャープに保たれます。"
+  },
+  "de": {
+   "intro": "Nichts riecht mehr nach Feiertagsbacken als ein frisches Blech Lebkuchenplätzchen. Dunkle Melasse, gemahlener Ingwer, Zimt und eine Prise Nelken geben ihnen reiche Wärme und Farbe. Sie lassen sich glatt ausrollen, behalten ihre Ausstechformen im Ofen und bleiben in der Mitte schön weich. Einfache königliche Glasur darauf spritzen, sobald sie vollständig abgekühlt sind.",
+   "ing": [
+    "Weizenmehl 3.5 Tassen (440g), Natron 1 tsp, feines Salz 0.5 tsp",
+    "Gemahlener Ingwer 1 tbsp, gemahlener Zimt 2 tsp, gemahlene Nelken 0.5 tsp, gemahlene Muskatnuss 0.5 tsp",
+    "Ungesalzene Butter weich 0.75 Tasse (170g)",
+    "Dunkler brauner Zucker gepackt 0.75 Tasse (150g)",
+    "Großes Ei bei Raumtemperatur 1",
+    "Dunkle Melasse (oder schwarze Melasse) 0.5 Tasse (160g)",
+    "Reines Vanilleextrakt 1 tsp",
+    "Königliche Glasur: Puderzucker 2 Tassen, Baiserpulver 1.5 tbsp, warmes Wasser 3 bis 4 tbsp"
+   ],
+   "steps": [
+    "In einer großen Schüssel Mehl, Natron, Salz, gemahlenen Ingwer, Zimt, Nelken und Muskat zusammen verquirlen; beiseite stellen.",
+    "In einer Standmixer weiche Butter und braunen Zucker bei mittlerer Geschwindigkeit 2 Minuten schlagen, bis sie leicht und fluffig sind.",
+    "Ei, dunkle Melasse und Vanilleextrakt schlagen, bis alles vollständig glatt und emulgiert ist.",
+    "Die trockene Mehlmischung bei niedriger Geschwindigkeit allmählich dazugeben und nur mischen, bis ein weicher, zusammenhängender Teig entsteht.",
+    "Teig in 2 Scheiben teilen, fest in Frischhaltefolie wickeln und im Kühlschrank mindestens 3 Stunden (oder über Nacht) fest werden lassen.",
+    "Ofen auf 350°F (175°C) vorheizen und 2 große Backbleche mit Pergamentpapier auslegen.",
+    "Gekühlten Teig auf leicht bemehlter Fläche auf 1/4 Zoll Dicke ausrollen; mit Ausstechformen Lebkuchenmänner, Schneeflocken und Feiertagsformen ausstechen.",
+    "8 bis 10 Minuten backen, bis die Ränder leicht fest sind; auf den Blechen 5 Minuten abkühlen lassen, dann auf ein Gitter legen, um vor dem Glasieren mit königlicher Glasur vollständig abzukühlen."
+   ],
+   "faq": [
+    [
+     "Warum sind meine Lebkuchenplätzchen im Ofen zerlaufen und haben ihre Form verloren?",
+     "Der Teig war vor dem Backen zu warm. Kühlen Sie die ausgestochenen Formen immer 10 Minuten im Kühlschrank, kurz bevor Sie sie in den heißen Ofen schieben."
+    ],
+    [
+     "Kann ich den Lebkuchenteig im Voraus machen?",
+     "Ja! Roher Lebkuchenteig kann fest eingewickelt bis zu 5 Tage im Kühlschrank oder bis zu 2 Monate eingefroren werden. Vor dem Ausrollen über Nacht im Kühlschrank auftauen."
+    ],
+    [
+     "Wie mache ich weichen, zähen Lebkuchen statt knuspriger Plätzchen?",
+     "Rollen Sie den Teig etwas dicker aus (1/4 bis 1/3 Zoll) und nehmen Sie die Plätzchen bei der 8-Minuten-Marke aus dem Ofen, wenn die Ränder gerade fest sind."
+    ],
+    [
+     "Wie lange bleiben dekorierte Lebkuchenplätzchen frisch?",
+     "In einer luftdichten Dose bei Raumtemperatur bleiben dekorierte Lebkuchenplätzchen bis zu 3 Wochen wunderbar frisch, duftend und knusprig."
+    ],
+    [
+     "Kann ich dekorierte Lebkuchenplätzchen einfrieren?",
+     "Ja. Schichten Sie vollständig getrocknete Plätzchen zwischen Pergamentblätter in einen luftdichten Gefrierbehälter und frieren Sie bis zu 3 Monate ein."
+    ],
+    [
+     "Was ist die beste Glasur für detaillierte Plätzchendekoration?",
+     "Königliche Glasur aus Puderzucker und Baiserpulver ist ideal, weil sie sauber spritzt und zu einem harten, wischfesten matten Finish trocknet."
+    ]
+   ],
+   "notes": [
+    "Verwenden Sie Vollfett-Milchprodukte und frische ganze Gewürze für authentische Reichhaltigkeit in klassischen Feiertags-Lebkuchenplätzchen.",
+    "Messen Sie die Süße sorgfältig; probieren Sie heiße Mischungen etwas wärmer als Raumtemperatur, da die wahrgenommene Süße beim Abkühlen sinkt.",
+    "Verwenden Sie Kochgeschirr mit schwerem Boden, um Verbrennen von Milchtrockenmasse oder Zuckersirup zu verhindern."
+   ],
+   "mistakes": [
+    "Mit hastiger starker Hitze kochen; klassische Feiertags-Lebkuchenplätzchen erfordern sanftes Köcheln, damit sich Zucker sauber ohne Verbrennen auflöst.",
+    "Zu wenig kühlen vor dem Schneiden oder Servieren, was Desserts ihre knusprige oder feste Struktur verlieren lässt."
+   ],
+   "variations": [
+    "Kardamom- und Safran-Boost: Zerstoßene Safranfäden in 2 tbsp warmer Milch einweichen und am Ende unterheben.",
+    "Nussersatz: Mandeln oder Pistazien nach Geschmack durch geröstete Cashews oder gehackte Walnüsse ersetzen."
+   ],
+   "storage": "In einem luftdichten Behälter im Kühlschrank bis zu 4 Tage lagern. Gekühlt servieren oder vor dem Genießen sanft auf Raumtemperatur bringen.",
+   "tip": "Kühlen Sie die ausgestochenen Formen 10 Minuten im Kühlschrank kurz vor dem Backen. Kalte Butter verhindert, dass die Plätzchen im Ofen zerlaufen, damit Ihre Formen ordentlich und scharf bleiben."
+  },
+  "tr": {
+   "intro": "Taze bir tepsi zencefilli kurabiyeden daha fazla bayram pişirmesi kokan hiçbir şey yoktur. Koyu pekmez, öğütülmüş zencefil, tarçın ve bir tutam karanfil onlara zengin sıcaklık ve renk verir. Pürüzsüzce açılırlar, fırında kesilmiş şekillerini korurlar ve ortada güzelce yumuşak kalırlar. Tamamen soğuduktan sonra üzerine basit royal icing sıkın.",
+   "ing": [
+    "Çok amaçlı un 3.5 su bardağı (440g), kabartma tozu 1 tsp, ince tuz 0.5 tsp",
+    "Öğütülmüş zencefil 1 tbsp, öğütülmüş tarçın 2 tsp, öğütülmüş karanfil 0.5 tsp, öğütülmüş muskat 0.5 tsp",
+    "Yumuşatılmış tuzsuz tereyağı 0.75 su bardağı (170g)",
+    "Sıkıştırılmış koyu esmer şeker 0.75 su bardağı (150g)",
+    "Oda sıcaklığında büyük yumurta 1",
+    "Koyu pekmez (veya siyah pekmez) 0.5 su bardağı (160g)",
+    "Saf vanilya özütü 1 tsp",
+    "Royal Icing: pudra şekeri 2 su bardağı, beze tozu 1.5 tbsp, ılık su 3 ila 4 tbsp"
+   ],
+   "steps": [
+    "Büyük bir kapta un, kabartma tozu, tuz, öğütülmüş zencefil, tarçın, karanfil ve muskatı birlikte çırpın; kenara koyun.",
+    "Stand mikserde yumuşatılmış tereyağı ve esmer şekeri orta hızda 2 dakika hafif ve kabarık olana kadar çırpın.",
+    "Yumurtayı, koyu pekmezi ve vanilya özütünü tamamen pürüzsüz ve emülsifiye olana kadar çırpın.",
+    "Kuru un karışımını düşük hızda yavaş yavaş ekleyin, sadece yumuşak, bütün bir hamur oluşana kadar karıştırın.",
+    "Hamuru 2 diske bölün, streç filme sıkıca sarın ve buzdolabında en az 3 saat (veya gece boyunca) sertleşene kadar soğutun.",
+    "Fırını 350°F (175°C) önceden ısıtın ve 2 büyük fırın tepsisini parşömen kağıdıyla kaplayın.",
+    "Soğutulmuş hamuru hafif unlu yüzeyde 1/4 inç kalınlığa açın; kurabiye kalıplarıyla zencefilli adamlar, kar taneleri ve bayram şekilleri kesin.",
+    "Kenarlar hafifçe sertleşene kadar 8 ila 10 dakika pişirin; tepsilerde 5 dakika soğutun, sonra royal icing sıkmadan önce tamamen soğuması için tel rafa aktarın."
+   ],
+   "faq": [
+    [
+     "Zencefilli kurabiyelerim fırında neden yayıldı ve şeklini kaybetti?",
+     "Hamur pişirmeden önce çok sıcaktı. Kesilmiş hamur şekillerini sıcak fırına sürmeden hemen önce her zaman buzdolabında 10 dakika soğutun."
+    ],
+    [
+     "Zencefilli kurabiye hamurunu önceden yapabilir miyim?",
+     "Evet! Çiğ zencefilli hamur sıkıca sarılıp 5 güne kadar buzdolabında veya 2 aya kadar dondurucuda saklanabilir. Açmadan önce buzdolabında gece boyunca çözdürün."
+    ],
+    [
+     "Çıtır kurabiye yerine yumuşak ve çiğnenebilir zencefilli nasıl yaparım?",
+     "Hamuru biraz daha kalın açın (1/4 ila 1/3 inç) ve kenarlar sadece sertleştiğinde 8 dakika işaretinde kurabiyeleri fırından çıkarın."
+    ],
+    [
+     "Süslenmiş zencefilli kurabiyeler ne kadar taze kalır?",
+     "Oda sıcaklığında hava geçirmez tenekede saklanan süslenmiş zencefilli kurabiyeler 3 haftaya kadar harika derecede taze, kokulu ve çıtır kalır."
+    ],
+    [
+     "Süslenmiş zencefilli kurabiyeleri dondurabilir miyim?",
+     "Evet. Tamamen kurutulmuş kurabiyeleri hava geçirmez dondurucu kabında parşömen kağıdı tabakaları arasına katmanlayın ve 3 aya kadar dondurun."
+    ],
+    [
+     "Detaylı kurabiye süsleme için en iyi icing hangisidir?",
+     "Pudra şekeri ve beze tozuyla yapılan royal icing idealdir çünkü temiz sıkılır ve sert, leke yapmayan mat bir bitişe kurur."
+    ]
+   ],
+   "notes": [
+    "Klasik Bayram Zencefilli Kurabiyelerinde otantik zenginlik için tam yağlı süt ürünleri ve taze bütün baharatlar kullanın.",
+    "Tatlılığı dikkatlice ölçün; algılanan tatlılık soğurken düştüğü için sıcak karışımları oda sıcaklığından biraz daha sıcak tadın.",
+    "Süt katılarının veya şeker şuruplarının yanmasını önlemek için ağır tabanlı pişirme kapları kullanın."
+   ],
+   "mistakes": [
+    "Acele yüksek ateşte pişirmek; Klasik Bayram Zencefilli Kurabiyeleri şekerin yanmadan temiz erimesi için nazik kaynama gerektirir.",
+    "Kesmeden veya servis etmeden önce az soğutmak, tatlıların çıtır veya sert yapısını kaybetmesine neden olur."
+   ],
+   "variations": [
+    "Kakule ve safran artırımı: ezilmiş safran ipliklerini 2 tbsp ılık sütte bekletip sonunda katlayın.",
+    "Kuruyemiş alternatifi: zevke göre badem veya Antep fıstığını kavrulmuş kaju veya doğranmış cevizle değiştirin."
+   ],
+   "storage": "Buzdolabında hava geçirmez kapta 4 güne kadar saklayın. Soğuk servis edin veya yemeden önce nazikçe oda sıcaklığına getirin.",
+   "tip": "Pişirmeden hemen önce kesilmiş hamur şekillerini buzdolabında 10 dakika soğutun. Soğuk tereyağı kurabiyelerin fırında yayılmasını önler, böylece şekilleriniz düzgün ve keskin kalır."
+  },
+  "bn": {
+   "intro": "তাজা জিঞ্জারব্রেড কুকির ট্রের চেয়ে ছুটির বেকিংয়ের গন্ধ আর কিছুতে নেই। ডার্ক গুড়, গুঁড়ো আদা, দারুচিনি ও এক চিমটি লবঙ্গ তাদের সমৃদ্ধ উষ্ণতা ও রঙ দেয়। এগুলো মসৃণভাবে বেলা যায়, ওভেনে কাটা আকার ধরে রাখে, এবং মাঝখানে সুন্দরভাবে নরম থাকে। সম্পূর্ণ ঠান্ডা হলে উপরে সহজ রয়েল আইসিং পাইপ করুন।",
+   "ing": [
+    "ময়দা 3.5 কাপ (440g), বেকিং সোডা 1 tsp, মিহি লবণ 0.5 tsp",
+    "গুঁড়ো আদা 1 tbsp, গুঁড়ো দারুচিনি 2 tsp, গুঁড়ো লবঙ্গ 0.5 tsp, গুঁড়ো জায়ফল 0.5 tsp",
+    "লবণহীন মাখন নরম করা 0.75 কাপ (170g)",
+    "ডার্ক ব্রাউন সুগার চেপে ভরা 0.75 কাপ (150g)",
+    "বড় ডিম ঘরের তাপমাত্রায় 1",
+    "ডার্ক গুড় (বা ব্ল্যাক ট্রিকল) 0.5 কাপ (160g)",
+    "খাঁটি ভ্যানিলা এক্সট্র্যাক্ট 1 tsp",
+    "রয়েল আইসিং: গুঁড়ো চিনি 2 কাপ, মেরিঙ্গু পাউডার 1.5 tbsp, হালকা গরম পানি 3 থেকে 4 tbsp"
+   ],
+   "steps": [
+    "একটি বড় বাটিতে ময়দা, বেকিং সোডা, লবণ, গুঁড়ো আদা, দারুচিনি, লবঙ্গ ও জায়ফল একসাথে ফেটান; আলাদা রাখুন।",
+    "স্ট্যান্ড মিক্সারে নরম মাখন ও ব্রাউন সুগার মাঝারি গতিতে 2 মিনিট হালকা ও ফোলা না হওয়া পর্যন্ত ফেটান।",
+    "ডিম, ডার্ক গুড় ও ভ্যানিলা এক্সট্র্যাক্ট সম্পূর্ণ মসৃণ ও মিশে না যাওয়া পর্যন্ত ফেটান।",
+    "শুকনো ময়দার মিশ্রণ ধীরে ধীরে কম গতিতে যোগ করুন, শুধু নরম, একত্রিত মণ্ড তৈরি না হওয়া পর্যন্ত মেশান।",
+    "মণ্ডকে 2 ডিস্কে ভাগ করুন, প্লাস্টিক র‍্যাপে শক্ত করে মুড়ুন, এবং ফ্রিজে অন্তত 3 ঘণ্টা (বা সারারাত) শক্ত না হওয়া পর্যন্ত ঠান্ডা করুন।",
+    "ওভেন 350°F (175°C) এ প্রিহিট করুন এবং 2টি বড় বেকিং শিটে পার্চমেন্ট কাগজ লাগান।",
+    "ঠান্ডা মণ্ড হালকা ময়দা ছড়ানো পৃষ্ঠে 1/4-ইঞ্চি পুরুত্বে বেলুন; কুকি কাটার দিয়ে জিঞ্জারব্রেড ম্যান, স্নোফ্লেক ও ছুটির আকার কাটুন।",
+    "8 থেকে 10 মিনিট বেক করুন যতক্ষণ না কিনারা হালকাভাবে সেট হয়; প্যানে 5 মিনিট ঠান্ডা করুন, তারপর রয়েল আইসিং পাইপ করার আগে সম্পূর্ণ ঠান্ডা হতে ওয়্যার র্যাকে তুলুন।"
+   ],
+   "faq": [
+    [
+     "আমার জিঞ্জারব্রেড কুকি ওভেনে ছড়িয়ে আকার হারাল কেন?",
+     "মণ্ড বেক করার আগে খুব গরম ছিল। কাটা মণ্ডের আকার গরম ওভেনে দেওয়ার ঠিক আগে সবসময় ফ্রিজে 10 মিনিট ঠান্ডা করুন।"
+    ],
+    [
+     "আমি কি জিঞ্জারব্রেড কুকির মণ্ড আগে তৈরি করতে পারি?",
+     "হ্যাঁ! কাঁচা জিঞ্জারব্রেড মণ্ড শক্ত করে মুড়ে 5 দিন পর্যন্ত ফ্রিজে, বা 2 মাস পর্যন্ত ফ্রিজারে রাখা যায়। বেলার আগে সারারাত ফ্রিজে গলান।"
+    ],
+    [
+     "আমি কীভাবে মুচমুচে কুকির বদলে নরম ও চিবানো জিঞ্জারব্রেড বানাব?",
+     "মণ্ড একটু মোটা বেলুন (1/4-ইঞ্চি থেকে 1/3-ইঞ্চি) এবং কিনারা সবে সেট হলে 8-মিনিটের চিহ্নে কুকি ওভেন থেকে বের করুন।"
+    ],
+    [
+     "সাজানো জিঞ্জারব্রেড কুকি কতদিন তাজা থাকে?",
+     "ঘরের তাপমাত্রায় বায়ুরোধী টিনে রাখা সাজানো জিঞ্জারব্রেড কুকি 3 সপ্তাহ পর্যন্ত চমৎকারভাবে তাজা, সুগন্ধি ও মুচমুচে থাকে।"
+    ],
+    [
+     "আমি কি সাজানো জিঞ্জারব্রেড কুকি ফ্রিজ করতে পারি?",
+     "হ্যাঁ। সম্পূর্ণ শুকনো কুকি বায়ুরোধী ফ্রিজার পাত্রে পার্চমেন্ট কাগজের শিটের মধ্যে স্তর করে 3 মাস পর্যন্ত ফ্রিজ করুন।"
+    ],
+    [
+     "বিস্তারিত কুকি সাজানোর জন্য সেরা আইসিং কোনটি?",
+     "গুঁড়ো চিনি ও মেরিঙ্গু পাউডার দিয়ে তৈরি রয়েল আইসিং আদর্শ কারণ এটি পরিষ্কার পাইপ হয় ও শক্ত, না-ছড়ানো ম্যাট ফিনিশে শুকায়।"
+    ]
+   ],
+   "notes": [
+    "ক্লাসিক হলিডে জিঞ্জারব্রেড কুকিতে খাঁটি সমৃদ্ধির জন্য ফুল-ফ্যাট ডেইরি ও তাজা গোটা মসলা ব্যবহার করুন।",
+    "মিষ্টি সাবধানে মাপুন; গরম মিশ্রণ ঘরের তাপমাত্রার চেয়ে একটু গরম চেখে দেখুন কারণ ঠান্ডা হলে মিষ্টি কম লাগে।",
+    "দুধের কঠিন বা চিনির সিরাপ পোড়া রোধে ভারী তলার বাসন ব্যবহার করুন।"
+   ],
+   "mistakes": [
+    "উচ্চ আঁচে তাড়াহুড়ো রান্না; ক্লাসিক হলিডে জিঞ্জারব্রেড কুকির জন্য হালকা ফোটানো দরকার যাতে চিনি না পুড়ে পরিষ্কার গলে।",
+    "কাটা বা পরিবেশনের আগে কম ঠান্ডা করা, যাতে মিষ্টি মুচমুচে বা সেট কাঠামো হারায়।"
+   ],
+   "variations": [
+    "এলাচ ও জাফরান বুস্ট: গুঁড়ো জাফরান সুতো 2 tbsp হালকা গরম দুধে ভিজিয়ে শেষে মেশান।",
+    "বাদামের বিকল্প: স্বাদ অনুযায়ী বাদাম বা পেস্তার বদলে ভাজা কাজু বা কাটা আখরোট ব্যবহার করুন।"
+   ],
+   "storage": "ফ্রিজে বায়ুরোধী পাত্রে 4 দিন পর্যন্ত রাখুন। ঠান্ডা পরিবেশন করুন বা খাওয়ার আগে আলতো করে ঘরের তাপমাত্রায় আনুন।",
+   "tip": "বেক করার ঠিক আগে কাটা মণ্ডের আকার ফ্রিজে 10 মিনিট ঠান্ডা করুন। ঠান্ডা মাখন কুকিকে ওভেনে ছড়ানো থেকে রোধ করে যাতে আকার পরিষ্কার ও ধারালো থাকে।"
+  }
+ },
+ "lang_new": {
+  "es": [
+   "Galletas de Jengibre Festivas Clásicas",
+   "Galletas de jengibre festivas especiadas con bordes crujientes, centros suaves, melaza oscura y glaseado real sencillo.",
+   "Galletas de jengibre navideñas decoradas con copos de nieve, árboles y hombres de jengibre de glaseado real"
+  ],
+  "fr": [
+   "Biscuits au Pain d'Épices des Fêtes Classiques",
+   "Biscuits au pain d'épices des fêtes épicés aux bords croustillants, centres moelleux, mélasse foncée et glaçage royal simple.",
+   "Biscuits au pain d'épices de Noël décorés de flocons, d'arbres et de bonshommes en glaçage royal"
+  ],
+  "ar": [
+   "بسكويت زنجبيل العطلات الكلاسيكي",
+   "بسكويت زنجبيل عطلات متبل بحواف مقرمشة ومراكز طرية ودبس داكن وتزيين ملكي بسيط.",
+   "بسكويت زنجبيل عيد ميلاد مزين برقائق ثلج وأشجار ورجال زنجبيل بالتزيين الملكي"
+  ],
+  "pt": [
+   "Bolachas de Gengibre Festivas Clássicas",
+   "Bolachas de gengibre festivas especiadas com bordas crocantes, centros macios, melaço escuro e cobertura real simples.",
+   "Bolachas de gengibre de Natal decoradas com flocos de neve, árvores e homens de gengibre em cobertura real"
+  ],
+  "rus": [
+   "Классическое праздничное имбирное печенье",
+   "Пряное праздничное имбирное печенье с хрустящими краями, мягкими центрами, тёмной патокой и простой королевской глазурью.",
+   "Украшенное рождественское имбирное печенье со снежинками, ёлками и человечками из королевской глазури"
+  ],
+  "zh": [
+   "经典节日姜饼",
+   "香料节日姜饼，边缘酥脆，中心柔软，黑糖蜜和简单皇家糖霜。",
+   "装饰过的圣诞姜饼，带有皇家糖霜雪花、树和姜饼人"
+  ],
+  "ja": [
+   "クラシックホリデージンジャーブレッドクッキー",
+   "カリカリの端、柔らかい中心、ダークモラセス、シンプルなロイヤルアイシングのスパイスホリデージンジャーブレッドクッキー。",
+   "ロイヤルアイシングの雪の結晶、ツリー、ジンジャーブレッドマンで装飾したクリスマスジンジャーブレッドクッキー"
+  ],
+  "de": [
+   "Klassische Feiertags-Lebkuchenplätzchen",
+   "Gewürzte Feiertags-Lebkuchenplätzchen mit knusprigen Rändern, weichen Mitten, dunkler Melasse und einfacher königlicher Glasur.",
+   "Dekorierte Weihnachts-Lebkuchenplätzchen mit Schneeflocken, Bäumen und Lebkuchenmännern aus königlicher Glasur"
+  ],
+  "tr": [
+   "Klasik Bayram Zencefilli Kurabiyeleri",
+   "Çıtır kenarlı, yumuşak merkezli, koyu pekmezli ve basit royal icingli baharatlı bayram zencefilli kurabiyeleri.",
+   "Royal icing kar taneleri, ağaçlar ve zencefilli adamlarla süslenmiş Noel zencefilli kurabiyeleri"
+  ],
+  "bn": [
+   "ক্লাসিক হলিডে জিঞ্জারব্রেড কুকি",
+   "মুচমুচে কিনারা, নরম কেন্দ্র, ডার্ক গুড় ও সহজ রয়েল আইসিং সহ মসলাযুক্ত ছুটির জিঞ্জারব্রেড কুকি।",
+   "রয়েল আইসিং স্নোফ্লেক, গাছ ও জিঞ্জারব্রেড ম্যান দিয়ে সাজানো ক্রিসমাস জিঞ্জারব্রেড কুকি"
+  ]
+ },
+ "lang_data": {
+  "hi": {
+   "name": "क्लासिक हॉलिडे जिंजरब्रेड कुकीज़",
+   "catLabel": "मीठा",
+   "diff": "आसान",
+   "servings": "24 कुकीज़",
+   "desc": "कुरकुरे किनारों, नरम केंद्र, डार्क गुड़ और साधारण रॉयल आइसिंग वाली मसालेदार छुट्टियों की जिंजरब्रेड कुकीज़।",
+   "intro": "ताज़ा जिंजरब्रेड कुकीज़ की ट्रे से ज़्यादा छुट्टियों की बेकिंग की खुशबू किसी चीज़ से नहीं आती। डार्क गुड़, पिसा अदरक, दालचीनी और एक चुटकी लौंग उन्हें गहरी गर्माहट और रंग देते हैं। वे आसानी से बेलती हैं, ओवन में अपने कटआउट आकार बनाए रखती हैं, और बीच में अच्छी तरह नरम रहती हैं। पूरी तरह ठंडा होने पर ऊपर साधारण रॉयल आइसिंग पाइप करें।",
+   "ing": [
+    "मैदा 3.5 कप (440g), बेकिंग सोडा 1 tsp, बारीक नमक 0.5 tsp",
+    "पिसा अदरक 1 tbsp, पिसी दालचीनी 2 tsp, पिसी लौंग 0.5 tsp, पिसा जायफल 0.5 tsp",
+    "नमक रहित मक्खन नरम किया हुआ 0.75 कप (170g)",
+    "डार्क ब्राउन शुगर दबाकर भरी 0.75 कप (150g)",
+    "बड़ा अंडा कमरे के तापमान पर 1",
+    "डार्क गुड़ (या ब्लैक ट्रिकल) 0.5 कप (160g)",
+    "शुद्ध वनीला एक्सट्रैक्ट 1 tsp",
+    "रॉयल आइसिंग: पिसी चीनी 2 कप, मेरिंग्यू पाउडर 1.5 tbsp, गुनगुना पानी 3 से 4 tbsp"
+   ],
+   "steps": [
+    "एक बड़े कटोरे में मैदा, बेकिंग सोडा, नमक, पिसा अदरक, दालचीनी, लौंग और जायफल एक साथ फेंटें; अलग रख दें।",
+    "स्टैंड मिक्सर में नरम मक्खन और ब्राउन शुगर को मध्यम गति पर 2 मिनट तक हल्का और फूला होने तक फेंटें।",
+    "अंडा, डार्क गुड़ और वनीला एक्सट्रैक्ट पूरी तरह चिकना और मिला होने तक फेंटें।",
+    "सूखा मैदे का मिश्रण धीरे-धीरे धीमी गति पर डालें, बस तब तक मिलाएँ जब तक नरम, एकजुट आटा न बन जाए।",
+    "आटे को 2 डिस्क में बाँटें, प्लास्टिक रैप में कसकर लपेटें, और फ्रिज में कम से कम 3 घंटे (या रात भर) सख्त होने तक ठंडा करें।",
+    "ओवन को 350°F (175°C) पर पहले से गर्म करें और 2 बड़ी बेकिंग शीट पर पार्चमेंट पेपर लगाएँ।",
+    "ठंडे आटे को हल्के मैदे वाली सतह पर 1/4-इंच मोटाई तक बेलें; कुकी कटर से जिंजरब्रेड मैन, स्नोफ्लेक और छुट्टियों के आकार काटें।",
+    "8 से 10 मिनट तक बेक करें जब तक किनारे हल्के से सेट न हो जाएँ; पैन पर 5 मिनट ठंडा करें, फिर रॉयल आइसिंग से पाइप करने से पहले पूरी तरह ठंडा होने के लिए वायर रैक पर रखें।"
+   ],
+   "tip": "बेक करने से ठीक पहले कटे आटे के आकारों को फ्रिज में 10 मिनट ठंडा करें। ठंडा मक्खन कुकीज़ को ओवन में फैलने से रोकता है ताकि आपके आकार साफ और तेज़ रहें।",
+   "alt": "रॉयल आइसिंग स्नोफ्लेक, पेड़ और जिंजरब्रेड मैन से सजी क्रिसमस जिंजरब्रेड कुकीज़"
+  },
+  "ru": {
+   "name": "Classic Holiday Gingerbread Cookies",
+   "catLabel": "Meetha",
+   "diff": "Aasan",
+   "servings": "24 cookies",
+   "desc": "Kurkure kinaron, naram center, dark gur aur saada royal icing wali masalaydar chhuttiyon ki gingerbread cookies.",
+   "intro": "Taza gingerbread cookies ki tray se zyada chhuttiyon ki baking ki khushbu kisi cheez se nahi aati. Dark gur, pisa adrak, dalchini aur ek chutki laung unhen gehri garmahat aur rang dete hain. Woh asani se belti hain, oven mein apne cutout shape barqarar rakhti hain, aur beech mein achi tarah naram rehti hain. Poori tarah thanda honay par upar saada royal icing pipe karen.",
+   "ing": [
+    "Maida 3.5 cup (440g), baking soda 1 tsp, bareek namak 0.5 tsp",
+    "Pisa adrak 1 tbsp, pisi dalchini 2 tsp, pisi laung 0.5 tsp, pisa jaifal 0.5 tsp",
+    "Namak ke baghair makhan naram kiya hua 0.75 cup (170g)",
+    "Dark brown sugar daba kar bhari 0.75 cup (150g)",
+    "Bara anda kamray ke darja hararat par 1",
+    "Dark gur (ya black treacle) 0.5 cup (160g)",
+    "Khalis vanilla extract 1 tsp",
+    "Royal Icing: pisi cheeni 2 cup, meringue powder 1.5 tbsp, gunguna pani 3 se 4 tbsp"
+   ],
+   "steps": [
+    "Ek baray katoray mein maida, baking soda, namak, pisa adrak, dalchini, laung aur jaifal ek saath phenten; alag rakh den.",
+    "Stand mixer mein naram makhan aur brown sugar ko darmiyani speed par 2 minute tak halka aur phoola honay tak phenten.",
+    "Anda, dark gur aur vanilla extract poori tarah chikna aur mila honay tak phenten.",
+    "Sookha maiday ka mixture aahista aahista halki speed par dalen, bas tab tak milayen jab tak naram, ekjut aata na ban jaye.",
+    "Aatay ko 2 disc mein baanten, plastic wrap mein kas kar lapaiten, aur fridge mein kam se kam 3 ghantay (ya raat bhar) sakht honay tak thanda karen.",
+    "Oven ko 350°F (175°C) par pehle se garam karen aur 2 bari baking sheets par parchment paper lagayen.",
+    "Thanday aatay ko halke maiday wali satah par 1/4-inch motai tak belen; cookie cutters se gingerbread men, snowflakes aur chhuttiyon ke shapes kaaten.",
+    "8 se 10 minute tak bake karen jab tak kinaray halke se set na ho jayen; pans par 5 minute thanda karen, phir royal icing se pipe karne se pehle poori tarah thanda honay ke liye wire rack par rakhen."
+   ],
+   "tip": "Bake karne se theek pehle katay aatay ke shapes ko fridge mein 10 minute thanda karen. Thanda makhan cookies ko oven mein phailne se rokta hai takay aap ke shapes saaf aur taiz rahen.",
+   "alt": "Royal icing snowflakes, trees aur gingerbread men se saji Christmas gingerbread cookies"
+  }
+ }
+}

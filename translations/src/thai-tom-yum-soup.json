@@ -1,0 +1,82 @@
+{
+ "id": "thai-tom-yum-soup",
+ "name": "Thai Tom Yum Soup",
+ "desc": "Iconic Thai spicy and sour soup infused with fragrant lemongrass, galangal, makrut lime leaves, juicy tiger prawns, and fresh lime juice.",
+ "alt": "Vibrant aromatic Thai Tom Yum soup simmering with jumbo prawns mushrooms lemongrass and chili with ZaikaWorlds logo",
+ "cat": "world",
+ "catLabel_en": "World Cuisine",
+ "servings": "4 people",
+ "diff_en": "Easy",
+ "time": 25,
+ "extra_en": {
+  "faq": [
+   [
+    "What is the secret to making the best Thai Tom Yum Soup?",
+    "Honestly, it's patience. Follow the technique and the resting times, use fresh ingredients, and keep the balance between the broth and the herbs as written in the method."
+   ],
+   [
+    "Can I prepare Thai Tom Yum Soup in advance or freeze leftovers?",
+    "Yes. Leftovers keep in an airtight container in the fridge for up to 3 to 4 days. Reheat gently, on low heat or in the oven, so the texture stays right."
+   ],
+   [
+    "Can I make a vegetarian or lighter version of Thai Tom Yum Soup?",
+    "Yes, you can swap the meat for firm tofu, mushrooms, paneer or mixed vegetables. Just adjust the cooking times so nothing overcooks."
+   ],
+   [
+    "What is the most common mistake to avoid when cooking Thai Tom Yum Soup?",
+    "Rushing. Either the heat is too high or the resting step gets skipped. Cook it at the recommended temperature and let the flavours come together properly."
+   ],
+   [
+    "What dishes or sides pair best with Thai Tom Yum Soup?",
+    "It goes beautifully with traditional regional sides, steamed rice, flatbreads, or a fresh salad. Anything that cuts through the richness a little."
+   ],
+   [
+    "How should I reheat Thai Tom Yum Soup so it does not dry out?",
+    "Reheat it gently over medium-low heat with a small splash of water or broth, covered with a lid so the steam brings the moisture back."
+   ]
+  ],
+  "desc": "Iconic Thai spicy and sour soup infused with fragrant lemongrass, galangal, makrut lime leaves, juicy tiger prawns, and fresh lime juice.",
+  "intro": "Tom Yum Goong is Thailand's celebrated national soup. The broth is fiery, sour and intensely fragrant, built on crushed lemongrass stalks, sliced galangal, torn makrut lime leaves and bird's eye chilies, with tender straw mushrooms and sweet jumbo tiger prawns.",
+  "ing": [
+   "Large tiger prawns or shrimp (peeled, deveined, tails intact) 400g",
+   "Chicken or prawn shell stock 4 cups (1 liter)",
+   "Fresh lemongrass stalks (bruised and cut into 2-inch pieces) 3 stalks",
+   "Fresh galangal thinly sliced into discs 8 slices",
+   "Makrut lime leaves (torn and stems removed) 6 leaves",
+   "Thai bird's eye chilies (crushed) 4 to 6 (to taste)",
+   "Fresh oyster mushrooms or straw mushrooms sliced 1.5 cups",
+   "Thai fish sauce (nam pla) 3 tbsp",
+   "Freshly squeezed lime juice 3.5 tbsp",
+   "Thai roasted chili paste in oil (nam prik pao) 2 tbsp",
+   "Sugar 1 tsp",
+   "Fresh cilantro sprigs and sliced scallions for garnish"
+  ],
+  "steps": [
+   "In a medium soup pot, bring the chicken or prawn stock to a rolling boil over medium-high heat.",
+   "Add the bruised lemongrass stalks, sliced galangal, torn makrut lime leaves and crushed bird's eye chilies. Simmer vigorously for 5 minutes so the herbs infuse their oils into the broth.",
+   "Stir in the Thai chili paste (nam prik pao), fish sauce and sugar until the paste dissolves completely and tints the soup a fiery amber.",
+   "Add the sliced mushrooms and simmer for 2 minutes, until tender.",
+   "Gently slide in the prepared tiger prawns. Simmer for 2 to 3 minutes, just until the prawns turn opaque pink and curl gently into a C-shape. Don't overcook them.",
+   "Take the pot off the heat immediately.",
+   "Stir in the freshly squeezed lime juice off the heat. Boiling lime juice turns it bitter.",
+   "Taste the broth and balance it. It should be bold, distinctly sour, spicy and savoury.",
+   "Ladle piping hot into serving bowls. Garnish with fresh cilantro sprigs and scallions, and serve immediately with steamed jasmine rice."
+  ],
+  "tip": "Always add the lime juice after the stove is off. Direct heat damages that bright, delicate acidity and leaves the soup tasting bitter.",
+  "alt": "Vibrant aromatic Thai Tom Yum soup simmering with jumbo prawns mushrooms lemongrass and chili with ZaikaWorlds logo",
+  "notes": [
+   "Simmer bones and aromatics low and slow without boiling hard to achieve clear, intensely gelatinous broth.",
+   "Boil fresh noodles separately in plain boiling water and drain thoroughly before adding to hot seasoned broth.",
+   "Warm your serving bowls with hot water before assembling so piping hot soup stays hot to the last spoonful."
+  ],
+  "mistakes": [
+   "Cooking noodles directly in the soup broth; excess starch makes the broth cloudy and heavy.",
+   "Letting cooked noodles sit in broth waiting to be served, causing them to bloat and turn soggy."
+  ],
+  "variations": [
+   "Spicy chilli kick: drizzle seasoned garlic-chilli oil or rayu over the bowl at the table.",
+   "Vegetarian broth: simmer charred onions, ginger, dried shiitake mushrooms, and kombu for a rich vegetarian alternative."
+  ],
+  "storage": "Always store strained broth and cooked noodles in separate containers in the fridge for up to 3 days. Reheat broth to a rolling boil and pour over freshly warmed noodles."
+ }
+}

@@ -1,0 +1,819 @@
+{
+ "id": "shahi-tukda",
+ "extra": {
+  "hi": {
+   "intro": "शाही टुकड़ा हैदराबाद और लखनऊ की एक शाही मुग़ल रचना है, और नाम का शाब्दिक अर्थ है 'शाही निवाला'। मोटी ब्रेड स्लाइस शुद्ध देसी घी में कुरकुरी तली जाती हैं, खुशबूदार केसर की चाशनी में डुबोई जाती हैं, फिर धीरे पकी क्रीमी रबड़ी में नहलाया जाता है।",
+   "ing": [
+    "सफेद ब्रेड स्लाइस किनारे काटकर त्रिकोण में कटी 6 स्लाइस",
+    "शैलो फ्राइंग के लिए शुद्ध देसी घी",
+    "फुल क्रीम दूध 1 लीटर गाढ़ी रबड़ी तक घटाया हुआ (1.5 कप)",
+    "चीनी 1 कप, पानी 3/4 कप",
+    "केसर के धागे 1/4 tsp, हरी इलायची पाउडर 1 tsp",
+    "कटे पिस्ता और बादाम 4 tbsp, चांदी का वर्क"
+   ],
+   "steps": [
+    "ब्रेड त्रिकोणों को देसी घी में मध्यम आंच पर दोनों तरफ गहरे सुनहरे और कुरकुरे होने तक तलें।",
+    "पानी, चीनी, केसर और इलायची से एक तार की चीनी की चाशनी बनाएं। तले हुए टोस्ट त्रिकोणों को 30 सेकंड के लिए डुबोकर भिगोएं।",
+    "भिगोए हुए ब्रेड त्रिकोणों को परोसने की प्लेट पर ओवरलैपिंग पंखे की तरह सजाएं।",
+    "ठंडी, गाढ़ी रबड़ी बीच में उदारता से डालें, सुनहरे कुरकुरे किनारे खुले छोड़ दें।",
+    "परोसने से पहले पिस्ता, कतरे बादाम और चांदी के वर्क से उदारता से सजाएं।"
+   ],
+   "faq": [
+    [
+     "सबसे अच्छे शाही हैदराबादी शाही टुकड़ा बनाने का राज़ क्या है?",
+     "सच कहूं तो यह धैर्य है। तकनीक का पालन करें और आराम के समय में जल्दबाज़ी न करें, ताज़ी सामग्री इस्तेमाल करें और सब कुछ उसी तरह संतुलित रखें जैसे विधि में बताया गया है।"
+    ],
+    [
+     "क्या मैं शाही हैदराबादी शाही टुकड़ा पहले से बना कर या बचा हुआ फ्रीज़ कर सकती हूं?",
+     "हां। बचा हुआ एयरटाइट डिब्बे में फ्रिज में 3 से 4 दिन तक रहता है। बनावट ठीक रखने के लिए धीमी आंच पर या ओवन में हल्के से दोबारा गरम करें।"
+    ],
+    [
+     "क्या मैं शाही हैदराबादी शाही टुकड़ा में प्रोटीन या अपनी पसंद की सब्ज़ियां डाल सकती हूं?",
+     "बिल्कुल। यह बहुमुखी है, इसलिए आप असली मसाला बेस को बरकरार रखते हुए टोफू, पनीर, चने या मौसमी सब्ज़ियां डाल सकते हैं।"
+    ],
+    [
+     "शाही हैदराबादी शाही टुकड़ा बनाते समय सबसे आम गलती कौन सी है जिससे बचना चाहिए?",
+     "जल्दबाज़ी। या तो आंच बहुत तेज़ होती है या आराम का कदम छूट जाता है। सुझाए गए तापमान पर पकाएं और स्वादों को ठीक से जमने दें।"
+    ],
+    [
+     "शाही हैदराबादी शाही टुकड़ा के साथ कौन से व्यंजन या साइड्स सबसे अच्छे लगते हैं?",
+     "यह पारंपरिक क्षेत्रीय साइड्स, उबले चावल, रोटियों या ताज़े सलाद के साथ बहुत अच्छी लगती है। कुछ भी जो भरपूरपन को थोड़ा काटे।"
+    ],
+    [
+     "शाही हैदराबादी शाही टुकड़ा को सूखने से बचाने के लिए कैसे दोबारा गरम करूं?",
+     "मध्यम-धीमी आंच पर थोड़ा पानी या शोरबा छिड़क कर हल्के से गरम करें, ढक्कन से ढक कर ताकि भाप नमी वापस ले आए।"
+    ]
+   ],
+   "notes": [
+    "शाही हैदराबादी शाही टुकड़ा में असली भरपूरपन के लिए फुल-फैट डेयरी और ताज़े खड़े मसाले इस्तेमाल करें।",
+    "मिठास ध्यान से नापें; गरम मिश्रणों को कमरे के तापमान से थोड़ा गरम रहते चखें क्योंकि ठंडा होने पर मिठास कम लगती है।",
+    "दूध के ठोस या चीनी की चाशनी को जलने से बचाने के लिए भारी तले वाले बर्तन इस्तेमाल करें।"
+   ],
+   "mistakes": [
+    "तेज़ भागती आंच पर पकाना; शाही हैदराबादी शाही टुकड़ा को हल्की सिमरिंग चाहिए ताकि चीनी बिना जले साफ़ घुल जाए।",
+    "काटने या परोसने से पहले कम ठंडा करना, जिससे मिठाइयां कुरकुरापन या जमी हुई बनावट खो देती हैं।"
+   ],
+   "variations": [
+    "इलायची और केसर का बूस्ट: कुचले केसर के धागे 2 tbsp गरम दूध में भिगोएं और अंत में मिला दें।",
+    "मेवे का विकल्प: स्वाद के अनुसार बादाम या पिस्ता की जगह भुने काजू या कटे अखरोट इस्तेमाल करें।"
+   ],
+   "storage": "एयरटाइट डिब्बे में फ्रिज में 4 दिन तक रखें। ठंडा परोसें या आनंद लेने से पहले हल्के से कमरे के तापमान पर ले आएं।",
+   "tip": "ब्रेड त्रिकोणों के ऊपरी नुकीले किनारों को रबड़ी से अछूता छोड़ दें। इस तरह हर निवाले में आपको भरपूर क्रीमीपन और कुरकुरा क्रंच दोनों मिलेंगे।"
+  },
+  "ru": {
+   "intro": "Shahi Tukda Hyderabad aur Lucknow ki ek shaahi Mughal takhleeq hai, aur naam ka lafzi matlab hai 'Shaahi Niwala'. Moti bread slices khalis desi ghee mein kurkuri tali jati hain, khushbudar kesar ki chaashni mein duboyi jati hain, phir dheere paki creamy rabri mein nahlaaya jata hai.",
+   "ing": [
+    "Safed bread slices kinare kaat kar triangle mein kati 6 slices",
+    "Shallow frying ke liye khalis desi ghee",
+    "Full cream doodh 1 liter gaadhi rabri tak ghataaya hua (1.5 cup)",
+    "Cheeni 1 cup, paani 3/4 cup",
+    "Kesar ke dhaage 1/4 tsp, hari elaichi powder 1 tsp",
+    "Kate pista aur badam 4 tbsp, chaandi ka varq"
+   ],
+   "steps": [
+    "Bread triangles ko desi ghee mein darmiyani aanch par dono taraf gehre sunehre aur kurkure hone tak talen.",
+    "Paani, cheeni, kesar aur elaichi se ek taar ki cheeni ki chaashni banayen. Tale hue toast triangles ko 30 second ke liye dubokar bhigoyen.",
+    "Bhigoye hue bread triangles ko parosne ki plate par overlapping pankhe ki tarah sajayen.",
+    "Thandi, gaadhi rabri beech mein faraakh-dili se daalen, sunehre kurkure kinare khule chhor dein.",
+    "Parosne se pehle pista, katre badam aur chaandi ke varq se faraakh-dili se sajayen."
+   ],
+   "faq": [
+    [
+     "Sab se achhe Royal Hyderabadi Shahi Tukda banane ka raaz kya hai?",
+     "Sach kahun to yeh sabr hai. Technique par amal karen aur aaram ke waqt mein jaldbaazi na karen, taaza ajza istemal karen aur sab kuch usi tarah mutawazin rakhen jaise tarkeeb mein bataya gaya hai."
+    ],
+    [
+     "Kya mein Royal Hyderabadi Shahi Tukda pehle se bana kar ya bacha hua freeze kar sakti hoon?",
+     "Haan. Bacha hua airtight dabbe mein fridge mein 3 se 4 din tak rehta hai. Banawat theek rakhne ke liye dheemi aanch par ya oven mein halke se dobara garam karen."
+    ],
+    [
+     "Kya mein Royal Hyderabadi Shahi Tukda mein protein ya apni pasand ki sabziyan daal sakti hoon?",
+     "Bilkul. Yeh versatile hai, is liye aap asal masala base ko barqarar rakhte hue tofu, paneer, chane ya mausami sabziyan daal sakte hain."
+    ],
+    [
+     "Royal Hyderabadi Shahi Tukda banate waqt sab se aam ghalti konsi hai jis se bachna chahiye?",
+     "Jaldbaazi. Ya to aanch bohat tez hoti hai ya aaram ka qadam chhoot jata hai. Tajweez karda darja-e-hararat par pakayen aur zaiqon ko theek se jamne dein."
+    ],
+    [
+     "Royal Hyderabadi Shahi Tukda ke saath konsi dishes ya sides sab se achhi lagti hain?",
+     "Yeh riwayati ilaqai sides, uble chawal, rotiyon ya taaza salad ke saath bohat achhi lagti hai. Kuch bhi jo bharpoorpan ko thoda kaate."
+    ],
+    [
+     "Royal Hyderabadi Shahi Tukda ko sookhne se bachane ke liye kaise dobara garam karoon?",
+     "Darmiyani-dheemi aanch par thoda paani ya shorba chhidak kar halke se garam karen, dhakkan se dhak kar taake bhaap nami wapas le aaye."
+    ]
+   ],
+   "notes": [
+    "Royal Hyderabadi Shahi Tukda mein asal bharpoorpan ke liye full-fat dairy aur taaze khade masale istemal karen.",
+    "Mithaas dhyaan se naapen; garam mixture ko kamre ke darja-e-hararat se thoda garam rehte chakhen kyunki thanda hone par mithaas kam lagti hai.",
+    "Doodh ke thos ya cheeni ki chaashni ko jalne se bachane ke liye bhaari tale wale bartan istemal karen."
+   ],
+   "mistakes": [
+    "Tez bhaagti aanch par pakana; Royal Hyderabadi Shahi Tukda ko halki simmering chahiye taake cheeni baghair jale saaf ghul jaye.",
+    "Kaane ya parosne se pehle kam thanda karna, jis se mithaiyan kurkurapan ya jami hui banawat kho deti hain."
+   ],
+   "variations": [
+    "Elaichi aur kesar ka boost: kuchle kesar ke dhaage 2 tbsp garam doodh mein bhigoyen aur aakhir mein mila dein.",
+    "Mewe ka mutabadil: zaiqe ke mutabiq badam ya pista ki jagah bhune kaju ya kate akhrot istemal karen."
+   ],
+   "storage": "Airtight dabbe mein fridge mein 4 din tak rakhen. Thanda parosen ya lutf lene se pehle halke se kamre ke darja-e-hararat par le aayen.",
+   "tip": "Bread triangles ke oopri nukeele kinaron ko rabri se achhoota chhor dein. Is tarah har niwale mein aap ko bharpoor creaminess aur kurkura crunch dono milenge."
+  }
+ },
+ "extra_new": {
+  "es": {
+   "intro": "El Shahi Tukda es una creación mogol majestuosa de Hyderabad y Lucknow, y el nombre significa literalmente 'Bocado Real'. Las rebanadas gruesas de pan se fríen crujientes en ghee desi puro, se sumergen en almíbar de azafrán fragante y luego se bañan en rabri cremoso cocido a fuego lento.",
+   "ing": [
+    "Rebanadas de pan blanco sin bordes cortadas en triángulos 6 rebanadas",
+    "Ghee desi puro para freír en sartén",
+    "Leche entera 1 litro reducida a rabri espeso (1.5 tazas)",
+    "Azúcar 1 taza, agua 3/4 taza",
+    "Hebras de azafrán 1/4 cucharadita, cardamomo verde en polvo 1 cucharadita",
+    "Pistachos y almendras picados 4 cucharadas, lámina de plata (vark)"
+   ],
+   "steps": [
+    "Fríe los triángulos de pan en ghee desi a fuego medio hasta que estén bien dorados y crujientes por ambos lados.",
+    "Haz un almíbar de azúcar de un hilo con agua, azúcar, azafrán y cardamomo. Sumerge los triángulos de pan frito durante 30 segundos para que se empapen.",
+    "Coloca los triángulos de pan empapados en abanico superpuesto en una fuente de servir.",
+    "Vierte el rabri espeso y frío generosamente por el centro, dejando expuestos los bordes dorados y crujientes.",
+    "Decora generosamente con pistachos, almendras fileteadas y lámina de plata antes de servir."
+   ],
+   "faq": [
+    [
+     "¿Cuál es el secreto para hacer el mejor Shahi Tukda real de Hyderabad?",
+     "Sinceramente, es la paciencia. Sigue la técnica y no apresures los tiempos de reposo, usa ingredientes frescos y mantén todo equilibrado como lo indica el método."
+    ],
+    [
+     "¿Puedo preparar el Shahi Tukda real de Hyderabad con anticipación o congelar las sobras?",
+     "Sí. Las sobras se conservan en un recipiente hermético en la nevera hasta 3 o 4 días. Recalienta suavemente a fuego bajo o en el horno para que la textura se mantenga bien."
+    ],
+    [
+     "¿Puedo añadir proteína o personalizar las verduras en el Shahi Tukda real de Hyderabad?",
+     "Por supuesto. Es versátil, así que puedes añadir tofu, paneer, garbanzos o verduras de temporada manteniendo intacta la base auténtica de especias."
+    ],
+    [
+     "¿Cuál es el error más común que hay que evitar al cocinar Shahi Tukda real de Hyderabad?",
+     "La prisa. O el fuego está demasiado alto o se salta el paso de reposo. Cocina a la temperatura recomendada y deja que los sabores se asienten bien."
+    ],
+    [
+     "¿Qué platos o acompañamientos van mejor con el Shahi Tukda real de Hyderabad?",
+     "Va de maravilla con acompañamientos regionales tradicionales, arroz al vapor, panes planos o una ensalada fresca. Cualquier cosa que corte un poco la riqueza."
+    ],
+    [
+     "¿Cómo recaliento el Shahi Tukda real de Hyderabad para que no se seque?",
+     "Recalienta suavemente a fuego medio-bajo con un chorrito de agua o caldo, tapado con una tapa para que el vapor devuelva la humedad."
+    ]
+   ],
+   "notes": [
+    "Usa lácteos enteros y especias enteras frescas para una riqueza auténtica en el Shahi Tukda real de Hyderabad.",
+    "Mide el dulzor con cuidado; prueba las mezclas calientes un poco más calientes que la temperatura ambiente, porque el dulzor percibido baja al enfriarse.",
+    "Usa utensilios de fondo grueso para evitar que se quemen los sólidos de la leche o los almíbares de azúcar."
+   ],
+   "mistakes": [
+    "Cocinar a fuego alto y apresurado; el Shahi Tukda real de Hyderabad requiere una cocción suave a fuego lento para que el azúcar se disuelva limpiamente sin quemarse.",
+    "Enfriar poco antes de cortar o servir, lo que hace que los postres pierdan su estructura crujiente o cuajada."
+   ],
+   "variations": [
+    "Toque de cardamomo y azafrán: infusiona hebras de azafrán machacadas en 2 cucharadas de leche tibia e incorpóralas al final.",
+    "Sustituto de frutos secos: cambia las almendras o los pistachos por anacardos tostados o nueces picadas según tu gusto."
+   ],
+   "storage": "Guarda en un recipiente hermético en la nevera hasta 4 días. Sirve frío o deja que llegue suavemente a temperatura ambiente antes de disfrutarlo.",
+   "tip": "Deja las puntas superiores de los triángulos de pan sin tocar por el rabri. Así cada bocado te da tanto la cremosidad rica como el crujido crocante."
+  },
+  "fr": {
+   "intro": "Le Shahi Tukda est une création moghole majestueuse d'Hyderabad et de Lucknow, et son nom signifie littéralement 'Bouchée Royale'. Des tranches de pain épaisses sont frites croustillantes dans du ghee desi pur, trempées dans un sirop de safran parfumé, puis baignées dans un rabri crémeux cuit lentement.",
+   "ing": [
+    "Tranches de pain blanc sans croûte coupées en triangles 6 tranches",
+    "Ghee desi pur pour la friture à la poêle",
+    "Lait entier 1 litre réduit en rabri épais (1.5 tasse)",
+    "Sucre 1 tasse, eau 3/4 tasse",
+    "Filaments de safran 1/4 c. à café, cardamome verte en poudre 1 c. à café",
+    "Pistaches et amandes hachées 4 c. à soupe, feuille d'argent (vark)"
+   ],
+   "steps": [
+    "Faites frire les triangles de pain dans le ghee desi à feu moyen jusqu'à ce qu'ils soient bien dorés et croustillants des deux côtés.",
+    "Préparez un sirop de sucre à un fil avec l'eau, le sucre, le safran et la cardamome. Trempez les triangles de pain frit pendant 30 secondes pour les imbiber.",
+    "Disposez les triangles de pain imbibés en éventail superposé sur un plat de service.",
+    "Versez généreusement le rabri épais et froid au centre, en laissant les bords dorés et croustillants exposés.",
+    "Garnissez généreusement de pistaches, d'amandes effilées et de feuille d'argent avant de servir."
+   ],
+   "faq": [
+    [
+     "Quel est le secret pour réussir le meilleur Shahi Tukda royal d'Hyderabad ?",
+     "Honnêtement, c'est la patience. Suivez la technique et ne précipitez pas les temps de repos, utilisez des ingrédients frais et gardez tout équilibré comme la méthode l'indique."
+    ],
+    [
+     "Puis-je préparer le Shahi Tukda royal d'Hyderabad à l'avance ou congeler les restes ?",
+     "Oui. Les restes se conservent dans un récipient hermétique au réfrigérateur jusqu'à 3 à 4 jours. Réchauffez doucement à feu doux ou au four pour que la texture reste bonne."
+    ],
+    [
+     "Puis-je ajouter des protéines ou personnaliser les légumes dans le Shahi Tukda royal d'Hyderabad ?",
+     "Absolument. Il est polyvalent, vous pouvez donc ajouter du tofu, du paneer, des pois chiches ou des légumes de saison tout en gardant la base d'épices authentique intacte."
+    ],
+    [
+     "Quelle est l'erreur la plus courante à éviter en cuisinant le Shahi Tukda royal d'Hyderabad ?",
+     "La précipitation. Soit le feu est trop vif, soit l'étape de repos est sautée. Cuisez à la température recommandée et laissez les saveurs bien se poser."
+    ],
+    [
+     "Quels plats ou accompagnements vont le mieux avec le Shahi Tukda royal d'Hyderabad ?",
+     "Il va à merveille avec les accompagnements régionaux traditionnels, le riz vapeur, les pains plats ou une salade fraîche. Tout ce qui tranche un peu dans la richesse."
+    ],
+    [
+     "Comment réchauffer le Shahi Tukda royal d'Hyderabad pour qu'il ne se dessèche pas ?",
+     "Réchauffez-le doucement à feu moyen-doux avec un petit filet d'eau ou de bouillon, couvert d'un couvercle pour que la vapeur ramène l'humidité."
+    ]
+   ],
+   "notes": [
+    "Utilisez des produits laitiers entiers et des épices entières fraîches pour une richesse authentique dans le Shahi Tukda royal d'Hyderabad.",
+    "Mesurez le sucre avec soin ; goûtez les mélanges chauds un peu plus chauds que la température ambiante, car la douceur perçue diminue en refroidissant.",
+    "Utilisez des ustensiles à fond épais pour éviter de brûler les solides du lait ou les sirops de sucre."
+   ],
+   "mistakes": [
+    "Cuire à feu vif et précipité ; le Shahi Tukda royal d'Hyderabad exige un mijotage doux pour que le sucre se dissolve proprement sans brûler.",
+    "Refroidir insuffisamment avant de couper ou de servir, ce qui fait perdre aux desserts leur structure croustillante ou prise."
+   ],
+   "variations": [
+    "Touche cardamome et safran : faites infuser des filaments de safran écrasés dans 2 c. à soupe de lait chaud et incorporez-les à la fin.",
+    "Remplacement des fruits secs : remplacez les amandes ou les pistaches par des noix de cajou grillées ou des noix hachées selon votre goût."
+   ],
+   "storage": "Conservez dans un récipient hermétique au réfrigérateur jusqu'à 4 jours. Servez froid ou laissez revenir doucement à température ambiante avant de déguster.",
+   "tip": "Laissez les pointes supérieures des triangles de pain intactes, sans rabri. Ainsi chaque bouchée vous donne à la fois la riche onctuosité et le croquant croustillant."
+  },
+  "ar": {
+   "intro": "شاهي توكدا هو إبداع مغولي مهيب من حيدرآباد ولكهنؤ، واسمه يعني حرفياً 'اللقمة الملكية'. تُقلى شرائح الخبز السميكة حتى تصبح مقرمشة في سمن ديسي نقي، وتُغمس في شراب زعفران عطري، ثم تُغمر في رابري كريمي مطهو ببطء.",
+   "ing": [
+    "شرائح خبز أبيض مقصوصة الأطراف ومقطعة مثلثات 6 شرائح",
+    "سمن ديسي نقي للقلي في المقلاة",
+    "حليب كامل الدسم 1 لتر مُخفَّض إلى رابري كثيف (1.5 كوب)",
+    "سكر 1 كوب، ماء 3/4 كوب",
+    "خيوط زعفران 1/4 ملعقة صغيرة، هيل أخضر مطحون 1 ملعقة صغيرة",
+    "فستق ولوز مقطع 4 ملاعق كبيرة، ورق فضة (فارك)"
+   ],
+   "steps": [
+    "اقلي مثلثات الخبز في السمن الديسي على نار متوسطة حتى تصبح ذهبية داكنة ومقرمشة من الجانبين.",
+    "اصنع شراب سكر بخيط واحد بالماء والسكر والزعفران والهيل. اغمس مثلثات الخبز المقلي لمدة 30 ثانية لتنقع.",
+    "رتّب مثلثات الخبز المنقوعة على شكل مروحة متداخلة في طبق التقديم.",
+    "اسكب الرابري الكثيف البارد بسخاء في الوسط، مع ترك الحواف الذهبية المقرمشة مكشوفة.",
+    "زيّن بسخاء بالفستق واللوز الشرائح وورق الفضة قبل التقديم."
+   ],
+   "faq": [
+    [
+     "ما سر تحضير أفضل شاهي توكدا ملكي حيدرآبادي؟",
+     "بصراحة، إنه الصبر. اتبع التقنية ولا تستعجل أوقات الراحة، واستخدم مكونات طازجة، وحافظ على التوازن كما توضح الطريقة."
+    ],
+    [
+     "هل يمكنني تحضير شاهي توكدا الملكي الحيدرآبادي مسبقاً أو تجميد البقايا؟",
+     "نعم. تبقى البقايا في وعاء محكم في الثلاجة حتى 3 إلى 4 أيام. أعد تسخينها بلطف على نار هادئة أو في الفرن حتى يبقى القوام سليماً."
+    ],
+    [
+     "هل يمكنني إضافة بروتين أو تخصيص الخضروات في شاهي توكدا الملكي الحيدرآبادي؟",
+     "بالتأكيد. إنه متعدد الاستخدامات، لذا يمكنك إضافة التوفو أو البانير أو الحمص أو الخضروات الموسمية مع الحفاظ على قاعدة التوابل الأصلية."
+    ],
+    [
+     "ما الخطأ الأكثر شيوعاً الذي يجب تجنبه عند طهي شاهي توكدا الملكي الحيدرآبادي؟",
+     "الاستعجال. إما أن النار عالية جداً أو تُتخطى خطوة الراحة. اطبخ على درجة الحرارة الموصى بها ودع النكهات تستقر بشكل صحيح."
+    ],
+    [
+     "ما الأطباق أو الأطباق الجانبية التي تناسب شاهي توكدا الملكي الحيدرآبادي؟",
+     "يناسب بشكل رائع الأطباق الجانبية الإقليمية التقليدية والأرز المطهو على البخار والخبز المسطح أو سلطة طازجة. أي شيء يخفف الغنى قليلاً."
+    ],
+    [
+     "كيف أعيد تسخين شاهي توكدا الملكي الحيدرآبادي حتى لا يجف؟",
+     "أعد تسخينه بلطف على نار متوسطة منخفضة مع رشفة صغيرة من الماء أو المرق، مغطى بغطاء حتى يعيد البخار الرطوبة."
+    ]
+   ],
+   "notes": [
+    "استخدم منتجات ألبان كاملة الدسم وتوابل كاملة طازجة لغنى أصيل في شاهي توكدا الملكي الحيدرآبادي.",
+    "قِس التحلية بعناية؛ تذوّق الخلطات الساخنة وهي أدفأ قليلاً من درجة حرارة الغرفة لأن الحلاوة المُدركة تنخفض عند التبريد.",
+    "استخدم أواني ذات قاع سميك لمنع احتراق مواد الحليب الصلبة أو شراب السكر."
+   ],
+   "mistakes": [
+    "الطهي على نار عالية مستعجلة؛ يتطلب شاهي توكدا الملكي الحيدرآبادي غلياناً هادئاً حتى يذوب السكر نظيفاً دون أن يحترق.",
+    "التبريد غير الكافي قبل التقطيع أو التقديم، مما يجعل الحلويات تفقد بنيتها المقرمشة أو المتماسكة."
+   ],
+   "variations": [
+    "تعزيز بالهيل والزعفران: انقع خيوط زعفران مهروسة في 2 ملعقة كبيرة حليب دافئ واخلطها في النهاية.",
+    "بديل المكسرات: استبدل اللوز أو الفستق بالكاجو المحمص أو الجوز المقطع حسب الذوق."
+   ],
+   "storage": "احفظه في وعاء محكم في الثلاجة حتى 4 أيام. قدّمه بارداً أو اتركه يصل بلطف إلى درجة حرارة الغرفة قبل الاستمتاع به.",
+   "tip": "اترك الأطراف المدببة العلوية لمثلثات الخبز دون أن يمسها الرابري. بهذه الطريقة تمنحك كل لقمة الكريمية الغنية والقرمشة المقرمشة معاً."
+  },
+  "pt": {
+   "intro": "O Shahi Tukda é uma criação mogol majestosa de Hyderabad e Lucknow, e o nome significa literalmente 'Mordida Real'. Fatias grossas de pão são fritas crocantes em ghee desi puro, mergulhadas em calda de açafrão perfumada e depois banhadas em rabri cremoso cozido lentamente.",
+   "ing": [
+    "Fatias de pão branco sem bordas cortadas em triângulos 6 fatias",
+    "Ghee desi puro para fritar na frigideira",
+    "Leite integral 1 litro reduzido a rabri espesso (1.5 xícara)",
+    "Açúcar 1 xícara, água 3/4 xícara",
+    "Fios de açafrão 1/4 colher de chá, cardamomo verde em pó 1 colher de chá",
+    "Pistácios e amêndoas picados 4 colheres de sopa, folha de prata (vark)"
+   ],
+   "steps": [
+    "Frite os triângulos de pão em ghee desi em fogo médio até ficarem bem dourados e crocantes dos dois lados.",
+    "Faça uma calda de açúcar de um fio com água, açúcar, açafrão e cardamomo. Mergulhe os triângulos de pão frito por 30 segundos para encharcar.",
+    "Arrume os triângulos de pão encharcados em leque sobreposto numa travessa de servir.",
+    "Despeje o rabri espesso e gelado generosamente pelo centro, deixando as bordas douradas e crocantes expostas.",
+    "Decore generosamente com pistácios, amêndoas laminadas e folha de prata antes de servir."
+   ],
+   "faq": [
+    [
+     "Qual é o segredo para fazer o melhor Shahi Tukda real de Hyderabad?",
+     "Sinceramente, é a paciência. Siga a técnica e não apresse os tempos de descanso, use ingredientes frescos e mantenha tudo equilibrado como o método indica."
+    ],
+    [
+     "Posso preparar o Shahi Tukda real de Hyderabad com antecedência ou congelar as sobras?",
+     "Sim. As sobras duram num recipiente hermético na geladeira por até 3 a 4 dias. Reaqueça suavemente em fogo baixo ou no forno para a textura ficar boa."
+    ],
+    [
+     "Posso adicionar proteína ou personalizar os legumes no Shahi Tukda real de Hyderabad?",
+     "Claro. É versátil, por isso pode adicionar tofu, paneer, grão-de-bico ou legumes da estação mantendo intacta a base autêntica de especiarias."
+    ],
+    [
+     "Qual é o erro mais comum a evitar ao cozinhar Shahi Tukda real de Hyderabad?",
+     "A pressa. Ou o fogo está alto demais ou o passo de descanso é pulado. Cozinhe na temperatura recomendada e deixe os sabores assentarem bem."
+    ],
+    [
+     "Quais pratos ou acompanhamentos combinam melhor com o Shahi Tukda real de Hyderabad?",
+     "Combina lindamente com acompanhamentos regionais tradicionais, arroz no vapor, pães achatados ou uma salada fresca. Qualquer coisa que corte um pouco a riqueza."
+    ],
+    [
+     "Como reaqueço o Shahi Tukda real de Hyderabad para não ressecar?",
+     "Reaqueça suavemente em fogo médio-baixo com um fio de água ou caldo, tampado para o vapor devolver a umidade."
+    ]
+   ],
+   "notes": [
+    "Use laticínios integrais e especiarias inteiras frescas para uma riqueza autêntica no Shahi Tukda real de Hyderabad.",
+    "Meça o açúcar com cuidado; prove as misturas quentes um pouco acima da temperatura ambiente, pois o dulçor percebido cai ao arrefecer.",
+    "Use panelas de fundo grosso para evitar queimar os sólidos do leite ou as caldas de açúcar."
+   ],
+   "mistakes": [
+    "Cozinhar em fogo alto e apressado; o Shahi Tukda real de Hyderabad pede fervura suave para o açúcar dissolver limpo sem queimar.",
+    "Arrefecer pouco antes de cortar ou servir, o que faz os doces perderem a estrutura crocante ou firme."
+   ],
+   "variations": [
+    "Toque de cardamomo e açafrão: deixe fios de açafrão esmagados em infusão em 2 colheres de sopa de leite morno e junte no fim.",
+    "Substituto de frutos secos: troque amêndoas ou pistácios por castanhas de caju torradas ou nozes picadas, a gosto."
+   ],
+   "storage": "Guarde num recipiente hermético na geladeira por até 4 dias. Sirva gelado ou deixe chegar suavemente à temperatura ambiente antes de saborear.",
+   "tip": "Deixe as pontas superiores dos triângulos de pão sem rabri. Assim cada mordida lhe dá tanto a cremosidade rica quanto o crocante."
+  },
+  "rus": {
+   "intro": "Шахи-тукда — величественное могольское творение из Хайдарабада и Лакхнау, а название буквально означает «королевский кусочек». Толстые ломтики хлеба обжаривают до хрустящей корочки в чистом деси-гхи, окунают в ароматный шафрановый сироп, а затем поливают медленно приготовленным кремовым рабди.",
+   "ing": [
+    "Ломтики белого хлеба без корочек, нарезанные треугольниками, 6 ломтиков",
+    "Чистое деси-гхи для жарки на сковороде",
+    "Цельное молоко 1 литр, уваренное до густого рабди (1.5 стакана)",
+    "Сахар 1 стакан, вода 3/4 стакана",
+    "Нити шафрана 1/4 ч. л., молотый зелёный кардамон 1 ч. л.",
+    "Рубленые фисташки и миндаль 4 ст. л., серебряная фольга (варк)"
+   ],
+   "steps": [
+    "Обжарьте треугольники хлеба в деси-гхи на среднем огне до тёмно-золотистого цвета и хрустящей корочки с обеих сторон.",
+    "Приготовьте сахарный сироп «в одну нить» из воды, сахара, шафрана и кардамона. Окуните жареные треугольники хлеба на 30 секунд, чтобы пропитались.",
+    "Разложите пропитанные треугольники хлеба перекрывающимся веером на блюде для подачи.",
+    "Щедро полейте центр холодным густым рабди, оставив золотистые хрустящие края открытыми.",
+    "Перед подачей щедро украсьте фисташками, миндальными лепестками и серебряной фольгой."
+   ],
+   "faq": [
+    [
+     "В чём секрет лучшего королевского хайдарабадского шахи-тукды?",
+     "Честно говоря, в терпении. Следуйте технике и не спешите с временем отдыха, используйте свежие ингредиенты и держите всё в балансе, как указано в методе."
+    ],
+    [
+     "Можно ли приготовить королевский хайдарабадский шахи-тукда заранее или заморозить остатки?",
+     "Да. Остатки хранятся в герметичном контейнере в холодильнике до 3-4 дней. Разогревайте мягко на слабом огне или в духовке, чтобы текстура осталась правильной."
+    ],
+    [
+     "Можно ли добавить белок или изменить овощи в королевском хайдарабадском шахи-тукде?",
+     "Конечно. Он универсален, поэтому можно добавить тофу, панир, нут или сезонные овощи, сохранив подлинную основу из специй."
+    ],
+    [
+     "Какая самая частая ошибка при готовке королевского хайдарабадского шахи-тукды?",
+     "Спешка. Либо огонь слишком сильный, либо пропускается шаг отдыха. Готовьте при рекомендованной температуре и дайте вкусам правильно устояться."
+    ],
+    [
+     "Какие блюда или гарниры лучше всего подходят к королевскому хайдарабадскому шахи-тукде?",
+     "Он прекрасно сочетается с традиционными региональными гарнирами, рисом на пару, лепёшками или свежим салатом. С чем угодно, что немного срезает богатство вкуса."
+    ],
+    [
+     "Как разогреть королевский хайдарабадский шахи-тукда, чтобы он не пересох?",
+     "Разогревайте мягко на средне-слабом огне с небольшим количеством воды или бульона, накрыв крышкой, чтобы пар вернул влагу."
+    ]
+   ],
+   "notes": [
+    "Используйте жирные молочные продукты и свежие цельные специи для подлинного богатства вкуса в королевском хайдарабадском шахи-тукде.",
+    "Отмеряйте сладость аккуратно; пробуйте горячие смеси чуть теплее комнатной температуры, так как воспринимаемая сладость падает при остывании.",
+    "Используйте посуду с толстым дном, чтобы не подгорали молочные твёрдые частицы или сахарные сиропы."
+   ],
+   "mistakes": [
+    "Готовка на спешащем сильном огне; королевскому хайдарабадскому шахи-тукде нужно мягкое кипение, чтобы сахар растворился чисто и не сгорел.",
+    "Недостаточное охлаждение перед нарезкой или подачей, из-за чего десерты теряют хрустящую или застывшую структуру."
+   ],
+   "variations": [
+    "Усиление кардамоном и шафраном: замочите размятые нити шафрана в 2 ст. л. тёплого молока и вмешайте в конце.",
+    "Замена орехов: замените миндаль или фисташки поджаренным кешью или рублеными грецкими орехами по вкусу."
+   ],
+   "storage": "Храните в герметичном контейнере в холодильнике до 4 дней. Подавайте охлаждённым или мягко доведите до комнатной температуры перед подачей.",
+   "tip": "Оставьте верхние острые кончики хлебных треугольников без рабди. Так каждый кусочек даст и богатую кремовость, и хрустящую корочку."
+  },
+  "zh": {
+   "intro": "沙希图克达是来自海得拉巴和勒克瑙的皇家莫卧儿甜点，名字字面意思是'皇家一口'。厚面包片在纯酥油中煎至酥脆，浸入芬芳的藏红花糖浆，然后浇上慢煮的浓稠奶香拉布里。",
+   "ing": [
+    "白面包片去边切成三角形 6 片",
+    "纯酥油（desi ghee）用于平底锅煎",
+    "全脂牛奶 1 升，浓缩成浓稠拉布里（1.5 杯）",
+    "糖 1 杯，水 3/4 杯",
+    "藏红花丝 1/4 茶匙，绿豆蔻粉 1 茶匙",
+    "切碎的开心果和杏仁 4 汤匙，银箔（vark）"
+   ],
+   "steps": [
+    "将面包三角形在酥油中以中火煎至两面深金黄酥脆。",
+    "用水、糖、藏红花和豆蔻做成一线糖浆。将煎好的面包三角形浸入 30 秒使其吸收。",
+    "将浸好的面包三角形以重叠扇形摆放在上桌盘上。",
+    "将冰镇的浓稠拉布里慷慨地浇在中心，露出酥脆的金黄边缘。",
+    "上桌前慷慨地撒上开心果、杏仁片和银箔装饰。"
+   ],
+   "faq": [
+    [
+     "做出最佳皇家海得拉巴沙希图克达的秘诀是什么？",
+     "说实话，就是耐心。遵循技巧，不要催促静置时间，使用新鲜食材，并按方法保持一切平衡。"
+    ],
+    [
+     "我可以提前准备皇家海得拉巴沙希图克达或冷冻剩菜吗？",
+     "可以。剩菜在密封容器中冷藏可保存 3 到 4 天。用小火或烤箱轻轻加热，让口感保持恰当。"
+    ],
+    [
+     "我可以在皇家海得拉巴沙希图克达中加蛋白质或自选蔬菜吗？",
+     "当然可以。它很百搭，您可以在保持正宗香料基底的同时加入豆腐、奶酪、鹰嘴豆或时令蔬菜。"
+    ],
+    [
+     "烹饪皇家海得拉巴沙希图克达时最常见的错误是什么？",
+     "着急。要么火太高，要么跳过静置步骤。按推荐温度烹饪，让风味恰当沉淀。"
+    ],
+    [
+     "什么菜肴或配菜最配皇家海得拉巴沙希图克达？",
+     "它与传统地方配菜、蒸米饭、扁面包或新鲜沙拉很搭。任何能稍微中和浓郁感的都可以。"
+    ],
+    [
+     "如何加热皇家海得拉巴沙希图克达才不会变干？",
+     "用中小火加少许水或高汤轻轻加热，盖上盖子让蒸汽把水分带回来。"
+    ]
+   ],
+   "notes": [
+    "在皇家海得拉巴沙希图克达中使用全脂乳制品和新鲜的整粒香料，带来正宗的浓郁感。",
+    "仔细量糖；品尝热混合物时要比室温略热，因为冷却后感知到的甜度会下降。",
+    "使用厚底锅具，防止牛奶固体或糖浆烧焦。"
+   ],
+   "mistakes": [
+    "用急火烹饪；皇家海得拉巴沙希图克达需要小火慢炖，让糖干净地溶解而不烧焦。",
+    "切片或上桌前冷却不足，导致甜点失去酥脆或凝固的结构。"
+   ],
+   "variations": [
+    "豆蔻藏红花加强版：将碾碎的藏红花丝浸泡在 2 汤匙温牛奶中，最后拌入。",
+    "坚果替代：根据口味用烤腰果或切碎的核桃代替杏仁或开心果。"
+   ],
+   "storage": "密封冷藏可保存 4 天。冷食，或在享用前轻轻回到室温。",
+   "tip": "让面包三角形的上尖角不沾拉布里。这样每一口都能同时尝到浓郁的奶香和酥脆的口感。"
+  },
+  "ja": {
+   "intro": "シャヒトゥクダはハイデラバードとラクナウの荘厳なムガル帝国の創作で、その名は文字通り「王室の一口」を意味します。厚切りのパンは純粋なデシギでサクサクに揚げ、香り高いサフランシロップに浸し、じっくり煮込んだクリーミーなラブリをかけます。",
+   "ing": [
+    "耳を切り落として三角形に切った白パン 6枚",
+    "フライパン焼き用の純粋なデシギ",
+    "全乳 1リットルを濃厚なラブリ（1.5カップ）に煮詰めたもの",
+    "砂糖 1カップ、水 3/4カップ",
+    "サフランの糸 小さじ1/4、グリーンカルダモンパウダー 小さじ1",
+    "刻んだピスタチオとアーモンド 大さじ4、銀箔（ヴァルク）"
+   ],
+   "steps": [
+    "パンの三角形をデシギで中火で両面が濃い黄金色でサクサクになるまで揚げます。",
+    "水、砂糖、サフラン、カルダモンで一本糸の砂糖シロップを作ります。揚げたパンの三角形を30秒浸して染み込ませます。",
+    "浸したパンの三角形を重ねた扇形に盛り付け皿に並べます。",
+    "冷えた濃厚なラブリを中央にたっぷりかけ、黄金色のサクサクした縁を露出させます。",
+    "提供前にピスタチオ、スライスアーモンド、銀箔をたっぷり飾ります。"
+   ],
+   "faq": [
+    [
+     "最高の王室風ハイデラバード・シャヒトゥクダを作る秘密は何ですか？",
+     "正直なところ、忍耐です。技術を守り、休ませる時間を急がず、新鮮な材料を使い、方法が示す通りにすべてをバランスよく保ちましょう。"
+    ],
+    [
+     "王室風ハイデラバード・シャヒトゥクダを前もって作ったり、残りを冷凍したりできますか？",
+     "はい。残りは密閉容器で冷蔵庫に3〜4日保存できます。食感を保つため、弱火かオーブンで優しく温め直してください。"
+    ],
+    [
+     "王室風ハイデラバード・シャヒトゥクダにタンパク質を加えたり野菜を変えたりできますか？",
+     "もちろんです。万能なので、本格的なスパイスベースを保ちながら、豆腐、パニール、ひよこ豆、季節の野菜を加えられます。"
+    ],
+    [
+     "王室風ハイデラバード・シャヒトゥクダを作る時に避けるべき最も一般的な間違いは何ですか？",
+     "急ぐことです。火が強すぎるか、休ませる工程を省いてしまいます。推奨温度で調理し、味をきちんと落ち着かせましょう。"
+    ],
+    [
+     "王室風ハイデラバード・シャヒトゥクダに最も合う料理や付け合わせは何ですか？",
+     "伝統的な地方の付け合わせ、蒸しご飯、フラットブレッド、新鮮なサラダとよく合います。濃厚さを少し和らげるものなら何でも大丈夫です。"
+    ],
+    [
+     "王室風ハイデラバード・シャヒトゥクダを乾燥させずに温め直すにはどうすればいいですか？",
+     "中弱火で水かスープを少し加えて優しく温め、蓋をして蒸気で水分を戻します。"
+    ]
+   ],
+   "notes": [
+    "王室風ハイデラバード・シャヒトゥクダの本格的な濃厚さには、全脂肪の乳製品と新鮮なホールスパイスを使いましょう。",
+    "甘さは慎重に計りましょう。熱い混合物は室温より少し温かい状態で味見してください。冷めると感じる甘さが下がるからです。",
+    "乳固形分や砂糖シロップの焦げを防ぐため、底の厚い鍋を使いましょう。"
+   ],
+   "mistakes": [
+    "急な強火で調理すること。王室風ハイデラバード・シャヒトゥクダは、砂糖が焦げずにきれいに溶けるよう、優しい煮込みが必要です。",
+    "切る前や提供前に冷やし足りないこと。デザートがサクサク感や固まった構造を失ってしまいます。"
+   ],
+   "variations": [
+    "カルダモンとサフランのブースト：砕いたサフランの糸を温かい牛乳 大さじ2に浸し、最後に混ぜ込みます。",
+    "ナッツの代替：お好みでアーモンドやピスタチオを、ローストしたカシューナッツや刻んだクルミに替えます。"
+   ],
+   "storage": "密閉容器で冷蔵庫に最大4日保存できます。冷やして提供するか、食べる前に優しく室温に戻してください。",
+   "tip": "パンの三角形の上部の尖った縁にはラブリを付けないでおきましょう。そうすれば一口ごとに濃厚なクリーミーさとサクサク感の両方が味わえます。"
+  },
+  "de": {
+   "intro": "Shahi Tukda ist eine majestätische Mogul-Kreation aus Hyderabad und Lucknow, und der Name bedeutet wörtlich 'Königlicher Bissen'. Dicke Brotscheiben werden in reinem Desi-Ghee knusprig gebraten, in duftenden Safransirup getaucht und dann mit langsam gekochtem, cremigem Rabri übergossen.",
+   "ing": [
+    "Weißbrotscheiben, Ränder abgeschnitten und in Dreiecke geschnitten, 6 Scheiben",
+    "Reines Desi-Ghee zum Braten in der Pfanne",
+    "Vollmilch 1 Liter, zu dickem Rabri reduziert (1.5 Tassen)",
+    "Zucker 1 Tasse, Wasser 3/4 Tasse",
+    "Safranfäden 1/4 TL, grüner Kardamom gemahlen 1 TL",
+    "Gehackte Pistazien und Mandeln 4 EL, Silberfolie (Vark)"
+   ],
+   "steps": [
+    "Die Brotdreiecke in Desi-Ghee bei mittlerer Hitze auf beiden Seiten tiefgolden und knusprig braten.",
+    "Einen Ein-Faden-Zuckersirup aus Wasser, Zucker, Safran und Kardamom herstellen. Die gebratenen Brotdreiecke 30 Sekunden eintauchen, damit sie sich vollsaugen.",
+    "Die getränkten Brotdreiecke in überlappendem Fächer auf einer Servierplatte anrichten.",
+    "Gekühltes, dickes Rabri großzügig über die Mitte gießen und die goldenen knusprigen Ränder frei lassen.",
+    "Vor dem Servieren großzügig mit Pistazien, Mandelblättchen und Silberfolie garnieren."
+   ],
+   "faq": [
+    [
+     "Was ist das Geheimnis für das beste königliche Hyderabadi Shahi Tukda?",
+     "Ehrlich gesagt ist es Geduld. Folgen Sie der Technik und überstürzen Sie die Ruhezeiten nicht, verwenden Sie frische Zutaten und halten Sie alles ausgewogen, wie die Methode es vorgibt."
+    ],
+    [
+     "Kann ich königliches Hyderabadi Shahi Tukda im Voraus zubereiten oder Reste einfrieren?",
+     "Ja. Reste halten sich in einem luftdichten Behälter im Kühlschrank bis zu 3 bis 4 Tage. Sanft bei niedriger Hitze oder im Ofen aufwärmen, damit die Textur stimmt."
+    ],
+    [
+     "Kann ich Protein hinzufügen oder das Gemüse in königlichem Hyderabadi Shahi Tukda anpassen?",
+     "Absolut. Es ist vielseitig, also können Sie Tofu, Paneer, Kichererbsen oder saisonales Gemüse hinzufügen und die authentische Gewürzbasis intakt halten."
+    ],
+    [
+     "Was ist der häufigste Fehler, den man beim Kochen von königlichem Hyderabadi Shahi Tukda vermeiden sollte?",
+     "Hetzen. Entweder ist die Hitze zu hoch oder der Ruhe-Schritt wird übersprungen. Kochen Sie bei der empfohlenen Temperatur und lassen Sie die Aromen richtig zur Ruhe kommen."
+    ],
+    [
+     "Welche Gerichte oder Beilagen passen am besten zu königlichem Hyderabadi Shahi Tukda?",
+     "Es passt wunderbar zu traditionellen regionalen Beilagen, gedämpftem Reis, Fladenbroten oder einem frischen Salat. Alles, was die Reichhaltigkeit ein wenig durchschneidet."
+    ],
+    [
+     "Wie wärme ich königliches Hyderabadi Shahi Tukda auf, damit es nicht austrocknet?",
+     "Sanft bei mittlerer bis niedriger Hitze mit einem kleinen Spritzer Wasser oder Brühe aufwärmen, mit einem Deckel abgedeckt, damit der Dampf die Feuchtigkeit zurückbringt."
+    ]
+   ],
+   "notes": [
+    "Vollfette Milchprodukte und frische ganze Gewürze für authentische Reichhaltigkeit in königlichem Hyderabadi Shahi Tukda verwenden.",
+    "Süße sorgfältig abmessen; heiße Mischungen etwas wärmer als Raumtemperatur probieren, da die wahrgenommene Süße beim Abkühlen sinkt.",
+    "Töpfe mit dickem Boden verwenden, um Anbrennen von Milchtrockenmasse oder Zuckersirup zu verhindern."
+   ],
+   "mistakes": [
+    "Bei hastiger hoher Hitze kochen; königliches Hyderabadi Shahi Tukda braucht sanftes Köcheln, damit sich der Zucker sauber auflöst, ohne zu verbrennen.",
+    "Zu wenig kühlen vor dem Schneiden oder Servieren, wodurch Desserts ihre knusprige oder feste Struktur verlieren."
+   ],
+   "variations": [
+    "Kardamom- und Safran-Boost: zerdrückte Safranfäden in 2 EL warmer Milch ziehen lassen und am Ende unterheben.",
+    "Nuss-Ersatz: Mandeln oder Pistazien nach Geschmack durch geröstete Cashews oder gehackte Walnüsse ersetzen."
+   ],
+   "storage": "In einem luftdichten Behälter im Kühlschrank bis zu 4 Tage aufbewahren. Gekühlt servieren oder vor dem Genießen sanft auf Raumtemperatur bringen.",
+   "tip": "Lassen Sie die oberen spitzen Ränder der Brotdreiecke vom Rabri unberührt. So gibt Ihnen jeder Bissen sowohl die reiche Cremigkeit als auch den knusprigen Biss."
+  },
+  "tr": {
+   "intro": "Shahi Tukda, Haydarabad ve Lucknow'dan görkemli bir Babür yaratımıdır ve adı kelimenin tam anlamıyla 'Kraliyet Lokması' demektir. Kalın ekmek dilimleri saf desi ghee'de çıtır kızartılır, kokulu safran şurubuna batırılır, ardından yavaş pişirilmiş kremsi rabri ile kaplanır.",
+   "ing": [
+    "Kenarları kesilip üçgen kesilmiş beyaz ekmek dilimleri 6 dilim",
+    "Tavada kızartmak için saf desi ghee",
+    "Tam yağlı süt 1 litre, koyu rabriye indirilmiş (1.5 su bardağı)",
+    "Şeker 1 su bardağı, su 3/4 su bardağı",
+    "Safran iplikleri 1/4 çay kaşığı, toz yeşil kakule 1 çay kaşığı",
+    "Doğranmış Antep fıstığı ve badem 4 yemek kaşığı, gümüş varak"
+   ],
+   "steps": [
+    "Ekmek üçgenlerini desi ghee'de orta ateşte her iki tarafı koyu altın rengi ve çıtır olana kadar kızartın.",
+    "Su, şeker, safran ve kakule ile tek tel şeker şurubu yapın. Kızarmış ekmek üçgenlerini emmesi için 30 saniye batırın.",
+    "Islanmış ekmek üçgenlerini servis tabağında üst üste yelpaze şeklinde dizin.",
+    "Soğuk, koyu rabriyi ortaya cömertçe dökün, altın çıtır kenarları açıkta bırakın.",
+    "Servis etmeden önce Antep fıstığı, dilimlenmiş badem ve gümüş varakla cömertçe süsleyin."
+   ],
+   "faq": [
+    [
+     "En iyi Kraliyet Haydarabad Usulü Shahi Tukda'yı yapmanın sırrı nedir?",
+     "Dürüst olmak gerekirse, sabırdır. Tekniği izleyin ve dinlendirme sürelerini aceleye getirmeyin, taze malzemeler kullanın ve yöntemin belirttiği gibi her şeyi dengeli tutun."
+    ],
+    [
+     "Kraliyet Haydarabad Usulü Shahi Tukda'yı önceden hazırlayabilir veya artıkları dondurabilir miyim?",
+     "Evet. Artıklar hava geçirmez kapta buzdolabında 3 ila 4 gün dayanır. Dokunun doğru kalması için kısık ateşte veya fırında nazikçe ısıtın."
+    ],
+    [
+     "Kraliyet Haydarabad Usulü Shahi Tukda'ya protein ekleyebilir veya sebzeleri özelleştirebilir miyim?",
+     "Kesinlikle. Çok yönlüdür, bu yüzden otantik baharat bazını koruyarak tofu, paneer, nohut veya mevsim sebzeleri ekleyebilirsiniz."
+    ],
+    [
+     "Kraliyet Haydarabad Usulü Shahi Tukda pişirirken kaçınılması gereken en yaygın hata nedir?",
+     "Acele etmek. Ya ateş çok yüksektir ya da dinlendirme adımı atlanır. Önerilen sıcaklıkta pişirin ve lezzetlerin düzgünce oturmasını sağlayın."
+    ],
+    [
+     "Kraliyet Haydarabad Usulü Shahi Tukda'ya en iyi hangi yemekler veya garnitürler uyar?",
+     "Geleneksel bölgesel garnitürler, buharda pişmiş pirinç, yassı ekmekler veya taze bir salatayla harika gider. Zenginliği biraz kesen her şey olur."
+    ],
+    [
+     "Kraliyet Haydarabad Usulü Shahi Tukda'yı kurumaması için nasıl ısıtmalıyım?",
+     "Orta-kısık ateşte az miktarda su veya et suyuyla nazikçe ısıtın, buharın nemi geri getirmesi için kapakla örtün."
+    ]
+   ],
+   "notes": [
+    "Kraliyet Haydarabad Usulü Shahi Tukda'da otantik zenginlik için tam yağlı süt ürünleri ve taze bütün baharatlar kullanın.",
+    "Tatlılığı dikkatlice ölçün; sıcak karışımları oda sıcaklığından biraz daha sıcakken tadın, çünkü algılanan tatlılık soğuyunca düşer.",
+    "Süt katılarının veya şeker şuruplarının yanmasını önlemek için kalın tabanlı tencereler kullanın."
+   ],
+   "mistakes": [
+    "Aceleci yüksek ateşte pişirmek; Kraliyet Haydarabad Usulü Shahi Tukda, şekerin yanmadan temizce çözülmesi için nazik kaynatma gerektirir.",
+    "Kesmeden veya servis etmeden önce yetersiz soğutmak; bu, tatlıların çıtır veya oturmuş yapısını kaybetmesine yol açar."
+   ],
+   "variations": [
+    "Kakule ve safran takviyesi: ezilmiş safran ipliklerini 2 yemek kaşığı ılık sütte demleyin ve sonunda karıştırın.",
+    "Kuruyemiş alternatifi: badem veya Antep fıstığını damak tadına göre kavrulmuş kaju veya doğranmış cevizle değiştirin."
+   ],
+   "storage": "Hava geçirmez kapta buzdolabında 4 güne kadar saklayın. Soğuk servis edin veya yemeden önce nazikçe oda sıcaklığına getirin.",
+   "tip": "Ekmek üçgenlerinin üst sivri kenarlarını rabriye değmeden bırakın. Böylece her lokma size hem zengin kremsiliği hem de çıtır çıtırlığı verir."
+  },
+  "bn": {
+   "intro": "শাহি টুকড়া হায়দ্রাবাদ ও লখনউয়ের একটি রাজকীয় মুঘল সৃষ্টি, এবং নামের আক্ষরিক অর্থ 'রাজকীয় গ্রাস'। মোটা পাউরুটির স্লাইস খাঁটি দেশি ঘিয়ে কুড়মুড়ে ভাজা হয়, সুগন্ধি জাফরান সিরাপে ডুবানো হয়, তারপর ধীরে রান্না করা ক্রিমি রাবড়িতে ভেজানো হয়।",
+   "ing": [
+    "সাদা পাউরুটির স্লাইস ধার কেটে ত্রিভুজ করে কাটা 6 স্লাইস",
+    "প্যানে ভাজার জন্য খাঁটি দেশি ঘি",
+    "ফুল ক্রিম দুধ 1 লিটার ঘন রাবড়িতে কমিয়ে আনা (1.5 কাপ)",
+    "চিনি 1 কাপ, পানি 3/4 কাপ",
+    "জাফরানের সুতো 1/4 চা চামচ, সবুজ এলাচ গুঁড়ো 1 চা চামচ",
+    "কুচানো পেস্তা ও বাদাম 4 টেবিল চামচ, রুপার ওয়ার্ক"
+   ],
+   "steps": [
+    "পাউরুটির ত্রিভুজগুলো দেশি ঘিয়ে মাঝারি আঁচে দুই পাশ গাঢ় সোনালি ও কুড়মুড়ে হওয়া পর্যন্ত ভাজুন।",
+    "পানি, চিনি, জাফরান ও এলাচ দিয়ে এক তারের চিনির সিরাপ বানান। ভাজা টোস্টের ত্রিভুজগুলো 30 সেকেন্ড ডুবিয়ে ভিজিয়ে নিন।",
+    "ভেজানো পাউরুটির ত্রিভুজগুলো পরিবেশনের প্লেটে ওভারল্যাপিং পাখার মতো সাজান।",
+    "ঠান্ডা, ঘন রাবড়ি মাঝখানে উদারভাবে ঢালুন, সোনালি কুড়মুড়ে ধারগুলো খোলা রাখুন।",
+    "পরিবেশনের আগে পেস্তা, কাটা বাদাম ও রুপার ওয়ার্ক দিয়ে উদারভাবে সাজান।"
+   ],
+   "faq": [
+    [
+     "সেরা রাজকীয় হায়দ্রাবাদি শাহি টুকড়া বানানোর রহস্য কী?",
+     "সত্যি বলতে, এটা ধৈর্য। কৌশল মেনে চলুন এবং বিশ্রামের সময়ে তাড়াহুড়ো করবেন না, তাজা উপকরণ ব্যবহার করুন এবং পদ্ধতিতে যেভাবে বলা আছে সেভাবে সবকিছু ভারসাম্যে রাখুন।"
+    ],
+    [
+     "আমি কি রাজকীয় হায়দ্রাবাদি শাহি টুকড়া আগে থেকে বানিয়ে বা বাকিটা ফ্রিজ করতে পারি?",
+     "হ্যাঁ। বাকিটা বায়ুরোধী পাত্রে ফ্রিজে 3 থেকে 4 দিন থাকে। গঠন ঠিক রাখতে কম আঁচে বা ওভেনে আলতো করে আবার গরম করুন।"
+    ],
+    [
+     "আমি কি রাজকীয় হায়দ্রাবাদি শাহি টুকড়ায় প্রোটিন বা নিজের পছন্দের সবজি দিতে পারি?",
+     "অবশ্যই। এটি বহুমুখী, তাই আসল মশলার ভিত্তি ঠিক রেখে টোফু, পনির, ছোলা বা মৌসুমি সবজি দিতে পারেন।"
+    ],
+    [
+     "রাজকীয় হায়দ্রাবাদি শাহি টুকড়া রান্নার সময় সবচেয়ে সাধারণ ভুল কোনটি যা এড়ানো উচিত?",
+     "তাড়াহুড়ো। হয় আঁচ খুব বেশি, নয়তো বিশ্রামের ধাপ বাদ পড়ে। প্রস্তাবিত তাপমাত্রায় রান্না করুন এবং স্বাদগুলো ঠিকমতো বসতে দিন।"
+    ],
+    [
+     "রাজকীয় হায়দ্রাবাদি শাহি টুকড়ার সঙ্গে কোন খাবার বা সাইড সবচেয়ে ভালো যায়?",
+     "এটি ঐতিহ্যবাহী আঞ্চলিক সাইড, সাদা ভাত, রুটি বা তাজা সালাদের সঙ্গে দারুণ যায়। যা কিছু সমৃদ্ধতাকে একটু কাটে।"
+    ],
+    [
+     "রাজকীয় হায়দ্রাবাদি শাহি টুকড়া শুকিয়ে না যাওয়ার জন্য কীভাবে আবার গরম করব?",
+     "মাঝারি-কম আঁচে অল্প পানি বা ঝোল ছিটিয়ে আলতো করে গরম করুন, ঢাকনা দিয়ে ঢেকে যাতে ভাপ আর্দ্রতা ফিরিয়ে আনে।"
+    ]
+   ],
+   "notes": [
+    "রাজকীয় হায়দ্রাবাদি শাহি টুকড়ায় আসল সমৃদ্ধতার জন্য ফুল-ফ্যাট ডেয়ারি ও তাজা গোটা মশলা ব্যবহার করুন।",
+    "মিষ্টি সাবধানে মাপুন; গরম মিশ্রণ ঘরের তাপমাত্রার চেয়ে একটু গরম থাকতে চেখে দেখুন, কারণ ঠান্ডা হলে অনুভূত মিষ্টি কমে যায়।",
+    "দুধের কঠিন অংশ বা চিনির সিরাপ পুড়ে যাওয়া রোধে ভারী তলার বাসন ব্যবহার করুন।"
+   ],
+   "mistakes": [
+    "তাড়াহুড়োর উচ্চ আঁচে রান্না করা; রাজকীয় হায়দ্রাবাদি শাহি টুকড়ার জন্য হালকা সিমারিং দরকার যাতে চিনি না পুড়ে পরিষ্কারভাবে গলে যায়।",
+    "কাটা বা পরিবেশনের আগে কম ঠান্ডা করা, যার ফলে মিষ্টিগুলো কুড়মুড়ে বা জমাট গঠন হারায়।"
+   ],
+   "variations": [
+    "এলাচ ও জাফরানের বুস্ট: গুঁড়ো করা জাফরানের সুতো 2 টেবিল চামচ গরম দুধে ভিজিয়ে শেষে মিশিয়ে দিন।",
+    "বাদামের বিকল্প: স্বাদ অনুযায়ী বাদাম বা পেস্তার বদলে ভাজা কাজু বা কুচানো আখরোট ব্যবহার করুন।"
+   ],
+   "storage": "বায়ুরোধী পাত্রে ফ্রিজে 4 দিন পর্যন্ত রাখুন। ঠান্ডা পরিবেশন করুন বা উপভোগের আগে আলতো করে ঘরের তাপমাত্রায় আনুন।",
+   "tip": "পাউরুটির ত্রিভুজের উপরের সূচালো ধারগুলো রাবড়ি থেকে অছোঁয়া রাখুন। এভাবে প্রতিটি গ্রাসে আপনি সমৃদ্ধ ক্রিমি ভাব ও কুড়মুড়ে ক্রাঞ্চ দুটোই পাবেন।"
+  }
+ },
+ "lang_new": {
+  "es": [
+   "Shahi Tukda real de Hyderabad",
+   "Triángulos de pan crujientes y dorados fritos en ghee, empapados en almíbar de azafrán y cubiertos con rabri perfumado con cardamomo, pistachos y lámina de plata.",
+   "Tostada dorada frita en ghee empapada en almíbar de azafrán y rabri rico con el logo de ZaikaWorlds"
+  ],
+  "fr": [
+   "Shahi Tukda royal d'Hyderabad",
+   "Triangles de pain croustillants et dorés frits au ghee, imbibés de sirop de safran et nappés de rabri parfumé à la cardamome, de pistaches et de feuille d'argent.",
+   "Toast doré frit au ghee imbibé de sirop de safran et de rabri riche avec le logo ZaikaWorlds"
+  ],
+  "ar": [
+   "شاهي توكدا ملكي حيدرآبادي",
+   "مثلثات خبز مقرمشة ذهبية مقلية بالسمن منقوعة في شراب الزعفران ومغطاة برابري معطر بالهيل والفستق وورق الفضة.",
+   "توست ذهبي مقلي بالسمن منقوع في شراب الزعفران ورابري غني مع شعار ZaikaWorlds"
+  ],
+  "pt": [
+   "Shahi Tukda real de Hyderabad",
+   "Triângulos de pão crocantes e dourados fritos em ghee, embebidos em calda de açafrão e cobertos com rabri perfumado com cardamomo, pistácios e folha de prata.",
+   "Torrada dourada frita em ghee embebida em calda de açafrão e rabri rico com o logotipo ZaikaWorlds"
+  ],
+  "rus": [
+   "Королевский хайдарабадский шахи-тукда",
+   "Хрустящие золотистые треугольники хлеба, обжаренные в гхи, пропитанные шафрановым сиропом и покрытые рабди с ароматом кардамона, фисташками и серебряной фольгой.",
+   "Золотистый тост, обжаренный в гхи, пропитанный шафрановым сиропом и богатым рабди, с логотипом ZaikaWorlds"
+  ],
+  "zh": [
+   "皇家海得拉巴沙希图克达",
+   "酥脆金黄的酥油煎面包三角形，浸在藏红花糖浆中，盖上豆蔻香的拉布里、开心果和银箔。",
+   "酥油煎的金黄吐司浸在藏红花糖浆和浓郁拉布里中，带 ZaikaWorlds 标志"
+  ],
+  "ja": [
+   "王室風ハイデラバード・シャヒトゥクダ",
+   "ギーで揚げたサクサク黄金色のパンの三角形をサフランシロップに浸し、カルダモンの香りのラブリ、ピスタチオ、銀箔をかけたもの。",
+   "サフランシロップと濃厚なラブリに浸したギー揚げの黄金色トースト、ZaikaWorldsロゴ付き"
+  ],
+  "de": [
+   "Königliches Hyderabadi Shahi Tukda",
+   "Knusprige goldene Brotdreiecke, in Ghee gebraten, in Safransirup getränkt und mit kardamomduftendem Rabri, Pistazien und Silberfolie bedeckt.",
+   "In Ghee gebratener goldener Toast, getränkt in Safransirup und reichem Rabri, mit ZaikaWorlds-Logo"
+  ],
+  "tr": [
+   "Kraliyet Haydarabad Usulü Shahi Tukda",
+   "Ghee'de kızartılmış çıtır altın ekmek üçgenleri, safran şurubuna batırılmış ve kakule kokulu rabri, Antep fıstığı ve gümüş varakla kaplanmış.",
+   "Safran şurubu ve zengin rabriye batırılmış, ghee'de kızarmış altın tost, ZaikaWorlds logosuyla"
+  ],
+  "bn": [
+   "রাজকীয় হায়দ্রাবাদি শাহি টুকড়া",
+   "ঘিয়ে ভাজা কুড়মুড়ে সোনালি পাউরুটির ত্রিভুজ, জাফরান সিরাপে ভেজানো এবং এলাচ-সুবাসিত রাবড়ি, পেস্তা ও রুপার ওয়ার্কে ঢাকা।",
+   "জাফরান সিরাপ ও সমৃদ্ধ রাবড়িতে ভেজানো ঘিয়ে ভাজা সোনালি টোস্ট, ZaikaWorlds লোগোসহ"
+  ]
+ },
+ "lang_data": {
+  "hi": {
+   "name": "शाही हैदराबादी शाही टुकड़ा",
+   "catLabel": "मीठा",
+   "diff": "आसान",
+   "servings": "6 लोगों के लिए",
+   "desc": "केसर की चाशनी में भिगोए और इलायची-सुगंधित रबड़ी, पिस्ता और चांदी के वर्क से ढके कुरकुरे सुनहरे घी-तले ब्रेड त्रिकोण।",
+   "intro": "शाही टुकड़ा हैदराबाद और लखनऊ की एक शाही मुग़ल रचना है, और नाम का शाब्दिक अर्थ है 'शाही निवाला'। मोटी ब्रेड स्लाइस शुद्ध देसी घी में कुरकुरी तली जाती हैं, खुशबूदार केसर की चाशनी में डुबोई जाती हैं, फिर धीरे पकी क्रीमी रबड़ी में नहलाया जाता है।",
+   "ing": [
+    "सफेद ब्रेड स्लाइस किनारे काटकर त्रिकोण में कटी 6 स्लाइस",
+    "शैलो फ्राइंग के लिए शुद्ध देसी घी",
+    "फुल क्रीम दूध 1 लीटर गाढ़ी रबड़ी तक घटाया हुआ (1.5 कप)",
+    "चीनी 1 कप, पानी 3/4 कप",
+    "केसर के धागे 1/4 tsp, हरी इलायची पाउडर 1 tsp",
+    "कटे पिस्ता और बादाम 4 tbsp, चांदी का वर्क"
+   ],
+   "steps": [
+    "ब्रेड त्रिकोणों को देसी घी में मध्यम आंच पर दोनों तरफ गहरे सुनहरे और कुरकुरे होने तक तलें।",
+    "पानी, चीनी, केसर और इलायची से एक तार की चीनी की चाशनी बनाएं। तले हुए टोस्ट त्रिकोणों को 30 सेकंड के लिए डुबोकर भिगोएं।",
+    "भिगोए हुए ब्रेड त्रिकोणों को परोसने की प्लेट पर ओवरलैपिंग पंखे की तरह सजाएं।",
+    "ठंडी, गाढ़ी रबड़ी बीच में उदारता से डालें, सुनहरे कुरकुरे किनारे खुले छोड़ दें।",
+    "परोसने से पहले पिस्ता, कतरे बादाम और चांदी के वर्क से उदारता से सजाएं।"
+   ],
+   "tip": "ब्रेड त्रिकोणों के ऊपरी नुकीले किनारों को रबड़ी से अछूता छोड़ दें। इस तरह हर निवाले में आपको भरपूर क्रीमीपन और कुरकुरा क्रंच दोनों मिलेंगे।",
+   "alt": "केसर की चाशनी और भरपूर रबड़ी में भिगोया घी-तला सुनहरा टोस्ट, ZaikaWorlds लोगो के साथ"
+  },
+  "ru": {
+   "name": "Royal Hyderabadi Shahi Tukda",
+   "catLabel": "Meetha",
+   "diff": "Aasan",
+   "servings": "6 log",
+   "desc": "Kesar ki chaashni mein bhigoye aur elaichi-khushbudar rabri, pista aur chaandi ke varq se dhake kurkure sunehre ghee-tale bread triangles.",
+   "intro": "Shahi Tukda Hyderabad aur Lucknow ki ek shaahi Mughal takhleeq hai, aur naam ka lafzi matlab hai 'Shaahi Niwala'. Moti bread slices khalis desi ghee mein kurkuri tali jati hain, khushbudar kesar ki chaashni mein duboyi jati hain, phir dheere paki creamy rabri mein nahlaaya jata hai.",
+   "ing": [
+    "Safed bread slices kinare kaat kar triangle mein kati 6 slices",
+    "Shallow frying ke liye khalis desi ghee",
+    "Full cream doodh 1 liter gaadhi rabri tak ghataaya hua (1.5 cup)",
+    "Cheeni 1 cup, paani 3/4 cup",
+    "Kesar ke dhaage 1/4 tsp, hari elaichi powder 1 tsp",
+    "Kate pista aur badam 4 tbsp, chaandi ka varq"
+   ],
+   "steps": [
+    "Bread triangles ko desi ghee mein darmiyani aanch par dono taraf gehre sunehre aur kurkure hone tak talen.",
+    "Paani, cheeni, kesar aur elaichi se ek taar ki cheeni ki chaashni banayen. Tale hue toast triangles ko 30 second ke liye dubokar bhigoyen.",
+    "Bhigoye hue bread triangles ko parosne ki plate par overlapping pankhe ki tarah sajayen.",
+    "Thandi, gaadhi rabri beech mein faraakh-dili se daalen, sunehre kurkure kinare khule chhor dein.",
+    "Parosne se pehle pista, katre badam aur chaandi ke varq se faraakh-dili se sajayen."
+   ],
+   "tip": "Bread triangles ke oopri nukeele kinaron ko rabri se achhoota chhor dein. Is tarah har niwale mein aap ko bharpoor creaminess aur kurkura crunch dono milenge.",
+   "alt": "Kesar ki chaashni aur bharpoor rabri mein bhigoya ghee-tala sunehra toast, ZaikaWorlds logo ke saath"
+  }
+ }
+}

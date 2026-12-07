@@ -1,0 +1,633 @@
+{
+ "id": "balochi-sajji",
+ "extra": {
+  "hi": {
+   "intro": "बलोची सज्जी बलूचिस्तान की प्रसिद्ध कबायली खासियत है। एक पूरी चिकन या बकरे की पूरी टांग को सिर्फ नमक, कुचला लहसुन और साबुत मसालों से मसाला लगाकर, जलती हुई लकड़ी के लट्ठों के बीच लकड़ी की सीखों पर लगाया जाता है। खाल गहरे तांबे के रंग की और कुरकुरी हो जाती है, जबकि अंदर का मांस बेहद रसीला रहता है।",
+   "ing": [
+    "खाल के साथ पूरी चिकन (या बिना खाल के) 1.2kg",
+    "ताजा लहसुन का पेस्ट 2 बड़े चम्मच",
+    "ताजा नींबू का रस 4 बड़े चम्मच",
+    "मोटा सेंधा नमक 2 बड़े चम्मच (नमक वाले पानी में भिगोने के लिए)",
+    "सिरका 3 बड़े चम्मच",
+    "जीरा और धनिया के बीज सूखे भुने और दरदरे कुचले हुए 1.5 बड़े चम्मच",
+    "स्पेशल सज्जी चाट मसाला 1.5 बड़े चम्मच",
+    "पिघला देसी घी या तेल ब्रश करने के लिए 3 बड़े चम्मच",
+    "पारंपरिक काक ब्रेड या केसर वाला मसालेदार चावल परोसने के लिए"
+   ],
+   "steps": [
+    "पूरी चिकन को धोएं और जांघों, छाती और टांगों पर गहरे चीरे लगाएं।",
+    "चिकन को 6 कप ठंडे पानी में 2 बड़े चम्मच नमक और 3 बड़े चम्मच सिरका डालकर 45 मिनट के लिए भिगोएं। पूरी तरह निकालकर पेपर टॉवल से सुखा लें।",
+    "लहसुन का पेस्ट, नींबू का रस और आधे कुचले हुए भुने मसाले चिकन पर और उसके अंदर अच्छी तरह मलें।",
+    "टांगों को रसोई की डोरी से बांधें। चिकन को मजबूत धातु की या रोटिसरी सीख पर लगाएं।",
+    "हल्की अप्रत्यक्ष कोयले की आंच पर (या ओवन में 180°C / 350°F पर) 50 मिनट तक धीरे-धीरे भूनें, बीच-बीच में घुमाते रहें।",
+    "पिघले देसी घी से अच्छी तरह ब्रश करें और आंच तेज करके 10 मिनट तक भूनें, जब तक खाल फूली हुई, सुनहरी और कुरकुरी न हो जाए।",
+    "बड़ी थाली में निकालकर काटें, ऊपर से स्पेशल सज्जी चाट मसाला छिड़कें और काक ब्रेड या गरमा गरम बासमती चावल के साथ परोसें।"
+   ],
+   "faq": [
+    ["सबसे अच्छी ऑथेंटिक बलोची चिकन सज्जी बनाने का राज क्या है?", "यह तकनीक और आराम देने के समय का सही पालन करने पर निर्भर है। ताजी सामग्री का उपयोग करें, उन्हें सही संतुलन में रखें और चरण-दर-चरण विधि का पालन करें।"],
+    ["क्या मैं ऑथेंटिक बलोची चिकन सज्जी पहले से बना सकता हूं या बचा हुआ फ्रीज कर सकता हूं?", "हां। आप बचा हुआ खाना एयरटाइट डिब्बे में फ्रिज में 3 से 4 दिन तक रख सकते हैं। बनावट बनाए रखने के लिए हल्की आंच पर या ओवन में धीरे-धीरे गरम करें।"],
+    ["क्या मैं ऑथेंटिक बलोची चिकन सज्जी का शाकाहारी या हल्का संस्करण बना सकता हूं?", "हां, आप मांस की जगह सख्त टोफू, मशरूम, पनीर या मिली-जुली सब्जियां ले सकते हैं। बस पकाने का समय इस तरह बदलें कि वे ज्यादा न पकें।"],
+    ["ऑथेंटिक बलोची चिकन सज्जी में सबसे आम गलती क्या है जिससे बचना चाहिए?", "आंच में जल्दबाजी करना या आराम देने का चरण छोड़ देना। सुझाए गए तापमान पर पकाने से स्वाद ठीक से मिल जाता है।"],
+    ["ऑथेंटिक बलोची चिकन सज्जी के साथ क्या अच्छा लगता है?", "यह पारंपरिक क्षेत्रीय साइड्स, उबले चावल, रोटियों या ताजे सलाद के साथ अच्छा लगता है। काक ब्रेड पारंपरिक विकल्प है।"],
+    ["मैं ऑथेंटिक बलोची चिकन सज्जी को सूखे बिना कैसे दोबारा गरम करूं?", "मध्यम-हल्की आंच पर थोड़ा पानी या शोरबा छिड़ककर, ढक्कन लगाकर धीरे-धीरे गरम करें ताकि भाप अंदर रहे और नमी लौट आए।"]
+   ],
+   "tip": "नमक और सिरके वाले पानी में भिगोना बलोची सज्जी का सबसे जरूरी राज है। यह मांस को हड्डी तक स्वाद देता है और लंबे भुनाव के दौरान अधिकतम नमी बनाए रखता है।",
+   "notes": [
+    "मांस को कम से कम 3 घंटे या रात भर मैरिनेट करें; दही और खट्टा पपीता या नींबू ऑथेंटिक बलोची चिकन सज्जी में गहरे रेशों को नरम करते हैं।",
+    "मांस को सीखों पर समान रूप से लगाएं, टुकड़ों को बहुत कसकर न दबाएं ताकि गर्मी सभी तरफ समान रूप से घूम सके।",
+    "ग्रिल करने के अंतिम 2 मिनट में पिघला घी या मक्खन ब्रश करें ताकि रस अंदर रहे और जली हुई परत बने।"
+   ],
+   "mistakes": [
+    "कोयलों के राख होने से पहले सीधे तेज खुली आग पर पकाना, जिससे बाहर का हिस्सा जल जाता है जबकि अंदर मांस कच्चा रह जाता है।",
+    "ग्रिल करने के बाद 5 मिनट का आराम छोड़ देना, जिससे रस थाली में बह जाता है।"
+   ],
+   "variations": [
+    "ओवन ब्रॉइल विधि: सबसे ऊपरी रैक पर फॉयल लगी जाली के ऊपर 240°C पर दरवाजा थोड़ा खुला रखकर ब्रॉइल करें ताकि असली धुएंदार जला स्वाद आए।",
+    "एयर फ्रायर: 200°C पर 12-14 मिनट तक पकाएं, बीच में पलटें और एक बार ब्रश करें।"
+   ],
+   "storage": "एयरटाइट कांच के डिब्बे में फ्रिज में 3 दिन तक रखें। गरम सूखे तवे पर एक बूंद तेल के साथ 2 मिनट तक दोबारा गरम करें ताकि कुरकुरापन लौट आए।"
+  },
+  "ru": {
+   "intro": "Balochi Sajji Balochistan ki mashhoor qabaili khaasiyat hai. Ek poori chicken, ya bakray ki poori taang, ko sirf namak, kuchla lehsun aur sabut masalon se masala laga kar, jalti hui lakdi ke latthon ke darmiyan lakdi ki seekhon par lagaya jata hai. Khaal gehray tambay ke rang ki aur kurkuri ho jati hai, jabke andar ka gosht behad rasila rehta hai.",
+   "ing": [
+    "Khaal ke sath poori chicken (ya baghair khaal ke) 1.2kg",
+    "Taza lehsun ka paste 2 tbsp",
+    "Taza lemon juice 4 tbsp",
+    "Mota sendha namak 2 tbsp (namak wale pani mein bhigonay ke liye)",
+    "Sirka 3 tbsp",
+    "Zeera aur dhaniya ke beej khushk bhunay aur dardaray kuchlay hue 1.5 tbsp",
+    "Special Sajji chaat masala 1.5 tbsp",
+    "Pighla desi ghee ya tel brush karne ke liye 3 tbsp",
+    "Riwayati Kaak bread ya zaafran wala masaledar chawal parosnay ke liye"
+   ],
+   "steps": [
+    "Poori chicken ko dhoein aur jaanghon, chaati aur taangon par gehray cheeray lagayen.",
+    "Chicken ko 6 cups thanday pani mein 2 tbsp namak aur 3 tbsp sirka daal kar 45 minutes ke liye bhigoen. Poori tarah nikaal kar paper towels se sukha lein.",
+    "Lehsun ka paste, lemon juice aur aadhay kuchlay hue bhunay masalay chicken par aur uske andar achi tarah malen.",
+    "Taangon ko kitchen twine se baandhen. Chicken ko mazboot metal ya rotisserie seekh par lagayen.",
+    "Halki ghair-mubashir koylay ki aanch par (ya oven mein 180°C / 350°F par) 50 minutes tak dheere dheere bhoonen, beech beech mein ghumate rahen.",
+    "Pighlay desi ghee se achi tarah brush karen aur aanch tez karke 10 minutes tak bhoonen, jab tak khaal phuli hui, sunahri aur kurkuri na ho jaye.",
+    "Badi thaali mein nikaal kar kaaten, upar se special Sajji chaat masala chidken aur Kaak bread ya garam basmati chawal ke sath parosen."
+   ],
+   "faq": [
+    ["Sab se achi Authentic Balochi Chicken Sajji bananay ka raaz kya hai?", "Yeh technique aur aaram denay ke waqt ka sahi paalan karne par munhasir hai. Taza ingredients istemal karen, unhen sahi tawazun mein rakhen aur step-by-step tareeqay ka paalan karen."],
+    ["Kya mein Authentic Balochi Chicken Sajji pehle se bana sakta hoon ya bacha hua freeze kar sakta hoon?", "Haan. Aap bacha hua khana airtight dibbay mein fridge mein 3 se 4 din tak rakh saktay hain. Banawat barqarar rakhne ke liye halki aanch par ya oven mein dheere dheere garam karen."],
+    ["Kya mein Authentic Balochi Chicken Sajji ka sabzi wala ya halka version bana sakta hoon?", "Haan, aap gosht ki jagah sakht tofu, mushrooms, paneer ya mili-juli sabziyan le saktay hain. Bas pakanay ka waqt is tarah badlen ke woh zyada na paken."],
+    ["Authentic Balochi Chicken Sajji mein sab se aam ghalti kya hai jis se bachna chahiye?", "Aanch mein jaldbaazi karna ya aaram denay ka marhala chhod dena. Tajweez karda temperature par pakanay se zaiqa theek se mil jata hai."],
+    ["Authentic Balochi Chicken Sajji ke sath kya acha lagta hai?", "Yeh riwayati ilaqai sides, ublay chawal, rotiyon ya tazay salad ke sath acha lagta hai. Kaak bread riwayati intekhaab hai."],
+    ["Mein Authentic Balochi Chicken Sajji ko sukhay baghair kaisay dobara garam karun?", "Darmiyani-halki aanch par thoda pani ya shorba chidak kar, dhakkan laga kar dheere dheere garam karen taake bhaap andar rahay aur nami laut aaye."]
+   ],
+   "tip": "Namak aur sirkay walay pani mein bhigona Balochi sajji ka sab se zaroori raaz hai. Yeh gosht ko haddi tak zaiqa deta hai aur lambay bhunav ke dauran zyada se zyada nami barqarar rakhta hai.",
+   "notes": [
+    "Gosht ko kam se kam 3 ghantay ya raat bhar marinate karen; dahi aur khatta papeeta ya lemon Authentic Balochi Chicken Sajji mein gehray reshon ko naram karte hain.",
+    "Gosht ko seekhon par barabar lagayen, tukdon ko bohat kas kar na dabayen taake garmi sab taraf barabar ghoom sakay.",
+    "Grill karne ke aakhri 2 minutes mein pighla ghee ya makkhan brush karen taake ras andar rahay aur jali hui parat banay."
+   ],
+   "mistakes": [
+    "Koylon ke raakh honay se pehle seedhay tez khuli aag par pakana, jis se bahar ka hissa jal jata hai jabke andar gosht kacha reh jata hai.",
+    "Grill karne ke baad 5 minute ka aaram chhod dena, jis se ras thaali mein beh jata hai."
+   ],
+   "variations": [
+    "Oven broil tareeqa: sab se upar wali rack par foil lagi jaali ke upar 240°C par darwaza thoda khula rakh kar broil karen taake asli dhuaandar jala zaiqa aaye.",
+    "Air fryer: 200°C par 12-14 minutes tak pakayen, beech mein palten aur ek baar brush karen."
+   ],
+   "storage": "Airtight sheeshay ke dibbay mein fridge mein 3 din tak rakhen. Garam khushk taway par ek boond tel ke sath 2 minutes tak dobara garam karen taake kurkurapan laut aaye."
+  }
+ },
+ "extra_new": {
+  "es": {
+   "intro": "El Balochi Sajji es la especialidad tribal emblemática de Baluchistán. Un pollo entero, o una pata entera de cordero, se sazona simplemente con sal, ajo machacado y especias enteras, y luego se ensarta en estacas de madera alrededor de un círculo central de troncos de leña dura encendidos. La piel se vuelve de un color cobre intenso y crujiente, mientras el interior se mantiene increíblemente jugoso.",
+   "ing": [
+    "Pollo entero con piel (o sin piel) 1.2kg",
+    "Pasta de ajo fresco 2 cucharadas",
+    "Zumo de limón fresco 4 cucharadas",
+    "Sal gruesa de roca 2 cucharadas (para la salmuera)",
+    "Vinagre 3 cucharadas",
+    "Semillas de comino y cilantro tostadas en seco y machacadas gruesas 1.5 cucharadas",
+    "Chaat masala especial para Sajji 1.5 cucharadas",
+    "Ghee desi derretido o aceite para untar 3 cucharadas",
+    "Pan Kaak tradicional o arroz especiado con azafrán para servir"
+   ],
+   "steps": [
+    "Lava el pollo entero y haz cortes profundos en los muslos, las pechugas y las patas.",
+    "Remoja el pollo en 6 tazas de agua fría con 2 cucharadas de sal y 3 cucharadas de vinagre durante 45 minutos. Escurre por completo y seca con papel de cocina.",
+    "Frota la pasta de ajo, el zumo de limón y la mitad de las especias tostadas machacadas por todo el pollo y dentro de la cavidad.",
+    "Ata las patas con hilo de cocina. Ensarta el pollo en una brocheta metálica resistente o de rosticero.",
+    "Asa lentamente a fuego indirecto bajo de carbón (o en el horno a 180°C / 350°F) durante 50 minutos, girando despacio.",
+    "Unta generosamente con ghee desi derretido y sube el fuego al máximo durante 10 minutos, hasta que la piel quede ampollada, dorada y muy crujiente.",
+    "Trincha sobre una fuente grande, espolvorea generosamente con chaat masala especial para Sajji y sirve con pan Kaak o arroz basmati caliente."
+   ],
+   "faq": [
+    ["¿Cuál es el secreto para hacer el mejor Sajji de Pollo Balochi Auténtico?", "Se trata de seguir de cerca la técnica y los tiempos de reposo. Usa ingredientes frescos, mantenlos bien equilibrados y sigue el método paso a paso."],
+    ["¿Puedo preparar el Sajji de Pollo Balochi Auténtico con antelación o congelar las sobras?", "Sí. Puedes guardar las sobras en un recipiente hermético en la nevera hasta 3 o 4 días. Recalienta suavemente a fuego bajo o en el horno para conservar la textura."],
+    ["¿Puedo hacer una versión vegetariana o más ligera del Sajji de Pollo Balochi Auténtico?", "Sí, puedes sustituir la carne por tofu firme, champiñones, paneer o verduras mixtas. Solo ajusta los tiempos de cocción para que no se pasen."],
+    ["¿Cuál es el error más común que hay que evitar con el Sajji de Pollo Balochi Auténtico?", "Apresurar el fuego o saltarse el paso de reposo. Cocinar a la temperatura recomendada permite que los sabores se integren bien."],
+    ["¿Con qué va bien el Sajji de Pollo Balochi Auténtico?", "Combina muy bien con guarniciones regionales tradicionales, arroz al vapor, panes planos o una ensalada fresca. El pan Kaak es la opción tradicional."],
+    ["¿Cómo recaliento el Sajji de Pollo Balochi Auténtico sin que se seque?", "Recalienta suavemente a fuego medio-bajo con un chorrito de agua o caldo, tapado con una tapa para atrapar el vapor y recuperar la humedad."]
+   ],
+   "tip": "La salmuera de sal y vinagre es el secreto imprescindible del sajji balochi. Sazona la carne hasta el hueso y retiene la máxima humedad durante el asado largo.",
+   "notes": [
+    "Marina la carne al menos 3 horas o toda la noche; el yogur y la papaya ácida o los cítricos ablandan las fibras más profundas en el Sajji de Pollo Balochi Auténtico.",
+    "Ensarta la carne en las brochetas de manera uniforme sin apretar demasiado las piezas para que el calor circule igual por todos lados.",
+    "Unta con ghee o mantequilla derretidos durante los últimos 2 minutos de asado para sellar los jugos y crear una costra tostada."
+   ],
+   "mistakes": [
+    "Cocinar directamente sobre llamas abiertas rugientes antes de que las brasas se cubran de ceniza, lo que quema el exterior mientras la carne queda cruda por dentro.",
+    "Saltarse el reposo de 5 minutos después de asar, lo que hace que los jugos se escapen en la fuente."
+   ],
+   "variations": [
+    "Método de asado en horno: asa en la rejilla superior sobre una rejilla forrada con papel de aluminio a 240°C con la puerta entreabierta para un auténtico toque ahumado.",
+    "Freidora de aire: cocina a 200°C durante 12-14 minutos, girando a mitad de cocción y untando una vez."
+   ],
+   "storage": "Guarda en la nevera en un recipiente de vidrio hermético hasta 3 días. Recalienta en una plancha o tawa caliente y seca con una gota de aceite durante 2 minutos para recuperar el chisporroteo."
+  },
+  "fr": {
+   "intro": "Le Sajji baloutche est la spécialité tribale emblématique du Baloutchistan. Un poulet entier, ou un gigot d'agneau entier, est simplement assaisonné de sel, d'ail écrasé et d'épices entières, puis embroché sur des piquets en bois autour d'un cercle central de bûches de bois dur en feu. La peau devient d'un cuivre profond et croustillante, tandis que l'intérieur reste incroyablement juteux.",
+   "ing": [
+    "Poulet entier avec la peau (ou sans peau) 1.2kg",
+    "Pâte d'ail frais 2 cuillères à soupe",
+    "Jus de citron frais 4 cuillères à soupe",
+    "Gros sel gemme 2 cuillères à soupe (pour la saumure)",
+    "Vinaigre 3 cuillères à soupe",
+    "Graines de cumin et de coriandre grillées à sec et grossièrement écrasées 1.5 cuillère à soupe",
+    "Chaat masala spécial Sajji 1.5 cuillère à soupe",
+    "Ghee desi fondu ou huile pour badigeonner 3 cuillères à soupe",
+    "Pain Kaak traditionnel ou riz épicé au safran pour servir"
+   ],
+   "steps": [
+    "Lavez le poulet entier et faites des incisions profondes sur les cuisses, les blancs et les pilons.",
+    "Faites tremper le poulet dans 6 tasses d'eau froide avec 2 cuillères à soupe de sel et 3 cuillères à soupe de vinaigre pendant 45 minutes. Égouttez complètement et séchez avec du papier absorbant.",
+    "Frottez la pâte d'ail, le jus de citron et la moitié des épices grillées écrasées sur tout le poulet et dans la cavité.",
+    "Attachez les pattes avec de la ficelle de cuisine. Enfilez le poulet sur une broche métallique solide ou de tournebroche.",
+    "Rôtissez lentement à feu indirect doux au charbon (ou au four à 180°C / 350°F) pendant 50 minutes, en tournant lentement.",
+    "Badigeonnez généreusement de ghee desi fondu et poussez le feu au maximum pendant 10 minutes, jusqu'à ce que la peau soit cloquée, dorée et très croustillante.",
+    "Découpez sur un grand plat, saupoudrez généreusement de chaat masala spécial Sajji et servez avec du pain Kaak ou du riz basmati chaud."
+   ],
+   "faq": [
+    ["Quel est le secret pour réussir le meilleur Sajji de Poulet Baloutche Authentique ?", "Il s'agit de suivre de près la technique et les temps de repos. Utilisez des ingrédients frais, gardez-les bien équilibrés et suivez la méthode étape par étape."],
+    ["Puis-je préparer le Sajji de Poulet Baloutche Authentique à l'avance ou congeler les restes ?", "Oui. Vous pouvez conserver les restes dans un récipient hermétique au réfrigérateur jusqu'à 3 à 4 jours. Réchauffez doucement à feu doux ou au four pour préserver la texture."],
+    ["Puis-je faire une version végétarienne ou plus légère du Sajji de Poulet Baloutche Authentique ?", "Oui, vous pouvez remplacer la viande par du tofu ferme, des champignons, du paneer ou des légumes mélangés. Ajustez simplement les temps de cuisson pour éviter de trop cuire."],
+    ["Quelle est l'erreur la plus courante à éviter avec le Sajji de Poulet Baloutche Authentique ?", "Précipiter le feu ou sauter l'étape de repos. Cuire à la température recommandée permet aux saveurs de bien se mélanger."],
+    ["Qu'est-ce qui accompagne bien le Sajji de Poulet Baloutche Authentique ?", "Il se marie bien avec les accompagnements régionaux traditionnels, le riz vapeur, les pains plats ou une salade fraîche. Le pain Kaak est le choix traditionnel."],
+    ["Comment réchauffer le Sajji de Poulet Baloutche Authentique sans le dessécher ?", "Réchauffez doucement à feu moyen-doux avec un petit filet d'eau ou de bouillon, couvert d'un couvercle pour retenir la vapeur et restaurer l'humidité."]
+   ],
+   "tip": "La saumure au sel et au vinaigre est le secret incontournable du sajji baloutche. Elle assaisonne la viande jusqu'à l'os et retient un maximum d'humidité pendant le long rôtissage.",
+   "notes": [
+    "Faites mariner la viande au moins 3 heures ou toute la nuit ; le yaourt et la papaye acide ou les agrumes attendrissent les fibres profondes dans le Sajji de Poulet Baloutche Authentique.",
+    "Enfilez la viande sur les brochettes de manière régulière sans trop serrer les morceaux pour que la chaleur circule uniformément de tous les côtés.",
+    "Badigeonnez de ghee ou de beurre fondu pendant les 2 dernières minutes de grillade pour sceller les jus et créer une croûte grillée."
+   ],
+   "mistakes": [
+    "Cuire directement sur des flammes ouvertes rugissantes avant que les braises ne soient couvertes de cendre, ce qui brûle l'extérieur pendant que la viande reste crue à l'intérieur.",
+    "Sauter le repos de 5 minutes après la grillade, ce qui fait couler les jus dans le plat."
+   ],
+   "variations": [
+    "Méthode au gril du four : grillez sur la grille du haut, sur une grille tapissée de papier aluminium, à 240°C avec la porte entrouverte pour un authentique goût fumé.",
+    "Friteuse à air : cuisez à 200°C pendant 12-14 minutes, en retournant à mi-cuisson et en badigeonnant une fois."
+   ],
+   "storage": "Conservez au réfrigérateur dans un récipient en verre hermétique jusqu'à 3 jours. Réchauffez sur une plaque ou un tawa chaud et sec avec une goutte d'huile pendant 2 minutes pour retrouver le grésillement."
+  },
+  "ar": {
+   "intro": "سجي بلوشي هو الطبق القبلي الشهير في بلوشستان. تُتبَّل دجاجة كاملة، أو فخذ خروف كامل، ببساطة بالملح والثوم المهروس والبهارات الكاملة، ثم تُشكّ على أسياخ خشبية حول دائرة مركزية من جذوع الحطب المشتعلة. يصبح الجلد نحاسي اللون ومقرمشًا، بينما يبقى الداخل طريًا ومليئًا بالعصارة بشكل لا يُصدق.",
+   "ing": [
+    "دجاجة كاملة بالجلد (أو بدون جلد) 1.2kg",
+    "معجون ثوم طازج 2 ملعقة كبيرة",
+    "عصير ليمون طازج 4 ملاعق كبيرة",
+    "ملح صخري خشن 2 ملعقة كبيرة (لنقع المحلول الملحي)",
+    "خل 3 ملاعق كبيرة",
+    "بذور كمون وكزبرة محمصة جافة ومهروسة خشنًا 1.5 ملعقة كبيرة",
+    "شات ماسالا سجي خاص 1.5 ملعقة كبيرة",
+    "سمن بلدي مذاب أو زيت للدهن 3 ملاعق كبيرة",
+    "خبز كاك تقليدي أو أرز متبل بالزعفران للتقديم"
+   ],
+   "steps": [
+    "اغسل الدجاجة الكاملة واعمل شقوقًا عميقة في الأفخاذ والصدر والسيقان.",
+    "انقع الدجاجة في 6 أكواب ماء بارد مع 2 ملعقة كبيرة ملح و3 ملاعق كبيرة خل لمدة 45 دقيقة. صفِّها تمامًا وجففها بمناديل ورقية.",
+    "افرك معجون الثوم وعصير الليمون ونصف البهارات المحمصة المهروسة على الدجاجة كلها وداخل التجويف.",
+    "اربط الساقين بخيط مطبخ. اشكّ الدجاجة على سيخ معدني متين أو سيخ شواية دوارة.",
+    "اشوِها ببطء على حرارة فحم غير مباشرة منخفضة (أو في الفرن على 180°C / 350°F) لمدة 50 دقيقة، مع التدوير ببطء.",
+    "ادهنها بسخاء بالسمن البلدي المذاب وارفع الحرارة إلى العالية لمدة 10 دقائق، حتى يصبح الجلد منتفخًا وذهبيًا ومقرمشًا جدًا.",
+    "قطّعها على طبق كبير، ورشّها بسخاء بشات ماسالا سجي الخاص، وقدّمها مع خبز كاك أو أرز بسمتي ساخن."
+   ],
+   "faq": [
+    ["ما سرّ تحضير أفضل سجي دجاج بلوشي أصيل؟", "الأمر يتعلق باتباع التقنية وأوقات الراحة بدقة. استخدم مكونات طازجة، وحافظ على توازنها جيدًا، واتبع الطريقة خطوة بخطوة."],
+    ["هل يمكنني تحضير سجي الدجاج البلوشي الأصيل مسبقًا أو تجميد البقايا؟", "نعم. يمكنك حفظ البقايا في وعاء محكم الإغلاق في الثلاجة حتى 3 إلى 4 أيام. أعد تسخينها بلطف على نار هادئة أو في الفرن للحفاظ على القوام."],
+    ["هل يمكنني تحضير نسخة نباتية أو أخف من سجي الدجاج البلوشي الأصيل؟", "نعم، يمكنك استبدال اللحم بالتوفو المتماسك أو الفطر أو البانير أو خضار مشكلة. فقط عدّل أوقات الطهي حتى لا تفرط في النضج."],
+    ["ما الخطأ الأكثر شيوعًا الذي يجب تجنبه مع سجي الدجاج البلوشي الأصيل؟", "الاستعجال في الحرارة أو تخطي خطوة الراحة. الطهي على درجة الحرارة الموصى بها يسمح للنكهات بالامتزاج بشكل صحيح."],
+    ["ما الذي يناسب سجي الدجاج البلوشي الأصيل؟", "يتناسب جيدًا مع الأطباق الجانبية الإقليمية التقليدية أو الأرز المطهو بالبخار أو الخبز المسطح أو سلطة طازجة. خبز كاك هو الخيار التقليدي."],
+    ["كيف أعيد تسخين سجي الدجاج البلوشي الأصيل دون تجفيفه؟", "أعد تسخينه بلطف على نار متوسطة إلى هادئة مع رشة صغيرة من الماء أو المرق، مغطى بغطاء لحبس البخار واستعادة الرطوبة."]
+   ],
+   "tip": "نقع المحلول الملحي بالملح والخل هو السر الذي لا غنى عنه في السجي البلوشي. إنه يتبّل اللحم حتى العظم ويحبس أقصى قدر من الرطوبة أثناء الشواء الطويل.",
+   "notes": [
+    "تبّل اللحم لمدة 3 ساعات على الأقل أو طوال الليل؛ فالزبادي والبابايا الحمضية أو الحمضيات تطرّي الألياف العميقة في سجي الدجاج البلوشي الأصيل.",
+    "اشكّ اللحم على الأسياخ بالتساوي دون حشر القطع بإحكام حتى تدور الحرارة بالتساوي على جميع الجوانب.",
+    "ادهن بالسمن أو الزبدة المذابة خلال آخر دقيقتين من الشواء لحبس العصارة وتكوين قشرة مشوية."
+   ],
+   "mistakes": [
+    "الطهي مباشرة فوق ألسنة لهب مفتوحة هادرة قبل أن يغطي الرماد الجمر، مما يحرق الخارج بينما يبقى اللحم نيئًا من الداخل.",
+    "تخطي راحة 5 دقائق بعد الشواء، مما يجعل العصارة تتسرب في الطبق."
+   ],
+   "variations": [
+    "طريقة الشواء في الفرن: اشوِ على الرف العلوي فوق شبكة مغطاة بورق الألمنيوم على 240°C مع ترك الباب مواربًا قليلًا للحصول على نكهة دخانية أصيلة.",
+    "المقلاة الهوائية: اطهِ على 200°C لمدة 12-14 دقيقة، مع التقليب في المنتصف والدهن مرة واحدة."
+   ],
+   "storage": "يُحفظ في الثلاجة في وعاء زجاجي محكم الإغلاق حتى 3 أيام. أعد تسخينه على صاج أو طاوة ساخنة جافة مع قطرة زيت لمدة دقيقتين لاستعادة القرمشة."
+  },
+  "pt": {
+   "intro": "O Sajji balúchi é a especialidade tribal emblemática do Baluchistão. Um frango inteiro, ou uma perna inteira de cordeiro, é temperado simplesmente com sal, alho amassado e especiarias inteiras, e depois espetado em estacas de madeira ao redor de um círculo central de troncos de lenha dura em chamas. A pele fica de um cobre intenso e crocante, enquanto o interior permanece incrivelmente suculento.",
+   "ing": [
+    "Frango inteiro com pele (ou sem pele) 1.2kg",
+    "Pasta de alho fresco 2 colheres de sopa",
+    "Suco de limão fresco 4 colheres de sopa",
+    "Sal grosso de rocha 2 colheres de sopa (para a salmoura)",
+    "Vinagre 3 colheres de sopa",
+    "Sementes de cominho e coentro tostadas a seco e amassadas grosseiramente 1.5 colher de sopa",
+    "Chaat masala especial para Sajji 1.5 colher de sopa",
+    "Ghee desi derretido ou óleo para pincelar 3 colheres de sopa",
+    "Pão Kaak tradicional ou arroz temperado com açafrão para servir"
+   ],
+   "steps": [
+    "Lave o frango inteiro e faça cortes profundos nas coxas, nos peitos e nas sobrecoxas.",
+    "Deixe o frango de molho em 6 xícaras de água fria com 2 colheres de sopa de sal e 3 colheres de sopa de vinagre por 45 minutos. Escorra completamente e seque com papel toalha.",
+    "Esfregue a pasta de alho, o suco de limão e metade das especiarias tostadas amassadas por todo o frango e dentro da cavidade.",
+    "Amarre as pernas com barbante de cozinha. Espete o frango em um espeto metálico resistente ou de rotisserie.",
+    "Asse lentamente em calor indireto baixo de carvão (ou no forno a 180°C / 350°F) por 50 minutos, girando devagar.",
+    "Pincele generosamente com ghee desi derretido e aumente o fogo ao máximo por 10 minutos, até a pele ficar empolada, dourada e muito crocante.",
+    "Trinche sobre uma travessa grande, polvilhe generosamente com chaat masala especial para Sajji e sirva com pão Kaak ou arroz basmati quente."
+   ],
+   "faq": [
+    ["Qual é o segredo para fazer o melhor Sajji de Frango Balúchi Autêntico?", "É seguir de perto a técnica e os tempos de descanso. Use ingredientes frescos, mantenha-os bem equilibrados e siga o método passo a passo."],
+    ["Posso fazer o Sajji de Frango Balúchi Autêntico com antecedência ou congelar as sobras?", "Sim. Você pode guardar as sobras em um recipiente hermético na geladeira por até 3 a 4 dias. Reaqueça delicadamente em fogo baixo ou no forno para preservar a textura."],
+    ["Posso fazer uma versão vegetariana ou mais leve do Sajji de Frango Balúchi Autêntico?", "Sim, você pode substituir a carne por tofu firme, cogumelos, paneer ou legumes mistos. Apenas ajuste os tempos de cozimento para não passarem do ponto."],
+    ["Qual é o erro mais comum a evitar com o Sajji de Frango Balúchi Autêntico?", "Apressar o fogo ou pular a etapa de descanso. Cozinhar na temperatura recomendada permite que os sabores se integrem corretamente."],
+    ["O que combina bem com o Sajji de Frango Balúchi Autêntico?", "Combina bem com acompanhamentos regionais tradicionais, arroz no vapor, pães achatados ou uma salada fresca. O pão Kaak é a escolha tradicional."],
+    ["Como reaqueço o Sajji de Frango Balúchi Autêntico sem ressecar?", "Reaqueça delicadamente em fogo médio-baixo com um fio de água ou caldo, tampado para reter o vapor e recuperar a umidade."]
+   ],
+   "tip": "A salmoura de sal e vinagre é o segredo indispensável do sajji balúchi. Ela tempera a carne até o osso e retém o máximo de umidade durante o longo assado.",
+   "notes": [
+    "Marine a carne por pelo menos 3 horas ou durante a noite; o iogurte e o mamão ácido ou os cítricos amaciam as fibras mais profundas no Sajji de Frango Balúchi Autêntico.",
+    "Espete a carne nos espetos de maneira uniforme, sem apertar demais os pedaços, para que o calor circule igualmente por todos os lados.",
+    "Pincele com ghee ou manteiga derretida nos últimos 2 minutos de grelha para selar os sucos e formar uma crosta tostada."
+   ],
+   "mistakes": [
+    "Cozinhar diretamente sobre chamas abertas rugindo antes que as brasas fiquem cobertas de cinza, o que queima o exterior enquanto a carne permanece crua por dentro.",
+    "Pular o descanso de 5 minutos após grelhar, fazendo os sucos escorrerem na travessa."
+   ],
+   "variations": [
+    "Método de grelhar no forno: grelhe na grade superior sobre uma grade forrada com papel-alumínio a 240°C, com a porta entreaberta, para um autêntico toque defumado.",
+    "Air fryer: cozinhe a 200°C por 12-14 minutos, virando na metade e pincelando uma vez."
+   ],
+   "storage": "Guarde na geladeira em um recipiente de vidro hermético por até 3 dias. Reaqueça em uma chapa ou tawa quente e seca com uma gota de óleo por 2 minutos para recuperar o crocante."
+  },
+  "rus": {
+   "intro": "Белуджский саджи — знаменитое племенное блюдо Белуджистана. Целая курица или целая баранья нога просто приправляются солью, толчёным чесноком и целыми специями, а затем нанизываются на деревянные колья вокруг центрального круга горящих поленьев твёрдых пород дерева. Кожа становится тёмно-медной и хрустящей, а внутри мясо остаётся невероятно сочным.",
+   "ing": [
+    "Целая курица с кожей (или без кожи) 1.2kg",
+    "Паста из свежего чеснока 2 столовые ложки",
+    "Свежий лимонный сок 4 столовые ложки",
+    "Крупная каменная соль 2 столовые ложки (для рассола)",
+    "Уксус 3 столовые ложки",
+    "Семена зиры и кориандра, поджаренные на сухой сковороде и крупно толчёные 1.5 столовой ложки",
+    "Особый чаат масала для саджи 1.5 столовой ложки",
+    "Растопленное топлёное масло дези или масло для смазывания 3 столовые ложки",
+    "Традиционный хлеб каак или рис со специями и шафраном для подачи"
+   ],
+   "steps": [
+    "Вымойте целую курицу и сделайте глубокие надрезы на бёдрах, грудке и голенях.",
+    "Замочите курицу в 6 стаканах холодной воды с 2 столовыми ложками соли и 3 столовыми ложками уксуса на 45 минут. Полностью слейте воду и обсушите бумажными полотенцами.",
+    "Натрите курицу чесночной пастой, лимонным соком и половиной толчёных поджаренных специй снаружи и внутри полости.",
+    "Свяжите ножки кухонной нитью. Насадите курицу на прочный металлический вертел или вертел гриля.",
+    "Медленно запекайте на слабом непрямом жаре углей (или в духовке при 180°C / 350°F) 50 минут, медленно поворачивая.",
+    "Щедро смажьте растопленным топлёным маслом дези и увеличьте жар до максимума на 10 минут, пока кожа не станет пузырчатой, золотистой и очень хрустящей.",
+    "Нарежьте на большом блюде, щедро посыпьте особым чаат масала для саджи и подавайте с хлебом каак или горячим рисом басмати."
+   ],
+   "faq": [
+    ["В чём секрет приготовления лучшего настоящего белуджского куриного саджи?", "Дело в точном соблюдении техники и времени отдыха. Используйте свежие ингредиенты, держите их в правильном балансе и следуйте пошаговому методу."],
+    ["Можно ли приготовить настоящий белуджский куриный саджи заранее или заморозить остатки?", "Да. Остатки можно хранить в герметичном контейнере в холодильнике до 3–4 дней. Разогревайте бережно на слабом огне или в духовке, чтобы сохранить текстуру."],
+    ["Можно ли сделать вегетарианскую или более лёгкую версию настоящего белуджского куриного саджи?", "Да, мясо можно заменить плотным тофу, грибами, паниром или смешанными овощами. Просто скорректируйте время приготовления, чтобы они не переготовились."],
+    ["Какой самой распространённой ошибки следует избегать с настоящим белуджским куриным саджи?", "Спешить с жаром или пропускать этап отдыха. Приготовление при рекомендованной температуре позволяет вкусам правильно соединиться."],
+    ["Что хорошо сочетается с настоящим белуджским куриным саджи?", "Он хорошо сочетается с традиционными региональными гарнирами, рисом на пару, лепёшками или свежим салатом. Хлеб каак — традиционный выбор."],
+    ["Как разогреть настоящий белуджский куриный саджи, чтобы он не высох?", "Разогревайте бережно на средне-слабом огне с небольшим количеством воды или бульона, накрыв крышкой, чтобы удержать пар и вернуть влагу."]
+   ],
+   "tip": "Замачивание в рассоле из соли и уксуса — незаменимый секрет белуджского саджи. Оно приправляет мясо до самой кости и удерживает максимум влаги во время долгого запекания.",
+   "notes": [
+    "Маринуйте мясо не менее 3 часов или всю ночь; йогурт и кислая папайя или цитрусовые размягчают глубокие волокна в настоящем белуджском курином саджи.",
+    "Нанизывайте мясо на шампуры равномерно, не прижимая куски слишком плотно, чтобы жар равномерно циркулировал со всех сторон.",
+    "Смазывайте растопленным топлёным маслом или сливочным маслом в последние 2 минуты жарки, чтобы запечатать соки и создать поджаристую корочку."
+   ],
+   "mistakes": [
+    "Готовить прямо над ревущим открытым пламенем до того, как угли покроются золой: снаружи всё обугливается, а мясо внутри остаётся сырым.",
+    "Пропускать 5-минутный отдых после жарки, из-за чего соки вытекают на блюдо."
+   ],
+   "variations": [
+    "Метод запекания в духовке под грилем: запекайте на верхней решётке над решёткой, застеленной фольгой, при 240°C с приоткрытой дверцей для настоящего дымного вкуса.",
+    "Аэрогриль: готовьте при 200°C 12-14 минут, перевернув в середине и смазав один раз."
+   ],
+   "storage": "Храните в холодильнике в герметичном стеклянном контейнере до 3 дней. Разогревайте на горячей сухой сковороде или таве с каплей масла 2 минуты, чтобы вернуть хруст."
+  },
+  "zh": {
+   "intro": "俾路支萨吉是俾路支斯坦标志性的部落特色菜。一整只鸡，或一整条羊腿，只用盐、蒜蓉和整粒香料简单调味，然后串在木桩上，围着中央一圈燃烧的硬木原木烤制。鸡皮变得深铜色、酥脆作响，而内部依然极其多汁。",
+   "ing": [
+    "带皮整鸡（或去皮）1.2kg",
+    "新鲜蒜蓉 2 汤匙",
+    "新鲜柠檬汁 4 汤匙",
+    "粗岩盐 2 汤匙（用于盐水浸泡）",
+    "醋 3 汤匙",
+    "干烤并粗捣的孜然和香菜籽 1.5 汤匙",
+    "特制萨吉恰特玛萨拉 1.5 汤匙",
+    "融化的印度酥油或油，用于刷油 3 汤匙",
+    "传统卡克面包或藏红花香料饭，用于上桌"
+   ],
+   "steps": [
+    "将整鸡洗净，在鸡腿、鸡胸和鸡小腿上划深刀口。",
+    "将鸡浸泡在 6 杯冷水中，加入 2 汤匙盐和 3 汤匙醋，浸泡 45 分钟。完全沥干并用厨房纸拍干。",
+    "将蒜蓉、柠檬汁和一半捣碎的烤香料涂抹在整只鸡上并抹入腹腔。",
+    "用厨房线绑住鸡腿。将鸡串在结实的金属烤叉或旋转烤叉上。",
+    "在低火间接炭火上（或在烤箱中以 180°C / 350°F）慢烤 50 分钟，缓慢旋转。",
+    "慷慨地刷上融化的印度酥油，将火力调至高火烤 10 分钟，直到鸡皮起泡、金黄且极其酥脆。",
+    "在大盘子上切块，撒上大量特制萨吉恰特玛萨拉，配卡克面包或热巴斯马蒂米饭上桌。"
+   ],
+   "faq": [
+    ["制作最好的正宗俾路支鸡萨吉的秘诀是什么？", "关键在于严格遵循技法和静置时间。使用新鲜食材，保持恰当的配比，并按照分步方法操作。"],
+    ["我可以提前制作正宗俾路支鸡萨吉，或冷冻剩菜吗？", "可以。剩菜可以放在密封容器中在冰箱里保存 3 到 4 天。用小火或在烤箱中轻轻加热以保持口感。"],
+    ["我可以做正宗俾路支鸡萨吉的素食版或清淡版吗？", "可以，你可以用老豆腐、蘑菇、印度奶酪或什锦蔬菜代替肉。只需调整烹饪时间，以免煮过头。"],
+    ["做正宗俾路支鸡萨吉最常见的错误是什么？", "火候太急或跳过静置步骤。按推荐温度烹饪能让风味充分融合。"],
+    ["正宗俾路支鸡萨吉适合搭配什么？", "它与传统地区配菜、蒸米饭、扁面包或新鲜沙拉都很搭。卡克面包是传统选择。"],
+    ["如何加热正宗俾路支鸡萨吉而不让它变干？", "在中小火上加少量水或高汤轻轻加热，盖上盖子锁住蒸汽，恢复水分。"]
+   ],
+   "tip": "盐醋盐水浸泡是俾路支萨吉不可或缺的秘诀。它能让调味深入骨髓，并在长时间烤制中锁住最大水分。",
+   "notes": [
+    "将肉腌制至少 3 小时或过夜；酸奶和酸性木瓜或柑橘能软化正宗俾路支鸡萨吉中的深层纤维。",
+    "将肉均匀地串在烤叉上，不要把肉块挤得太紧，以便热量在所有侧面均匀循环。",
+    "在烧烤的最后 2 分钟刷上融化的酥油或黄油，以锁住肉汁并形成焦香外皮。"
+   ],
+   "mistakes": [
+    "在炭火尚未覆灰之前直接在熊熊明火上烤制，会使外层烧焦而内部的肉仍是生的。",
+    "跳过烧烤后的 5 分钟静置，导致肉汁流到盘子里。"
+   ],
+   "variations": [
+    "烤箱炙烤法：在最上层烤架上，放在铺有锡纸的网架上，以 240°C 炙烤，烤箱门微开，获得正宗的烟熏焦香。",
+    "空气炸锅：以 200°C 烹饪 12-14 分钟，中途翻面并刷一次油。"
+   ],
+   "storage": "在密封玻璃容器中冷藏保存最多 3 天。在干热的平底锅或塔瓦上加一滴油加热 2 分钟，恢复滋滋作响的口感。"
+  },
+  "ja": {
+   "intro": "バローチー・サジーは、バローチスターンを代表する部族の名物料理です。鶏の丸ごと一羽、または羊の脚一本丸ごとを、塩、つぶしたにんにく、ホールスパイスだけでシンプルに味付けし、燃え盛る広葉樹の丸太の輪の周りに木の杭に刺して焼きます。皮は深い銅色にパリパリになり、中は驚くほどジューシーなままです。",
+   "ing": [
+    "皮付きの鶏丸ごと一羽（または皮なし）1.2kg",
+    "生にんにくのペースト 大さじ2",
+    "生レモン汁 大さじ4",
+    "粗い岩塩 大さじ2（塩水に浸す用）",
+    "酢 大さじ3",
+    "乾煎りして粗くつぶしたクミンとコリアンダーの種 大さじ1.5",
+    "特製サジー・チャートマサラ 大さじ1.5",
+    "塗る用の溶かしたデシギーまたは油 大さじ3",
+    "盛り付け用の伝統的なカークパンまたはサフランのスパイスライス"
+   ],
+   "steps": [
+    "鶏を丸ごと洗い、もも肉、胸肉、手羽元に深く切り込みを入れます。",
+    "鶏を冷水6カップに塩大さじ2と酢大さじ3を加えたものに45分間浸します。完全に水を切り、ペーパータオルで水気を拭き取ります。",
+    "にんにくペースト、レモン汁、つぶした煎りスパイスの半量を鶏全体と腹腔の中にすり込みます。",
+    "脚をキッチン用の糸で縛ります。鶏を頑丈な金属製またはロティサリー用の串に刺します。",
+    "弱い間接炭火（またはオーブン180°C / 350°F）で50分間、ゆっくり回しながらじっくり焼きます。",
+    "溶かしたデシギーをたっぷり塗り、火を強火にして10分間、皮が膨らんで黄金色にパリパリになるまで焼きます。",
+    "大きな皿に切り分け、特製サジー・チャートマサラをたっぷり振りかけ、カークパンまたは熱いバスマティライスと一緒に盛り付けます。"
+   ],
+   "faq": [
+    ["最高の本格バローチー・チキンサジーを作る秘訣は何ですか？", "技法と休ませる時間をしっかり守ることです。新鮮な材料を使い、バランスを保ち、手順通りに進めてください。"],
+    ["本格バローチー・チキンサジーを作り置きしたり、残りを冷凍したりできますか？", "はい。残りは密閉容器に入れて冷蔵庫で3〜4日まで保存できます。食感を保つため、弱火またはオーブンでやさしく温め直してください。"],
+    ["本格バローチー・チキンサジーのベジタリアン版や軽い版を作れますか？", "はい、肉を固い豆腐、きのこ、パニール、ミックス野菜に置き換えられます。火を通しすぎないよう調理時間を調整してください。"],
+    ["本格バローチー・チキンサジーで避けるべき最もよくある間違いは何ですか？", "火を急いだり、休ませる工程を飛ばしたりすることです。推奨温度で調理すると風味がしっかりなじみます。"],
+    ["本格バローチー・チキンサジーには何が合いますか？", "伝統的な地方の付け合わせ、蒸しご飯、フラットブレッド、新鮮なサラダとよく合います。カークパンが伝統的な選択です。"],
+    ["本格バローチー・チキンサジーを乾燥させずに温め直すには？", "中弱火で少量の水またはスープを加え、蓋をして蒸気を閉じ込め、水分を戻しながらやさしく温め直します。"]
+   ],
+   "tip": "塩と酢の塩水に浸すことが、バローチー・サジーの欠かせない秘訣です。肉を骨まで味付けし、長時間の焼成中も水分を最大限に保ちます。",
+   "notes": [
+    "肉を少なくとも3時間または一晩マリネしてください。ヨーグルトと酸味のあるパパイヤや柑橘類が、本格バローチー・チキンサジーの深い繊維を柔らかくします。",
+    "熱が全方向に均一に回るよう、肉を詰め込みすぎず、串に均等に刺してください。",
+    "焼き上げの最後の2分間で溶かしたギーやバターを塗り、肉汁を閉じ込めて香ばしい皮を作ります。"
+   ],
+   "mistakes": [
+    "炭に灰がかぶる前に、燃え盛る直火で直接焼くこと。外側が焦げ、中の肉が生のままになります。",
+    "焼いた後の5分間の休ませを飛ばすこと。肉汁が皿に流れ出てしまいます。"
+   ],
+   "variations": [
+    "オーブンのブロイル法：最上段のラックで、アルミホイルを敷いた網の上にのせ、扉を少し開けたまま240°Cでブロイルし、本格的な燻製のような香ばしさを出します。",
+    "エアフライヤー：200°Cで12-14分間調理し、途中で裏返して一度塗ります。"
+   ],
+   "storage": "密閉ガラス容器に入れて冷蔵庫で3日まで保存できます。熱い乾いた鉄板やタワで油を一滴垂らし、2分間温め直して香ばしさを戻します。"
+  },
+  "de": {
+   "intro": "Balochi Sajji ist die legendäre Stammes-Spezialität von Belutschistan. Ein ganzes Hähnchen oder eine ganze Lammkeule wird einfach mit Salz, zerdrücktem Knoblauch und ganzen Gewürzen gewürzt und dann auf Holzspießen um einen zentralen Kreis brennender Hartholzscheite geröstet. Die Haut wird tief kupferfarben und knusprig, während das Innere unglaublich saftig bleibt.",
+   "ing": [
+    "Ganzes Hähnchen mit Haut (oder ohne Haut) 1.2kg",
+    "Paste aus frischem Knoblauch 2 EL",
+    "Frischer Zitronensaft 4 EL",
+    "Grobes Steinsalz 2 EL (zum Einlegen in Salzlake)",
+    "Essig 3 EL",
+    "Kreuzkümmel- und Koriandersamen, trocken geröstet und grob zerstoßen 1.5 EL",
+    "Spezielles Sajji Chaat Masala 1.5 EL",
+    "Geschmolzenes Desi Ghee oder Öl zum Bestreichen 3 EL",
+    "Traditionelles Kaak-Brot oder Safran-Gewürzreis zum Servieren"
+   ],
+   "steps": [
+    "Das ganze Hähnchen waschen und tiefe Einschnitte in Keulen, Brust und Unterschenkel machen.",
+    "Das Hähnchen in 6 Tassen kaltem Wasser mit 2 EL Salz und 3 EL Essig 45 Minuten einweichen. Vollständig abtropfen lassen und mit Küchenpapier trocken tupfen.",
+    "Knoblauchpaste, Zitronensaft und die Hälfte der zerstoßenen gerösteten Gewürze über das ganze Hähnchen und in die Bauchhöhle reiben.",
+    "Die Beine mit Küchengarn zusammenbinden. Das Hähnchen auf einen stabilen Metall- oder Drehspieß stecken.",
+    "Bei schwacher indirekter Kohlehitze (oder im Ofen bei 180°C / 350°F) 50 Minuten langsam rösten und dabei langsam drehen.",
+    "Großzügig mit geschmolzenem Desi Ghee bestreichen und die Hitze für 10 Minuten auf hoch stellen, bis die Haut blasig, golden und knusprig ist.",
+    "Auf einer großen Platte zerlegen, großzügig mit speziellem Sajji Chaat Masala bestäuben und mit Kaak-Brot oder heißem Basmatireis servieren."
+   ],
+   "faq": [
+    ["Was ist das Geheimnis für das beste authentische Balochi Chicken Sajji?", "Es geht darum, Technik und Ruhezeiten genau einzuhalten. Verwenden Sie frische Zutaten, halten Sie sie gut ausbalanciert und folgen Sie der Schritt-für-Schritt-Methode."],
+    ["Kann ich authentisches Balochi Chicken Sajji im Voraus zubereiten oder Reste einfrieren?", "Ja. Sie können Reste in einem luftdichten Behälter im Kühlschrank bis zu 3 bis 4 Tage aufbewahren. Erwärmen Sie sie schonend bei schwacher Hitze oder im Ofen, um die Textur zu erhalten."],
+    ["Kann ich eine vegetarische oder leichtere Version von authentischem Balochi Chicken Sajji machen?", "Ja, Sie können das Fleisch durch festen Tofu, Pilze, Paneer oder gemischtes Gemüse ersetzen. Passen Sie nur die Garzeiten an, damit sie nicht übergart werden."],
+    ["Was ist der häufigste Fehler bei authentischem Balochi Chicken Sajji?", "Die Hitze zu überstürzen oder den Ruheschritt auszulassen. Das Garen bei der empfohlenen Temperatur lässt die Aromen richtig zusammenkommen."],
+    ["Was passt gut zu authentischem Balochi Chicken Sajji?", "Es passt gut zu traditionellen regionalen Beilagen, gedämpftem Reis, Fladenbroten oder einem frischen Salat. Kaak-Brot ist die traditionelle Wahl."],
+    ["Wie erwärme ich authentisches Balochi Chicken Sajji, ohne dass es austrocknet?", "Erwärmen Sie es schonend bei mittlerer bis schwacher Hitze mit einem kleinen Schuss Wasser oder Brühe, mit einem Deckel abgedeckt, um Dampf einzuschließen und Feuchtigkeit zurückzugeben."]
+   ],
+   "tip": "Das Einweichen in Salz- und Essiglake ist das unverzichtbare Geheimnis des Balochi Sajji. Es würzt das Fleisch bis auf den Knochen und schließt maximale Feuchtigkeit während des langen Röstens ein.",
+   "notes": [
+    "Das Fleisch mindestens 3 Stunden oder über Nacht marinieren; Joghurt und saure Papaya oder Zitrusfrüchte machen tiefere Fasern im authentischen Balochi Chicken Sajji zart.",
+    "Das Fleisch gleichmäßig auf Spieße stecken, ohne die Stücke zu eng zu packen, damit die Hitze gleichmäßig auf allen Seiten zirkuliert.",
+    "In den letzten 2 Minuten des Grillens mit geschmolzenem Ghee oder Butter bestreichen, um die Säfte einzuschließen und eine geröstete Kruste zu entwickeln."
+   ],
+   "mistakes": [
+    "Direkt über lodernden offenen Flammen garen, bevor die Kohlen verascht sind, was das Äußere verkohlt, während das Fleisch innen roh bleibt.",
+    "Die 5-minütige Ruhezeit nach dem Grillen auslassen, wodurch die Säfte auf der Platte auslaufen."
+   ],
+   "variations": [
+    "Ofen-Grillmethode: Auf der obersten Schiene über einem mit Folie ausgelegten Gitter bei 240°C mit leicht geöffneter Tür grillen für authentisches rauchiges Röstaroma.",
+    "Heißluftfritteuse: Bei 200°C 12-14 Minuten garen, auf halber Strecke wenden und einmal bestreichen."
+   ],
+   "storage": "In einem luftdichten Glasbehälter im Kühlschrank bis zu 3 Tage aufbewahren. Auf einer heißen trockenen Grillplatte oder Tawa mit einem Tropfen Öl 2 Minuten aufwärmen, um das Brutzeln zurückzubringen."
+  },
+  "tr": {
+   "intro": "Beluçi Sajji, Belucistan'ın ikonik kabile spesiyalitesidir. Bütün bir tavuk veya bütün bir kuzu budu, sadece tuz, ezilmiş sarımsak ve bütün baharatlarla tatlandırılır, ardından yanan sert odun kütüklerinden oluşan merkezi bir halkanın etrafında ahşap kazıklara geçirilir. Deri koyu bakır renginde ve çıtır çıtır olurken, içi inanılmaz derecede sulu kalır.",
+   "ing": [
+    "Derili bütün tavuk (veya derisiz) 1.2kg",
+    "Taze sarımsak ezmesi 2 yemek kaşığı",
+    "Taze limon suyu 4 yemek kaşığı",
+    "Kaba kaya tuzu 2 yemek kaşığı (salamurada bekletmek için)",
+    "Sirke 3 yemek kaşığı",
+    "Kuru kavrulup iri ezilmiş kimyon ve kişniş tohumu 1.5 yemek kaşığı",
+    "Özel Sajji chaat masala 1.5 yemek kaşığı",
+    "Sürmek için eritilmiş desi ghee veya yağ 3 yemek kaşığı",
+    "Servis için geleneksel Kaak ekmeği veya safranlı baharatlı pilav"
+   ],
+   "steps": [
+    "Bütün tavuğu yıkayın ve butlara, göğse ve bagetlere derin çizikler atın.",
+    "Tavuğu 6 su bardağı soğuk suda 2 yemek kaşığı tuz ve 3 yemek kaşığı sirke ile 45 dakika bekletin. Tamamen süzüp kağıt havluyla kurulayın.",
+    "Sarımsak ezmesini, limon suyunu ve ezilmiş kavrulmuş baharatların yarısını tavuğun her yerine ve iç boşluğuna sürün.",
+    "Bacakları mutfak ipiyle bağlayın. Tavuğu sağlam bir metal veya çevirme şişine geçirin.",
+    "Düşük dolaylı kömür ateşinde (veya fırında 180°C / 350°F'de) 50 dakika yavaşça çevirerek yavaş yavaş kızartın.",
+    "Eritilmiş desi ghee ile bolca sürün ve ateşi 10 dakika yüksek ayara getirin, deri kabarcıklı, altın rengi ve çıtır çıtır olana kadar.",
+    "Büyük bir tabağa doğrayın, üzerine bolca özel Sajji chaat masala serpin ve Kaak ekmeği veya sıcak basmati pilavı ile servis edin."
+   ],
+   "faq": [
+    ["En iyi Otantik Beluçi Tavuk Sajji'yi yapmanın sırrı nedir?", "Tekniği ve dinlendirme sürelerini yakından takip etmekle ilgilidir. Taze malzemeler kullanın, dengeli tutun ve adım adım yöntemi izleyin."],
+    ["Otantik Beluçi Tavuk Sajji'yi önceden yapabilir veya artıkları dondurabilir miyim?", "Evet. Artıkları hava geçirmez bir kapta buzdolabında 3 ila 4 güne kadar saklayabilirsiniz. Dokuyu korumak için düşük ateşte veya fırında nazikçe ısıtın."],
+    ["Otantik Beluçi Tavuk Sajji'nin vejetaryen veya daha hafif bir versiyonunu yapabilir miyim?", "Evet, eti sert tofu, mantar, paneer veya karışık sebzelerle değiştirebilirsiniz. Sadece fazla pişmemeleri için pişirme sürelerini ayarlayın."],
+    ["Otantik Beluçi Tavuk Sajji'de kaçınılması gereken en yaygın hata nedir?", "Ateşi aceleye getirmek veya dinlendirme adımını atlamak. Önerilen sıcaklıkta pişirmek, lezzetlerin düzgünce birleşmesini sağlar."],
+    ["Otantik Beluçi Tavuk Sajji'nin yanına ne gider?", "Geleneksel bölgesel garnitürler, buharda pişmiş pirinç, yassı ekmekler veya taze bir salata ile güzel gider. Kaak ekmeği geleneksel seçimdir."],
+    ["Otantik Beluçi Tavuk Sajji'yi kurutmadan nasıl ısıtırım?", "Orta-düşük ateşte, az miktarda su veya et suyu ile, buharı hapsetmek ve nemi geri kazandırmak için kapakla kapatarak nazikçe ısıtın."]
+   ],
+   "tip": "Tuz ve sirke salamura bekletmesi, Beluçi sajji'nin vazgeçilmez sırrıdır. Eti kemiğe kadar tatlandırır ve uzun kızartma sırasında maksimum nemi hapseder.",
+   "notes": [
+    "Eti en az 3 saat veya bir gece marine edin; yoğurt ve asidik papaya veya narenciye, Otantik Beluçi Tavuk Sajji'de derin lifleri yumuşatır.",
+    "Eti şişlere, ısının her tarafta eşit dolaşması için parçaları çok sıkı sıkıştırmadan eşit şekilde geçirin.",
+    "Izgaranın son 2 dakikasında eritilmiş ghee veya tereyağı sürün; böylece sular hapsedilir ve kızarmış bir kabuk oluşur."
+   ],
+   "mistakes": [
+    "Közler kül olmadan önce doğrudan harlı açık alevlerde pişirmek; bu, dışını yakarken etin içini çiğ bırakır.",
+    "Izgaradan sonra 5 dakikalık dinlendirmeyi atlamak, suların tabağa akmasına neden olur."
+   ],
+   "variations": [
+    "Fırında ızgara yöntemi: Üst rafta, folyoyla kaplı bir tel ızgara üzerinde 240°C'de kapağı hafif aralık bırakarak ızgara yapın; otantik dumanlı kızarmış tat elde edin.",
+    "Air fryer: 200°C'de 12-14 dakika pişirin, yarıda çevirip bir kez sürün."
+   ],
+   "storage": "Hava geçirmez cam bir kapta buzdolabında 3 güne kadar saklayın. Cızırtıyı geri getirmek için sıcak kuru bir sac veya tava üzerinde bir damla yağla 2 dakika ısıtın."
+  },
+  "bn": {
+   "intro": "বালুচি সাজ্জি বালুচিস্তানের বিখ্যাত উপজাতীয় বিশেষ খাবার। একটি গোটা মুরগি বা গোটা ভেড়ার পা শুধু লবণ, থেঁতো রসুন ও গোটা মসলা দিয়ে মাখিয়ে, জ্বলন্ত শক্ত কাঠের গুঁড়ির মাঝখানের বৃত্তের চারপাশে কাঠের শিকে গেঁথে রোস্ট করা হয়। চামড়া গভীর তামাটে রঙের ও মুচমুচে হয়, আর ভেতরটা অবিশ্বাস্যভাবে রসালো থাকে।",
+   "ing": [
+    "চামড়াসহ গোটা মুরগি (বা চামড়া ছাড়া) 1.2kg",
+    "তাজা রসুনের পেস্ট 2 টেবিল চামচ",
+    "তাজা লেবুর রস 4 টেবিল চামচ",
+    "মোটা শিলা লবণ 2 টেবিল চামচ (লবণ-পানিতে ভেজানোর জন্য)",
+    "ভিনেগার 3 টেবিল চামচ",
+    "শুকনো ভেজে মোটা থেঁতো করা জিরা ও ধনে বীজ 1.5 টেবিল চামচ",
+    "বিশেষ সাজ্জি চাট মসলা 1.5 টেবিল চামচ",
+    "ব্রাশ করার জন্য গলানো দেশি ঘি বা তেল 3 টেবিল চামচ",
+    "পরিবেশনের জন্য ঐতিহ্যবাহী কাক রুটি বা জাফরান মসলাদার ভাত"
+   ],
+   "steps": [
+    "গোটা মুরগি ধুয়ে উরু, বুক ও রানে গভীর দাগ কাটুন।",
+    "মুরগিকে 6 কাপ ঠান্ডা পানিতে 2 টেবিল চামচ লবণ ও 3 টেবিল চামচ ভিনেগার দিয়ে 45 মিনিট ভিজিয়ে রাখুন। সম্পূর্ণ ঝরিয়ে কাগজের তোয়ালে দিয়ে শুকিয়ে নিন।",
+    "রসুনের পেস্ট, লেবুর রস ও অর্ধেক থেঁতো ভাজা মসলা মুরগির সারা গায়ে ও ভেতরে মাখান।",
+    "পা দুটি রান্নার সুতো দিয়ে বাঁধুন। মুরগিকে মজবুত ধাতব বা রোটিসেরি শিকে গাঁথুন।",
+    "কম পরোক্ষ কয়লার তাপে (বা ওভেনে 180°C / 350°F-এ) 50 মিনিট ধীরে ধীরে ঘুরিয়ে রোস্ট করুন।",
+    "গলানো দেশি ঘি দিয়ে ভালোভাবে ব্রাশ করুন এবং তাপ বাড়িয়ে 10 মিনিট রোস্ট করুন, যতক্ষণ না চামড়া ফুলে, সোনালি ও খুব মুচমুচে হয়।",
+    "বড় থালায় কেটে নিন, উপরে বিশেষ সাজ্জি চাট মসলা ছিটিয়ে দিন এবং কাক রুটি বা গরম বাসমতী ভাতের সাথে পরিবেশন করুন।"
+   ],
+   "faq": [
+    ["সেরা খাঁটি বালুচি চিকেন সাজ্জি বানানোর রহস্য কী?", "এটি কৌশল ও বিশ্রামের সময় কাছ থেকে অনুসরণ করার বিষয়। তাজা উপকরণ ব্যবহার করুন, সঠিক ভারসাম্যে রাখুন এবং ধাপে ধাপে পদ্ধতি অনুসরণ করুন।"],
+    ["আমি কি খাঁটি বালুচি চিকেন সাজ্জি আগেই বানাতে পারি বা বাকি অংশ ফ্রিজে রাখতে পারি?", "হ্যাঁ। বাকি অংশ বায়ুরোধী পাত্রে ফ্রিজে 3 থেকে 4 দিন পর্যন্ত রাখতে পারেন। গঠন বজায় রাখতে কম আঁচে বা ওভেনে ধীরে ধীরে গরম করুন।"],
+    ["আমি কি খাঁটি বালুচি চিকেন সাজ্জির নিরামিষ বা হালকা সংস্করণ বানাতে পারি?", "হ্যাঁ, মাংসের বদলে শক্ত টোফু, মাশরুম, পনির বা মিশ্র সবজি নিতে পারেন। শুধু রান্নার সময় এমনভাবে বদলান যাতে বেশি সেদ্ধ না হয়।"],
+    ["খাঁটি বালুচি চিকেন সাজ্জিতে সবচেয়ে সাধারণ ভুল কোনটি যা এড়াতে হবে?", "তাপে তাড়াহুড়ো করা বা বিশ্রামের ধাপ বাদ দেওয়া। প্রস্তাবিত তাপমাত্রায় রান্না করলে স্বাদ ঠিকমতো মিশে যায়।"],
+    ["খাঁটি বালুচি চিকেন সাজ্জির সাথে কী ভালো লাগে?", "এটি ঐতিহ্যবাহী আঞ্চলিক সাইড, ভাপে রান্না ভাত, রুটি বা তাজা সালাদের সাথে ভালো লাগে। কাক রুটি ঐতিহ্যবাহী পছন্দ।"],
+    ["আমি কীভাবে খাঁটি বালুচি চিকেন সাজ্জি শুকিয়ে না ফেলে আবার গরম করব?", "মাঝারি-কম আঁচে অল্প পানি বা ঝোল ছিটিয়ে, ঢাকনা দিয়ে ধীরে ধীরে গরম করুন যাতে বাষ্প ভেতরে থাকে ও আর্দ্রতা ফিরে আসে।"]
+   ],
+   "tip": "লবণ ও ভিনেগারের পানিতে ভেজানো বালুচি সাজ্জির সবচেয়ে জরুরি রহস্য। এটি মাংসকে হাড় পর্যন্ত স্বাদ দেয় এবং দীর্ঘ রোস্টিংয়ের সময় সর্বোচ্চ আর্দ্রতা ধরে রাখে।",
+   "notes": [
+    "মাংস কমপক্ষে 3 ঘণ্টা বা সারা রাত মেরিনেট করুন; দই ও টক পেঁপে বা লেবু খাঁটি বালুচি চিকেন সাজ্জিতে গভীর তন্তু নরম করে।",
+    "মাংস শিকে সমানভাবে গাঁথুন, টুকরোগুলো খুব কষে চাপবেন না যাতে তাপ সব দিকে সমানভাবে ঘোরে।",
+    "গ্রিলের শেষ 2 মিনিটে গলানো ঘি বা মাখন ব্রাশ করুন যাতে রস ভেতরে থাকে ও পোড়া আবরণ তৈরি হয়।"
+   ],
+   "mistakes": [
+    "কয়লা ছাই হওয়ার আগে সরাসরি তীব্র খোলা আগুনে রান্না করা, যাতে বাইরেটা পুড়ে যায় অথচ ভেতরের মাংস কাঁচা থাকে।",
+    "গ্রিলের পর 5 মিনিটের বিশ্রাম বাদ দেওয়া, যাতে রস থালায় বয়ে যায়।"
+   ],
+   "variations": [
+    "ওভেন ব্রয়েল পদ্ধতি: সবচেয়ে উপরের র্যাকে ফয়েল-লাগানো জালির উপরে 240°C-এ দরজা সামান্য খোলা রেখে ব্রয়েল করুন যাতে আসল ধোঁয়াটে পোড়া স্বাদ আসে।",
+    "এয়ার ফ্রায়ার: 200°C-এ 12-14 মিনিট রান্না করুন, মাঝখানে উল্টে একবার ব্রাশ করুন।"
+   ],
+   "storage": "বায়ুরোধী কাচের পাত্রে ফ্রিজে 3 দিন পর্যন্ত রাখুন। গরম শুকনো তাওয়ায় এক ফোঁটা তেল দিয়ে 2 মিনিট আবার গরম করুন যাতে মুচমুচেভাব ফিরে আসে।"
+  }
+ },
+ "lang_new": {
+  "es": ["Sajji de Pollo Balochi Auténtico", "Delicia tribal tradicional baluchi de pollo entero con piel marinado simplemente con sal y ajo, asado lentamente alrededor de fuegos de leña al aire libre.", "Sajji de pollo balochi entero asado ensartado alrededor de brasas de leña incandescentes con pan Kaak y el logo de ZaikaWorlds"],
+  "fr": ["Sajji de Poulet Baloutche Authentique", "Délice tribal traditionnel baloutche de poulet entier avec la peau simplement mariné au sel et à l'ail, rôti lentement autour de feux de bois en plein air.", "Sajji de poulet baloutche entier rôti embroché autour de braises de bois incandescentes avec du pain Kaak et le logo ZaikaWorlds"],
+  "ar": ["سجي دجاج بلوشي أصيل", "طبق قبلي بلوشي تقليدي من دجاجة كاملة بالجلد متبلة ببساطة بالملح والثوم، تُشوى ببطء حول نيران الحطب المكشوفة.", "سجي دجاج بلوشي كامل مشوي على سيخ حول جمر حطب متوهج مع خبز كاك وشعار ZaikaWorlds"],
+  "pt": ["Sajji de Frango Balúchi Autêntico", "Iguaria tribal tradicional balúchi de frango inteiro com pele marinado simplesmente com sal e alho, assado lentamente ao redor de fogueiras de lenha ao ar livre.", "Sajji de frango balúchi inteiro assado espetado ao redor de brasas de lenha incandescentes com pão Kaak e o logotipo da ZaikaWorlds"],
+  "rus": ["Настоящий белуджский куриный саджи", "Традиционное племенное белуджское лакомство из целой курицы с кожей, просто замаринованной с солью и чесноком и медленно запечённой вокруг открытого костра из дров.", "Целый запечённый белуджский куриный саджи на вертеле вокруг тлеющих углей с хлебом каак и логотипом ZaikaWorlds"],
+  "zh": ["正宗俾路支鸡萨吉", "传统俾路支部落美味，带皮整鸡只用盐和蒜简单腌制，围绕露天柴火慢烤而成。", "整只烤制的俾路支鸡萨吉串在发光的木炭周围，配卡克面包和 ZaikaWorlds 标志"],
+  "ja": ["本格バローチー・チキンサジー", "塩とにんにくだけでシンプルにマリネした皮付き鶏丸ごと一羽を、屋外の薪火の周りでじっくり焼いた伝統的なバローチーの部族料理。", "燃える薪の周りに刺した丸ごとのバローチー・チキンサジーとカークパン、ZaikaWorldsのロゴ"],
+  "de": ["Authentisches Balochi Chicken Sajji", "Traditionelle Stammes-Delikatesse der Belutschen aus ganzem Hähnchen mit Haut, einfach mit Salz und Knoblauch mariniert und langsam um offene Holzfeuer geröstet.", "Ganzes geröstetes Balochi Chicken Sajji auf Spießen um glühende Holzglut mit Kaak-Brot und ZaikaWorlds-Logo"],
+  "tr": ["Otantik Beluçi Tavuk Sajji", "Sadece tuz ve sarımsakla marine edilmiş, açık odun ateşlerinin etrafında yavaşça kızartılmış derili bütün tavuktan oluşan geleneksel Beluçi kabile lezzeti.", "Parlayan odun közlerinin etrafına geçirilmiş bütün kızarmış Beluçi tavuk sajji, Kaak ekmeği ve ZaikaWorlds logosuyla"],
+  "bn": ["খাঁটি বালুচি চিকেন সাজ্জি", "শুধু লবণ ও রসুন দিয়ে মাখানো চামড়াসহ গোটা মুরগি খোলা কাঠের আগুনের চারপাশে ধীরে রোস্ট করা ঐতিহ্যবাহী বালুচি উপজাতীয় খাবার।", "জ্বলন্ত কাঠের কয়লার চারপাশে শিকে গাঁথা গোটা রোস্ট বালুচি চিকেন সাজ্জি কাক রুটি ও ZaikaWorlds লোগোসহ"]
+ },
+ "lang_data": {
+  "hi": {
+   "name": "ऑथेंटिक बलोची चिकन सज्जी",
+   "catLabel": "बारबेक्यू",
+   "diff": "मध्यम",
+   "servings": "4 लोगों के लिए",
+   "desc": "पारंपरिक कबायली बलोच व्यंजन जिसमें खाल के साथ पूरी चिकन को सिर्फ नमक और लहसुन से मैरिनेट करके खुली लकड़ी की आग के चारों ओर धीरे-धीरे भूनते हैं।",
+   "intro": "बलोची सज्जी बलूचिस्तान की प्रसिद्ध कबायली खासियत है। एक पूरी चिकन या बकरे की पूरी टांग को सिर्फ नमक, कुचला लहसुन और साबुत मसालों से मसाला लगाकर, जलती हुई लकड़ी के लट्ठों के बीच लकड़ी की सीखों पर लगाया जाता है। खाल गहरे तांबे के रंग की और कुरकुरी हो जाती है, जबकि अंदर का मांस बेहद रसीला रहता है।",
+   "ing": [
+    "खाल के साथ पूरी चिकन (या बिना खाल के) 1.2kg",
+    "ताजा लहसुन का पेस्ट 2 बड़े चम्मच",
+    "ताजा नींबू का रस 4 बड़े चम्मच",
+    "मोटा सेंधा नमक 2 बड़े चम्मच (नमक वाले पानी में भिगोने के लिए)",
+    "सिरका 3 बड़े चम्मच",
+    "जीरा और धनिया के बीज सूखे भुने और दरदरे कुचले हुए 1.5 बड़े चम्मच",
+    "स्पेशल सज्जी चाट मसाला 1.5 बड़े चम्मच",
+    "पिघला देसी घी या तेल ब्रश करने के लिए 3 बड़े चम्मच",
+    "पारंपरिक काक ब्रेड या केसर वाला मसालेदार चावल परोसने के लिए"
+   ],
+   "steps": [
+    "पूरी चिकन को धोएं और जांघों, छाती और टांगों पर गहरे चीरे लगाएं।",
+    "चिकन को 6 कप ठंडे पानी में 2 बड़े चम्मच नमक और 3 बड़े चम्मच सिरका डालकर 45 मिनट के लिए भिगोएं। पूरी तरह निकालकर पेपर टॉवल से सुखा लें।",
+    "लहसुन का पेस्ट, नींबू का रस और आधे कुचले हुए भुने मसाले चिकन पर और उसके अंदर अच्छी तरह मलें।",
+    "टांगों को रसोई की डोरी से बांधें। चिकन को मजबूत धातु की या रोटिसरी सीख पर लगाएं।",
+    "हल्की अप्रत्यक्ष कोयले की आंच पर (या ओवन में 180°C / 350°F पर) 50 मिनट तक धीरे-धीरे भूनें, बीच-बीच में घुमाते रहें।",
+    "पिघले देसी घी से अच्छी तरह ब्रश करें और आंच तेज करके 10 मिनट तक भूनें, जब तक खाल फूली हुई, सुनहरी और कुरकुरी न हो जाए।",
+    "बड़ी थाली में निकालकर काटें, ऊपर से स्पेशल सज्जी चाट मसाला छिड़कें और काक ब्रेड या गरमा गरम बासमती चावल के साथ परोसें।"
+   ],
+   "tip": "नमक और सिरके वाले पानी में भिगोना बलोची सज्जी का सबसे जरूरी राज है। यह मांस को हड्डी तक स्वाद देता है और लंबे भुनाव के दौरान अधिकतम नमी बनाए रखता है।",
+   "alt": "जलते लकड़ी के अंगारों के चारों ओर सीख पर लगी पूरी भुनी बलोची चिकन सज्जी काक ब्रेड और ZaikaWorlds लोगो के साथ"
+  },
+  "ru": {
+   "name": "Authentic Balochi Chicken Sajji",
+   "catLabel": "BBQ",
+   "diff": "Darmiyana",
+   "servings": "4 log",
+   "desc": "Riwayati qabaili Baloch khana jismein khaal ke sath poori chicken ko sirf namak aur lehsun se marinate karke khuli lakdi ki aag ke chaaron or dheere dheere bhoontay hain.",
+   "intro": "Balochi Sajji Balochistan ki mashhoor qabaili khaasiyat hai. Ek poori chicken, ya bakray ki poori taang, ko sirf namak, kuchla lehsun aur sabut masalon se masala laga kar, jalti hui lakdi ke latthon ke darmiyan lakdi ki seekhon par lagaya jata hai. Khaal gehray tambay ke rang ki aur kurkuri ho jati hai, jabke andar ka gosht behad rasila rehta hai.",
+   "ing": [
+    "Khaal ke sath poori chicken (ya baghair khaal ke) 1.2kg",
+    "Taza lehsun ka paste 2 tbsp",
+    "Taza lemon juice 4 tbsp",
+    "Mota sendha namak 2 tbsp (namak wale pani mein bhigonay ke liye)",
+    "Sirka 3 tbsp",
+    "Zeera aur dhaniya ke beej khushk bhunay aur dardaray kuchlay hue 1.5 tbsp",
+    "Special Sajji chaat masala 1.5 tbsp",
+    "Pighla desi ghee ya tel brush karne ke liye 3 tbsp",
+    "Riwayati Kaak bread ya zaafran wala masaledar chawal parosnay ke liye"
+   ],
+   "steps": [
+    "Poori chicken ko dhoein aur jaanghon, chaati aur taangon par gehray cheeray lagayen.",
+    "Chicken ko 6 cups thanday pani mein 2 tbsp namak aur 3 tbsp sirka daal kar 45 minutes ke liye bhigoen. Poori tarah nikaal kar paper towels se sukha lein.",
+    "Lehsun ka paste, lemon juice aur aadhay kuchlay hue bhunay masalay chicken par aur uske andar achi tarah malen.",
+    "Taangon ko kitchen twine se baandhen. Chicken ko mazboot metal ya rotisserie seekh par lagayen.",
+    "Halki ghair-mubashir koylay ki aanch par (ya oven mein 180°C / 350°F par) 50 minutes tak dheere dheere bhoonen, beech beech mein ghumate rahen.",
+    "Pighlay desi ghee se achi tarah brush karen aur aanch tez karke 10 minutes tak bhoonen, jab tak khaal phuli hui, sunahri aur kurkuri na ho jaye.",
+    "Badi thaali mein nikaal kar kaaten, upar se special Sajji chaat masala chidken aur Kaak bread ya garam basmati chawal ke sath parosen."
+   ],
+   "tip": "Namak aur sirkay walay pani mein bhigona Balochi sajji ka sab se zaroori raaz hai. Yeh gosht ko haddi tak zaiqa deta hai aur lambay bhunav ke dauran zyada se zyada nami barqarar rakhta hai.",
+   "alt": "Jaltay lakdi ke angaaron ke chaaron or seekh par lagi poori bhuni Balochi chicken sajji Kaak bread aur ZaikaWorlds logo ke sath"
+  }
+ }
+}

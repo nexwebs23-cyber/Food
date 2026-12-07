@@ -1,0 +1,71 @@
+{
+ "id": "white-chocolate-fudge",
+ "name": "Classic White Chocolate Fudge",
+ "desc": "Smooth, creamy white chocolate fudge made with condensed milk, quick to set and easy to cut into gift-worthy squares.",
+ "alt": "White chocolate fudge squares dusted with crushed candy cane on a marble surface",
+ "cat": "desserts",
+ "catLabel_en": "Desserts",
+ "servings": "24",
+ "diff_en": "Easy",
+ "time": 20,
+ "extra_en": {
+  "desc": "Smooth, creamy white chocolate fudge made with condensed milk, quick to set and easy to cut into gift-worthy squares.",
+  "intro": "White chocolate fudge is a staple Christmas sweet across the US and UK. It sets up firm, cuts cleanly into squares, and lasts well in the fridge making it ideal for gifting. The condensed milk method is foolproof compared to traditional sugar thermometer fudge. You can flavour it in dozens of ways but the classic version with just white chocolate and vanilla is the best.",
+  "ing": [
+   "400g good white chocolate, finely chopped",
+   "1 can (397g) sweetened condensed milk",
+   "1 tsp vanilla extract",
+   "Pinch of salt",
+   "Optional: crushed candy cane, dried cranberries, or chopped pistachios for decoration"
+  ],
+  "steps": [
+   "Line a 20cm square tin with baking paper, leaving an overhang on two sides.",
+   "Put the chopped white chocolate and sweetened condensed milk in a heatproof bowl set over a pan of barely simmering water. Do not let the base of the bowl touch the water.",
+   "Stir constantly with a rubber spatula until the chocolate is completely melted and the mixture is smooth and thick. This takes 5 to 8 minutes.",
+   "Remove from the heat. Stir in the vanilla extract and salt.",
+   "Pour into the prepared tin and smooth the top. Scatter over your chosen decoration if using. Refrigerate for at least 3 hours until completely set.",
+   "Lift out using the paper overhang and cut into small squares with a warm dry knife."
+  ],
+  "tip": "Use a good quality white chocolate with real cocoa butter listed in the ingredients. Cheap white chocolate chips contain vegetable fat instead of cocoa butter and will not set properly.",
+  "alt": "White chocolate fudge squares dusted with crushed candy cane on a marble surface",
+  "faq": [
+   [
+    "Why did my fudge not set?",
+    "Usually the chocolate-to-condensed-milk ratio is off, or cheap white chocolate was used. White chocolate without real cocoa butter does not set firmly. Use good quality chocolate."
+   ],
+   [
+    "How long does white chocolate fudge keep?",
+    "It keeps in an airtight container in the fridge for up to 2 weeks. Layer the pieces between sheets of baking paper to prevent sticking."
+   ],
+   [
+    "Can I freeze white chocolate fudge?",
+    "Yes. Wrap individual pieces or the whole slab in cling film and freeze for up to 3 months. Thaw in the fridge overnight."
+   ],
+   [
+    "Can I add flavourings?",
+    "Peppermint extract, raspberry jam, lemon zest, or crushed Oreos all work well. Add flavouring after removing from the heat. Keep extracts to 1/2 tsp as they can overpower."
+   ],
+   [
+    "Why is my fudge grainy?",
+    "Graininess in condensed milk fudge is unusual. It can happen if the mixture gets too hot or if the chocolate seizes. Keep the heat very low and stir continuously."
+   ],
+   [
+    "What is the best way to cut fudge cleanly?",
+    "Use a sharp knife warmed in hot water and dried. Score it into squares first with a lightly wet knife, then cut all the way through. Warm the knife between cuts."
+   ]
+  ],
+  "notes": [
+   "Inspect the ingredient label: ensure real cocoa butter is listed. Compound white chips made with palm oil will separate and turn oily.",
+   "Use heavy-gauge saucepan on lowest heat setting or double-boiler to prevent white chocolate from scorching."
+  ],
+  "mistakes": [
+   "Allowing water steam drops into the melted chocolate. A single drop causes immediate chocolate seizing into a stiff grainy clump.",
+   "Slicing at room temperature. The fudge must be thoroughly chilled firm for 3 hours before slicing with a hot wiped knife."
+  ],
+  "variations": [
+   "Candy cane crunch: fold in 1/4 tsp pure peppermint extract and top with crushed peppermint candy canes.",
+   "Cranberry pistachio: fold in 60g dried cranberries and 50g salted roasted pistachios for festive red and green jewel colors."
+  ],
+  "storage": "Store sliced squares in an airtight container between parchment layers in the fridge for up to 3 weeks, or freeze for 3 months. Serve chilled or slightly tempered."
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "english-christmas-pudding",
+ "name": "Traditional English Christmas Pudding",
+ "desc": "Steamed British holiday pudding packed with dark raisins, currants, citrus peel, warm spices, stout, and brandy.",
+ "alt": "Steamed British Christmas plum pudding with brandy sauce holly sprig and blue flame flambe",
+ "cat": "meetha",
+ "catLabel_en": "Dessert",
+ "servings": "10 people",
+ "diff_en": "Hard",
+ "time": 240,
+ "extra_en": {
+  "desc": "Steamed British holiday pudding packed with dark raisins, currants, citrus peel, warm spices, stout, and brandy.",
+  "intro": "Christmas pudding is a British holiday tradition made weeks in advance so the dried fruit and spices can mature. It steams slowly on the stove for hours until dark, dense, and moist. Bring it to the table warm with brandy butter, custard, or a spoonful of thick cream.",
+  "ing": [
+   "Mixed dried fruit (raisins, sultanas, currants, dried figs) 4 cups (600g)",
+   "Candied citrus peel chopped 0.5 cup (75g), 1 cooking apple peeled and grated",
+   "Dark stout beer (Guinness) 0.5 cup (120ml), dark rum or brandy 0.33 cup",
+   "Shredded vegetable suet (or grated cold unsalted butter) 1 cup (150g)",
+   "Dark muscovado brown sugar 1 cup (200g)",
+   "Fresh breadcrumbs 1.5 cups (100g), all-purpose flour 0.5 cup (65g)",
+   "Large eggs beaten 2, zest and juice of 1 orange and 1 lemon",
+   "Spices: Ground mixed spice 1.5 tsp, ground cinnamon 1 tsp, ground nutmeg 0.5 tsp",
+   "To serve: Warm brandy for flambé, brandy butter or rich vanilla custard"
+  ],
+  "steps": [
+   "In a large bowl, mix dried fruits, candied peel, grated apple, citrus zest, juice, stout, and rum; cover and soak overnight.",
+   "Add breadcrumbs, flour, suet (or grated butter), dark brown sugar, mixed spice, cinnamon, nutmeg, and beaten eggs to the fruit mixture; stir well with a wooden spoon (traditionally, every family member makes a wish while stirring).",
+   "Butter a 1.5-liter heatproof ceramic pudding basin; spoon the batter in and press down firmly to remove air pockets.",
+   "Cover the basin with a pleated circle of parchment paper and heavy aluminum foil; tie securely with kitchen twine below the rim, creating a string handle for lifting.",
+   "Place a small trivet or upturned saucer in a large stockpot; set the pudding basin on top and pour boiling water halfway up the sides of the basin.",
+   "Cover the stockpot tightly with lid; steam on gentle simmer for 4 hours, topping up with boiling water as needed.",
+   "Remove basin from pot and allow to cool completely. Re-wrap with fresh parchment and foil; store in a cool dark pantry until Christmas Day.",
+   "On Christmas Day, re-steam for 1.5 hours to warm through; invert onto a platter, garnish with holly, pour warm brandy over the top, carefully ignite with a match to flambé, and serve with brandy butter."
+  ],
+  "tip": "Make a fold down the middle of your parchment and foil cover before tying it onto the bowl. That pleat gives the pudding room to rise naturally while steaming without tearing the seal.",
+  "alt": "Steamed British Christmas plum pudding with brandy sauce holly sprig and blue flame flambe",
+  "faq": [
+   [
+    "What is 'Stir-up Sunday' in British Christmas pudding tradition?",
+    "Stir-up Sunday is the last Sunday before Advent (late November), when families traditionally gather to mix the Christmas pudding so it has weeks to mature before Christmas Day."
+   ],
+   [
+    "Why is it called Plum Pudding if there are no fresh plums in it?",
+    "In pre-Victorian English, 'plum' was the historical term used for dried raisins, currants, and prunes."
+   ],
+   [
+    "Can I make English Christmas pudding without alcohol?",
+    "Yes. Replace the stout and brandy with unsweetened black tea, apple cider, or pure pomegranate juice."
+   ],
+   [
+    "How long can Christmas pudding be stored?",
+    "A properly steamed, alcohol-preserved Christmas pudding can be kept in a cool, dry pantry for up to 1 year, deepening in flavor over time."
+   ],
+   [
+    "How do I safely flambé the pudding for Christmas dinner?",
+    "Warm 3 tablespoons of 80-proof brandy in a small ladle over low flame; tilt the ladle to catch the gas flame (or light with a long match) and pour the blue flaming spirit immediately over the pudding."
+   ],
+   [
+    "What sauce is traditionally served with Christmas pudding?",
+    "Rich brandy butter (hard sauce), warm vanilla custard (crème anglaise), or thick clotted cream are traditional accompaniments."
+   ]
+  ],
+  "notes": [
+   "Use full-fat dairy and fresh whole spices for authentic richness in Traditional English Christmas Pudding.",
+   "Measure sweetening carefully; taste hot mixtures slightly warmer than room temperature as perceived sweetness drops upon cooling.",
+   "Use heavy-bottomed cookware to prevent scorching milk solids or sugar syrups."
+  ],
+  "mistakes": [
+   "Cooking over rushing high heat; Traditional English Christmas Pudding requires gentle simmering so sugar dissolves cleanly without burning.",
+   "Under-chilling before slicing or serving, which causes desserts to lose crisp or set structure."
+  ],
+  "variations": [
+   "Cardamom & saffron boost: steep crushed saffron threads in 2 tbsp warm milk and fold in at the end.",
+   "Nut substitute: swap almonds or pistachios with toasted cashews or chopped walnuts according to taste."
+  ],
+  "storage": "Store in an airtight container in the refrigerator for up to 4 days. Serve chilled or gently bring to room temperature before enjoying."
+ }
+}

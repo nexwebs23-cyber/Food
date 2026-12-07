@@ -1,0 +1,77 @@
+{
+ "id": "classic-new-york-cheesecake",
+ "name": "Classic New York Cheesecake",
+ "desc": "Dense, velvety baked New York style cheesecake with a buttery graham cracker crust and fresh strawberry compote.",
+ "alt": "Classic New York style cheesecake slice with golden top graham crust and fresh strawberry compote",
+ "cat": "meetha",
+ "catLabel_en": "Dessert",
+ "servings": "10 people",
+ "diff_en": "Medium",
+ "time": 70,
+ "extra_en": {
+  "faq": [
+   [
+    "Why is a water bath (bain-marie) necessary for New York cheesecake?",
+    "The steam creates gentle, even, indirect heat around the pan. That stops the outer edges browning too quickly and keeps the center silky, dense, and crack-free."
+   ],
+   [
+    "Why do cheesecakes crack and how do I prevent it?",
+    "Cracking comes from overbeating the eggs (too much trapped air) or sudden temperature changes. Beat on low speed, and let the cheesecake cool gradually inside the turned-off oven with the door ajar."
+   ],
+   [
+    "Can I use tub cream cheese instead of brick cream cheese?",
+    "No. Tub cream cheese has added water and stabilizers to make it spreadable, and that'll make your cheesecake watery and soupy. Always use full-fat block/brick cream cheese."
+   ],
+   [
+    "How long should New York cheesecake chill before serving?",
+    "Cheesecake needs a minimum of 6 hours in the fridge, but 12 to 24 hours overnight is ideal. That gives the fats time to set into that signature dense, velvety New York texture."
+   ],
+   [
+    "How do I cut clean, bakery-style cheesecake slices?",
+    "Dip a sharp chef's knife into a tall glass of hot water, wipe it clean with a kitchen towel before every single cut, and slice smoothly downward."
+   ],
+   [
+    "Can I freeze baked New York cheesecake?",
+    "Yes! Wrap the completely chilled cheesecake (without the strawberry topping) tightly in plastic wrap and aluminum foil. Freeze for up to 3 months, and thaw overnight in the fridge."
+   ]
+  ],
+  "desc": "Dense, velvety baked New York style cheesecake with a buttery graham cracker crust and fresh strawberry compote.",
+  "intro": "New York cheesecake is known for its smooth, dense texture and clean cream cheese tang. Pure brick cream cheese, sour cream, eggs, and vanilla bake slowly in a water bath over a crisp buttered graham cracker crust. Cool it slowly in the oven with the door cracked, chill overnight, and top with fresh strawberry sauce.",
+  "ing": [
+   "Full-fat brick cream cheese softened to room temperature 900g (32 oz / 4 blocks)",
+   "Granulated sugar 1.25 cups (250g)",
+   "Full-fat sour cream at room temperature 1 cup (240g)",
+   "Large eggs at room temperature 4 large plus 1 egg yolk",
+   "Pure vanilla extract 1.5 tbsp, fresh lemon juice 1 tbsp, all-purpose flour 3 tbsp",
+   "Crust: Graham cracker crumbs (or digestive biscuits) 2 cups (200g), unsalted melted butter 0.5 cup (115g), granulated sugar 2 tbsp, pinch of cinnamon",
+   "Fresh Strawberry Compote: Fresh ripe strawberries sliced 3 cups (450g), sugar 0.33 cup, fresh lemon juice 1 tbsp, cornstarch 1 tsp dissolved in 1 tbsp water"
+  ],
+  "steps": [
+   "Heat the oven to 325°F (160°C). In a bowl, combine the graham cracker crumbs, melted butter, 2 tbsp sugar, and cinnamon. Press firmly into the bottom and 1 inch up the sides of a 9-inch springform pan. Bake for 10 minutes, then cool.",
+   "In a stand mixer fitted with the paddle attachment, beat the room-temperature cream cheese and sugar on low-medium speed for 3 minutes, until completely lump-free and silky smooth.",
+   "Add the flour, sour cream, vanilla extract, and lemon juice. Beat gently on low speed until combined.",
+   "Add the eggs and yolk one at a time, mixing on the lowest speed just until each egg is incorporated. Don't whip air into the batter, or it can crack.",
+   "Wrap the outside and bottom of the springform pan tightly in heavy-duty aluminum foil (or a silicone protector) to make a watertight seal. Pour the batter over the cooled crust.",
+   "Place the springform pan inside a large roasting pan. Pour hot water into the roasting pan until it reaches halfway up the sides of the cheesecake pan. That's your water bath (bain-marie).",
+   "Bake at 325°F (160°C) for 60 to 70 minutes, until the edges are set and the center has a gentle, subtle jiggle.",
+   "Turn the oven off, crack the door open 2 inches, and let the cheesecake cool inside the oven for 1 hour. That prevents temperature shock.",
+   "Chill in the fridge for at least 6 hours, preferably overnight, before slicing with a hot knife. Top with warm homemade strawberry compote and fresh mint."
+  ],
+  "tip": "Make sure the cream cheese, sour cream, and eggs are at room temperature before mixing, and bake in a gentle water bath. Cooling slowly inside the turned-off oven keeps the top from cracking.",
+  "alt": "Classic New York style cheesecake slice with golden top graham crust and fresh strawberry compote",
+  "notes": [
+   "Use full-fat dairy and fresh whole spices for authentic richness in Classic New York Cheesecake.",
+   "Measure sweetening carefully; taste hot mixtures slightly warmer than room temperature as perceived sweetness drops upon cooling.",
+   "Use heavy-bottomed cookware to prevent scorching milk solids or sugar syrups."
+  ],
+  "mistakes": [
+   "Cooking over rushing high heat; Classic New York Cheesecake requires gentle simmering so sugar dissolves cleanly without burning.",
+   "Under-chilling before slicing or serving, which causes desserts to lose crisp or set structure."
+  ],
+  "variations": [
+   "Cardamom & saffron boost: steep crushed saffron threads in 2 tbsp warm milk and fold in at the end.",
+   "Nut substitute: swap almonds or pistachios with toasted cashews or chopped walnuts according to taste."
+  ],
+  "storage": "Store in an airtight container in the refrigerator for up to 4 days. Serve chilled or gently bring to room temperature before enjoying."
+ }
+}

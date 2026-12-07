@@ -1,0 +1,905 @@
+{
+ "id": "christmas-fruitcake",
+ "extra": {
+  "hi": {
+   "intro": "पारंपरिक ब्रिटिश क्रिसमस फ्रूटकेक प्रेम का काम है जो समय के साथ बेहतर होता जाता है। फलों को कम से कम 24 घंटे भिगोना पड़ता है और केक को क्रिसमस से हफ्तों या महीनों पहले बनाकर ब्रांडी से खिलाते हुए परिपक्व होने देना फायदेमंद है। यह झटपट बनने वाला केक नहीं है लेकिन नतीजा सुपरमार्केट से मिलने वाली किसी भी चीज़ से बिल्कुल अलग है। बनावट गाढ़ी है, स्वाद गहरा है, और एक टुकड़ा बहुत दूर तक जाता है।",
+   "ing": [
+    "500g मिले-जुले सूखे फल (किशमिश, सुल्ताना, करंट, ग्लेज़ चेरी)",
+    "100g मिला-जुला छिलका",
+    "200ml ब्रांडी या डार्क रम, खिलाने के लिए अतिरिक्त",
+    "150g नमक रहित मक्खन",
+    "150g डार्क ब्राउन शुगर",
+    "3 बड़े अंडे",
+    "150g मैदा",
+    "1 tsp मिक्स्ड स्पाइस",
+    "1 tsp दालचीनी",
+    "50g पिसे बादाम",
+    "50g साबुत बादाम",
+    "1 संतरे और 1 नींबू का छिलका"
+   ],
+   "steps": [
+    "एक रात पहले, सभी सूखे फल और मिला-जुला छिलका एक बड़े कटोरे में मिलाएँ। ब्रांडी या रम डालें, अच्छी तरह चलाएँ, ढकें और रात भर या 48 घंटे तक भिगोने दें।",
+    "ओवन को 150C (130C फैन) पर पहले से गर्म करें। 20cm के गोल गहरे केक टिन में ग्रीसप्रूफ पेपर की दोहरी परत लगाएँ।",
+    "मक्खन और चीनी को हल्का और फूला होने तक फेंटें। अंडे एक-एक करके डालें, हर बार अच्छी तरह फेंटें।",
+    "मैदा, मिक्स्ड स्पाइस, दालचीनी और पिसे बादाम हल्के से मिलाएँ। भीगे फल और उनका सारा तरल, खट्टे फलों का छिलका और साबुत बादाम डालें। बराबर मिलने तक चलाएँ।",
+    "तैयार टिन में डालकर ऊपर बराबर करें। 2.5 से 3 घंटे बेक करें। बीच में सींक डालकर देखें कि पक गया है। सींक साफ निकलनी चाहिए।",
+    "टिन में ही पूरी तरह ठंडा होने दें। ठंडा होने पर, ऊपर सींक से छेद करें और एक बड़ा चम्मच ब्रांडी डालें। ग्रीसप्रूफ पेपर और फॉयल में लपेटकर ठंडी अंधेरी जगह रखें। क्रिसमस तक हर 1 से 2 हफ्ते में एक बड़ा चम्मच ब्रांडी से खिलाएँ।"
+   ],
+   "faq": [
+    [
+     "मैं क्रिसमस फ्रूटकेक कितने पहले बना सकता हूँ?",
+     "3 महीने पहले तक। केक परिपक्व होकर ब्रांडी सोखने से काफी बेहतर होता है। हर हफ्ते एक बड़ा चम्मच ब्रांडी से खिलाने से स्वाद गहरा होता है।"
+    ],
+    [
+     "केक को खिलाने का क्या मतलब है?",
+     "खिलाना ठंडे केक पर हर एक-दो हफ्ते में थोड़ी ब्रांडी या रम डालने की प्रक्रिया है। यह केक को नम रखता है और स्वाद बढ़ाता है।"
+    ],
+    [
+     "क्या मैं इसे बिना शराब के बना सकता हूँ?",
+     "हाँ। फलों को ब्रांडी की जगह तेज़ ठंडी काली चाय, संतरे के रस या सेब के रस में भिगोएँ। केक कम गाढ़ा होगा लेकिन फिर भी अच्छी तरह काम करता है और 2 से 3 हफ्ते तक रहता है।"
+    ],
+    [
+     "मेरा फ्रूटकेक बीच में क्यों धँस गया?",
+     "सबसे आम कारण हैं ओवन का दरवाज़ा बहुत जल्दी खोलना, बहुत ज़्यादा उठाने वाला एजेंट इस्तेमाल करना (यहाँ ज़रूरत नहीं), या कम बेक करना। इसे पूरी तरह बेक करें और निकालने से पहले सींक से जाँचें।"
+    ],
+    [
+     "मुझे कैसे पता चलेगा कि केक पक गया है?",
+     "केक के बिल्कुल बीच में सींक या पतला चाकू डालें। अगर वह साफ निकले और उस पर घोल न चिपका हो, तो केक तैयार है। अगर घोल चिपके, तो और 15 मिनट बेक करके फिर जाँचें।"
+    ],
+    [
+     "फ्रूटकेक कैसे रखूँ?",
+     "ग्रीसप्रूफ पेपर की दोहरी परत और फिर फॉयल में लपेटें। ठंडी, अंधेरी, सूखी अलमारी में रखें। इसे कभी फ्रिज में न रखें क्योंकि ठंड इसे सुखा देती है। ठीक से रखकर खिलाने पर यह महीनों रहता है।"
+    ]
+   ],
+   "notes": [
+    "सूखे फलों को डार्क रम या कॉन्यैक में कम से कम 48 घंटे मैसरेट करें; फूले फल बिना अतिरिक्त तरल के क्रंब को नम रखते हैं।",
+    "डार्क ब्राउन गुड़ चीनी खास महोगनी रंग और गहरे टॉफी स्वाद देती है।"
+   ],
+   "mistakes": [
+    "उच्च तापमान पर बेक करना। गाढ़े फ्रूट केक को हल्की 140-150°C आँच चाहिए ताकि बीच पकते समय बाहर न जले।",
+    "गर्म केक को खिलाना। शराब डालने से पहले केक को 100% ठंडा होने दें, वरना शराब उड़ जाती है।"
+   ],
+   "variations": [
+    "चाय में भिगोया गैर-मादक: फलों को संतरे के छिलके के साथ गर्म तेज़ अर्ल ग्रे या इंग्लिश ब्रेकफास्ट चाय में भिगोएँ।",
+    "मेवेदार मार्ज़िपन: पारंपरिक ब्रिटिश डंडी शैली के लिए बेक करने से पहले घोल के बीच में बादाम मार्ज़िपन की 1cm डिस्क रखें।"
+   ],
+   "storage": "पार्चमेंट पेपर फिर भारी फॉयल में दोहरा लपेटें। ठंडे अंधेरे पेंट्री डिब्बे में रखें। 3 महीने तक हर 10 दिन में 1 tbsp ब्रांडी से खिलाएँ। फ्रिज में न रखें।",
+   "tip": "भिगोने में जल्दी न करें। फल जितनी देर ब्रांडी में भीगेंगे, केक उतना फूला और स्वादिष्ट होगा। 48 घंटे भिगोना 24 घंटे से बेहतर है।"
+  },
+  "ru": {
+   "intro": "Traditional British Christmas fruitcake mohabbat ka kaam hai jo waqt ke saath behtar hota jata hai. Phalon ko kam se kam 24 ghantay bhigona parta hai aur cake ko Christmas se hafton ya mahinon pehle bana kar brandy se khilatay hue mature honay dena faidamand hai. Yeh jhatpat banne wala cake nahi hai lekin nateeja supermarket se milne wali kisi bhi cheez se bilkul alag hai. Banawat garhi hai, zaiqa gehra hai, aur ek tukra bohat door tak jata hai.",
+   "ing": [
+    "500g milay-julay sookhay phal (kishmish, sultanas, currants, glacé cherries)",
+    "100g mila-jula chilka",
+    "200ml brandy ya dark rum, khilanay ke liye extra",
+    "150g namak ke baghair makhan",
+    "150g dark brown sugar",
+    "3 baray anday",
+    "150g maida",
+    "1 tsp mixed spice",
+    "1 tsp dalchini",
+    "50g pisay badam",
+    "50g sabut badam",
+    "1 santray aur 1 lemon ka chilka"
+   ],
+   "steps": [
+    "Ek raat pehle, tamam sookhay phal aur mila-jula chilka ek baray katoray mein milayen. Brandy ya rum dalen, achi tarah hilayen, dhaken aur raat bhar ya 48 ghantay tak bhigonay den.",
+    "Oven ko 150C (130C fan) par pehle se garam karen. 20cm ke gol gehre cake tin mein greaseproof paper ki dohri teh lagayen.",
+    "Makhan aur cheeni ko halka aur phoola honay tak phenten. Anday ek ek karke dalen, har baar achi tarah phenten.",
+    "Maida, mixed spice, dalchini aur pisay badam halke se milayen. Bheegay phal aur unka saara liquid, khattay phalon ka chilka aur sabut badam dalen. Barabar milne tak hilayen.",
+    "Tayyar tin mein daal kar upar barabar karen. 2.5 se 3 ghantay bake karen. Beech mein seekh daal kar dekhen ke pak gaya hai. Seekh saaf nikalni chahiye.",
+    "Tin mein hi poori tarah thanda honay den. Thanda honay par, upar seekh se surakh karen aur ek bara chamach brandy dalen. Greaseproof paper aur foil mein lapait kar thandi andheri jagah rakhen. Christmas tak har 1 se 2 haftay mein ek bara chamach brandy se khilayen."
+   ],
+   "faq": [
+    [
+     "Mein Christmas fruitcake kitne pehle bana sakta hun?",
+     "3 mahinay pehle tak. Cake mature ho kar brandy sokhne se kaafi behtar hota hai. Har haftay ek bara chamach brandy se khilanay se zaiqa gehra hota hai."
+    ],
+    [
+     "Cake ko khilanay ka kya matlab hai?",
+     "Khilana thanday cake par har ek do haftay mein thori brandy ya rum dalne ka amal hai. Yeh cake ko nam rakhta hai aur zaiqa barhata hai."
+    ],
+    [
+     "Kya mein ise baghair sharab ke bana sakta hun?",
+     "Han. Phalon ko brandy ki jagah taiz thandi kaali chai, santray ke ras ya saib ke ras mein bhigoyen. Cake kam garha hoga lekin phir bhi achi tarah kaam karta hai aur 2 se 3 haftay tak rehta hai."
+    ],
+    [
+     "Mera fruitcake beech mein kyun dhans gaya?",
+     "Sab se aam wajuhat hain oven ka darwaza bohat jaldi kholna, bohat zyada uthanay wala agent istemal karna (yahan zaroorat nahi), ya kam bake karna. Ise poori tarah bake karen aur nikalne se pehle seekh se check karen."
+    ],
+    [
+     "Mujhe kaise pata chalay ga ke cake pak gaya hai?",
+     "Cake ke bilkul beech mein seekh ya patla chaaku dalen. Agar woh saaf niklay aur us par ghol na chipka ho, to cake tayyar hai. Agar ghol chipkay, to aur 15 minute bake karke phir check karen."
+    ],
+    [
+     "Fruitcake kaise rakhun?",
+     "Greaseproof paper ki dohri teh aur phir foil mein lapaiten. Thandi, andheri, khushk almari mein rakhen. Ise kabhi fridge mein na rakhen kyunke thand ise sukha deti hai. Theek se rakh kar khilanay par yeh mahinon rehta hai."
+    ]
+   ],
+   "notes": [
+    "Sookhay phalon ko dark rum ya Cognac mein kam se kam 48 ghantay macerate karen; phoolay phal baghair extra liquid ke crumb ko nam rakhtay hain.",
+    "Dark brown gur cheeni khaas mahogany rang aur gehre toffee zaiqay deti hai."
+   ],
+   "mistakes": [
+    "Zyada darja hararat par bake karna. Garhay fruit cake ko halki 140-150°C aanch chahiye takay beech paktay waqt bahar na jalay.",
+    "Garam cake ko khilana. Sharab dalne se pehle cake ko 100% thanda honay den, warna sharab ur jati hai."
+   ],
+   "variations": [
+    "Chai mein bhigoya ghair-madak: phalon ko santray ke chilkay ke saath garam taiz Earl Grey ya English Breakfast chai mein bhigoyen.",
+    "Mewaydar marzipan: traditional British Dundee style ke liye bake karne se pehle ghol ke beech mein badam marzipan ki 1cm disc rakhen."
+   ],
+   "storage": "Parchment paper phir bhari foil mein dohra lapaiten. Thanday andheray pantry dibbay mein rakhen. 3 mahinay tak har 10 din mein 1 tbsp brandy se khilayen. Fridge mein na rakhen.",
+   "tip": "Bhigonay mein jaldi na karen. Phal jitni der brandy mein bheegenge, cake utna phoola aur zaiqadar hoga. 48 ghantay bhigona 24 ghantay se behtar hai."
+  }
+ },
+ "extra_new": {
+  "es": {
+   "intro": "El tradicional pastel de frutas navideño británico es una labor de amor que mejora con el tiempo. La fruta necesita al menos 24 horas de remojo y el propio pastel se beneficia de hacerse semanas o incluso meses antes de Navidad y alimentarse con brandy mientras madura. No es un horneado rápido, pero el resultado es completamente distinto a cualquier cosa que puedas comprar en un supermercado. La textura es densa, el sabor profundo, y una sola porción rinde mucho.",
+   "ing": [
+    "500g de frutas secas variadas (pasas, sultanas, grosellas, cerezas confitadas)",
+    "100g de cáscara confitada variada",
+    "200ml de brandy o ron oscuro, más extra para alimentar",
+    "150g de mantequilla sin sal",
+    "150g de azúcar moreno oscuro",
+    "3 huevos grandes",
+    "150g de harina común",
+    "1 tsp de especias variadas",
+    "1 tsp de canela",
+    "50g de almendras molidas",
+    "50g de almendras enteras",
+    "Ralladura de 1 naranja y 1 limón"
+   ],
+   "steps": [
+    "La noche anterior, combina todas las frutas secas y la cáscara confitada en un bol grande. Vierte el brandy o el ron, remueve bien, tapa y deja en remojo toda la noche o hasta 48 horas.",
+    "Precalienta el horno a 150C (130C con ventilador). Forra un molde redondo profundo de 20cm con una doble capa de papel vegetal.",
+    "Bate la mantequilla y el azúcar hasta que estén pálidos y esponjosos. Añade los huevos de uno en uno, batiendo bien entre cada adición.",
+    "Incorpora la harina, las especias variadas, la canela y las almendras molidas hasta que apenas se integren. Añade la fruta remojada con todo su líquido, la ralladura de cítricos y las almendras enteras. Remueve hasta que quede uniforme.",
+    "Vierte en el molde preparado y alisa la superficie. Hornea de 2.5 a 3 horas. Comprueba que está hecho insertando una brocheta en el centro. Debe salir limpia.",
+    "Deja enfriar por completo en el molde. Una vez frío, pincha la superficie por todas partes con una brocheta y vierte una cucharada de brandy. Envuelve en papel vegetal y papel de aluminio y guarda en un lugar fresco y oscuro. Alimenta con una cucharada de brandy cada 1 o 2 semanas hasta Navidad."
+   ],
+   "faq": [
+    [
+     "¿Con cuánta antelación puedo hacer el pastel de frutas navideño?",
+     "Hasta 3 meses antes. El pastel mejora notablemente al madurar y absorber el brandy. Alimentarlo semanalmente con una cucharada de brandy profundiza el sabor."
+    ],
+    [
+     "¿Qué significa alimentar el pastel?",
+     "Alimentar es el proceso de verter una pequeña cantidad de brandy o ron sobre el pastel frío cada una o dos semanas. Mantiene el pastel húmedo y enriquece el sabor."
+    ],
+    [
+     "¿Puedo hacerlo sin alcohol?",
+     "Sí. Remoja la fruta en té negro frío y fuerte, zumo de naranja o zumo de manzana en lugar de brandy. El pastel será menos rico, pero sigue funcionando bien y se conserva de 2 a 3 semanas."
+    ],
+    [
+     "¿Por qué se hundió mi pastel de frutas en el centro?",
+     "Las causas más comunes son abrir la puerta del horno demasiado pronto, usar demasiado impulsor (aquí no hace falta) u hornear poco. Hornéalo por completo y pruébalo con una brocheta antes de sacarlo."
+    ],
+    [
+     "¿Cómo sé cuándo está hecho el pastel?",
+     "Inserta una brocheta o un cuchillo fino en el centro exacto del pastel. Si sale limpia sin masa pegada, el pastel está hecho. Si se pega masa, hornea otros 15 minutos y vuelve a probar."
+    ],
+    [
+     "¿Cómo debo guardar el pastel de frutas?",
+     "Envuelve en una doble capa de papel vegetal y luego papel de aluminio. Guarda en un armario fresco, oscuro y seco. Nunca lo refrigeres, porque el frío lo reseca. Bien guardado y alimentado, dura meses."
+    ]
+   ],
+   "notes": [
+    "Macera las frutas secas en ron oscuro o coñac durante al menos 48 horas; la fruta hinchada mantiene la miga húmeda sin líquido extra.",
+    "El azúcar moreno oscuro de melaza da el característico color caoba y profundas notas de toffee."
+   ],
+   "mistakes": [
+    "Hornear a alta temperatura. El pastel de frutas denso requiere un calor suave de 140-150°C para que el exterior no se queme mientras el centro se hornea.",
+    "Alimentar el pastel caliente. Deja que el pastel se enfríe al 100% antes de pincelar el licor, si no el alcohol se evapora."
+   ],
+   "variations": [
+    "Sin alcohol remojado en té: macera las frutas en té Earl Grey o English Breakfast fuerte y caliente con ralladura de naranja.",
+    "Mazapán con frutos secos: coloca un disco de 1cm de mazapán de almendra en el centro de la masa antes de hornear, al estilo tradicional británico Dundee."
+   ],
+   "storage": "Envuelve dos veces en papel pergamino y luego papel de aluminio grueso. Guarda en un recipiente en una despensa fresca y oscura. Alimenta con 1 tbsp de brandy cada 10 días hasta 3 meses. No refrigeres.",
+   "tip": "No te apresures con el remojo. Cuanto más tiempo se remoje la fruta en el brandy, más hinchada y sabrosa será el pastel. 48 horas de remojo es mejor que 24 horas."
+  },
+  "fr": {
+   "intro": "Le traditionnel gâteau aux fruits de Noël britannique est un travail d'amour qui s'améliore avec le temps. Les fruits ont besoin d'au moins 24 heures de trempage et le gâteau lui-même gagne à être fait des semaines, voire des mois, avant Noël et nourri au brandy pendant qu'il mûrit. Ce n'est pas une cuisson rapide, mais le résultat est complètement différent de tout ce que l'on peut acheter en supermarché. La texture est dense, la saveur profonde, et une seule part va loin.",
+   "ing": [
+    "500g de fruits secs mélangés (raisins secs, sultanes, groseilles, cerises confites)",
+    "100g d'écorces confites mélangées",
+    "200ml de brandy ou de rhum brun, plus un supplément pour nourrir",
+    "150g de beurre doux",
+    "150g de cassonade foncée",
+    "3 gros œufs",
+    "150g de farine ordinaire",
+    "1 tsp d'épices mélangées",
+    "1 tsp de cannelle",
+    "50g d'amandes en poudre",
+    "50g d'amandes entières",
+    "Zeste de 1 orange et de 1 citron"
+   ],
+   "steps": [
+    "La veille, combinez tous les fruits secs et les écorces confites dans un grand bol. Versez le brandy ou le rhum, remuez bien, couvrez et laissez tremper toute la nuit ou jusqu'à 48 heures.",
+    "Préchauffez le four à 150C (130C chaleur tournante). Chemisez un moule rond profond de 20cm d'une double couche de papier sulfurisé.",
+    "Battez le beurre et le sucre jusqu'à ce qu'ils soient pâles et mousseux. Ajoutez les œufs un à un, en battant bien entre chaque ajout.",
+    "Incorporez la farine, les épices mélangées, la cannelle et les amandes en poudre jusqu'à ce que ce soit à peine mélangé. Ajoutez les fruits trempés et tout leur liquide, le zeste d'agrumes et les amandes entières. Remuez jusqu'à obtenir un mélange homogène.",
+    "Versez dans le moule préparé et lissez le dessus. Cuisez 2.5 à 3 heures. Vérifiez la cuisson en insérant une pique au centre. Elle doit ressortir propre.",
+    "Laissez refroidir complètement dans le moule. Une fois froid, piquez le dessus partout avec une pique et versez une cuillère à soupe de brandy. Enveloppez dans du papier sulfurisé et du papier aluminium et conservez dans un endroit frais et sombre. Nourrissez d'une cuillère à soupe de brandy toutes les 1 à 2 semaines jusqu'à Noël."
+   ],
+   "faq": [
+    [
+     "Combien de temps à l'avance puis-je faire le gâteau aux fruits de Noël ?",
+     "Jusqu'à 3 mois à l'avance. Le gâteau s'améliore nettement en mûrissant et en absorbant le brandy. Le nourrir chaque semaine d'une cuillère à soupe de brandy approfondit la saveur."
+    ],
+    [
+     "Que signifie nourrir le gâteau ?",
+     "Nourrir consiste à verser une petite quantité de brandy ou de rhum sur le gâteau refroidi toutes les semaines ou deux. Cela garde le gâteau moelleux et enrichit la saveur."
+    ],
+    [
+     "Puis-je le faire sans alcool ?",
+     "Oui. Faites tremper les fruits dans du thé noir froid et fort, du jus d'orange ou du jus de pomme au lieu du brandy. Le gâteau sera moins riche, mais cela fonctionne bien et il se conserve 2 à 3 semaines."
+    ],
+    [
+     "Pourquoi mon gâteau aux fruits s'est-il affaissé au centre ?",
+     "Les causes les plus fréquentes sont l'ouverture trop tôt de la porte du four, l'utilisation de trop de levure (inutile ici) ou une cuisson insuffisante. Cuisez-le entièrement et testez avec une pique avant de le sortir."
+    ],
+    [
+     "Comment savoir quand le gâteau est cuit ?",
+     "Insérez une pique ou un couteau fin au centre même du gâteau. Si elle ressort propre sans pâte collée, le gâteau est cuit. Si de la pâte colle, cuisez encore 15 minutes et retestez."
+    ],
+    [
+     "Comment conserver le gâteau aux fruits ?",
+     "Enveloppez dans une double couche de papier sulfurisé puis de papier aluminium. Conservez dans un placard frais, sombre et sec. Ne le réfrigérez jamais, car le froid le dessèche. Bien conservé et nourri, il tient des mois."
+    ]
+   ],
+   "notes": [
+    "Faites macérer les fruits secs dans du rhum brun ou du cognac pendant au moins 48 heures ; les fruits gonflés gardent la mie moelleuse sans liquide supplémentaire.",
+    "La cassonade foncée à la mélasse donne la couleur acajou caractéristique et de profondes notes de caramel."
+   ],
+   "mistakes": [
+    "Cuire à haute température. Le gâteau aux fruits dense exige une chaleur douce de 140-150°C pour que l'extérieur ne brûle pas pendant que le centre cuit.",
+    "Nourrir le gâteau chaud. Laissez le gâteau refroidir à 100% avant de badigeonner l'alcool, sinon l'alcool s'évapore."
+   ],
+   "variations": [
+    "Sans alcool trempé au thé : faites macérer les fruits dans du thé Earl Grey ou English Breakfast fort et chaud avec du zeste d'orange.",
+    "Massepain aux noix : placez un disque de 1cm de massepain d'amande au milieu de la pâte avant la cuisson, dans le style traditionnel britannique Dundee."
+   ],
+   "storage": "Enveloppez deux fois dans du papier parchemin puis du papier aluminium épais. Conservez dans un récipient dans un garde-manger frais et sombre. Nourrissez avec 1 tbsp de brandy tous les 10 jours jusqu'à 3 mois. Ne réfrigérez pas.",
+   "tip": "Ne précipitez pas le trempage. Plus les fruits trempent longtemps dans le brandy, plus le gâteau sera gonflé et savoureux. 48 heures de trempage valent mieux que 24 heures."
+  },
+  "ar": {
+   "intro": "كعكة الفواكه البريطانية التقليدية لعيد الميلاد عمل محبة يتحسن مع الوقت. تحتاج الفواكه إلى 24 ساعة على الأقل من النقع، وتستفيد الكعكة نفسها من صنعها قبل أسابيع أو حتى أشهر من عيد الميلاد وتغذيتها بالبراندي أثناء نضجها. ليست خبزا سريعا لكن النتيجة مختلفة تماما عن أي شيء يمكنك شراءه من السوبر ماركت. القوام كثيف والنكهة عميقة، وشريحة واحدة تكفي كثيرا.",
+   "ing": [
+    "500g فواكه مجففة مختلطة (زبيب، سلطانة، كشمش، كرز مسكر)",
+    "100g قشر مختلط",
+    "200ml براندي أو روم داكن، بالإضافة إلى المزيد للتغذية",
+    "150g زبدة غير مملحة",
+    "150g سكر بني داكن",
+    "3 بيضات كبيرة",
+    "150g دقيق عادي",
+    "1 tsp بهارات مختلطة",
+    "1 tsp قرفة",
+    "50g لوز مطحون",
+    "50g لوز كامل",
+    "قشر 1 برتقالة و1 ليمونة"
+   ],
+   "steps": [
+    "في الليلة السابقة، اجمعي كل الفواكه المجففة والقشر المختلط في وعاء كبير. اسكبي البراندي أو الروم، وقلّبي جيدا، وغطي واتركيه ينقع طوال الليل أو حتى 48 ساعة.",
+    "سخني الفرن مسبقا إلى 150C (130C مروحة). بطني قالب كعك عميق دائري 20cm بطبقة مزدوجة من ورق الخبز.",
+    "اخفقي الزبدة والسكر حتى يصبحا شاحبين ورقيقين. أضيفي البيض واحدة تلو الأخرى، مع الخفق جيدا بين كل إضافة.",
+    "قلّبي الدقيق والبهارات المختلطة والقرفة واللوز المطحون حتى يمتزج بالكاد. أضيفي الفواكه المنقوعة وكل سائلها وقشر الحمضيات واللوز الكامل. قلّبي حتى يمتزج بالتساوي.",
+    "اسكبي في القالب المعد وسوّي السطح. اخبزي من 2.5 إلى 3 ساعات. تحققي من النضج بإدخال سيخ في المنتصف. يجب أن يخرج نظيفا.",
+    "اتركيها في القالب لتبرد تماما. بمجرد أن تبرد، اثقبي السطح بالكامل بسيخ واسكبي ملعقة كبيرة من البراندي. لفيها بورق الخبز والرقائق واحفظيها في مكان بارد ومظلم. غذيها بملعقة كبيرة من البراندي كل 1 إلى 2 أسبوع حتى عيد الميلاد."
+   ],
+   "faq": [
+    [
+     "قبل كم من الوقت يمكنني صنع كعكة فواكه عيد الميلاد؟",
+     "حتى 3 أشهر مقدما. تتحسن الكعكة بشكل كبير أثناء نضجها وامتصاصها البراندي. تغذيتها أسبوعيا بملعقة كبيرة من البراندي تعمق النكهة."
+    ],
+    [
+     "ماذا تعني تغذية الكعكة؟",
+     "التغذية هي عملية سكب كمية صغيرة من البراندي أو الروم على الكعكة الباردة كل أسبوع أو أسبوعين. تبقي الكعكة رطبة وتثري النكهة."
+    ],
+    [
+     "هل يمكنني صنعها بدون كحول؟",
+     "نعم. انقعي الفواكه في شاي أسود بارد قوي أو عصير برتقال أو عصير تفاح بدلا من البراندي. ستكون الكعكة أقل غنى لكنها لا تزال تنجح جيدا وتحفظ من 2 إلى 3 أسابيع."
+    ],
+    [
+     "لماذا غاصت كعكة الفواكه في المنتصف؟",
+     "الأسباب الأكثر شيوعا هي فتح باب الفرن مبكرا جدا، أو استخدام الكثير من عامل الرفع (غير مطلوب هنا)، أو نقص الخبز. اخبزيها تماما واختبريها بسيخ قبل إخراجها."
+    ],
+    [
+     "كيف أعرف متى تنضج الكعكة؟",
+     "أدخلي سيخا أو سكينا رفيعا في منتصف الكعكة تماما. إذا خرج نظيفا دون عجين ملتصق، فالكعكة ناضجة. إذا التصق العجين، اخبزي 15 دقيقة أخرى واختبري مرة أخرى."
+    ],
+    [
+     "كيف يجب أن أحفظ كعكة الفواكه؟",
+     "لفيها بطبقة مزدوجة من ورق الخبز ثم الرقائق. احفظيها في خزانة باردة ومظلمة وجافة. لا تضعيها أبدا في الثلاجة لأن البرد يجففها. محفوظة ومغذاة بشكل صحيح، تدوم أشهرا."
+    ]
+   ],
+   "notes": [
+    "انقعي الفواكه المجففة في روم داكن أو كونياك لمدة 48 ساعة على الأقل؛ الفواكه المنتفخة تبقي الفتات رطبا دون سائل إضافي.",
+    "سكر الدبس البني الداكن يعطي لون الماهوجني المميز ونكهات توفي عميقة."
+   ],
+   "mistakes": [
+    "الخبز على درجة حرارة عالية. تتطلب كعكة الفواكه الكثيفة حرارة لطيفة 140-150°C حتى لا يحترق الخارج أثناء خبز المنتصف.",
+    "تغذية الكعكة الساخنة. اتركي الكعكة تبرد 100% قبل دهن الكحول، وإلا تبخر الكحول."
+   ],
+   "variations": [
+    "غير كحولي منقوع بالشاي: انقعي الفواكه في شاي إيرل غراي أو إنجليش بريكفاست قوي ودافئ مع قشر البرتقال.",
+    "مرزبانية بالمكسرات: ضعي قرصا 1cm من مرزبانية اللوز في منتصف العجين قبل الخبز على الطريقة البريطانية التقليدية دندي."
+   ],
+   "storage": "لفيها مرتين بورق البرشمان ثم رقائق ثقيلة. احفظيها في علبة مخزن باردة ومظلمة. غذيها بـ1 tbsp براندي كل 10 أيام حتى 3 أشهر. لا تضعيها في الثلاجة.",
+   "tip": "لا تستعجلي النقع. كلما طال نقع الفواكه في البراندي، كانت الكعكة أكثر انتفاخا ونكهة. 48 ساعة من النقع أفضل من 24 ساعة."
+  },
+  "pt": {
+   "intro": "O tradicional bolo de frutas de Natal britânico é um trabalho de amor que melhora com o tempo. A fruta precisa de pelo menos 24 horas de molho e o próprio bolo beneficia de ser feito semanas ou até meses antes do Natal e alimentado com brandy enquanto amadurece. Não é uma cozedura rápida, mas o resultado é completamente diferente de qualquer coisa que se compre num supermercado. A textura é densa, o sabor profundo, e uma única fatia rende muito.",
+   "ing": [
+    "500g de frutas secas variadas (passas, sultanas, groselhas, cerejas cristalizadas)",
+    "100g de casca cristalizada variada",
+    "200ml de brandy ou rum escuro, mais extra para alimentar",
+    "150g de manteiga sem sal",
+    "150g de açúcar mascavo escuro",
+    "3 ovos grandes",
+    "150g de farinha comum",
+    "1 tsp de especiarias variadas",
+    "1 tsp de canela",
+    "50g de amêndoas moídas",
+    "50g de amêndoas inteiras",
+    "Raspa de 1 laranja e 1 limão"
+   ],
+   "steps": [
+    "Na noite anterior, combine todas as frutas secas e a casca cristalizada numa tigela grande. Deite o brandy ou o rum, mexa bem, tape e deixe de molho durante a noite ou até 48 horas.",
+    "Pré-aqueça o forno a 150C (130C com ventilador). Forre uma forma redonda profunda de 20cm com uma camada dupla de papel vegetal.",
+    "Bata a manteiga e o açúcar até ficarem claros e fofos. Adicione os ovos um a um, batendo bem entre cada adição.",
+    "Incorpore a farinha, as especiarias variadas, a canela e as amêndoas moídas até apenas misturar. Adicione a fruta demolhada e todo o seu líquido, a raspa de citrinos e as amêndoas inteiras. Mexa até ficar uniforme.",
+    "Deite na forma preparada e alise o topo. Asse por 2.5 a 3 horas. Verifique se está pronto inserindo um espeto no centro. Deve sair limpo.",
+    "Deixe arrefecer completamente na forma. Depois de frio, pique o topo todo com um espeto e deite uma colher de sopa de brandy. Envolva em papel vegetal e papel de alumínio e guarde em local fresco e escuro. Alimente com uma colher de sopa de brandy a cada 1 a 2 semanas até ao Natal."
+   ],
+   "faq": [
+    [
+     "Com quanta antecedência posso fazer o bolo de frutas de Natal?",
+     "Até 3 meses antes. O bolo melhora significativamente ao amadurecer e absorver o brandy. Alimentá-lo semanalmente com uma colher de sopa de brandy aprofunda o sabor."
+    ],
+    [
+     "O que significa alimentar o bolo?",
+     "Alimentar é o processo de deitar uma pequena quantidade de brandy ou rum sobre o bolo frio a cada uma ou duas semanas. Mantém o bolo húmido e enriquece o sabor."
+    ],
+    [
+     "Posso fazê-lo sem álcool?",
+     "Sim. Demolhe a fruta em chá preto frio e forte, sumo de laranja ou sumo de maçã em vez de brandy. O bolo será menos rico, mas continua a funcionar bem e conserva-se por 2 a 3 semanas."
+    ],
+    [
+     "Porque é que o meu bolo de frutas afundou no meio?",
+     "As causas mais comuns são abrir a porta do forno demasiado cedo, usar demasiado fermento (não é necessário aqui) ou cozer pouco. Asse-o totalmente e teste com um espeto antes de retirar."
+    ],
+    [
+     "Como sei quando o bolo está pronto?",
+     "Insira um espeto ou faca fina no centro exato do bolo. Se sair limpo sem massa colada, o bolo está pronto. Se a massa colar, asse por mais 15 minutos e teste outra vez."
+    ],
+    [
+     "Como devo guardar o bolo de frutas?",
+     "Envolva numa camada dupla de papel vegetal e depois papel de alumínio. Guarde num armário fresco, escuro e seco. Nunca refrigere, pois o frio seca-o. Bem guardado e alimentado, dura meses."
+    ]
+   ],
+   "notes": [
+    "Macere as frutas secas em rum escuro ou conhaque por pelo menos 48 horas; a fruta inchada mantém o miolo húmido sem líquido extra.",
+    "O açúcar mascavo escuro de melaço dá a cor mogno característica e notas profundas de caramelo."
+   ],
+   "mistakes": [
+    "Assar a alta temperatura. O bolo de frutas denso requer calor suave de 140-150°C para o exterior não queimar enquanto o centro assa.",
+    "Alimentar o bolo quente. Deixe o bolo arrefecer 100% antes de pincelar o licor, senão o álcool evapora."
+   ],
+   "variations": [
+    "Sem álcool demolhado em chá: macere as frutas em chá Earl Grey ou English Breakfast forte e quente com raspa de laranja.",
+    "Maçapão com frutos secos: coloque um disco de 1cm de maçapão de amêndoa no meio da massa antes de assar, ao estilo tradicional britânico Dundee."
+   ],
+   "storage": "Envolva duas vezes em papel pergaminho e depois papel de alumínio pesado. Guarde num recipiente em despensa fresca e escura. Alimente com 1 tbsp de brandy a cada 10 dias até 3 meses. Não refrigere.",
+   "tip": "Não apresse o molho. Quanto mais tempo a fruta ficar de molho no brandy, mais inchado e saboroso será o bolo. 48 horas de molho é melhor que 24 horas."
+  },
+  "rus": {
+   "intro": "Традиционный британский рождественский фруктовый кекс — это труд любви, который со временем становится лучше. Фруктам нужно как минимум 24 часа замачивания, а сам кекс выигрывает от того, что его делают за недели или даже месяцы до Рождества и подпитывают бренди по мере созревания. Это не быстрая выпечка, но результат совершенно отличается от всего, что можно купить в супермаркете. Текстура плотная, вкус глубокий, и одного ломтика хватает надолго.",
+   "ing": [
+    "500g смеси сухофруктов (изюм, султана, смородина, засахаренная вишня)",
+    "100g смешанной цедры",
+    "200ml бренди или тёмного рома, плюс ещё для подпитки",
+    "150g несолёного сливочного масла",
+    "150g тёмного коричневого сахара",
+    "3 крупных яйца",
+    "150g обычной муки",
+    "1 tsp смеси специй",
+    "1 tsp корицы",
+    "50g молотого миндаля",
+    "50g цельного миндаля",
+    "Цедра 1 апельсина и 1 лимона"
+   ],
+   "steps": [
+    "Накануне вечером смешайте все сухофрукты и смешанную цедру в большой миске. Влейте бренди или ром, хорошо перемешайте, накройте и оставьте замачиваться на ночь или до 48 часов.",
+    "Разогрейте духовку до 150C (130C с вентилятором). Выстелите круглую глубокую форму 20cm двойным слоем пергаментной бумаги.",
+    "Взбейте масло и сахар до бледности и пышности. Добавляйте яйца по одному, хорошо взбивая после каждого добавления.",
+    "Вмешайте муку, смесь специй, корицу и молотый миндаль, пока только не соединится. Добавьте замоченные фрукты со всей жидкостью, цитрусовую цедру и цельный миндаль. Перемешайте до равномерности.",
+    "Выложите в подготовленную форму и разровняйте верх. Выпекайте 2.5–3 часа. Проверьте готовность, вставив шпажку в центр. Она должна выходить чистой.",
+    "Оставьте в форме полностью остыть. Когда остынет, проколите верх шпажкой по всей поверхности и полейте столовой ложкой бренди. Заверните в пергаментную бумагу и фольгу и храните в прохладном тёмном месте. Подпитывайте столовой ложкой бренди каждые 1–2 недели до Рождества."
+   ],
+   "faq": [
+    [
+     "Насколько заранее можно приготовить рождественский фруктовый кекс?",
+     "До 3 месяцев заранее. Кекс значительно улучшается по мере созревания и впитывания бренди. Еженедельная подпитка столовой ложкой бренди углубляет вкус."
+    ],
+    [
+     "Что значит подпитывать кекс?",
+     "Подпитка — это процесс поливания остывшего кекса небольшим количеством бренди или рома каждые неделю-две. Это сохраняет кекс влажным и обогащает вкус."
+    ],
+    [
+     "Можно ли приготовить без алкоголя?",
+     "Да. Замочите фрукты в крепком холодном чёрном чае, апельсиновом или яблочном соке вместо бренди. Кекс будет менее насыщенным, но всё равно получится хорошо и хранится 2–3 недели."
+    ],
+    [
+     "Почему мой фруктовый кекс осел в середине?",
+     "Самые частые причины — слишком раннее открытие дверцы духовки, слишком много разрыхлителя (здесь он не нужен) или недопекание. Выпекайте полностью и проверяйте шпажкой перед извлечением."
+    ],
+    [
+     "Как узнать, что кекс готов?",
+     "Вставьте шпажку или тонкий нож в самый центр кекса. Если выходит чистой без налипшего теста, кекс готов. Если тесто липнет, выпекайте ещё 15 минут и проверьте снова."
+    ],
+    [
+     "Как хранить фруктовый кекс?",
+     "Заверните в двойной слой пергаментной бумаги, затем в фольгу. Храните в прохладном, тёмном, сухом шкафу. Никогда не охлаждайте, так как холод его сушит. При правильном хранении и подпитке он хранится месяцами."
+    ]
+   ],
+   "notes": [
+    "Мацерируйте сухофрукты в тёмном роме или коньяке не менее 48 часов; набухшие фрукты сохраняют мякиш влажным без лишней жидкости.",
+    "Тёмный коричневый сахар с патокой даёт характерный цвет красного дерева и глубокие ноты ириски."
+   ],
+   "mistakes": [
+    "Выпекание при высокой температуре. Плотному фруктовому кексу нужен мягкий нагрев 140-150°C, чтобы внешняя часть не горела, пока центр выпекается.",
+    "Подпитка горячего кекса. Дайте кексу остыть на 100% перед смазыванием алкоголем, иначе алкоголь испарится."
+   ],
+   "variations": [
+    "Безалкогольный на чае: замочите фрукты в тёплом крепком чае Earl Grey или English Breakfast с апельсиновой цедрой.",
+    "Ореховый марципан: положите диск миндального марципана 1cm в середину теста перед выпечкой в традиционном британском стиле Данди."
+   ],
+   "storage": "Дважды заверните в пергаментную бумагу, затем в плотную фольгу. Храните в контейнере в прохладной тёмной кладовой. Подпитывайте 1 tbsp бренди каждые 10 дней до 3 месяцев. Не охлаждайте.",
+   "tip": "Не спешите с замачиванием. Чем дольше фрукты замачиваются в бренди, тем пышнее и вкуснее кекс. 48 часов замачивания лучше, чем 24 часа."
+  },
+  "zh": {
+   "intro": "传统的英国圣诞水果蛋糕是一项爱的劳动，会随着时间变得更好。水果至少需要浸泡 24 小时，蛋糕本身在圣诞节前几周甚至几个月制作并在成熟时喂白兰地会受益匪浅。这不是快速烘焙，但结果与超市里买到的任何东西完全不同。质地致密，风味深厚，一片就很耐吃。",
+   "ing": [
+    "500g 混合干果（葡萄干、无核葡萄干、醋栗、糖渍樱桃）",
+    "100g 混合果皮",
+    "200ml 白兰地或黑朗姆酒，另加喂蛋糕用",
+    "150g 无盐黄油",
+    "150g 深红糖",
+    "3 个大鸡蛋",
+    "150g 普通面粉",
+    "1 tsp 混合香料",
+    "1 tsp 肉桂",
+    "50g 杏仁粉",
+    "50g 整粒杏仁",
+    "1 个橙子和 1 个柠檬的皮屑"
+   ],
+   "steps": [
+    "前一天晚上，将所有干果和混合果皮放入大碗中。倒入白兰地或朗姆酒，搅拌均匀，盖上，浸泡过夜或最多 48 小时。",
+    "将烤箱预热至 150C（130C 风扇）。在 20cm 圆形深蛋糕模具中铺双层防油纸。",
+    "将黄油和糖打至颜色变浅、蓬松。逐个加入鸡蛋，每次加入后充分搅拌。",
+    "拌入面粉、混合香料、肉桂和杏仁粉，至刚刚混合。加入浸泡过的水果及其所有液体、柑橘皮屑和整粒杏仁。搅拌均匀。",
+    "舀入准备好的模具并抹平表面。烘烤 2.5 至 3 小时。将竹签插入中心检查是否烤熟。竹签应干净地拔出。",
+    "在模具中完全冷却。冷却后，用竹签在顶部扎满孔，浇一汤匙白兰地。用防油纸和铝箔包裹，存放在阴凉黑暗处。每 1 至 2 周喂一汤匙白兰地，直到圣诞节。"
+   ],
+   "faq": [
+    [
+     "圣诞水果蛋糕可以提前多久制作？",
+     "最多提前 3 个月。蛋糕在成熟和吸收白兰地时会显著改善。每周喂一汤匙白兰地会加深风味。"
+    ],
+    [
+     "喂蛋糕是什么意思？",
+     "喂蛋糕是每隔一两周在冷却的蛋糕上浇少量白兰地或朗姆酒的过程。它保持蛋糕湿润并丰富风味。"
+    ],
+    [
+     "我可以不加酒精制作吗？",
+     "可以。用浓冷红茶、橙汁或苹果汁代替白兰地浸泡水果。蛋糕风味会淡一些，但仍然效果很好，可保存 2 至 3 周。"
+    ],
+    [
+     "为什么我的水果蛋糕中间塌陷？",
+     "最常见的原因是过早打开烤箱门、使用过多膨松剂（这里不需要）或烘烤不足。完全烤熟并在取出前用竹签测试。"
+    ],
+    [
+     "我怎么知道蛋糕烤好了？",
+     "将竹签或薄刀插入蛋糕正中心。如果拔出干净没有面糊粘附，蛋糕就烤好了。如果面糊粘附，再烤 15 分钟并再次测试。"
+    ],
+    [
+     "我应该如何保存水果蛋糕？",
+     "用双层防油纸然后铝箔包裹。存放在阴凉、黑暗、干燥的柜子里。切勿冷藏，因为寒冷会使其变干。保存和喂养得当，可保存数月。"
+    ]
+   ],
+   "notes": [
+    "将干果在黑朗姆酒或干邑中浸泡至少 48 小时；膨胀的水果无需额外液体即可保持蛋糕屑湿润。",
+    "深色红糖提供标志性的桃花心木色和深厚的太妃糖味。"
+   ],
+   "mistakes": [
+    "高温烘烤。致密的水果蛋糕需要温和的 140-150°C 热量，以免中心烘烤时外部烧焦。",
+    "喂热蛋糕。在刷酒之前让蛋糕 100% 冷却，否则酒精会挥发。"
+   ],
+   "variations": [
+    "茶浸泡无酒精：将水果浸泡在温热的浓 Earl Grey 或 English Breakfast 茶中，加橙皮屑。",
+    "坚果杏仁膏：在烘烤前将 1cm 杏仁膏圆盘放在面糊中间，传统英国邓迪风格。"
+   ],
+   "storage": "用烘焙纸双层包裹，然后用厚铝箔。存放在阴凉黑暗的食品储藏容器中。每 10 天喂 1 tbsp 白兰地，最多 3 个月。不要冷藏。",
+   "tip": "不要急于浸泡。水果在白兰地中浸泡越久，蛋糕越膨胀美味。48 小时浸泡比 24 小时更好。"
+  },
+  "ja": {
+   "intro": "伝統的な英国のクリスマスフルーツケーキは、時間とともによくなる愛の労働です。フルーツは少なくとも24時間の浸漬が必要で、ケーキ自体もクリスマスの数週間から数か月前に作り、熟成しながらブランデーを与えると恩恵を受けます。素早い焼き菓子ではありませんが、結果はスーパーで買えるものとはまったく異なります。食感は濃密で、風味は深く、一切れで十分満足できます。",
+   "ing": [
+    "500g 混合ドライフルーツ（レーズン、サルタナ、カーラント、グラッセチェリー）",
+    "100g 混合ピール",
+    "200ml ブランデーまたはダークラム、与える用に余分に",
+    "150g 無塩バター",
+    "150g ダークブラウンシュガー",
+    "3 大きな卵",
+    "150g 薄力粉",
+    "1 tsp ミックススパイス",
+    "1 tsp シナモン",
+    "50g アーモンドパウダー",
+    "50g ホールアーモンド",
+    "1 オレンジと1 レモンの皮"
+   ],
+   "steps": [
+    "前夜、すべてのドライフルーツと混合ピールを大きなボウルで合わせます。ブランデーまたはラムを注ぎ、よく混ぜ、覆って一晩または最大48時間浸します。",
+    "オーブンを150C（130Cファン）に予熱します。20cmの丸い深いケーキ型にグリースプルーフ紙を二重に敷きます。",
+    "バターと砂糖を白っぽくふんわりするまで泡立てます。卵を一つずつ加え、各追加の間にしっかり泡立てます。",
+    "薄力粉、ミックススパイス、シナモン、アーモンドパウダーをちょうど混ざるまで折り込みます。浸したフルーツとその液体すべて、柑橘の皮、ホールアーモンドを加えます。均一に混ざるまで混ぜます。",
+    "準備した型にすくい入れ、上面を平らにします。2.5〜3時間焼きます。中心に串を刺して焼けたか確認します。きれいに抜けるはずです。",
+    "型の中で完全に冷まします。冷めたら、上面全体に串で穴を開け、ブランデーを大さじ一杯かけます。グリースプルーフ紙とホイルで包み、涼しく暗い場所に保管します。クリスマスまで1〜2週間ごとにブランデーを大さじ一杯与えます。"
+   ],
+   "faq": [
+    [
+     "クリスマスフルーツケーキはどれくらい前に作れますか？",
+     "最大3か月前まで。ケーキは熟成してブランデーを吸収するにつれて大幅によくなります。毎週ブランデーを大さじ一杯与えると風味が深まります。"
+    ],
+    [
+     "ケーキに与えるとはどういう意味ですか？",
+     "与えることは、冷めたケーキに一、二週間ごとに少量のブランデーまたはラムをかける過程です。ケーキをしっとり保ち、風味を豊かにします。"
+    ],
+    [
+     "アルコールなしで作れますか？",
+     "はい。ブランデーの代わりに濃い冷たい紅茶、オレンジジュース、またはリンゴジュースにフルーツを浸します。ケーキは濃厚さが減りますが、うまくいき、2〜3週間保存できます。"
+    ],
+    [
+     "フルーツケーキが真ん中で沈んだのはなぜですか？",
+     "最も一般的な原因は、オーブンのドアを早く開けすぎること、膨張剤を使いすぎること（ここでは不要）、または焼き不足です。完全に焼き、取り出す前に串でテストしてください。"
+    ],
+    [
+     "ケーキが焼けたかどうかどうわかりますか？",
+     "ケーキの真ん中に串または薄いナイフを刺します。生地が付かずにきれいに抜ければ、ケーキは焼けています。生地が付く場合は、さらに15分焼いて再度テストしてください。"
+    ],
+    [
+     "フルーツケーキはどう保存すべきですか？",
+     "グリースプルーフ紙を二重にし、次にホイルで包みます。涼しく暗く乾いた戸棚に保管します。冷蔵は決してしないでください。寒さで乾燥します。適切に保存して与えれば、数か月持ちます。"
+    ]
+   ],
+   "notes": [
+    "ドライフルーツをダークラムまたはコニャックに少なくとも48時間漬けます。膨らんだフルーツは余分な液体なしでクラムをしっとり保ちます。",
+    "ダークブラウンの糖蜜砂糖は、特徴的なマホガニー色と深いトフィーの香りを与えます。"
+   ],
+   "mistakes": [
+    "高温で焼くこと。濃密なフルーツケーキは、中心が焼ける間に外側が焦げないよう、穏やかな140-150°Cの熱が必要です。",
+    "熱いケーキに与えること。酒を塗る前にケーキを100%冷ましてください。そうしないとアルコールが飛びます。"
+   ],
+   "variations": [
+    "紅茶漬けノンアルコール：フルーツをオレンジの皮とともに温かい濃いアールグレイまたはイングリッシュブレックファストティーに漬けます。",
+    "ナッツ入りマジパン：伝統的な英国ダンディースタイルとして、焼く前に生地の真ん中に1cmのアーモンドマジパンの円盤を置きます。"
+   ],
+   "storage": "パーチメント紙で二重に包み、次に厚いホイルで包みます。涼しく暗いパントリー容器に保管します。最大3か月、10日ごとに1 tbspのブランデーを与えます。冷蔵しないでください。",
+   "tip": "浸漬を急がないでください。フルーツがブランデーに長く浸かるほど、ケーキは膨らんで風味豊かになります。48時間の浸漬は24時間より優れています。"
+  },
+  "de": {
+   "intro": "Traditioneller britischer Weihnachts-Früchtekuchen ist eine Arbeit aus Liebe, die mit der Zeit besser wird. Die Früchte brauchen mindestens 24 Stunden Einweichzeit und der Kuchen selbst profitiert davon, Wochen oder sogar Monate vor Weihnachten gemacht und beim Reifen mit Brandy gefüttert zu werden. Es ist kein schnelles Gebäck, aber das Ergebnis ist völlig anders als alles, was man im Supermarkt kaufen kann. Die Textur ist dicht, der Geschmack tief, und ein einziges Stück reicht weit.",
+   "ing": [
+    "500g gemischte Trockenfrüchte (Rosinen, Sultaninen, Korinthen, kandierte Kirschen)",
+    "100g gemischte kandierte Schale",
+    "200ml Brandy oder dunkler Rum, plus extra zum Füttern",
+    "150g ungesalzene Butter",
+    "150g dunkler brauner Zucker",
+    "3 große Eier",
+    "150g Weizenmehl",
+    "1 tsp gemischte Gewürze",
+    "1 tsp Zimt",
+    "50g gemahlene Mandeln",
+    "50g ganze Mandeln",
+    "Schale von 1 Orange und 1 Zitrone"
+   ],
+   "steps": [
+    "Am Abend vorher alle Trockenfrüchte und die gemischte Schale in einer großen Schüssel vermengen. Brandy oder Rum darüber gießen, gut rühren, abdecken und über Nacht oder bis zu 48 Stunden einweichen lassen.",
+    "Den Ofen auf 150C (130C Umluft) vorheizen. Eine runde tiefe Kuchenform mit 20cm mit einer doppelten Lage Backpapier auslegen.",
+    "Butter und Zucker hell und fluffig schlagen. Die Eier einzeln dazugeben und zwischen jeder Zugabe gut schlagen.",
+    "Mehl, gemischte Gewürze, Zimt und gemahlene Mandeln unterheben, bis es gerade vermengt ist. Die eingeweichten Früchte mit all ihrer Flüssigkeit, die Zitrusschale und die ganzen Mandeln dazugeben. Rühren, bis es gleichmäßig vermengt ist.",
+    "In die vorbereitete Form löffeln und die Oberfläche glätten. 2.5 bis 3 Stunden backen. Mit einem Spieß in der Mitte prüfen, ob es gar ist. Er sollte sauber herauskommen.",
+    "In der Form vollständig abkühlen lassen. Wenn kalt, die Oberfläche überall mit einem Spieß einstechen und einen Esslöffel Brandy darüber löffeln. In Backpapier und Folie wickeln und an einem kühlen dunklen Ort lagern. Alle 1 bis 2 Wochen bis Weihnachten mit einem Esslöffel Brandy füttern."
+   ],
+   "faq": [
+    [
+     "Wie weit im Voraus kann ich Weihnachts-Früchtekuchen machen?",
+     "Bis zu 3 Monate im Voraus. Der Kuchen verbessert sich deutlich, wenn er reift und den Brandy aufnimmt. Wöchentliches Füttern mit einem Esslöffel Brandy vertieft den Geschmack."
+    ],
+    [
+     "Was bedeutet es, den Kuchen zu füttern?",
+     "Füttern ist der Prozess, alle ein bis zwei Wochen eine kleine Menge Brandy oder Rum über den abgekühlten Kuchen zu gießen. Es hält den Kuchen feucht und bereichert den Geschmack."
+    ],
+    [
+     "Kann ich ihn ohne Alkohol machen?",
+     "Ja. Weichen Sie die Früchte in starkem kaltem schwarzem Tee, Orangensaft oder Apfelsaft statt Brandy ein. Der Kuchen wird weniger reichhaltig, funktioniert aber trotzdem gut und hält 2 bis 3 Wochen."
+    ],
+    [
+     "Warum ist mein Früchtekuchen in der Mitte eingesunken?",
+     "Die häufigsten Ursachen sind zu frühes Öffnen der Ofentür, zu viel Triebmittel (hier nicht nötig) oder zu kurzes Backen. Backen Sie ihn vollständig und testen Sie mit einem Spieß vor dem Herausnehmen."
+    ],
+    [
+     "Woher weiß ich, wann der Kuchen gar ist?",
+     "Stecken Sie einen Spieß oder ein dünnes Messer in die genaue Mitte des Kuchens. Wenn er sauber ohne Teig herauskommt, ist der Kuchen gar. Wenn Teig klebt, weitere 15 Minuten backen und erneut testen."
+    ],
+    [
+     "Wie soll ich Früchtekuchen lagern?",
+     "In eine doppelte Lage Backpapier und dann Folie wickeln. In einem kühlen, dunklen, trockenen Schrank lagern. Niemals kühlen, da die Kälte ihn austrocknet. Richtig gelagert und gefüttert hält er monatelang."
+    ]
+   ],
+   "notes": [
+    "Trockenfrüchte mindestens 48 Stunden in dunklem Rum oder Cognac mazerieren; aufgequollene Früchte halten die Krume ohne zusätzliche Flüssigkeit feucht.",
+    "Dunkler brauner Melassezucker gibt die charakteristische Mahagonifarbe und tiefe Toffeenoten."
+   ],
+   "mistakes": [
+    "Bei hoher Temperatur backen. Dichter Früchtekuchen braucht sanfte Hitze von 140-150°C, damit die Außenseite nicht verbrennt, während die Mitte backt.",
+    "Heißen Kuchen füttern. Lassen Sie den Kuchen zu 100% abkühlen, bevor Sie Alkohol aufpinseln, sonst verkocht der Alkohol."
+   ],
+   "variations": [
+    "In Tee eingeweicht alkoholfrei: Früchte in warmem starkem Earl Grey oder English Breakfast Tee mit Orangenschale einweichen.",
+    "Nussiges Marzipan: Vor dem Backen eine 1cm Scheibe Mandelmarzipan in die Mitte des Teigs legen, im traditionellen britischen Dundee-Stil."
+   ],
+   "storage": "Doppelt in Pergamentpapier, dann in schwere Folie wickeln. In einem Behälter in kühler dunkler Speisekammer lagern. Bis zu 3 Monate alle 10 Tage mit 1 tbsp Brandy füttern. Nicht kühlen.",
+   "tip": "Hetzen Sie das Einweichen nicht. Je länger die Früchte im Brandy einweichen, desto praller und geschmackvoller wird der Kuchen. 48 Stunden Einweichen ist besser als 24 Stunden."
+  },
+  "tr": {
+   "intro": "Geleneksel İngiliz Noel meyve keki, zamanla iyileşen bir emek işidir. Meyvelerin en az 24 saat ıslanması gerekir ve kekin kendisi Noel'den haftalar hatta aylar önce yapılıp olgunlaşırken brandy ile beslenmekten fayda görür. Hızlı bir pişirme değildir ama sonuç süpermarketten alabileceğiniz her şeyden tamamen farklıdır. Doku yoğundur, lezzet derindir ve tek bir dilim uzun süre yeter.",
+   "ing": [
+    "500g karışık kuru meyve (kuru üzüm, sultana, kuş üzümü, şekerli kiraz)",
+    "100g karışık kabuk",
+    "200ml brandy veya koyu rom, beslemek için ekstra",
+    "150g tuzsuz tereyağı",
+    "150g koyu esmer şeker",
+    "3 büyük yumurta",
+    "150g sade un",
+    "1 tsp karışık baharat",
+    "1 tsp tarçın",
+    "50g öğütülmüş badem",
+    "50g bütün badem",
+    "1 portakal ve 1 limon kabuğu rendesi"
+   ],
+   "steps": [
+    "Bir gece önce, tüm kuru meyveleri ve karışık kabuğu büyük bir kapta birleştirin. Brandy veya romu dökün, iyice karıştırın, kapatın ve gece boyunca veya 48 saate kadar ıslanmaya bırakın.",
+    "Fırını 150C'ye (130C fanlı) önceden ısıtın. 20cm yuvarlak derin kek kalıbını çift kat yağlı kağıtla kaplayın.",
+    "Tereyağı ve şekeri açık renkli ve kabarık olana kadar çırpın. Yumurtaları tek tek ekleyin, her ekleme arasında iyice çırpın.",
+    "Unu, karışık baharatı, tarçını ve öğütülmüş bademi sadece birleşene kadar katlayın. Islanmış meyveleri ve tüm sıvısını, narenciye kabuğunu ve bütün bademleri ekleyin. Eşit şekilde karışana kadar karıştırın.",
+    "Hazırlanan kalıba kaşıkla koyun ve üstünü düzeltin. 2.5 ila 3 saat pişirin. Ortasına şiş batırarak piştiğini kontrol edin. Temiz çıkmalıdır.",
+    "Kalıpta tamamen soğumaya bırakın. Soğuyunca, üstünü şişle her yerden delin ve bir yemek kaşığı brandy dökün. Yağlı kağıt ve folyoya sarıp serin karanlık bir yerde saklayın. Noel'e kadar her 1 ila 2 haftada bir bir yemek kaşığı brandy ile besleyin."
+   ],
+   "faq": [
+    [
+     "Noel meyve kekini ne kadar önceden yapabilirim?",
+     "3 aya kadar önceden. Kek olgunlaşıp brandy emdikçe önemli ölçüde iyileşir. Haftalık bir yemek kaşığı brandy ile beslemek lezzeti derinleştirir."
+    ],
+    [
+     "Keki beslemek ne demek?",
+     "Beslemek, soğumuş kekin üzerine bir iki haftada bir az miktarda brandy veya rom dökme işlemidir. Keki nemli tutar ve lezzeti zenginleştirir."
+    ],
+    [
+     "Alkolsüz yapabilir miyim?",
+     "Evet. Meyveleri brandy yerine güçlü soğuk siyah çay, portakal suyu veya elma suyunda ıslatın. Kek daha az zengin olur ama yine de iyi çalışır ve 2 ila 3 hafta saklanır."
+    ],
+    [
+     "Meyve kekim ortada neden çöktü?",
+     "En yaygın nedenler fırın kapağını çok erken açmak, çok fazla kabartıcı kullanmak (burada gerekmez) veya az pişirmektir. Tamamen pişirin ve çıkarmadan önce şişle test edin."
+    ],
+    [
+     "Kekin piştiğini nasıl anlarım?",
+     "Kekin tam ortasına şiş veya ince bıçak batırın. Hamur yapışmadan temiz çıkarsa kek pişmiştir. Hamur yapışırsa 15 dakika daha pişirip tekrar test edin."
+    ],
+    [
+     "Meyve kekini nasıl saklamalıyım?",
+     "Çift kat yağlı kağıt sonra folyoya sarın. Serin, karanlık, kuru bir dolapta saklayın. Asla buzdolabına koymayın çünkü soğuk kurutur. Doğru saklanıp beslenirse aylarca dayanır."
+    ]
+   ],
+   "notes": [
+    "Kuru meyveleri koyu rom veya konyakta en az 48 saat bekletin; şişmiş meyveler ekstra sıvı olmadan kırıntıyı nemli tutar.",
+    "Koyu esmer pekmez şekeri karakteristik maun rengini ve derin karamel notalarını verir."
+   ],
+   "mistakes": [
+    "Yüksek sıcaklıkta pişirmek. Yoğun meyve keki, ortası pişerken dışının yanmaması için 140-150°C nazik ısı gerektirir.",
+    "Sıcak keki beslemek. Alkolü sürmeden önce kekin 100% soğumasını bekleyin, yoksa alkol uçar."
+   ],
+   "variations": [
+    "Çayda ıslatılmış alkolsüz: meyveleri portakal kabuğuyla ılık güçlü Earl Grey veya English Breakfast çayında bekletin.",
+    "Kuruyemişli marzipan: geleneksel İngiliz Dundee tarzında pişirmeden önce hamurun ortasına 1cm badem marzipan diski yerleştirin."
+   ],
+   "storage": "Parşömen kağıdına sonra ağır folyoya çift sarın. Serin karanlık kiler kabında saklayın. 3 aya kadar her 10 günde bir 1 tbsp brandy ile besleyin. Buzdolabına koymayın.",
+   "tip": "Islatmayı acele etmeyin. Meyveler brandyde ne kadar uzun ıslanırsa kek o kadar dolgun ve lezzetli olur. 48 saat ıslatma 24 saatten iyidir."
+  },
+  "bn": {
+   "intro": "ঐতিহ্যবাহী ব্রিটিশ ক্রিসমাস ফ্রুটকেক ভালোবাসার কাজ যা সময়ের সাথে উন্নত হয়। ফলের অন্তত 24 ঘণ্টা ভিজিয়ে রাখা দরকার এবং কেকটি ক্রিসমাসের সপ্তাহ বা এমনকি মাস আগে তৈরি করে পরিপক্ব হওয়ার সময় ব্র্যান্ডি খাওয়ালে উপকৃত হয়। এটি দ্রুত বেক নয় কিন্তু ফলাফল সুপারমার্কেটে কেনা যেকোনো কিছুর থেকে সম্পূর্ণ আলাদা। টেক্সচার ঘন, স্বাদ গভীর, এবং একটি টুকরো অনেকদূর যায়।",
+   "ing": [
+    "500g মিশ্র শুকনো ফল (কিশমিশ, সুলতানা, কারেন্ট, গ্লেজ চেরি)",
+    "100g মিশ্র খোসা",
+    "200ml ব্র্যান্ডি বা ডার্ক রাম, খাওয়ানোর জন্য অতিরিক্ত",
+    "150g লবণহীন মাখন",
+    "150g গাঢ় ব্রাউন সুগার",
+    "3টি বড় ডিম",
+    "150g ময়দা",
+    "1 tsp মিশ্র মসলা",
+    "1 tsp দারুচিনি",
+    "50g গুঁড়ো বাদাম",
+    "50g গোটা বাদাম",
+    "1টি কমলা ও 1টি লেবুর খোসা"
+   ],
+   "steps": [
+    "আগের রাতে, সব শুকনো ফল ও মিশ্র খোসা একটি বড় বাটিতে মেশান। ব্র্যান্ডি বা রাম ঢালুন, ভালো করে নাড়ুন, ঢেকে সারারাত বা 48 ঘণ্টা পর্যন্ত ভিজিয়ে রাখুন।",
+    "ওভেন 150C (130C ফ্যান) এ প্রিহিট করুন। 20cm গোল গভীর কেক টিনে গ্রিসপ্রুফ কাগজের দ্বিগুণ স্তর লাগান।",
+    "মাখন ও চিনি হালকা ও ফোলা না হওয়া পর্যন্ত ফেটান। ডিম একে একে যোগ করুন, প্রতিবার ভালো করে ফেটান।",
+    "ময়দা, মিশ্র মসলা, দারুচিনি ও গুঁড়ো বাদাম হালকাভাবে মেশান। ভেজানো ফল ও তার সব তরল, সাইট্রাস খোসা ও গোটা বাদাম যোগ করুন। সমানভাবে মেশা পর্যন্ত নাড়ুন।",
+    "প্রস্তুত টিনে ঢেলে উপর সমান করুন। 2.5 থেকে 3 ঘণ্টা বেক করুন। মাঝখানে কাঠি ঢুকিয়ে দেখুন হয়েছে কিনা। কাঠি পরিষ্কার বের হওয়া উচিত।",
+    "টিনেই সম্পূর্ণ ঠান্ডা হতে দিন। ঠান্ডা হলে, উপরে কাঠি দিয়ে ছিদ্র করুন এবং এক টেবিল চামচ ব্র্যান্ডি ঢালুন। গ্রিসপ্রুফ কাগজ ও ফয়েলে মুড়ে ঠান্ডা অন্ধকার জায়গায় রাখুন। ক্রিসমাস পর্যন্ত প্রতি 1 থেকে 2 সপ্তাহে এক টেবিল চামচ ব্র্যান্ডি খাওয়ান।"
+   ],
+   "faq": [
+    [
+     "আমি ক্রিসমাস ফ্রুটকেক কত আগে তৈরি করতে পারি?",
+     "3 মাস আগে পর্যন্ত। কেক পরিপক্ব হয়ে ব্র্যান্ডি শোষণ করলে উল্লেখযোগ্যভাবে উন্নত হয়। সাপ্তাহিক এক টেবিল চামচ ব্র্যান্ডি খাওয়ালে স্বাদ গভীর হয়।"
+    ],
+    [
+     "কেক খাওয়ানো মানে কী?",
+     "খাওয়ানো হলো ঠান্ডা কেকের উপর প্রতি এক-দুই সপ্তাহে অল্প ব্র্যান্ডি বা রাম ঢালার প্রক্রিয়া। এটি কেককে আর্দ্র রাখে ও স্বাদ সমৃদ্ধ করে।"
+    ],
+    [
+     "আমি কি অ্যালকোহল ছাড়া তৈরি করতে পারি?",
+     "হ্যাঁ। ফল ব্র্যান্ডির বদলে শক্ত ঠান্ডা কালো চা, কমলার রস বা আপেলের রসে ভেজান। কেক কম সমৃদ্ধ হবে কিন্তু তবুও ভালো কাজ করে এবং 2 থেকে 3 সপ্তাহ থাকে।"
+    ],
+    [
+     "আমার ফ্রুটকেক মাঝখানে ডুবে গেল কেন?",
+     "সবচেয়ে সাধারণ কারণ ওভেনের দরজা খুব তাড়াতাড়ি খোলা, খুব বেশি রেইজিং এজেন্ট ব্যবহার (এখানে দরকার নেই), বা কম বেক করা। সম্পূর্ণ বেক করুন ও বের করার আগে কাঠি দিয়ে পরীক্ষা করুন।"
+    ],
+    [
+     "কেক হয়েছে কিনা কীভাবে বুঝব?",
+     "কেকের ঠিক মাঝখানে কাঠি বা পাতলা ছুরি ঢোকান। ময়দা না লেগে পরিষ্কার বের হলে কেক হয়েছে। ময়দা লাগলে আরও 15 মিনিট বেক করে আবার পরীক্ষা করুন।"
+    ],
+    [
+     "ফ্রুটকেক কীভাবে রাখব?",
+     "গ্রিসপ্রুফ কাগজের দ্বিগুণ স্তর ও তারপর ফয়েলে মুড়ুন। ঠান্ডা, অন্ধকার, শুকনো আলমারিতে রাখুন। কখনো ফ্রিজে রাখবেন না কারণ ঠান্ডা শুকিয়ে দেয়। ঠিকমতো রেখে খাওয়ালে মাস ধরে থাকে।"
+    ]
+   ],
+   "notes": [
+    "শুকনো ফল ডার্ক রাম বা কগনাকে অন্তত 48 ঘণ্টা ম্যাসারেট করুন; ফোলা ফল অতিরিক্ত তরল ছাড়াই ক্রাম্ব আর্দ্র রাখে।",
+    "গাঢ় ব্রাউন গুড় চিনি বৈশিষ্ট্যপূর্ণ মেহগনি রঙ ও গভীর টফি স্বাদ দেয়।"
+   ],
+   "mistakes": [
+    "উচ্চ তাপমাত্রায় বেক করা। ঘন ফ্রুট কেকের জন্য হালকা 140-150°C তাপ দরকার যাতে মাঝখান বেক হওয়ার সময় বাইরে না পোড়ে।",
+    "গরম কেক খাওয়ানো। মদ দেওয়ার আগে কেক 100% ঠান্ডা হতে দিন, নাহলে অ্যালকোহল উড়ে যায়।"
+   ],
+   "variations": [
+    "চায়ে ভেজানো অ্যালকোহলমুক্ত: ফল কমলার খোসা সহ উষ্ণ শক্ত আর্ল গ্রে বা ইংলিশ ব্রেকফাস্ট চায়ে ভেজান।",
+    "বাদাম মার্জিপান: ঐতিহ্যবাহী ব্রিটিশ ডান্ডি স্টাইলের জন্য বেক করার আগে ব্যাটারের মাঝখানে বাদাম মার্জিপানের 1cm ডিস্ক রাখুন।"
+   ],
+   "storage": "পার্চমেন্ট কাগজ তারপর ভারী ফয়েলে দ্বিগুণ মুড়ুন। ঠান্ডা অন্ধকার প্যান্ট্রি পাত্রে রাখুন। 3 মাস পর্যন্ত প্রতি 10 দিনে 1 tbsp ব্র্যান্ডি খাওয়ান। ফ্রিজে রাখবেন না।",
+   "tip": "ভেজানোতে তাড়াহুড়ো করবেন না। ফল যত বেশি সময় ব্র্যান্ডিতে ভিজবে, কেক তত ফোলা ও স্বাদযুক্ত হবে। 48 ঘণ্টা ভেজানো 24 ঘণ্টার চেয়ে ভালো।"
+  }
+ },
+ "lang_new": {
+  "es": [
+   "Pastel de Frutas Navideño Tradicional",
+   "Un pastel de frutas denso y oscuro hecho con frutas secas variadas remojadas en brandy, especias y almendras, horneado bajo y lento para un resultado húmedo y rico.",
+   "Pastel de frutas navideño oscuro y denso salpicado de frutas secas y glaseado con mermelada de albaricoque en un soporte para tartas"
+  ],
+  "fr": [
+   "Gâteau aux Fruits de Noël Traditionnel",
+   "Un gâteau aux fruits dense et foncé fait de fruits secs mélangés trempés au brandy, d'épices et d'amandes, cuit doucement et lentement pour un résultat moelleux et riche.",
+   "Gâteau aux fruits de Noël foncé et dense parsemé de fruits secs et glacé à la confiture d'abricot sur un présentoir"
+  ],
+  "ar": [
+   "كعكة فواكه عيد الميلاد التقليدية",
+   "كعكة فواكه كثيفة وداكنة مصنوعة من فواكه مجففة مختلطة منقوعة بالبراندي والبهارات واللوز، تخبز على نار هادئة وببطء لنتيجة رطبة وغنية.",
+   "كعكة فواكه عيد ميلاد داكنة وكثيفة مرصعة بالفواكه المجففة ومغطاة بمربى المشمش على حامل كعك"
+  ],
+  "pt": [
+   "Bolo de Frutas de Natal Tradicional",
+   "Um bolo de frutas denso e escuro feito com frutas secas variadas demolhadas em brandy, especiarias e amêndoas, assado baixo e lento para um resultado húmido e rico.",
+   "Bolo de frutas de Natal escuro e denso salpicado de frutas secas e coberto com compota de alperce num suporte de bolo"
+  ],
+  "rus": [
+   "Традиционный рождественский фруктовый кекс",
+   "Плотный тёмный фруктовый кекс из смеси сухофруктов, замоченных в бренди, специй и миндаля, выпеченный на слабом огне и медленно для влажного, насыщенного результата.",
+   "Тёмный плотный рождественский фруктовый кекс с сухофруктами, глазированный абрикосовым джемом, на подставке для торта"
+  ],
+  "zh": [
+   "传统圣诞水果蛋糕",
+   "一种致密深色的水果蛋糕，由浸泡在白兰地中的混合干果、香料和杏仁制成，低温慢烤，成品湿润浓郁。",
+   "深色致密的圣诞水果蛋糕，点缀干果，涂杏子果酱，放在蛋糕架上"
+  ],
+  "ja": [
+   "伝統的なクリスマスフルーツケーキ",
+   "ブランデーに浸した混合ドライフルーツ、スパイス、アーモンドで作った濃密で濃い色のフルーツケーキで、低温でゆっくり焼いてしっとり濃厚な仕上がりです。",
+   "ドライフルーツをちりばめ、アプリコットジャムでグレーズした濃い色の濃密なクリスマスフルーツケーキがケーキスタンドにのっています"
+  ],
+  "de": [
+   "Traditioneller Weihnachts-Früchtekuchen",
+   "Ein dichter, dunkler Früchtekuchen aus in Brandy eingeweichten gemischten Trockenfrüchten, Gewürzen und Mandeln, niedrig und langsam gebacken für ein feuchtes, reichhaltiges Ergebnis.",
+   "Dunkler dichter Weihnachts-Früchtekuchen mit Trockenfrüchten und Aprikosenmarmeladenglasur auf einem Kuchenständer"
+  ],
+  "tr": [
+   "Geleneksel Noel Meyve Keki",
+   "Brandyde ıslatılmış karışık kuru meyve, baharat ve bademle yapılan, nemli ve zengin bir sonuç için düşük ve yavaş pişirilen yoğun, koyu bir meyve keki.",
+   "Kek standında kuru meyvelerle süslenmiş ve kayısı reçeliyle kaplanmış koyu yoğun Noel meyve keki"
+  ],
+  "bn": [
+   "ঐতিহ্যবাহী ক্রিসমাস ফ্রুটকেক",
+   "ব্র্যান্ডিতে ভেজানো মিশ্র শুকনো ফল, মসলা ও বাদাম দিয়ে তৈরি ঘন, গাঢ় ফ্রুট কেক, আর্দ্র ও সমৃদ্ধ ফলাফলের জন্য কম ও ধীরে বেক করা।",
+   "কেক স্ট্যান্ডে শুকনো ফল ছড়ানো ও এপ্রিকট জ্যামে গ্লেজ করা গাঢ় ঘন ক্রিসমাস ফ্রুটকেক"
+  ]
+ },
+ "lang_data": {
+  "hi": {
+   "name": "पारंपरिक क्रिसमस फ्रूटकेक",
+   "catLabel": "मिठाई",
+   "diff": "मध्यम",
+   "servings": "16 लोगों के लिए",
+   "desc": "ब्रांडी में भीगे मिले-जुले सूखे फलों, मसालों और बादाम से बना गाढ़ा, गहरा फ्रूट केक, नम और गाढ़े परिणाम के लिए धीमी आँच पर धीरे-धीरे बेक किया गया।",
+   "intro": "पारंपरिक ब्रिटिश क्रिसमस फ्रूटकेक प्रेम का काम है जो समय के साथ बेहतर होता जाता है। फलों को कम से कम 24 घंटे भिगोना पड़ता है और केक को क्रिसमस से हफ्तों या महीनों पहले बनाकर ब्रांडी से खिलाते हुए परिपक्व होने देना फायदेमंद है। यह झटपट बनने वाला केक नहीं है लेकिन नतीजा सुपरमार्केट से मिलने वाली किसी भी चीज़ से बिल्कुल अलग है। बनावट गाढ़ी है, स्वाद गहरा है, और एक टुकड़ा बहुत दूर तक जाता है।",
+   "ing": [
+    "500g मिले-जुले सूखे फल (किशमिश, सुल्ताना, करंट, ग्लेज़ चेरी)",
+    "100g मिला-जुला छिलका",
+    "200ml ब्रांडी या डार्क रम, खिलाने के लिए अतिरिक्त",
+    "150g नमक रहित मक्खन",
+    "150g डार्क ब्राउन शुगर",
+    "3 बड़े अंडे",
+    "150g मैदा",
+    "1 tsp मिक्स्ड स्पाइस",
+    "1 tsp दालचीनी",
+    "50g पिसे बादाम",
+    "50g साबुत बादाम",
+    "1 संतरे और 1 नींबू का छिलका"
+   ],
+   "steps": [
+    "एक रात पहले, सभी सूखे फल और मिला-जुला छिलका एक बड़े कटोरे में मिलाएँ। ब्रांडी या रम डालें, अच्छी तरह चलाएँ, ढकें और रात भर या 48 घंटे तक भिगोने दें।",
+    "ओवन को 150C (130C फैन) पर पहले से गर्म करें। 20cm के गोल गहरे केक टिन में ग्रीसप्रूफ पेपर की दोहरी परत लगाएँ।",
+    "मक्खन और चीनी को हल्का और फूला होने तक फेंटें। अंडे एक-एक करके डालें, हर बार अच्छी तरह फेंटें।",
+    "मैदा, मिक्स्ड स्पाइस, दालचीनी और पिसे बादाम हल्के से मिलाएँ। भीगे फल और उनका सारा तरल, खट्टे फलों का छिलका और साबुत बादाम डालें। बराबर मिलने तक चलाएँ।",
+    "तैयार टिन में डालकर ऊपर बराबर करें। 2.5 से 3 घंटे बेक करें। बीच में सींक डालकर देखें कि पक गया है। सींक साफ निकलनी चाहिए।",
+    "टिन में ही पूरी तरह ठंडा होने दें। ठंडा होने पर, ऊपर सींक से छेद करें और एक बड़ा चम्मच ब्रांडी डालें। ग्रीसप्रूफ पेपर और फॉयल में लपेटकर ठंडी अंधेरी जगह रखें। क्रिसमस तक हर 1 से 2 हफ्ते में एक बड़ा चम्मच ब्रांडी से खिलाएँ।"
+   ],
+   "tip": "भिगोने में जल्दी न करें। फल जितनी देर ब्रांडी में भीगेंगे, केक उतना फूला और स्वादिष्ट होगा। 48 घंटे भिगोना 24 घंटे से बेहतर है।",
+   "alt": "केक स्टैंड पर सूखे फलों से भरा और खुबानी जैम से ग्लेज़ किया गहरा गाढ़ा क्रिसमस फ्रूटकेक"
+  },
+  "ru": {
+   "name": "Traditional Christmas Fruitcake",
+   "catLabel": "Desserts",
+   "diff": "Darmiyana",
+   "servings": "16 log",
+   "desc": "Brandy mein bheegay milay-julay sookhay phalon, masalon aur badam se bana garha, gehra fruit cake, nam aur garhay nateejay ke liye halki aanch par aahista aahista bake kiya gaya.",
+   "intro": "Traditional British Christmas fruitcake mohabbat ka kaam hai jo waqt ke saath behtar hota jata hai. Phalon ko kam se kam 24 ghantay bhigona parta hai aur cake ko Christmas se hafton ya mahinon pehle bana kar brandy se khilatay hue mature honay dena faidamand hai. Yeh jhatpat banne wala cake nahi hai lekin nateeja supermarket se milne wali kisi bhi cheez se bilkul alag hai. Banawat garhi hai, zaiqa gehra hai, aur ek tukra bohat door tak jata hai.",
+   "ing": [
+    "500g milay-julay sookhay phal (kishmish, sultanas, currants, glacé cherries)",
+    "100g mila-jula chilka",
+    "200ml brandy ya dark rum, khilanay ke liye extra",
+    "150g namak ke baghair makhan",
+    "150g dark brown sugar",
+    "3 baray anday",
+    "150g maida",
+    "1 tsp mixed spice",
+    "1 tsp dalchini",
+    "50g pisay badam",
+    "50g sabut badam",
+    "1 santray aur 1 lemon ka chilka"
+   ],
+   "steps": [
+    "Ek raat pehle, tamam sookhay phal aur mila-jula chilka ek baray katoray mein milayen. Brandy ya rum dalen, achi tarah hilayen, dhaken aur raat bhar ya 48 ghantay tak bhigonay den.",
+    "Oven ko 150C (130C fan) par pehle se garam karen. 20cm ke gol gehre cake tin mein greaseproof paper ki dohri teh lagayen.",
+    "Makhan aur cheeni ko halka aur phoola honay tak phenten. Anday ek ek karke dalen, har baar achi tarah phenten.",
+    "Maida, mixed spice, dalchini aur pisay badam halke se milayen. Bheegay phal aur unka saara liquid, khattay phalon ka chilka aur sabut badam dalen. Barabar milne tak hilayen.",
+    "Tayyar tin mein daal kar upar barabar karen. 2.5 se 3 ghantay bake karen. Beech mein seekh daal kar dekhen ke pak gaya hai. Seekh saaf nikalni chahiye.",
+    "Tin mein hi poori tarah thanda honay den. Thanda honay par, upar seekh se surakh karen aur ek bara chamach brandy dalen. Greaseproof paper aur foil mein lapait kar thandi andheri jagah rakhen. Christmas tak har 1 se 2 haftay mein ek bara chamach brandy se khilayen."
+   ],
+   "tip": "Bhigonay mein jaldi na karen. Phal jitni der brandy mein bheegenge, cake utna phoola aur zaiqadar hoga. 48 ghantay bhigona 24 ghantay se behtar hai.",
+   "alt": "Cake stand par sookhay phalon se bhara aur khubani jam se glaze kiya gehra garha Christmas fruitcake"
+  }
+ }
+}

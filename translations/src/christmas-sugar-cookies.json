@@ -1,0 +1,71 @@
+{
+ "id": "christmas-sugar-cookies",
+ "name": "Christmas Sugar Cookies",
+ "desc": "Tender, buttery cutout Christmas sugar cookies that hold sharp edges in the oven without spreading, finished with crisp royal icing.",
+ "alt": "Star, tree, and snowflake Christmas sugar cookies decorated with white and red royal icing",
+ "cat": "desserts",
+ "catLabel_en": "Desserts",
+ "servings": "24",
+ "diff_en": "Easy",
+ "time": 55,
+ "extra_en": {
+  "desc": "Tender, buttery cutout Christmas sugar cookies that hold sharp edges in the oven without spreading, finished with crisp royal icing.",
+  "intro": "The frustration with most cutout sugar cookie recipes is watching your neat stars and Christmas trees blob into shapeless circles in the oven. This dough skips baking powder completely and relies on chilled butter and a brief rest in the freezer right before baking—so every point and corner stays crisp, while the bite stays tender and rich with real vanilla and a hint of almond.",
+  "ing": [
+   "280g all-purpose flour, plus extra for dusting",
+   "1/2 tsp fine sea salt",
+   "170g unsalted butter, softened slightly (still cool to the touch)",
+   "150g granulated sugar",
+   "1 large egg, at room temperature",
+   "1.5 tsp pure vanilla extract",
+   "1/4 tsp almond extract (optional)",
+   "Simple Icing: 250g powdered sugar, 2 to 3 tbsp milk, 1 tbsp light corn syrup or honey, food coloring"
+  ],
+  "steps": [
+   "Whisk the flour and salt together in a medium bowl. In a large bowl, beat the cool butter and granulated sugar for 1 to 2 minutes until smooth—do not over-whip or incorporate too much air.",
+   "Beat in the egg, vanilla extract, and almond extract until combined. Add the flour mixture in two additions, mixing on low speed just until a soft dough forms.",
+   "Divide the dough in half, press into flat discs, and roll each disc between two sheets of parchment paper to 6mm (1/4-inch) thickness. Chill the rolled sheets in the fridge for 30 minutes.",
+   "Preheat the oven to 175C (155C fan). Cut out shapes with cookie cutters and transfer to parchment-lined baking sheets. Pop the cut sheets into the freezer for 10 minutes before baking.",
+   "Bake for 9 to 11 minutes until the edges are barely set and still pale—do not let them brown. Cool completely on the pan for 5 minutes before moving to a wire rack. Whisk the icing ingredients until smooth and pipe or dip once completely cold."
+  ],
+  "tip": "Roll the dough out BEFORE chilling it—chilling flat rolled sheets makes cutting shapes effortless and prevents cracked edges.",
+  "alt": "Star, tree, and snowflake Christmas sugar cookies decorated with white and red royal icing",
+  "faq": [
+   [
+    "Why did my sugar cookies spread in the oven?",
+    "Either the butter was too warm when mixed, or the cut shapes were not chilled before baking. A 10-minute freeze fixes spreading every time."
+   ],
+   [
+    "Can I make the cookie dough ahead of time?",
+    "Yes, wrapped tightly in plastic wrap the dough keeps in the fridge for 3 days or the freezer for 2 months."
+   ],
+   [
+    "How long does the icing take to harden?",
+    "About 2 to 4 hours at room temperature, or overnight before stacking cookies in gift tins."
+   ],
+   [
+    "Can I leave out the almond extract?",
+    "Yes, simply replace it with an extra 1/4 teaspoon of pure vanilla extract."
+   ],
+   [
+    "Why is there no baking powder in this recipe?",
+    "Cutout cookies rely on tight structure to hold intricate shapes; omitting baking powder stops them from puffing and distorting."
+   ]
+  ],
+  "notes": [
+   "Skipping leavening (baking powder) and chilling the cut cookies for 10 minutes before they hit the oven is the surest way to get razor-sharp edges.",
+   "Pull the cookies out while they still look slightly pale; they firm up as they cool on the tray."
+  ],
+  "mistakes": [
+   "Over-creaming the butter and sugar until fluffy, which introduces air pockets that make cookies puff and lose their shape.",
+   "Decorating cookies while they are even slightly warm, which melts the icing right off.",
+   "Rolling the dough too thin (under 5mm), which makes crisp crackers instead of tender cookies."
+  ],
+  "variations": [
+   "Add 1 tablespoon of finely grated lemon or orange zest to the sugar for citrus holiday cookies.",
+   "Swap 30g of flour for unsweetened Dutch-process cocoa powder for chocolate cutout cookies.",
+   "Skip the icing and brush with milk and coarse sanding sugar before baking for a quick sparkle."
+  ],
+  "storage": "Store iced cookies in an airtight tin with parchment between layers for up to 1 week at room temperature, or freeze un-iced cookies for 2 months."
+ }
+}

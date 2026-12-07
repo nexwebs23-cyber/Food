@@ -1,0 +1,917 @@
+{
+ "id": "classic-french-onion-soup",
+ "extra": {
+  "hi": {
+   "intro": "ठंडी शाम को असली फ्रेंच अनियन सूप ग्राटिनी (Soupe à l'Oignon) का कोई मुकाबला नहीं। मीठे पीले प्याज़ को लगभग एक घंटे तक धीरे-धीरे कैरामेलाइज़ किया जाता है, जब तक वे पिघलने जैसे मुलायम और गहरे महोगनी रंग की मिठास वाले न हो जाएँ। फिर बर्तन को सूखी सफ़ेद वाइन से डीग्लेज़ किया जाता है और सब कुछ जड़ी-बूटियों वाले बीफ़ शोरबे में उबलता है। सिरेमिक कटोरों में डालकर, ऊपर से टोस्ट किए फ्रेंच बैगेट के स्लाइस रखकर, और अखरोट जैसे स्वाद वाले Gruyère चीज़ की परत के नीचे तब तक ग्रिल करके जब तक वह सुनहरा और फफोलेदार न हो जाए, यह क्लासिक बिस्ट्रो रेसिपी फ्रेंच कम्फर्ट फ़ूड का बेहतरीन रूप है।",
+   "ing": [
+    "पीले प्याज़ ध्रुव-से-ध्रुव पतले कटे हुए 5 बड़े (लगभग 1.2 kg / 2.6 lbs)",
+    "बिना नमक यूरोपीय मक्खन 3 tbsp, एक्स्ट्रा वर्जिन ऑलिव ऑयल 1 tbsp",
+    "भरपूर कम-नमक बीफ़ बोन ब्रॉथ 6 कप (1.5 लीटर)",
+    "सूखी सफ़ेद वाइन (Sauvignon Blanc या Pinot Grigio) 0.5 कप (120ml)",
+    "मैदा 2 tbsp (मखमली सूप बॉडी के लिए)",
+    "ताज़ा लहसुन बारीक कटा 2 कलियाँ, ताज़ा थाइम की टहनियाँ 4, तेजपत्ते 2",
+    "Worcestershire सॉस 1 tsp, कोशर नमक और ताज़ा पिसी काली मिर्च",
+    "कारीगर फ्रेंच बैगेट मोटा कटा (1-इंच) 8 स्लाइस, लहसुन मक्खन के साथ हल्का टोस्ट किया",
+    "कद्दूकस किया Gruyère चीज़ (या Gruyère और Comté का मिश्रण) 2 कप (220g)"
+   ],
+   "steps": [
+    "भारी तले वाले डच ओवन में मध्यम आँच पर मक्खन को ऑलिव ऑयल के साथ पिघलाएँ। सारे कटे प्याज़ और 0.5 tsp नमक डालकर समान रूप से लपेटें।",
+    "बिना ढके 45 से 50 मिनट तक पकाएँ, हर कुछ मिनट में चलाते हुए और ज़रूरत अनुसार आँच समायोजित करते हुए। प्याज़ गहरे कैरामेलाइज़, सुनहरे-भूरे और जैम जैसी मीठी हो जानी चाहिए।",
+    "बारीक कटा लहसुन और 2 tbsp मैदा मिलाएँ। कच्चे मैदे का स्वाद जाने के लिए 2 मिनट पकाएँ।",
+    "बर्तन को सूखी सफ़ेद वाइन से डीग्लेज़ करें, तले में चिपके सारे स्वादिष्ट भूरे फ़ॉन्ड को खुरचकर निकालें।",
+    "गरम बीफ़ बोन ब्रॉथ, Worcestershire सॉस, ताज़ा थाइम की टहनियाँ और तेजपत्ते डालें। उबाल लाएँ, आंशिक रूप से ढकें और धीरे-धीरे 25 मिनट पकाएँ।",
+    "तेजपत्ते और थाइम की टहनियाँ निकाल दें, फिर शोरबे में स्वादानुसार नमक और पिसी काली मिर्च डालें।",
+    "ओवन ब्रॉयलर को तेज़ आँच पर गरम करें। गरम प्याज़ सूप को बेकिंग शीट पर रखे ओवन-सुरक्षित सिरेमिक कटोरों में डालें।",
+    "हर कटोरे के ऊपर 1 या 2 टोस्ट किए बैगेट स्लाइस तैराएँ, फिर ब्रेड और कटोरे के किनारों पर उदारता से कद्दूकस किया Gruyère चीज़ बिछाएँ।",
+    "हीटिंग एलिमेंट से 6 इंच दूर 3 से 4 मिनट ब्रॉयल करें, जब तक चीज़ पूरी तरह पिघल न जाए, तेज़ी से बुलबुले न उठें और सुनहरा-भूरा फफोला न पड़े। ताज़ा थाइम के साथ सावधानी से परोसें।"
+   ],
+   "faq": [
+    [
+     "फ्रेंच अनियन सूप के लिए प्याज़ को कैरामेलाइज़ करने में इतना समय क्यों लगता है?",
+     "असली कैरामेलाइज़ेशन प्राकृतिक प्याज़ शर्करा का मीठे माल्टोल में धीमा रासायनिक विघटन है। तेज़ आँच से जल्दी करने पर सिर्फ़ बाहरी किनारे जलते हैं। आपको वह गहरी महोगनी मिठास कभी नहीं मिलती।"
+    ],
+    [
+     "ब्रॉयल किए टॉपिंग के लिए कौन सा चीज़ सबसे अच्छा है?",
+     "Gruyère असली पसंद है, अपने अखरोट जैसे स्वाद और अच्छी तरह पिघलने के कारण। आप इसे फ्रेंच Comté, Fontina या हल्के स्विस चीज़ के साथ भी मिला सकते हैं।"
+    ],
+    [
+     "क्या मैं वाइन के बिना फ्रेंच अनियन सूप अल्कोहल-मुक्त बना सकती हूँ?",
+     "हाँ। सफ़ेद वाइन की जगह उतनी ही मात्रा में भरपूर बीफ़ बोन ब्रॉथ लें, साथ में अम्ल संतुलन के लिए 1 चम्मच सेब साइडर सिरका या नींबू का रस डालें।"
+    ],
+    [
+     "ब्रॉयल किए चीज़ के नीचे कौन सी ब्रेड सबसे अच्छी टिकती है?",
+     "बासी या अच्छी तरह टोस्ट किया फ्रेंच बैगेट, 1-इंच मोटा कटा। ताज़ा नरम ब्रेड गरम शोरबे के नीचे बस गूदे में बदल जाती है।"
+    ],
+    [
+     "क्या मैं फ्रेंच अनियन सूप पहले से बना सकती हूँ?",
+     "कैरामेलाइज़ प्याज़ सूप का आधार 3 दिनों तक पहले बनाया जा सकता है और फ्रिज में रखा जा सकता है। बस परोसने से ठीक पहले क्रूटॉन और चीज़ लगाकर ब्रॉयल करें।"
+    ],
+    [
+     "मुझे किस तरह के प्याज़ इस्तेमाल करने चाहिए?",
+     "मानक पीले प्याज़ या स्पैनिश प्याज़ सल्फर और प्राकृतिक शर्करा का आदर्श संतुलन देते हैं। मीठे Vidalia प्याज़ कम होने पर ज़्यादा मीठे हो सकते हैं।"
+    ]
+   ],
+   "notes": [
+    "हड्डियों और सुगंधित सामग्री को तेज़ उबाले बिना धीमी आँच पर उबालें ताकि साफ़, गाढ़ा जिलेटिन वाला शोरबा मिले।",
+    "ताज़ा नूडल्स को अलग से सादे उबलते पानी में उबालें और गरम मसालेदार शोरबे में डालने से पहले अच्छी तरह छान लें।",
+    "इकट्ठा करने से पहले अपने परोसने वाले कटोरों को गरम पानी से गरम करें ताकि उबलता सूप आखिरी चम्मच तक गरम रहे।"
+   ],
+   "mistakes": [
+    "नूडल्स को सीधे सूप के शोरबे में पकाना; अतिरिक्त स्टार्च शोरबे को धुंधला और भारी बना देता है।",
+    "पके नूडल्स को परोसने की प्रतीक्षा में शोरबे में रहने देना, जिससे वे फूलकर गीले हो जाते हैं।"
+   ],
+   "variations": [
+    "मसालेदार मिर्च का झटका: मेज़ पर कटोरे के ऊपर मसालेदार लहसुन-मिर्च तेल या rayu छिड़कें।",
+    "शाकाहारी शोरबा: भरपूर शाकाहारी विकल्प के लिए जले प्याज़, अदरक, सूखे shiitake मशरूम और kombu उबालें।"
+   ],
+   "storage": "हमेशा छना शोरबा और पके नूडल्स अलग-अलग डिब्बों में फ्रिज में 3 दिनों तक रखें। शोरबे को तेज़ उबाल तक गरम करें और ताज़ा गरम नूडल्स पर डालें।",
+   "tip": "प्याज़ को तेज़ आँच या चीनी से जल्दी न करें। असली फ्रेंच स्वाद सिर्फ़ 45 मिनट से ज़्यादा धीमे, धैर्यपूर्ण कैरामेलाइज़ेशन से आता है, जब तक प्राकृतिक प्याज़ शर्करा गहरी महोगनी मिठास में न बदल जाए।"
+  },
+  "ru": {
+   "intro": "Thandi shaam ko asli French onion soup gratinée (Soupe à l'Oignon) ka koi muqabla nahi. Meethay peelay pyaaz ko taqreeban ek ghantay tak dheere dheere caramelize kiya jata hai, jab tak woh pighalne jaise mulayam aur gehray mahogany rang ki mithaas walay na ho jayein. Phir bartan ko sookhi safed wine se deglaze kiya jata hai aur sab kuch jarri bootiyon walay beef shorbay mein ubalta hai. Ceramic katoron mein daal kar, oopar se toast kiye French baguette ke slices rakh kar, aur akhrot jaise zaiqay walay Gruyère cheese ki parat ke neechay tab tak grill karke jab tak woh sunahra aur phaphola daar na ho jaye, ye classic bistro recipe French comfort food ki behtareen surat hai.",
+   "ing": [
+    "Peelay pyaaz pole-to-pole patlay katay hue 5 baray (taqreeban 1.2 kg / 2.6 lbs)",
+    "Bina namak European makkhan 3 tbsp, extra virgin olive oil 1 tbsp",
+    "Bharpoor kam-namak beef bone broth 6 cup (1.5 liter)",
+    "Sookhi safed wine (Sauvignon Blanc ya Pinot Grigio) 0.5 cup (120ml)",
+    "Maida 2 tbsp (makhmali soup body ke liye)",
+    "Taza lehsun bareek kata 2 kaliyan, taza thyme ki tehniyan 4, tezpattay 2",
+    "Worcestershire sauce 1 tsp, kosher namak aur taza pisi kaali mirch",
+    "Karigar French baguette mota kata (1-inch) 8 slices, lehsun makkhan ke saath halka toast kiya",
+    "Kaddukas kiya Gruyère cheese (ya Gruyère aur Comté ka mixture) 2 cup (220g)"
+   ],
+   "steps": [
+    "Bhaari talay walay Dutch oven mein darmiyani aanch par makkhan ko olive oil ke saath pighlayein. Saaray katay pyaaz aur 0.5 tsp namak daal kar barabar lapetein.",
+    "Bina dhakay 45 se 50 minute tak pakayein, har kuch minute mein chalatay hue aur zaroorat ke mutabiq aanch adjust kartay hue. Pyaaz gehray caramelized, sunahre-bhooray aur jam jaisi meethi ho jani chahiye.",
+    "Bareek kata lehsun aur 2 tbsp maida milayein. Kachay maiday ka zaiqa janay ke liye 2 minute pakayein.",
+    "Bartan ko sookhi safed wine se deglaze karein, talay mein chipkay saaray mazaydaar bhooray fond ko khurach kar nikalein.",
+    "Garam beef bone broth, Worcestershire sauce, taza thyme ki tehniyan aur tezpattay daalein. Ubaal layein, juzvi taur par dhakein aur dheere dheere 25 minute pakayein.",
+    "Tezpattay aur thyme ki tehniyan nikaal dein, phir shorbay mein hasb-e-zaiqa namak aur pisi kaali mirch daalein.",
+    "Oven broiler ko tez aanch par garam karein. Garam pyaaz soup ko baking sheet par rakhay oven-safe ceramic katoron mein daalein.",
+    "Har katoray ke oopar 1 ya 2 toast kiye baguette slices tairayein, phir bread aur katoray ke kinaron par farakh dili se kaddukas kiya Gruyère cheese bichayein.",
+    "Heating element se 6 inch door 3 se 4 minute broil karein, jab tak cheese poori tarah pighal na jaye, tezi se bulbulay na uthen aur sunahra-bhoora phaphola na paray. Taza thyme ke saath ehtiyaat se parosein."
+   ],
+   "faq": [
+    [
+     "French onion soup ke liye pyaaz ko caramelize karne mein itna waqt kyun lagta hai?",
+     "Asli caramelization qudrati pyaaz ki shakkar ka meethay maltol mein dheema chemical tootna hai. Tez aanch se jaldi karne par sirf bahari kinaray jaltay hain. Aap ko woh gehri mahogany mithaas kabhi nahi milti."
+    ],
+    [
+     "Broil kiye topping ke liye kaun sa cheese sab se acha hai?",
+     "Gruyère asli pasand hai, apne akhrot jaise zaiqay aur achhi tarah pighalne ki wajah se. Aap isay French Comté, Fontina ya halkay Swiss cheese ke saath bhi mila sakte hain."
+    ],
+    [
+     "Kya mein wine ke baghair French onion soup alcohol-free bana sakti hoon?",
+     "Ji haan. Safed wine ki jagah utni hi miqdar mein bharpoor beef bone broth lein, saath mein tezab tawazun ke liye 1 chammach seb cider sirka ya neembu ka ras daalein."
+    ],
+    [
+     "Broil kiye cheese ke neechay kaun si bread sab se achhi tikti hai?",
+     "Baasi ya achhi tarah toast kiya French baguette, 1-inch mota kata. Taza naram bread garam shorbay ke neechay bas gooday mein badal jati hai."
+    ],
+    [
+     "Kya mein French onion soup pehle se bana sakti hoon?",
+     "Caramelized pyaaz soup ki bunyaad 3 din tak pehle banayi ja sakti hai aur fridge mein rakhi ja sakti hai. Bas parosne se theek pehle croutons aur cheese laga kar broil karein."
+    ],
+    [
+     "Mujhe kis qisam ke pyaaz istemal karne chahiye?",
+     "Aam peelay pyaaz ya Spanish pyaaz sulfur aur qudrati shakkar ka ideal tawazun dete hain. Meethay Vidalia pyaaz kam hone par zyada meethay ho sakte hain."
+    ]
+   ],
+   "notes": [
+    "Haddiyon aur khushboodar ajza ko tez ubaalay baghair dheemi aanch par ubalein taake saaf, garha gelatin wala shorba mile.",
+    "Taza noodles ko alag se saaday ubaltay pani mein ubalein aur garam masalay daar shorbay mein daalne se pehle achhi tarah chhaan lein.",
+    "Jama karne se pehle apne parosne walay katoron ko garam pani se garam karein taake ubalta soup aakhri chammach tak garam rahe."
+   ],
+   "mistakes": [
+    "Noodles ko seedha soup ke shorbay mein pakana; extra starch shorbay ko dhundla aur bhaari bana deta hai.",
+    "Pakay noodles ko parosne ke intezar mein shorbay mein rehne dena, jis se woh phool kar geelay ho jate hain."
+   ],
+   "variations": [
+    "Masalaydaar mirch ka jhatka: mez par katoray ke oopar masalaydaar lehsun-mirch tel ya rayu chirakein.",
+    "Sabzi wala shorba: bharpoor sabzi walay mutabadil ke liye jalay pyaaz, adrak, sookhay shiitake mushroom aur kombu ubalein."
+   ],
+   "storage": "Hamesha chhana shorba aur pakay noodles alag alag dabbon mein fridge mein 3 din tak rakhein. Shorbay ko tez ubaal tak garam karein aur taza garam noodles par daalein.",
+   "tip": "Pyaaz ko tez aanch ya cheeni se jaldi na karein. Asli French zaiqa sirf 45 minute se zyada dheemay, sabar walay caramelization se aata hai, jab tak qudrati pyaaz ki shakkar gehri mahogany mithaas mein na badal jaye."
+  }
+ },
+ "extra_new": {
+  "es": {
+   "intro": "En una noche fría, nada se compara con una auténtica sopa de cebolla francesa gratinada (Soupe à l'Oignon). Las cebollas amarillas dulces se caramelizan lentamente durante casi una hora, hasta quedar fundentes y con una dulzura color caoba. Luego la olla se desglasa con vino blanco seco y todo se cuece a fuego lento en un caldo de res con hierbas. Servida en cuencos de cerámica, coronada con rebanadas de baguette francesa tostada y cubierta con queso Gruyère de sabor a nuez gratinado hasta quedar ampollado y dorado, esta clásica receta de bistró es la comida reconfortante francesa en su mejor versión.",
+   "ing": [
+    "Cebollas amarillas cortadas finas de polo a polo 5 grandes (aprox. 1.2 kg / 2.6 lbs)",
+    "Mantequilla europea sin sal 3 cucharadas, aceite de oliva virgen extra 1 cucharada",
+    "Caldo de huesos de res rico y bajo en sodio 6 tazas (1.5 litros)",
+    "Vino blanco seco (Sauvignon Blanc o Pinot Grigio) 0.5 taza (120ml)",
+    "Harina común 2 cucharadas (para un cuerpo aterciopelado)",
+    "Ajo fresco picado 2 dientes, ramitas de tomillo fresco 4, hojas de laurel 2",
+    "Salsa Worcestershire 1 cucharadita, sal kosher y pimienta negra recién molida",
+    "Baguette francesa artesanal cortada gruesa (1 pulgada) 8 rebanadas, ligeramente tostadas con mantequilla de ajo",
+    "Queso Gruyère rallado (o mezcla de Gruyère y Comté) 2 tazas (220g)"
+   ],
+   "steps": [
+    "Derrite la mantequilla con el aceite de oliva en una olla de hierro de fondo pesado a fuego medio. Añade todas las cebollas cortadas y 0.5 cucharadita de sal, mezclando para cubrirlas uniformemente.",
+    "Cocina destapado durante 45 a 50 minutos, removiendo cada pocos minutos y ajustando el fuego según sea necesario. Las cebollas deben quedar profundamente caramelizadas, doradas y dulces como mermelada.",
+    "Incorpora el ajo picado y 2 cucharadas de harina. Cocina durante 2 minutos, para eliminar el sabor a harina cruda.",
+    "Desglasa la olla con vino blanco seco, raspando todo el sabroso fondo dorado pegado al fondo.",
+    "Vierte el caldo de huesos de res caliente, la salsa Worcestershire, las ramitas de tomillo fresco y las hojas de laurel. Lleva a fuego lento, tapa parcialmente y cocina suavemente durante 25 minutos.",
+    "Retira las hojas de laurel y las ramitas de tomillo, luego sazona el caldo al gusto con sal y pimienta negra molida.",
+    "Calienta el grill del horno a fuego alto. Sirve la sopa de cebolla caliente en cuencos de cerámica aptos para horno colocados sobre una bandeja.",
+    "Haz flotar 1 o 2 rebanadas de baguette tostada sobre cada cuenco, luego cubre generosamente el pan y los bordes del cuenco con queso Gruyère rallado.",
+    "Gratina a 6 pulgadas del elemento calefactor durante 3 a 4 minutos, hasta que el queso esté completamente derretido, burbujeando intensamente y ampollado y dorado. Sirve con cuidado, con tomillo fresco."
+   ],
+   "faq": [
+    [
+     "¿Por qué caramelizar las cebollas lleva tanto tiempo para la sopa de cebolla francesa?",
+     "La verdadera caramelización es la lenta descomposición química de los azúcares naturales de la cebolla en maltol dulce. Apresurarla con fuego alto solo quema los bordes exteriores. Nunca se obtiene esa profunda dulzura color caoba."
+    ],
+    [
+     "¿Qué tipo de queso es mejor para la cobertura gratinada?",
+     "El Gruyère es la elección auténtica, por su sabor a nuez y lo bien que se funde. También puedes mezclarlo con Comté francés, Fontina o queso suizo suave."
+    ],
+    [
+     "¿Puedo hacer la sopa de cebolla francesa sin alcohol, sin vino?",
+     "Sí. Sustituye el vino blanco por la misma cantidad de caldo rico de huesos de res, más 1 cucharadita de vinagre de manzana o zumo de limón para el equilibrio ácido."
+    ],
+    [
+     "¿Qué pan aguanta mejor bajo el queso gratinado?",
+     "Baguette francesa dura o bien tostada, cortada de 1 pulgada de grosor. El pan blando fresco simplemente se desintegra en papilla bajo el caldo caliente."
+    ],
+    [
+     "¿Puedo hacer la sopa de cebolla francesa con antelación?",
+     "La base de sopa de cebolla caramelizada puede hacerse hasta 3 días antes y guardarse en la nevera. Solo monta los picatostes y el queso y gratina justo antes de servir."
+    ],
+    [
+     "¿Qué tipo de cebollas debo usar?",
+     "Las cebollas amarillas estándar o las cebollas españolas dan el equilibrio ideal de azufre y azúcares naturales. Las cebollas dulces Vidalia pueden resultar demasiado empalagosas al reducirse."
+    ]
+   ],
+   "notes": [
+    "Cuece los huesos y los aromáticos a fuego lento sin hervir fuerte para lograr un caldo claro e intensamente gelatinoso.",
+    "Hierve los fideos frescos por separado en agua hirviendo simple y escúrrelos bien antes de añadirlos al caldo caliente sazonado.",
+    "Calienta los cuencos de servir con agua caliente antes de montar para que la sopa humeante se mantenga caliente hasta la última cucharada."
+   ],
+   "mistakes": [
+    "Cocinar los fideos directamente en el caldo de la sopa; el exceso de almidón enturbia y espesa el caldo.",
+    "Dejar los fideos cocidos en el caldo esperando a ser servidos, lo que hace que se hinchen y se pongan blandos."
+   ],
+   "variations": [
+    "Toque picante de guindilla: rocía aceite de ajo y guindilla sazonado o rayu sobre el cuenco en la mesa.",
+    "Caldo vegetariano: cuece cebollas quemadas, jengibre, setas shiitake secas y kombu para una rica alternativa vegetariana."
+   ],
+   "storage": "Guarda siempre el caldo colado y los fideos cocidos en recipientes separados en la nevera hasta 3 días. Recalienta el caldo hasta que hierva fuerte y viértelo sobre los fideos recién calentados.",
+   "tip": "No apresures las cebollas con fuego alto ni azúcar. El verdadero sabor francés solo viene de una caramelización lenta y paciente durante más de 45 minutos, hasta que los azúcares naturales de la cebolla se convierten en una profunda dulzura color caoba."
+  },
+  "fr": {
+   "intro": "Par une soirée fraîche, rien ne vaut une authentique soupe à l'oignon gratinée (Soupe à l'Oignon). Les oignons jaunes doux caramélisent lentement pendant près d'une heure, jusqu'à devenir fondants et d'une douceur acajou. Puis la marmite est déglacée au vin blanc sec et le tout mijote dans un bouillon de bœuf infusé aux herbes. Versée dans des bols en céramique, garnie de tranches de baguette française grillées et recouverte d'un Gruyère au goût de noisette gratiné jusqu'à être cloqué et doré, cette recette classique de bistrot est la cuisine réconfortante française à son meilleur.",
+   "ing": [
+    "Oignons jaunes finement émincés de pôle à pôle 5 gros (environ 1.2 kg / 2.6 lbs)",
+    "Beurre européen non salé 3 cuillères à soupe, huile d'olive extra vierge 1 cuillère à soupe",
+    "Bouillon d'os de bœuf riche et pauvre en sodium 6 tasses (1.5 litres)",
+    "Vin blanc sec (Sauvignon Blanc ou Pinot Grigio) 0.5 tasse (120ml)",
+    "Farine tout usage 2 cuillères à soupe (pour un corps velouté)",
+    "Ail frais haché 2 gousses, brins de thym frais 4, feuilles de laurier 2",
+    "Sauce Worcestershire 1 cuillère à café, sel casher et poivre noir fraîchement moulu",
+    "Baguette française artisanale coupée épaisse (1 pouce) 8 tranches, légèrement grillées au beurre à l'ail",
+    "Gruyère râpé (ou mélange de Gruyère et de Comté) 2 tasses (220g)"
+   ],
+   "steps": [
+    "Faites fondre le beurre avec l'huile d'olive dans une cocotte à fond épais à feu moyen. Ajoutez tous les oignons émincés et 0.5 cuillère à café de sel, en mélangeant pour les enrober uniformément.",
+    "Cuisez à découvert pendant 45 à 50 minutes, en remuant toutes les quelques minutes et en ajustant le feu au besoin. Les oignons doivent devenir profondément caramélisés, dorés et doux comme de la confiture.",
+    "Incorporez l'ail haché et 2 cuillères à soupe de farine. Cuisez pendant 2 minutes, pour éliminer le goût de farine crue.",
+    "Déglacez la marmite au vin blanc sec, en raclant tout le savoureux fond doré collé au fond.",
+    "Versez le bouillon d'os de bœuf chaud, la sauce Worcestershire, les brins de thym frais et les feuilles de laurier. Portez à frémissement, couvrez partiellement et cuisez doucement pendant 25 minutes.",
+    "Retirez les feuilles de laurier et les brins de thym, puis assaisonnez le bouillon au goût avec du sel et du poivre noir concassé.",
+    "Chauffez le gril du four à feu vif. Versez la soupe à l'oignon chaude dans des bols en céramique allant au four posés sur une plaque.",
+    "Faites flotter 1 ou 2 tranches de baguette grillée sur chaque bol, puis recouvrez généreusement le pain et les bords du bol de Gruyère râpé.",
+    "Faites gratiner à 6 pouces de l'élément chauffant pendant 3 à 4 minutes, jusqu'à ce que le fromage soit complètement fondu, bouillonnant vivement et cloqué doré. Servez avec précaution, avec du thym frais."
+   ],
+   "faq": [
+    [
+     "Pourquoi la caramélisation des oignons prend-elle si longtemps pour la soupe à l'oignon ?",
+     "La vraie caramélisation est la lente décomposition chimique des sucres naturels de l'oignon en maltol sucré. La précipiter à feu vif ne fait que brûler les bords extérieurs. On n'obtient jamais cette profonde douceur acajou."
+    ],
+    [
+     "Quel type de fromage est le meilleur pour le gratinage ?",
+     "Le Gruyère est le choix authentique, pour son goût de noisette et sa belle fonte. Vous pouvez aussi le mélanger avec du Comté français, de la Fontina ou un fromage suisse doux."
+    ],
+    [
+     "Puis-je faire une soupe à l'oignon sans alcool, sans vin ?",
+     "Oui. Remplacez le vin blanc par la même quantité de bouillon d'os de bœuf riche, plus 1 cuillère à café de vinaigre de cidre ou de jus de citron pour l'équilibre acide."
+    ],
+    [
+     "Quel pain tient le mieux sous le fromage gratiné ?",
+     "Une baguette française rassise ou bien grillée, coupée de 1 pouce d'épaisseur. Le pain frais et mou se désintègre simplement en bouillie sous le bouillon chaud."
+    ],
+    [
+     "Puis-je préparer la soupe à l'oignon à l'avance ?",
+     "La base de soupe aux oignons caramélisés peut être préparée jusqu'à 3 jours à l'avance et conservée au réfrigérateur. Assemblez simplement les croûtons et le fromage et faites gratiner juste avant de servir."
+    ],
+    [
+     "Quel type d'oignons dois-je utiliser ?",
+     "Les oignons jaunes standard ou les oignons espagnols donnent l'équilibre idéal de soufre et de sucres naturels. Les oignons doux Vidalia peuvent devenir trop écœurants une fois réduits."
+    ]
+   ],
+   "notes": [
+    "Faites mijoter les os et les aromates à feu doux sans faire bouillir fort pour obtenir un bouillon clair et intensément gélatineux.",
+    "Faites cuire les nouilles fraîches séparément dans de l'eau bouillante nature et égouttez-les soigneusement avant de les ajouter au bouillon chaud assaisonné.",
+    "Réchauffez vos bols de service avec de l'eau chaude avant l'assemblage pour que la soupe brûlante reste chaude jusqu'à la dernière cuillerée."
+   ],
+   "mistakes": [
+    "Cuire les nouilles directement dans le bouillon de la soupe ; l'excès d'amidon rend le bouillon trouble et lourd.",
+    "Laisser les nouilles cuites dans le bouillon en attente d'être servies, ce qui les fait gonfler et ramollir."
+   ],
+   "variations": [
+    "Touche de piment épicé : versez de l'huile à l'ail et au piment assaisonnée ou du rayu sur le bol à table.",
+    "Bouillon végétarien : faites mijoter des oignons brûlés, du gingembre, des champignons shiitake séchés et du kombu pour une riche alternative végétarienne."
+   ],
+   "storage": "Conservez toujours le bouillon filtré et les nouilles cuites dans des récipients séparés au réfrigérateur jusqu'à 3 jours. Réchauffez le bouillon jusqu'à ébullition franche et versez-le sur les nouilles fraîchement réchauffées.",
+   "tip": "Ne précipitez pas les oignons à feu vif ni avec du sucre. La vraie saveur française ne vient que d'une caramélisation lente et patiente de plus de 45 minutes, jusqu'à ce que les sucres naturels de l'oignon deviennent une profonde douceur acajou."
+  },
+  "ar": {
+   "intro": "في أمسية باردة، لا شيء يضاهي حساء البصل الفرنسي الأصلي بالجبن المشوي (Soupe à l'Oignon). يُكرمل البصل الأصفر الحلو ببطء لمدة ساعة تقريباً حتى يصبح طرياً ذائباً وحلواً بلون الماهوغاني. ثم تُزال الرواسب من القدر بالنبيذ الأبيض الجاف ويُطهى كل شيء على نار هادئة في مرق لحم بقري غني بالأعشاب. يُسكب في أوعية خزفية، ويُتوّج بشرائح الباغيت الفرنسي المحمصة، ويُغطى بجبن Gruyère بنكهة البندق المشوي حتى يتقرح ويصبح ذهبياً، وهذه الوصفة الكلاسيكية هي طعام الراحة الفرنسي في أفضل صوره.",
+   "ing": [
+    "بصل أصفر مقطع رفيعاً من القطب إلى القطب 5 كبيرة (حوالي 1.2 kg / 2.6 lbs)",
+    "زبدة أوروبية غير مملحة 3 ملاعق كبيرة، زيت زيتون بكر ممتاز 1 ملعقة كبيرة",
+    "مرق عظام لحم بقري غني قليل الصوديوم 6 أكواب (1.5 لتر)",
+    "نبيذ أبيض جاف (Sauvignon Blanc أو Pinot Grigio) 0.5 كوب (120ml)",
+    "دقيق متعدد الاستعمالات 2 ملعقة كبيرة (لقوام مخملي)",
+    "ثوم طازج مفروم 2 فص، أغصان زعتر طازج 4، أوراق غار 2",
+    "صلصة Worcestershire 1 ملعقة صغيرة، ملح كوشر وفلفل أسود مطحون طازجاً",
+    "باغيت فرنسي حرفي مقطع سميكاً (1 بوصة) 8 شرائح، محمص قليلاً بزبدة الثوم",
+    "جبن Gruyère مبشور (أو خليط Gruyère وComté) 2 كوب (220g)"
+   ],
+   "steps": [
+    "ذوّب الزبدة مع زيت الزيتون في قدر ثقيل القاع على نار متوسطة. أضف كل البصل المقطع و0.5 ملعقة صغيرة ملح، مع التقليب لتغطيته بالتساوي.",
+    "اطهِ مكشوفاً لمدة 45 إلى 50 دقيقة، مع التحريك كل بضع دقائق وضبط النار حسب الحاجة. يجب أن يصبح البصل مكرملاً بعمق وذهبياً بنياً وحلواً كالمربى.",
+    "أضف الثوم المفروم و2 ملعقة كبيرة دقيق. اطهِ لمدة 2 دقيقة لإزالة طعم الدقيق النيء.",
+    "أزل رواسب القدر بالنبيذ الأبيض الجاف، وكشط كل الرواسب البنية اللذيذة الملتصقة بالقاع.",
+    "اسكب مرق عظام اللحم البقري الدافئ وصلصة Worcestershire وأغصان الزعتر الطازج وأوراق الغار. اتركه يغلي على نار هادئة، وغطِّ جزئياً واطهِ بلطف لمدة 25 دقيقة.",
+    "تخلص من أوراق الغار وأغصان الزعتر، ثم تبّل المرق حسب الذوق بالملح والفلفل الأسود المجروش.",
+    "سخّن شواية الفرن على نار عالية. اسكب حساء البصل الساخن في أوعية خزفية آمنة للفرن موضوعة على صينية خبز.",
+    "ضع 1 أو 2 شريحة باغيت محمصة تطفو فوق كل وعاء، ثم غطِّ الخبز وحواف الوعاء بسخاء بجبن Gruyère المبشور.",
+    "اشوِ على بعد 6 بوصات من عنصر التسخين لمدة 3 إلى 4 دقائق، حتى يذوب الجبن تماماً ويغلي بشدة ويتقرح ويصبح ذهبياً بنياً. قدّم بحذر مع الزعتر الطازج."
+   ],
+   "faq": [
+    [
+     "لماذا تستغرق كرملة البصل وقتاً طويلاً لحساء البصل الفرنسي؟",
+     "الكرملة الحقيقية هي التحلل الكيميائي البطيء لسكريات البصل الطبيعية إلى مالتول حلو. الاستعجال على نار عالية يحرق الحواف الخارجية فقط. ولن تحصل أبداً على تلك الحلاوة العميقة بلون الماهوغاني."
+    ],
+    [
+     "ما نوع الجبن الأفضل للتغطية المشوية؟",
+     "Gruyère هو الخيار الأصلي لنكهته البندقية وذوبانه الجيد. يمكنك أيضاً مزجه مع Comté الفرنسي أو Fontina أو جبن سويسري خفيف."
+    ],
+    [
+     "هل يمكنني عمل حساء البصل الفرنسي بدون كحول وبدون نبيذ؟",
+     "نعم. استبدل النبيذ الأبيض بكمية مساوية من مرق عظام اللحم البقري الغني، مع 1 ملعقة صغيرة من خل التفاح أو عصير الليمون لتوازن الحموضة."
+    ],
+    [
+     "ما الخبز الذي يصمد أفضل تحت الجبن المشوي؟",
+     "الباغيت الفرنسي البائت أو المحمص جيداً، مقطع بسمك 1 بوصة. الخبز الطازج الطري يتفتت ببساطة إلى عجينة تحت المرق الساخن."
+    ],
+    [
+     "هل يمكنني تحضير حساء البصل الفرنسي مسبقاً؟",
+     "يمكن تحضير قاعدة حساء البصل المكرمل حتى 3 أيام مسبقاً وحفظها في الثلاجة. فقط جمّع الخبز المحمص والجبن واشوِ قبل التقديم مباشرة."
+    ],
+    [
+     "ما نوع البصل الذي يجب أن أستخدمه؟",
+     "البصل الأصفر القياسي أو البصل الإسباني يعطي التوازن المثالي من الكبريت والسكريات الطبيعية. البصل الحلو Vidalia قد يصبح شديد الحلاوة عند اختزاله."
+    ]
+   ],
+   "notes": [
+    "اطهِ العظام والمنكهات على نار هادئة دون غليان شديد للحصول على مرق صافٍ وجيلاتيني مكثف.",
+    "اسلق النودلز الطازجة منفصلة في ماء مغلي عادي وصفّها جيداً قبل إضافتها إلى المرق الساخن المتبل.",
+    "سخّن أوعية التقديم بالماء الساخن قبل التجميع حتى يبقى الحساء الساخن جداً ساخناً حتى آخر ملعقة."
+   ],
+   "mistakes": [
+    "طهي النودلز مباشرة في مرق الحساء؛ فالنشا الزائد يجعل المرق عكراً وثقيلاً.",
+    "ترك النودلز المطهوة في المرق بانتظار التقديم، مما يجعلها تنتفخ وتصبح طرية."
+   ],
+   "variations": [
+    "نكهة فلفل حار: رش زيت الثوم والفلفل المتبل أو rayu فوق الوعاء على الطاولة.",
+    "مرق نباتي: اطهِ البصل المحروق والزنجبيل وفطر shiitake المجفف وkombu لبديل نباتي غني."
+   ],
+   "storage": "احفظ دائماً المرق المصفى والنودلز المطهوة في أوعية منفصلة في الثلاجة حتى 3 أيام. أعد تسخين المرق حتى الغليان الكامل واسكبه فوق النودلز المسخنة حديثاً.",
+   "tip": "لا تستعجل البصل بنار عالية أو سكر. النكهة الفرنسية الحقيقية تأتي فقط من الكرملة البطيئة الصبورة لأكثر من 45 دقيقة، حتى تتحول سكريات البصل الطبيعية إلى حلاوة ماهوغاني عميقة."
+  },
+  "pt": {
+   "intro": "Numa noite fria, nada se compara a uma autêntica sopa de cebola francesa gratinada (Soupe à l'Oignon). As cebolas amarelas doces caramelizam lentamente por quase uma hora, até ficarem macias derretendo e com uma doçura cor de mogno. Depois a panela é deglaceada com vinho branco seco e tudo cozinha em fogo baixo num caldo de carne com ervas. Servida em tigelas de cerâmica, coroada com fatias de baguete francesa tostada e coberta com queijo Gruyère de sabor amendoado gratinado até borbulhar e dourar, esta receita clássica de bistrô é a comida reconfortante francesa no seu melhor.",
+   "ing": [
+    "Cebolas amarelas fatiadas finas de polo a polo 5 grandes (aprox. 1.2 kg / 2.6 lbs)",
+    "Manteiga europeia sem sal 3 colheres de sopa, azeite extravirgem 1 colher de sopa",
+    "Caldo de ossos de carne rico e com baixo sódio 6 xícaras (1.5 litros)",
+    "Vinho branco seco (Sauvignon Blanc ou Pinot Grigio) 0.5 xícara (120ml)",
+    "Farinha de trigo 2 colheres de sopa (para um corpo aveludado)",
+    "Alho fresco picado 2 dentes, ramos de tomilho fresco 4, folhas de louro 2",
+    "Molho Worcestershire 1 colher de chá, sal kosher e pimenta-do-reino moída na hora",
+    "Baguete francesa artesanal fatiada grossa (1 polegada) 8 fatias, levemente tostadas com manteiga de alho",
+    "Queijo Gruyère ralado (ou mistura de Gruyère e Comté) 2 xícaras (220g)"
+   ],
+   "steps": [
+    "Derreta a manteiga com o azeite numa panela de ferro de fundo pesado em fogo médio. Adicione todas as cebolas fatiadas e 0.5 colher de chá de sal, misturando para cobrir uniformemente.",
+    "Cozinhe destampado por 45 a 50 minutos, mexendo a cada poucos minutos e ajustando o fogo conforme necessário. As cebolas devem ficar profundamente caramelizadas, douradas e doces como geleia.",
+    "Misture o alho picado e 2 colheres de sopa de farinha. Cozinhe por 2 minutos, para tirar o gosto de farinha crua.",
+    "Deglaceie a panela com vinho branco seco, raspando todo o saboroso fundo dourado grudado no fundo.",
+    "Despeje o caldo de ossos de carne morno, o molho Worcestershire, os ramos de tomilho fresco e as folhas de louro. Leve a ferver em fogo baixo, tampe parcialmente e cozinhe suavemente por 25 minutos.",
+    "Descarte as folhas de louro e os ramos de tomilho, depois tempere o caldo a gosto com sal e pimenta-do-reino quebrada.",
+    "Aqueça o grill do forno em fogo alto. Sirva a sopa de cebola quente em tigelas de cerâmica que vão ao forno, colocadas sobre uma assadeira.",
+    "Faça flutuar 1 ou 2 fatias de baguete tostada sobre cada tigela, depois cubra generosamente o pão e as bordas da tigela com queijo Gruyère ralado.",
+    "Gratine a 6 polegadas do elemento de aquecimento por 3 a 4 minutos, até o queijo derreter completamente, borbulhar intensamente e dourar com bolhas. Sirva com cuidado, com tomilho fresco."
+   ],
+   "faq": [
+    [
+     "Por que caramelizar as cebolas leva tanto tempo para a sopa de cebola francesa?",
+     "A verdadeira caramelização é a lenta decomposição química dos açúcares naturais da cebola em maltol doce. Apressar com fogo alto só queima as bordas externas. Você nunca obtém aquela profunda doçura cor de mogno."
+    ],
+    [
+     "Que tipo de queijo é melhor para a cobertura gratinada?",
+     "O Gruyère é a escolha autêntica, pelo seu sabor amendoado e por derreter bem. Você também pode misturá-lo com Comté francês, Fontina ou queijo suíço suave."
+    ],
+    [
+     "Posso fazer a sopa de cebola francesa sem álcool, sem vinho?",
+     "Sim. Substitua o vinho branco pela mesma quantidade de caldo rico de ossos de carne, mais 1 colher de chá de vinagre de maçã ou suco de limão para o equilíbrio ácido."
+    ],
+    [
+     "Que pão aguenta melhor sob o queijo gratinado?",
+     "Baguete francesa amanhecida ou bem tostada, cortada com 1 polegada de espessura. O pão macio fresco simplesmente se desintegra em papa sob o caldo quente."
+    ],
+    [
+     "Posso fazer a sopa de cebola francesa com antecedência?",
+     "A base de sopa de cebola caramelizada pode ser feita até 3 dias antes e guardada na geladeira. Basta montar os croutons e o queijo e gratinar logo antes de servir."
+    ],
+    [
+     "Que tipo de cebola devo usar?",
+     "Cebolas amarelas comuns ou cebolas espanholas dão o equilíbrio ideal de enxofre e açúcares naturais. Cebolas doces Vidalia podem ficar enjoativas demais quando reduzidas."
+    ]
+   ],
+   "notes": [
+    "Cozinhe os ossos e os aromáticos em fogo baixo e lento, sem ferver forte, para obter um caldo claro e intensamente gelatinoso.",
+    "Ferva os noodles frescos separadamente em água fervente pura e escorra bem antes de adicionar ao caldo quente temperado.",
+    "Aqueça as tigelas de servir com água quente antes de montar, para que a sopa fumegante permaneça quente até a última colherada."
+   ],
+   "mistakes": [
+    "Cozinhar os noodles diretamente no caldo da sopa; o excesso de amido deixa o caldo turvo e pesado.",
+    "Deixar os noodles cozidos no caldo esperando para serem servidos, fazendo-os inchar e ficar moles."
+   ],
+   "variations": [
+    "Toque picante de pimenta: regue óleo de alho e pimenta temperado ou rayu sobre a tigela à mesa.",
+    "Caldo vegetariano: cozinhe cebolas queimadas, gengibre, cogumelos shiitake secos e kombu para uma rica alternativa vegetariana."
+   ],
+   "storage": "Guarde sempre o caldo coado e os noodles cozidos em recipientes separados na geladeira por até 3 dias. Reaqueça o caldo até ferver forte e despeje sobre os noodles recém-aquecidos.",
+   "tip": "Não apresse as cebolas com fogo alto nem açúcar. O verdadeiro sabor francês só vem da caramelização lenta e paciente por mais de 45 minutos, até os açúcares naturais da cebola virarem uma profunda doçura cor de mogno."
+  },
+  "rus": {
+   "intro": "Холодным вечером ничто не сравнится с настоящим французским луковым супом с гратеном (Soupe à l'Oignon). Сладкий жёлтый лук медленно карамелизуется почти час, пока не станет тающим и сладким цвета красного дерева. Затем кастрюлю деглазируют сухим белым вином, и всё томится в говяжьем бульоне с травами. Разлитый по керамическим мискам, увенчанный ломтиками поджаренного французского багета и накрытый ореховым сыром Грюйер, запечённым до пузырей и золотистости, этот классический бистро-рецепт — французская комфортная еда в лучшем виде.",
+   "ing": [
+    "Жёлтый лук, тонко нарезанный от полюса до полюса, 5 крупных (примерно 1.2 kg / 2.6 lbs)",
+    "Несолёное европейское сливочное масло 3 ст. л., оливковое масло extra virgin 1 ст. л.",
+    "Насыщенный говяжий костный бульон с низким содержанием натрия 6 стаканов (1.5 литра)",
+    "Сухое белое вино (Sauvignon Blanc или Pinot Grigio) 0.5 стакана (120ml)",
+    "Мука высшего сорта 2 ст. л. (для бархатистой консистенции супа)",
+    "Свежий чеснок рубленый 2 зубчика, веточки свежего тимьяна 4, лавровые листья 2",
+    "Вустерширский соус 1 ч. л., кошерная соль и свежемолотый чёрный перец",
+    "Ремесленный французский багет, нарезанный толсто (1 дюйм), 8 ломтиков, слегка поджаренных с чесночным маслом",
+    "Тёртый сыр Грюйер (или смесь Грюйера и Конте) 2 стакана (220g)"
+   ],
+   "steps": [
+    "Растопите сливочное масло с оливковым в чугунной кастрюле с толстым дном на среднем огне. Добавьте весь нарезанный лук и 0.5 ч. л. соли, перемешав, чтобы равномерно покрыть.",
+    "Готовьте без крышки 45–50 минут, помешивая каждые несколько минут и при необходимости регулируя огонь. Лук должен стать глубоко карамелизованным, золотисто-коричневым и сладким, как джем.",
+    "Вмешайте рубленый чеснок и 2 ст. л. муки. Готовьте 2 минуты, чтобы убрать вкус сырой муки.",
+    "Деглазируйте кастрюлю сухим белым вином, соскребая весь вкусный подрумяненный фонд со дна.",
+    "Влейте тёплый говяжий костный бульон, вустерширский соус, веточки свежего тимьяна и лавровые листья. Доведите до кипения, частично накройте и готовьте на слабом огне 25 минут.",
+    "Уберите лавровые листья и веточки тимьяна, затем приправьте бульон по вкусу солью и дроблёным чёрным перцем.",
+    "Разогрейте гриль духовки на сильном огне. Разлейте горячий луковый суп по керамическим мискам для духовки, стоящим на противне.",
+    "Положите поверх каждой миски 1 или 2 ломтика поджаренного багета, затем щедро покройте хлеб и края миски тёртым сыром Грюйер.",
+    "Запекайте на расстоянии 6 дюймов от нагревательного элемента 3–4 минуты, пока сыр полностью не расплавится, не забурлит и не покроется золотисто-коричневыми пузырями. Подавайте осторожно, со свежим тимьяном."
+   ],
+   "faq": [
+    [
+     "Почему карамелизация лука для французского лукового супа занимает так много времени?",
+     "Настоящая карамелизация — это медленное химическое разложение природных сахаров лука в сладкий мальтол. Спешка на сильном огне лишь сжигает внешние края. Глубокой сладости цвета красного дерева так не добиться."
+    ],
+    [
+     "Какой сыр лучше всего подходит для запечённой корочки?",
+     "Грюйер — аутентичный выбор, за его ореховый вкус и то, как хорошо он плавится. Его также можно смешать с французским Конте, Фонтиной или мягким швейцарским сыром."
+    ],
+    [
+     "Можно ли приготовить французский луковый суп без алкоголя, без вина?",
+     "Да. Замените белое вино таким же количеством насыщенного говяжьего костного бульона, плюс 1 чайная ложка яблочного уксуса или лимонного сока для кислотного баланса."
+    ],
+    [
+     "Какой хлеб лучше всего держится под запечённым сыром?",
+     "Чёрствый или хорошо поджаренный французский багет, нарезанный толщиной 1 дюйм. Свежий мягкий хлеб просто разваливается в кашу под горячим бульоном."
+    ],
+    [
+     "Можно ли приготовить французский луковый суп заранее?",
+     "Основу супа из карамелизованного лука можно приготовить за 3 дня и хранить в холодильнике. Просто соберите гренки и сыр и запеките прямо перед подачей."
+    ],
+    [
+     "Какой лук следует использовать?",
+     "Обычный жёлтый лук или испанский лук дают идеальный баланс серы и природных сахаров. Сладкий лук Видалия при уваривании может стать чрезмерно приторным."
+    ]
+   ],
+   "notes": [
+    "Томите кости и ароматику на слабом огне, не доводя до бурного кипения, чтобы получить прозрачный, интенсивно желатиновый бульон.",
+    "Отварите свежую лапшу отдельно в обычной кипящей воде и тщательно откиньте, прежде чем добавлять в горячий приправленный бульон.",
+    "Согрейте сервировочные миски горячей водой перед сборкой, чтобы дымящийся суп оставался горячим до последней ложки."
+   ],
+   "mistakes": [
+    "Готовить лапшу прямо в бульоне супа; лишний крахмал делает бульон мутным и тяжёлым.",
+    "Оставлять готовую лапшу в бульоне в ожидании подачи, из-за чего она разбухает и размокает."
+   ],
+   "variations": [
+    "Острая перцовая нотка: сбрызните миску за столом приправленным чесночно-чили маслом или раю.",
+    "Вегетарианский бульон: томите обожжённый лук, имбирь, сушёные грибы шиитаке и комбу для насыщенной вегетарианской альтернативы."
+   ],
+   "storage": "Всегда храните процеженный бульон и готовую лапшу в отдельных контейнерах в холодильнике до 3 дней. Доведите бульон до бурного кипения и влейте на свежеподогретую лапшу.",
+   "tip": "Не торопите лук сильным огнём или сахаром. Настоящий французский вкус рождается только из медленной, терпеливой карамелизации более 45 минут, пока природные сахара лука не превратятся в глубокую сладость цвета красного дерева."
+  },
+  "zh": {
+   "intro": "在寒冷的夜晚，没有什么比正宗的法式洋葱汤焗烤（Soupe à l'Oignon）更美味。甜黄洋葱慢慢焦糖化近一个小时，直到变得入口即化，带有红木色的甜味。然后用干白葡萄酒给锅去釉，所有食材在草药牛肉汤中慢炖。盛入陶瓷碗中，顶部放上烤过的法式长棍面包片，覆盖上坚果味的 Gruyère 奶酪，烤至起泡金黄，这道经典小酒馆食谱是法式舒适食物的巅峰之作。",
+   "ing": [
+    "黄洋葱沿极轴切成薄片 5 个大的（约 1.2 kg / 2.6 lbs）",
+    "无盐欧洲黄油 3 汤匙，特级初榨橄榄油 1 汤匙",
+    "浓郁低钠牛骨汤 6 杯（1.5 升）",
+    "干白葡萄酒（Sauvignon Blanc 或 Pinot Grigio）0.5 杯（120ml）",
+    "通用面粉 2 汤匙（用于丝滑汤体）",
+    "新鲜大蒜切碎 2 瓣，新鲜百里香枝 4，月桂叶 2",
+    "伍斯特沙司 1 茶匙，粗盐和现磨黑胡椒",
+    "手工法式长棍面包厚切（1 英寸）8 片，用蒜蓉黄油轻轻烤过",
+    "磨碎的 Gruyère 奶酪（或 Gruyère 与 Comté 混合）2 杯（220g）"
+   ],
+   "steps": [
+    "在厚底荷兰锅中用中火将黄油与橄榄油融化。加入所有切好的洋葱和 0.5 茶匙盐，拌匀使其均匀裹上。",
+    "不盖盖子烹饪 45 到 50 分钟，每隔几分钟搅拌一次，并根据需要调整火力。洋葱应变得深度焦糖化、金棕色，甜得像果酱。",
+    "拌入蒜末和 2 汤匙面粉。烹饪 2 分钟，去除生面粉味。",
+    "用干白葡萄酒给锅去釉，刮起粘在锅底的所有美味焦香锅底。",
+    "倒入温热的牛骨汤、伍斯特沙司、新鲜百里香枝和月桂叶。煮至微沸，部分盖上盖子，慢炖 25 分钟。",
+    "丢弃月桂叶和百里香枝，然后用盐和碎黑胡椒调味。",
+    "将烤箱烤架加热至高温。将热洋葱汤盛入放在烤盘上的烤箱安全陶瓷碗中。",
+    "在每个碗上漂浮 1 或 2 片烤过的长棍面包片，然后在面包和碗边慷慨地铺上磨碎的 Gruyère 奶酪。",
+    "在距离加热元件 6 英寸处烤 3 到 4 分钟，直到奶酪完全融化、剧烈冒泡并呈金棕色起泡。小心上桌，配新鲜百里香。"
+   ],
+   "faq": [
+    [
+     "为什么法式洋葱汤的洋葱焦糖化需要这么长时间？",
+     "真正的焦糖化是天然洋葱糖缓慢化学分解成甜麦芽酚。用大火催促只会烧焦外缘。您永远得不到那种深红木色的甜味。"
+    ],
+    [
+     "哪种奶酪最适合烤制配料？",
+     "Gruyère 是正宗的选择，因为它有坚果味且融化得很好。您也可以将其与法国 Comté、Fontina 或温和的瑞士奶酪混合。"
+    ],
+    [
+     "我可以做不含酒精、不用葡萄酒的法式洋葱汤吗？",
+     "可以。用等量的浓郁牛骨汤代替白葡萄酒，再加 1 茶匙苹果醋或柠檬汁以平衡酸度。"
+    ],
+    [
+     "哪种面包在烤奶酪下最能保持？",
+     "陈旧或烤得很好的法式长棍面包，切成 1 英寸厚。新鲜软面包在热汤下只会化成糊状。"
+    ],
+    [
+     "我可以提前做法式洋葱汤吗？",
+     "焦糖洋葱汤底可以提前 3 天制作并放在冰箱里。只需在上桌前组装面包丁和奶酪并烤制即可。"
+    ],
+    [
+     "我应该使用哪种洋葱？",
+     "标准黄洋葱或西班牙洋葱能提供硫和天然糖的理想平衡。甜 Vidalia 洋葱在浓缩时会变得过于甜腻。"
+    ]
+   ],
+   "notes": [
+    "用小火慢炖骨头和香料，不要大火煮沸，以获得清澈、浓郁的胶质汤。",
+    "将新鲜面条单独在清水中煮沸，沥干后再加入热的调味汤中。",
+    "组装前用热水温热 serving 碗，使热气腾腾的汤保持热到最后一勺。"
+   ],
+   "mistakes": [
+    "直接在汤中煮面条；多余的淀粉使汤变得浑浊厚重。",
+    "让煮好的面条留在汤中等待上桌，导致它们膨胀变软。"
+   ],
+   "variations": [
+    "辛辣辣椒味：在桌上在碗上淋上调味蒜蓉辣椒油或 rayu。",
+    "素食汤：炖烤洋葱、生姜、干香菇和昆布，制作浓郁的素食替代品。"
+   ],
+   "storage": "始终将过滤的汤和煮好的面条分开放在冰箱容器中保存最多 3 天。将汤重新煮沸，倒在新鲜加热的面条上。",
+   "tip": "不要用大火或糖催促洋葱。真正的法式风味只能来自 45 分钟以上的缓慢耐心焦糖化，直到天然洋葱糖变成深红木色的甜味。"
+  },
+  "ja": {
+   "intro": "肌寒い夜には、本格的なフランス風オニオンスープグラタン（Soupe à l'Oignon）に勝るものはありません。甘い黄玉ねぎを1時間近くゆっくりキャラメリゼし、とろけるほど柔らかくマホガニーの甘さにします。その後、辛口白ワインで鍋をデグレーズし、ハーブ入りの牛肉ブロスで煮込みます。陶器のボウルに注ぎ、焼いたフランスバゲットのスライスをのせ、ナッツのような風味のGruyèreチーズを覆って水ぶくれができ黄金色になるまで焼いたこのクラシックなビストロレシピは、フランスのコンフォートフードの真骨頂です。",
+   "ing": [
+    "黄玉ねぎを極から極へ薄切り 5個（大）（約1.2 kg / 2.6 lbs）",
+    "無塩ヨーロピアンバター 大さじ3、エクストラバージンオリーブオイル 大さじ1",
+    "濃厚な減塩牛骨ブロス 6カップ（1.5リットル）",
+    "辛口白ワイン（Sauvignon BlancまたはPinot Grigio）0.5カップ（120ml）",
+    "薄力粉 大さじ2（ベルベットのようなスープのとろみ用）",
+    "新鮮なにんにくのみじん切り 2片、新鮮なタイムの枝 4、ローリエ 2枚",
+    "Worcestershireソース 小さじ1、コーシャソルトと挽きたて黒こしょう",
+    "職人のフランスバゲット厚切り（1インチ）8枚、ガーリックバターで軽くトースト",
+    "すりおろしたGruyèreチーズ（またはGruyèreとComtéのミックス）2カップ（220g）"
+   ],
+   "steps": [
+    "厚底のダッチオーブンで中火にかけ、バターとオリーブオイルを溶かします。切った玉ねぎ全部と塩小さじ0.5を加え、均一に絡めます。",
+    "蓋をせずに45～50分調理し、数分ごとに混ぜ、必要に応じて火加減を調整します。玉ねぎは深くキャラメリゼし、黄金色でジャムのように甘くなるはずです。",
+    "にんにくのみじん切りと小麦粉大さじ2を混ぜ入れます。生の小麦粉の味を飛ばすため2分調理します。",
+    "辛口白ワインで鍋をデグレーズし、底に付いた美味しい焦げ目（フォン）をすべてこそげ取ります。",
+    "温かい牛骨ブロス、Worcestershireソース、新鮮なタイムの枝、ローリエを注ぎます。煮立たせ、部分的に蓋をして25分ゆっくり調理します。",
+    "ローリエとタイムの枝を取り除き、塩と砕いた黒こしょうで味を調えます。",
+    "オーブンのブロイラーを強火に熱します。熱いオニオンスープを、天板の上に置いたオーブン対応の陶器ボウルに注ぎます。",
+    "各ボウルの上にトーストしたバゲットを1～2枚浮かべ、パンとボウルの縁にすりおろしたGruyèreチーズをたっぷり覆います。",
+    "加熱素子から6インチ離して3～4分焼き、チーズが完全に溶けて激しく泡立ち、黄金色に水ぶくれができるまで焼きます。新鮮なタイムを添えて慎重にお出しください。"
+   ],
+   "faq": [
+    [
+     "フランス風オニオンスープで玉ねぎのキャラメリゼにそんなに時間がかかるのはなぜですか？",
+     "本当のキャラメリゼは、玉ねぎの天然の糖が甘いマルトールへゆっくり化学分解することです。強火で急ぐと外側の縁が焦げるだけです。あの深いマホガニーの甘さは決して得られません。"
+    ],
+    [
+     "焼きトッピングに最適なチーズは何ですか？",
+     "Gruyèreが本格的な選択です。ナッツのような風味と溶けやすさのためです。フランスのComté、Fontina、またはマイルドなスイスチーズと混ぜることもできます。"
+    ],
+    [
+     "ワインなしでアルコールフリーのフランス風オニオンスープを作れますか？",
+     "はい。白ワインを同量の濃厚な牛骨ブロスに替え、酸のバランスのためにりんご酢またはレモン汁を小さじ1加えてください。"
+    ],
+    [
+     "焼いたチーズの下で最も持ちこたえるパンは何ですか？",
+     "古くなった、またはよくトーストしたフランスバゲットを1インチの厚さに切ったものです。新鮮な柔らかいパンは熱いブロスの下でドロドロに崩れてしまいます。"
+    ],
+    [
+     "フランス風オニオンスープを前もって作れますか？",
+     "キャラメリゼした玉ねぎスープのベースは3日前まで作って冷蔵庫に保存できます。出す直前にクルトンとチーズを組み立てて焼くだけです。"
+    ],
+    [
+     "どの種類の玉ねぎを使うべきですか？",
+     "標準的な黄玉ねぎまたはスペイン玉ねぎが、硫黄と天然の糖の理想的なバランスを与えます。甘いVidalia玉ねぎは煮詰めると甘すぎることがあります。"
+    ]
+   ],
+   "notes": [
+    "骨と香味野菜を激しく沸騰させず弱火でゆっくり煮込み、澄んで濃厚なゼラチン質のブロスを作ります。",
+    "生麺は別に普通の沸騰したお湯で茹で、熱い味付けブロスに加える前にしっかり水を切ります。",
+    "組み立てる前に盛り付けボウルを熱湯で温め、熱々のスープが最後の一口まで熱いままになるようにします。"
+   ],
+   "mistakes": [
+    "麺をスープのブロスで直接調理すること。余分なデンプンがブロスを濁らせ重くします。",
+    "調理した麺を出すのを待ってブロスに入れたままにすること。麺が膨らんでふやけてしまいます。"
+   ],
+   "variations": [
+    "スパイシーな唐辛子の刺激：食卓でボウルの上に味付けしたにんにく唐辛子油またはrayuをかけます。",
+    "ベジタリアンブロス：焦がした玉ねぎ、しょうが、干ししいたけ、kombuを煮込んで濃厚なベジタリアンの代替品を作ります。"
+   ],
+   "storage": "こしたブロスと調理した麺は常に別々の容器に入れて冷蔵庫で3日まで保存します。ブロスを再び沸騰させ、新鮮に温めた麺に注ぎます。",
+   "tip": "玉ねぎを強火や砂糖で急がないでください。本当のフランスの風味は、玉ねぎの天然の糖が深いマホガニーの甘さに変わるまで、45分以上のゆっくり忍耐強いキャラメリゼからのみ生まれます。"
+  },
+  "de": {
+   "intro": "An einem kühlen Abend kommt nichts an eine authentische französische Zwiebelsuppe gratiniert (Soupe à l'Oignon) heran. Süße gelbe Zwiebeln karamellisieren fast eine Stunde langsam, bis sie schmelzend zart und mahagonisüß sind. Dann wird der Topf mit trockenem Weißwein abgelöscht und alles köchelt in einer kräuterinfundierten Rinderbrühe. In Keramikschalen gefüllt, mit gerösteten französischen Baguettescheiben gekrönt und unter nussigem Gruyère überbacken, bis er blasig und golden ist, ist dieses klassische Bistro-Rezept französische Wohlfühlküche vom Feinsten.",
+   "ing": [
+    "Gelbe Zwiebeln dünn von Pol zu Pol geschnitten 5 große (ca. 1.2 kg / 2.6 lbs)",
+    "Ungesalzene europäische Butter 3 EL, natives Olivenöl extra 1 EL",
+    "Reiche natriumarme Rinderknochenbrühe 6 Tassen (1.5 Liter)",
+    "Trockener Weißwein (Sauvignon Blanc oder Pinot Grigio) 0.5 Tasse (120ml)",
+    "Weizenmehl 2 EL (für samtige Suppenkonsistenz)",
+    "Frischer Knoblauch gehackt 2 Zehen, frische Thymianzweige 4, Lorbeerblätter 2",
+    "Worcestersauce 1 TL, koscheres Salz und frisch gemahlener schwarzer Pfeffer",
+    "Handwerkliches französisches Baguette dick geschnitten (1 Zoll) 8 Scheiben, leicht mit Knoblauchbutter geröstet",
+    "Geriebener Gruyère (oder Mischung aus Gruyère und Comté) 2 Tassen (220g)"
+   ],
+   "steps": [
+    "Butter mit Olivenöl in einem schweren Dutch Oven bei mittlerer Hitze schmelzen. Alle geschnittenen Zwiebeln und 0.5 TL Salz hinzufügen und gleichmäßig vermengen.",
+    "Ohne Deckel 45 bis 50 Minuten garen, alle paar Minuten umrühren und die Hitze bei Bedarf anpassen. Die Zwiebeln sollten tief karamellisiert, goldbraun und süß wie Marmelade werden.",
+    "Gehackten Knoblauch und 2 EL Mehl einrühren. 2 Minuten garen, um den rohen Mehlgeschmack zu vertreiben.",
+    "Topf mit trockenem Weißwein ablöschen und den gesamten würzigen gebräunten Fond vom Boden abkratzen.",
+    "Warme Rinderknochenbrühe, Worcestersauce, frische Thymianzweige und Lorbeerblätter eingießen. Zum Köcheln bringen, teilweise abdecken und 25 Minuten sanft garen.",
+    "Lorbeerblätter und Thymianzweige entfernen, dann die Brühe mit Salz und zerstoßenem schwarzem Pfeffer abschmecken.",
+    "Ofengrill auf hohe Hitze bringen. Heiße Zwiebelsuppe in ofenfeste Keramikschalen auf einem Backblech füllen.",
+    "1 oder 2 geröstete Baguettescheiben auf jede Schale legen, dann geriebenen Gruyère großzügig über Brot und Schalenränder drapieren.",
+    "6 Zoll vom Heizelement entfernt 3 bis 4 Minuten grillen, bis der Käse vollständig geschmolzen ist, heftig blubbert und goldbraun blasig ist. Vorsichtig mit frischem Thymian servieren."
+   ],
+   "faq": [
+    [
+     "Warum dauert das Karamellisieren der Zwiebeln für französische Zwiebelsuppe so lange?",
+     "Echte Karamellisierung ist der langsame chemische Abbau natürlicher Zwiebelzucker zu süßem Maltol. Sie mit hoher Hitze zu überstürzen, verbrennt nur die äußeren Ränder. Man bekommt nie diese tiefe Mahagonisüße."
+    ],
+    [
+     "Welche Käsesorte ist am besten für das überbackene Topping?",
+     "Gruyère ist die authentische Wahl, für seinen nussigen Geschmack und wie gut er schmilzt. Man kann ihn auch mit französischem Comté, Fontina oder mildem Schweizer Käse mischen."
+    ],
+    [
+     "Kann ich französische Zwiebelsuppe ohne Wein alkoholfrei machen?",
+     "Ja. Ersetzen Sie den Weißwein durch die gleiche Menge reicher Rinderknochenbrühe, plus 1 Teelöffel Apfelessig oder Zitronensaft für den Säureausgleich."
+    ],
+    [
+     "Welches Brot hält am besten unter dem überbackenen Käse?",
+     "Altbackenes oder gut geröstetes französisches Baguette, 1 Zoll dick geschnitten. Frisches weiches Brot zerfällt unter der heißen Brühe einfach zu Brei."
+    ],
+    [
+     "Kann ich französische Zwiebelsuppe im Voraus machen?",
+     "Die Basis aus karamellisierter Zwiebelsuppe kann bis zu 3 Tage im Voraus gemacht und im Kühlschrank aufbewahrt werden. Einfach Croûtons und Käse zusammensetzen und direkt vor dem Servieren überbacken."
+    ],
+    [
+     "Welche Art von Zwiebeln sollte ich verwenden?",
+     "Standard-Gelbzwiebeln oder spanische Zwiebeln geben das ideale Gleichgewicht aus Schwefel und natürlichen Zuckern. Süße Vidalia-Zwiebeln können beim Reduzieren übermäßig süßlich werden."
+    ]
+   ],
+   "notes": [
+    "Knochen und Aromaten langsam und sanft köcheln lassen, ohne stark zu kochen, um eine klare, intensiv gelatinöse Brühe zu erhalten.",
+    "Frische Nudeln separat in klarem kochendem Wasser kochen und gründlich abtropfen lassen, bevor sie in die heiße gewürzte Brühe kommen.",
+    "Servierschalen vor dem Zusammensetzen mit heißem Wasser erwärmen, damit die dampfend heiße Suppe bis zum letzten Löffel heiß bleibt."
+   ],
+   "mistakes": [
+    "Nudeln direkt in der Suppenbrühe zu garen; überschüssige Stärke macht die Brühe trüb und schwer.",
+    "Gegarte Nudeln in der Brühe auf das Servieren warten zu lassen, wodurch sie aufquellen und matschig werden."
+   ],
+   "variations": [
+    "Scharfer Chili-Kick: gewürztes Knoblauch-Chili-Öl oder Rayu am Tisch über die Schale träufeln.",
+    "Vegetarische Brühe: angebrannte Zwiebeln, Ingwer, getrocknete Shiitake-Pilze und Kombu köcheln lassen für eine reiche vegetarische Alternative."
+   ],
+   "storage": "Abgeseihte Brühe und gegarte Nudeln immer in separaten Behältern im Kühlschrank bis zu 3 Tage aufbewahren. Brühe wieder zum Kochen bringen und über frisch erwärmte Nudeln gießen.",
+   "tip": "Überstürzen Sie die Zwiebeln nicht mit hoher Hitze oder Zucker. Echter französischer Geschmack kommt nur von langsamer, geduldiger Karamellisierung über 45 Minuten, bis die natürlichen Zwiebelzucker zu tiefer Mahagonisüße werden."
+  },
+  "tr": {
+   "intro": "Serin bir akşamda, otantik Fransız soğan çorbası gratinée (Soupe à l'Oignon) ile hiçbir şey karşılaştırılamaz. Tatlı sarı soğanlar neredeyse bir saat yavaşça karamelize edilir, eriyen yumuşaklığa ve maun tatlılığına ulaşana kadar. Sonra tencere sek beyaz şarapla deglaze edilir ve her şey otlu et suyunda kısık ateşte pişer. Seramik kaselere kepçelenip, kızarmış Fransız baget dilimleriyle taçlandırılıp, fındıksı Gruyère peyniri kabarcıklanıp altın rengi olana kadar ızgaralanarak, bu klasik bistro tarifi Fransız konfor yemeğinin en iyi halidir.",
+   "ing": [
+    "Kutuplardan ince dilimlenmiş sarı soğan 5 büyük (yaklaşık 1.2 kg / 2.6 lbs)",
+    "Tuzsuz Avrupa tereyağı 3 yemek kaşığı, sızma zeytinyağı 1 yemek kaşığı",
+    "Zengin düşük sodyumlu sığır kemik suyu 6 su bardağı (1.5 litre)",
+    "Sek beyaz şarap (Sauvignon Blanc veya Pinot Grigio) 0.5 su bardağı (120ml)",
+    "Çok amaçlı un 2 yemek kaşığı (kadifemsi çorba gövdesi için)",
+    "Taze sarımsak kıyılmış 2 diş, taze kekik dalları 4, defne yaprağı 2",
+    "Worcestershire sosu 1 tatlı kaşığı, koşer tuzu ve taze çekilmiş karabiber",
+    "Zanaatkar Fransız bageti kalın dilimlenmiş (1 inç) 8 dilim, sarımsaklı tereyağı ile hafif kızartılmış",
+    "Rendelenmiş Gruyère peyniri (veya Gruyère ve Comté karışımı) 2 su bardağı (220g)"
+   ],
+   "steps": [
+    "Ağır tabanlı bir döküm tencerede orta ateşte tereyağını zeytinyağı ile eritin. Tüm dilimlenmiş soğanları ve 0.5 tatlı kaşığı tuzu ekleyip eşit kaplayacak şekilde karıştırın.",
+    "Kapağı açık olarak 45 ila 50 dakika pişirin, birkaç dakikada bir karıştırıp gerektiğinde ateşi ayarlayın. Soğanlar derinlemesine karamelize, altın kahverengi ve reçel gibi tatlı olmalıdır.",
+    "Kıyılmış sarımsağı ve 2 yemek kaşığı unu karıştırın. Çiğ un tadını gidermek için 2 dakika pişirin.",
+    "Tencereyi sek beyaz şarapla deglaze edin, dibe yapışmış tüm lezzetli kızarmış fond'u kazıyın.",
+    "Ilık sığır kemik suyunu, Worcestershire sosunu, taze kekik dallarını ve defne yapraklarını dökün. Kaynamaya getirin, kısmen kapatın ve 25 dakika nazikçe pişirin.",
+    "Defne yapraklarını ve kekik dallarını çıkarın, sonra et suyunu tuz ve kırılmış karabiberle damak tadına göre tatlandırın.",
+    "Fırın ızgarasını yüksek ateşe ısıtın. Sıcak soğan çorbasını bir fırın tepsisi üzerine konmuş fırına dayanıklı seramik kaselere kepçeleyin.",
+    "Her kasenin üzerine 1 veya 2 kızarmış baget dilimi yüzdürün, sonra rendelenmiş Gruyère peynirini ekmek ve kase kenarlarının üzerine cömertçe serin.",
+    "Isıtma elemanından 6 inç uzakta 3 ila 4 dakika ızgaralayın, peynir tamamen eriyip şiddetle kabarcıklanıp altın kahverengi kabarana kadar. Taze kekikle dikkatlice servis edin."
+   ],
+   "faq": [
+    [
+     "Fransız soğan çorbası için soğanları karamelize etmek neden bu kadar uzun sürüyor?",
+     "Gerçek karamelizasyon, doğal soğan şekerlerinin tatlı maltola yavaş kimyasal parçalanmasıdır. Yüksek ateşle acele etmek sadece dış kenarları yakar. O derin maun tatlılığını asla elde edemezsiniz."
+    ],
+    [
+     "Izgara üstü için en iyi peynir türü hangisidir?",
+     "Gruyère, fındıksı tadı ve iyi erimesi nedeniyle otantik seçimdir. Fransız Comté, Fontina veya hafif İsviçre peyniriyle de karıştırabilirsiniz."
+    ],
+    [
+     "Fransız soğan çorbasını şarapsız, alkolsüz yapabilir miyim?",
+     "Evet. Beyaz şarabı eşit miktarda zengin sığır kemik suyuyla değiştirin, asit dengesi için 1 tatlı kaşığı elma sirkesi veya limon suyu ekleyin."
+    ],
+    [
+     "Izgara peynirin altında hangi ekmek en iyi dayanır?",
+     "Bayat veya iyi kızartılmış Fransız bageti, 1 inç kalınlığında kesilmiş. Taze yumuşak ekmek sıcak et suyunun altında basitçe lapaya dönüşür."
+    ],
+    [
+     "Fransız soğan çorbasını önceden yapabilir miyim?",
+     "Karamelize soğan çorbası tabanı 3 güne kadar önceden yapılıp buzdolabında saklanabilir. Servis etmeden hemen önce krutonları ve peyniri birleştirip ızgaralayın."
+    ],
+    [
+     "Hangi tür soğan kullanmalıyım?",
+     "Standart sarı soğan veya İspanyol soğanı, kükürt ve doğal şekerlerin ideal dengesini verir. Tatlı Vidalia soğanları azaltıldığında aşırı tatlı olabilir."
+    ]
+   ],
+   "notes": [
+    "Berrak, yoğun jelatinli et suyu elde etmek için kemikleri ve aromatikleri sert kaynatmadan yavaş ve kısık ateşte pişirin.",
+    "Taze erişteleri ayrı olarak sade kaynar suda haşlayın ve sıcak baharatlı et suyuna eklemeden önce iyice süzün.",
+    "Birleştirmeden önce servis kaselerinizi sıcak suyla ısıtın, böylece kaynar çorba son kaşığa kadar sıcak kalır."
+   ],
+   "mistakes": [
+    "Erişteleri doğrudan çorba suyunda pişirmek; fazla nişasta et suyunu bulanık ve ağır yapar.",
+    "Pişmiş erişteleri servis edilmeyi beklerken et suyunda bırakmak; şişmelerine ve lapa olmalarına neden olur."
+   ],
+   "variations": [
+    "Baharatlı acı dokunuşu: masada kasenin üzerine baharatlı sarımsak-acı yağı veya rayu gezdirin.",
+    "Vejetaryen et suyu: zengin bir vejetaryen alternatif için yanmış soğan, zencefil, kuru shiitake mantarı ve kombu pişirin."
+   ],
+   "storage": "Süzülmüş et suyunu ve pişmiş erişteleri her zaman ayrı kaplarda buzdolabında 3 güne kadar saklayın. Et suyunu kaynamaya getirin ve taze ısıtılmış eriştelerin üzerine dökün.",
+   "tip": "Soğanları yüksek ateş veya şekerle acele ettirmeyin. Gerçek Fransız tadı yalnızca 45 dakikadan fazla yavaş, sabırlı karamelizasyondan gelir, doğal soğan şekerleri derin maun tatlılığına dönüşene kadar."
+  },
+  "bn": {
+   "intro": "ঠান্ডা সন্ধ্যায়, আসল ফ্রেঞ্চ অনিয়ন স্যুপ গ্রাটিনি (Soupe à l'Oignon)-এর তুলনা নেই। মিষ্টি হলুদ পেঁয়াজ প্রায় এক ঘণ্টা ধীরে ধীরে ক্যারামেলাইজ করা হয়, যতক্ষণ না সেগুলো গলে যাওয়ার মতো নরম এবং গাঢ় মেহগনি মিষ্টি হয়। তারপর পাত্রটি শুকনো সাদা ওয়াইন দিয়ে ডিগ্লেজ করা হয় এবং সবকিছু ভেষজ-মিশ্রিত গরুর মাংসের ঝোলে সেদ্ধ হয়। সিরামিক বাটিতে ঢেলে, উপরে টোস্ট করা ফ্রেঞ্চ ব্যাগেটের স্লাইস দিয়ে, এবং বাদামের স্বাদের Gruyère পনিরের স্তরের নিচে ফোস্কা পড়ে সোনালি হওয়া পর্যন্ত গ্রিল করে, এই ক্লাসিক বিস্ট্রো রেসিপি ফ্রেঞ্চ কমফোর্ট ফুডের সেরা রূপ।",
+   "ing": [
+    "হলুদ পেঁয়াজ মেরু-থেকে-মেরু পাতলা কাটা 5টি বড় (প্রায় 1.2 kg / 2.6 lbs)",
+    "লবণছাড়া ইউরোপীয় মাখন 3 টেবিল চামচ, এক্সট্রা ভার্জিন অলিভ অয়েল 1 টেবিল চামচ",
+    "সমৃদ্ধ কম-সোডিয়াম গরুর হাড়ের ঝোল 6 কাপ (1.5 লিটার)",
+    "শুকনো সাদা ওয়াইন (Sauvignon Blanc বা Pinot Grigio) 0.5 কাপ (120ml)",
+    "ময়দা 2 টেবিল চামচ (মখমলি স্যুপ বডির জন্য)",
+    "তাজা রসুন কুচি 2 কোয়া, তাজা থাইমের ডাল 4, তেজপাতা 2",
+    "Worcestershire সস 1 চা চামচ, কোশার লবণ এবং তাজা গুঁড়া কালো গোলমরিচ",
+    "কারিগর ফ্রেঞ্চ ব্যাগেট মোটা কাটা (1-ইঞ্চি) 8 স্লাইস, রসুন মাখন দিয়ে হালকা টোস্ট করা",
+    "কুচি করা Gruyère পনির (বা Gruyère ও Comté-এর মিশ্রণ) 2 কাপ (220g)"
+   ],
+   "steps": [
+    "ভারী তলার ডাচ ওভেনে মাঝারি আঁচে মাখন অলিভ অয়েলের সাথে গলান। সব কাটা পেঁয়াজ এবং 0.5 চা চামচ লবণ দিয়ে সমানভাবে মাখান।",
+    "ঢাকনা ছাড়া 45 থেকে 50 মিনিট রান্না করুন, প্রতি কয়েক মিনিটে নাড়িয়ে এবং প্রয়োজনমতো আঁচ সামঞ্জস্য করে। পেঁয়াজ গভীরভাবে ক্যারামেলাইজ, সোনালি-বাদামি এবং জ্যামের মতো মিষ্টি হওয়া উচিত।",
+    "কুচি রসুন এবং 2 টেবিল চামচ ময়দা মেশান। কাঁচা ময়দার স্বাদ দূর করতে 2 মিনিট রান্না করুন।",
+    "পাত্রটি শুকনো সাদা ওয়াইন দিয়ে ডিগ্লেজ করুন, তলায় আটকে থাকা সব সুস্বাদু বাদামি ফন্ড খুঁচিয়ে তুলুন।",
+    "উষ্ণ গরুর হাড়ের ঝোল, Worcestershire সস, তাজা থাইমের ডাল এবং তেজপাতা ঢালুন। সেদ্ধ হতে দিন, আংশিক ঢেকে 25 মিনিট ধীরে রান্না করুন।",
+    "তেজপাতা এবং থাইমের ডাল ফেলে দিন, তারপর ঝোলে স্বাদমতো লবণ এবং গুঁড়া কালো গোলমরিচ দিন।",
+    "ওভেন ব্রয়লার উচ্চ আঁচে গরম করুন। গরম পেঁয়াজ স্যুপ বেকিং শিটে রাখা ওভেন-নিরাপদ সিরামিক বাটিতে ঢালুন।",
+    "প্রতিটি বাটির উপরে 1 বা 2টি টোস্ট করা ব্যাগেট স্লাইস ভাসান, তারপর রুটি এবং বাটির কিনারায় উদারভাবে কুচি করা Gruyère পনির বিছান।",
+    "হিটিং এলিমেন্ট থেকে 6 ইঞ্চি দূরে 3 থেকে 4 মিনিট ব্রয়ল করুন, যতক্ষণ না পনির সম্পূর্ণ গলে, প্রচণ্ড বুদবুদ ওঠে এবং সোনালি-বাদামি ফোস্কা পড়ে। তাজা থাইম দিয়ে সাবধানে পরিবেশন করুন।"
+   ],
+   "faq": [
+    [
+     "ফ্রেঞ্চ অনিয়ন স্যুপের জন্য পেঁয়াজ ক্যারামেলাইজ করতে এত সময় লাগে কেন?",
+     "আসল ক্যারামেলাইজেশন হল প্রাকৃতিক পেঁয়াজের শর্করার মিষ্টি মাল্টোলে ধীর রাসায়নিক ভাঙন। উচ্চ আঁচে তাড়াহুড়া করলে শুধু বাইরের কিনারা পুড়ে যায়। সেই গভীর মেহগনি মিষ্টতা কখনই পাওয়া যায় না।"
+    ],
+    [
+     "ব্রয়ল করা টপিংয়ের জন্য কোন পনির সবচেয়ে ভালো?",
+     "Gruyère আসল পছন্দ, এর বাদামের স্বাদ এবং ভালোভাবে গলার কারণে। আপনি এটিকে ফ্রেঞ্চ Comté, Fontina বা হালকা সুইস পনিরের সাথেও মেশাতে পারেন।"
+    ],
+    [
+     "আমি কি ওয়াইন ছাড়া ফ্রেঞ্চ অনিয়ন স্যুপ অ্যালকোহল-মুক্ত বানাতে পারি?",
+     "হ্যাঁ। সাদা ওয়াইনের বদলে সমপরিমাণ সমৃদ্ধ গরুর হাড়ের ঝোল নিন, সাথে অ্যাসিড ভারসাম্যের জন্য 1 চা চামচ আপেল সিডার ভিনেগার বা লেবুর রস দিন।"
+    ],
+    [
+     "ব্রয়ল করা পনিরের নিচে কোন রুটি সবচেয়ে ভালো টেকে?",
+     "বাসি বা ভালোভাবে টোস্ট করা ফ্রেঞ্চ ব্যাগেট, 1-ইঞ্চি মোটা কাটা। তাজা নরম রুটি গরম ঝোলের নিচে শুধু গাদে পরিণত হয়।"
+    ],
+    [
+     "আমি কি ফ্রেঞ্চ অনিয়ন স্যুপ আগে থেকে বানাতে পারি?",
+     "ক্যারামেলাইজ পেঁয়াজ স্যুপের ভিত্তি 3 দিন পর্যন্ত আগে বানিয়ে ফ্রিজে রাখা যায়। শুধু পরিবেশনের ঠিক আগে ক্রুটন এবং পনির লাগিয়ে ব্রয়ল করুন।"
+    ],
+    [
+     "আমার কোন ধরনের পেঁয়াজ ব্যবহার করা উচিত?",
+     "মানক হলুদ পেঁয়াজ বা স্প্যানিশ পেঁয়াজ সালফার এবং প্রাকৃতিক শর্করার আদর্শ ভারসাম্য দেয়। মিষ্টি Vidalia পেঁয়াজ কমে গেলে বেশি মিষ্টি হয়ে যেতে পারে।"
+    ]
+   ],
+   "notes": [
+    "হাড় এবং সুগন্ধি উপকরণ জোরে না ফুটিয়ে ধীরে সেদ্ধ করুন যাতে পরিষ্কার, ঘন জেলাটিনযুক্ত ঝোল পাওয়া যায়।",
+    "তাজা নুডলস আলাদাভাবে সাধারণ ফুটন্ত পানিতে সেদ্ধ করুন এবং গরম মশলাদার ঝোলে দেওয়ার আগে ভালো করে ছেঁকে নিন।",
+    "একত্র করার আগে পরিবেশনের বাটিগুলো গরম পানি দিয়ে গরম করুন যাতে ফুটন্ত স্যুপ শেষ চামচ পর্যন্ত গরম থাকে।"
+   ],
+   "mistakes": [
+    "নুডলস সরাসরি স্যুপের ঝোলে রান্না করা; অতিরিক্ত স্টার্চ ঝোলকে ঘোলা এবং ভারী করে দেয়।",
+    "রান্না করা নুডলস পরিবেশনের অপেক্ষায় ঝোলে রেখে দেওয়া, যাতে সেগুলো ফুলে ভিজে যায়।"
+   ],
+   "variations": [
+    "মশলাদার মরিচের ঝাঁঝ: টেবিলে বাটির উপরে মশলাদার রসুন-মরিচ তেল বা rayu ছিটিয়ে দিন।",
+    "নিরামিষ ঝোল: সমৃদ্ধ নিরামিষ বিকল্পের জন্য পোড়া পেঁয়াজ, আদা, শুকনো shiitake মাশরুম এবং kombu সেদ্ধ করুন।"
+   ],
+   "storage": "সবসময় ছাঁকা ঝোল এবং রান্না করা নুডলস আলাদা পাত্রে ফ্রিজে 3 দিন পর্যন্ত রাখুন। ঝোল জোরে ফুটিয়ে তাজা গরম নুডলসের উপর ঢালুন।",
+   "tip": "পেঁয়াজকে উচ্চ আঁচ বা চিনি দিয়ে তাড়াহুড়া করবেন না। আসল ফ্রেঞ্চ স্বাদ শুধু 45 মিনিটের বেশি ধীর, ধৈর্যশীল ক্যারামেলাইজেশন থেকে আসে, যতক্ষণ না প্রাকৃতিক পেঁয়াজের শর্করা গভীর মেহগনি মিষ্টতায় পরিণত হয়।"
+  }
+ },
+ "lang_new": {
+  "es": [
+   "Sopa de cebolla francesa clásica (Gratinée)",
+   "Cebollas amarillas dulces profundamente caramelizadas cocidas a fuego lento en rico caldo de res, coronadas con baguette crujiente tostada y una burbujeante manta gratinada de queso Gruyère y Comté fundido.",
+   "Sopa de cebolla francesa clásica gratinada con queso Gruyère fundido burbujeante y picatostes de baguette tostada"
+  ],
+  "fr": [
+   "Soupe à l'oignon française classique (Gratinée)",
+   "Oignons jaunes doux profondément caramélisés mijotés dans un riche bouillon de bœuf, couronnés d'une baguette croustillante grillée et d'une couverture bouillonnante et gratinée de Gruyère et de Comté fondus.",
+   "Soupe à l'oignon française classique gratinée avec du Gruyère fondu bouillonnant et des croûtons de baguette grillée"
+  ],
+  "ar": [
+   "حساء البصل الفرنسي الكلاسيكي (غراتينيه)",
+   "بصل أصفر حلو مكرمل بعمق مطهو ببطء في مرق لحم بقري غني، متوج بباغيت مقرمش محمص وغطاء مشوي فقاعي من جبن Gruyère وComté الذائب.",
+   "حساء البصل الفرنسي الكلاسيكي غراتينيه مع جبن Gruyère الذائب الفقاعي وخبز باغيت محمص"
+  ],
+  "pt": [
+   "Sopa de cebola francesa clássica (Gratinée)",
+   "Cebolas amarelas doces profundamente caramelizadas cozidas lentamente em rico caldo de carne, coroadas com baguete crocante tostada e uma borbulhante manta gratinada de queijo Gruyère e Comté derretido.",
+   "Sopa de cebola francesa clássica gratinada com queijo Gruyère derretido borbulhante e croutons de baguete tostada"
+  ],
+  "rus": [
+   "Классический французский луковый суп (гратине)",
+   "Глубоко карамелизованный сладкий жёлтый лук, томлёный в насыщенном говяжьем бульоне, увенчанный поджаренным хрустящим багетом и бурлящим запечённым покрывалом из расплавленных сыров Грюйер и Конте.",
+   "Классический французский луковый суп гратине с бурлящим расплавленным сыром Грюйер и гренками из поджаренного багета"
+  ],
+  "zh": [
+   "经典法式洋葱汤（焗烤）",
+   "深度焦糖化的甜黄洋葱在浓郁牛肉汤中慢炖，顶部放烤脆的法棍和冒泡的焗烤融化 Gruyère 与 Comté 奶酪毯。",
+   "经典法式洋葱汤焗烤，配冒泡的融化 Gruyère 奶酪和烤法棍面包丁"
+  ],
+  "ja": [
+   "クラシックフランス風オニオンスープ（グラタン）",
+   "深くキャラメリゼした甘い黄玉ねぎを濃厚な牛肉ブロスでゆっくり煮込み、トーストしたカリカリのバゲットと、溶けたGruyèreとComtéチーズの泡立つ焼き目で覆ったもの。",
+   "泡立つ溶けたGruyèreチーズとトーストしたバゲットのクルトンをのせたクラシックフランス風オニオンスープグラタン"
+  ],
+  "de": [
+   "Klassische französische Zwiebelsuppe (Gratinée)",
+   "Tief karamellisierte süße gelbe Zwiebeln, langsam in reicher Rinderbrühe geköchelt, gekrönt mit geröstetem knusprigem Baguette und einer blubbernden, überbackenen Decke aus geschmolzenem Gruyère und Comté.",
+   "Klassische französische Zwiebelsuppe gratiniert mit blubberndem geschmolzenem Gruyère und gerösteten Baguette-Croûtons"
+  ],
+  "tr": [
+   "Klasik Fransız Soğan Çorbası (Gratinée)",
+   "Zengin et suyunda yavaşça pişirilmiş derinlemesine karamelize tatlı sarı soğanlar, kızarmış çıtır baget ve erimiş Gruyère ve Comté peynirinden kabarcıklı ızgara örtüsüyle taçlandırılmış.",
+   "Kabarcıklı erimiş Gruyère peyniri ve kızarmış baget krutonlarıyla klasik Fransız soğan çorbası gratinée"
+  ],
+  "bn": [
+   "ক্লাসিক ফ্রেঞ্চ অনিয়ন স্যুপ (গ্রাটিনি)",
+   "গভীরভাবে ক্যারামেলাইজ করা মিষ্টি হলুদ পেঁয়াজ সমৃদ্ধ গরুর ঝোলে ধীরে সেদ্ধ, উপরে টোস্ট করা খাস্তা ব্যাগেট এবং গলানো Gruyère ও Comté পনিরের বুদবুদ ওঠা ব্রয়ল করা স্তর।",
+   "বুদবুদ ওঠা গলানো Gruyère পনির এবং টোস্ট করা ব্যাগেট ক্রুটনসহ ক্লাসিক ফ্রেঞ্চ অনিয়ন স্যুপ গ্রাটিনি"
+  ]
+ },
+ "lang_data": {
+  "hi": {
+   "name": "क्लासिक फ्रेंच अनियन सूप (ग्राटिनी)",
+   "catLabel": "वर्ल्ड फूड",
+   "diff": "मध्यम",
+   "servings": "4 लोगों के लिए",
+   "desc": "गहरे कैरामेलाइज़ मीठे पीले प्याज़ भरपूर बीफ़ शोरबे में धीरे-धीरे उबले, ऊपर टोस्ट की कुरकुरी बैगेट और पिघले Gruyère व Comté चीज़ की बुलबुलेदार ग्रिल की परत।",
+   "intro": "ठंडी शाम को असली फ्रेंच अनियन सूप ग्राटिनी (Soupe à l'Oignon) का कोई मुकाबला नहीं। मीठे पीले प्याज़ को लगभग एक घंटे तक धीरे-धीरे कैरामेलाइज़ किया जाता है, जब तक वे पिघलने जैसे मुलायम और गहरे महोगनी रंग की मिठास वाले न हो जाएँ। फिर बर्तन को सूखी सफ़ेद वाइन से डीग्लेज़ किया जाता है और सब कुछ जड़ी-बूटियों वाले बीफ़ शोरबे में उबलता है। सिरेमिक कटोरों में डालकर, ऊपर से टोस्ट किए फ्रेंच बैगेट के स्लाइस रखकर, और अखरोट जैसे स्वाद वाले Gruyère चीज़ की परत के नीचे तब तक ग्रिल करके जब तक वह सुनहरा और फफोलेदार न हो जाए, यह क्लासिक बिस्ट्रो रेसिपी फ्रेंच कम्फर्ट फ़ूड का बेहतरीन रूप है।",
+   "ing": [
+    "पीले प्याज़ ध्रुव-से-ध्रुव पतले कटे हुए 5 बड़े (लगभग 1.2 kg / 2.6 lbs)",
+    "बिना नमक यूरोपीय मक्खन 3 tbsp, एक्स्ट्रा वर्जिन ऑलिव ऑयल 1 tbsp",
+    "भरपूर कम-नमक बीफ़ बोन ब्रॉथ 6 कप (1.5 लीटर)",
+    "सूखी सफ़ेद वाइन (Sauvignon Blanc या Pinot Grigio) 0.5 कप (120ml)",
+    "मैदा 2 tbsp (मखमली सूप बॉडी के लिए)",
+    "ताज़ा लहसुन बारीक कटा 2 कलियाँ, ताज़ा थाइम की टहनियाँ 4, तेजपत्ते 2",
+    "Worcestershire सॉस 1 tsp, कोशर नमक और ताज़ा पिसी काली मिर्च",
+    "कारीगर फ्रेंच बैगेट मोटा कटा (1-इंच) 8 स्लाइस, लहसुन मक्खन के साथ हल्का टोस्ट किया",
+    "कद्दूकस किया Gruyère चीज़ (या Gruyère और Comté का मिश्रण) 2 कप (220g)"
+   ],
+   "steps": [
+    "भारी तले वाले डच ओवन में मध्यम आँच पर मक्खन को ऑलिव ऑयल के साथ पिघलाएँ। सारे कटे प्याज़ और 0.5 tsp नमक डालकर समान रूप से लपेटें।",
+    "बिना ढके 45 से 50 मिनट तक पकाएँ, हर कुछ मिनट में चलाते हुए और ज़रूरत अनुसार आँच समायोजित करते हुए। प्याज़ गहरे कैरामेलाइज़, सुनहरे-भूरे और जैम जैसी मीठी हो जानी चाहिए।",
+    "बारीक कटा लहसुन और 2 tbsp मैदा मिलाएँ। कच्चे मैदे का स्वाद जाने के लिए 2 मिनट पकाएँ।",
+    "बर्तन को सूखी सफ़ेद वाइन से डीग्लेज़ करें, तले में चिपके सारे स्वादिष्ट भूरे फ़ॉन्ड को खुरचकर निकालें।",
+    "गरम बीफ़ बोन ब्रॉथ, Worcestershire सॉस, ताज़ा थाइम की टहनियाँ और तेजपत्ते डालें। उबाल लाएँ, आंशिक रूप से ढकें और धीरे-धीरे 25 मिनट पकाएँ।",
+    "तेजपत्ते और थाइम की टहनियाँ निकाल दें, फिर शोरबे में स्वादानुसार नमक और पिसी काली मिर्च डालें।",
+    "ओवन ब्रॉयलर को तेज़ आँच पर गरम करें। गरम प्याज़ सूप को बेकिंग शीट पर रखे ओवन-सुरक्षित सिरेमिक कटोरों में डालें।",
+    "हर कटोरे के ऊपर 1 या 2 टोस्ट किए बैगेट स्लाइस तैराएँ, फिर ब्रेड और कटोरे के किनारों पर उदारता से कद्दूकस किया Gruyère चीज़ बिछाएँ।",
+    "हीटिंग एलिमेंट से 6 इंच दूर 3 से 4 मिनट ब्रॉयल करें, जब तक चीज़ पूरी तरह पिघल न जाए, तेज़ी से बुलबुले न उठें और सुनहरा-भूरा फफोला न पड़े। ताज़ा थाइम के साथ सावधानी से परोसें।"
+   ],
+   "tip": "प्याज़ को तेज़ आँच या चीनी से जल्दी न करें। असली फ्रेंच स्वाद सिर्फ़ 45 मिनट से ज़्यादा धीमे, धैर्यपूर्ण कैरामेलाइज़ेशन से आता है, जब तक प्राकृतिक प्याज़ शर्करा गहरी महोगनी मिठास में न बदल जाए।",
+   "alt": "बुलबुलेदार पिघले Gruyere चीज़ और टोस्ट किए बैगेट क्रूटॉन के साथ क्लासिक फ्रेंच अनियन सूप ग्राटिनी"
+  },
+  "ru": {
+   "name": "Classic French Onion Soup (Gratinée)",
+   "catLabel": "World Food",
+   "diff": "Darmiyana",
+   "servings": "4 log",
+   "desc": "Gehray caramelized meethay peelay pyaaz bharpoor beef shorbay mein dheere dheere ublay, oopar toast ki kurkuri baguette aur pighlay Gruyère o Comté cheese ki bulbulay daar grill ki parat.",
+   "intro": "Thandi shaam ko asli French onion soup gratinée (Soupe à l'Oignon) ka koi muqabla nahi. Meethay peelay pyaaz ko taqreeban ek ghantay tak dheere dheere caramelize kiya jata hai, jab tak woh pighalne jaise mulayam aur gehray mahogany rang ki mithaas walay na ho jayein. Phir bartan ko sookhi safed wine se deglaze kiya jata hai aur sab kuch jarri bootiyon walay beef shorbay mein ubalta hai. Ceramic katoron mein daal kar, oopar se toast kiye French baguette ke slices rakh kar, aur akhrot jaise zaiqay walay Gruyère cheese ki parat ke neechay tab tak grill karke jab tak woh sunahra aur phaphola daar na ho jaye, ye classic bistro recipe French comfort food ki behtareen surat hai.",
+   "ing": [
+    "Peelay pyaaz pole-to-pole patlay katay hue 5 baray (taqreeban 1.2 kg / 2.6 lbs)",
+    "Bina namak European makkhan 3 tbsp, extra virgin olive oil 1 tbsp",
+    "Bharpoor kam-namak beef bone broth 6 cup (1.5 liter)",
+    "Sookhi safed wine (Sauvignon Blanc ya Pinot Grigio) 0.5 cup (120ml)",
+    "Maida 2 tbsp (makhmali soup body ke liye)",
+    "Taza lehsun bareek kata 2 kaliyan, taza thyme ki tehniyan 4, tezpattay 2",
+    "Worcestershire sauce 1 tsp, kosher namak aur taza pisi kaali mirch",
+    "Karigar French baguette mota kata (1-inch) 8 slices, lehsun makkhan ke saath halka toast kiya",
+    "Kaddukas kiya Gruyère cheese (ya Gruyère aur Comté ka mixture) 2 cup (220g)"
+   ],
+   "steps": [
+    "Bhaari talay walay Dutch oven mein darmiyani aanch par makkhan ko olive oil ke saath pighlayein. Saaray katay pyaaz aur 0.5 tsp namak daal kar barabar lapetein.",
+    "Bina dhakay 45 se 50 minute tak pakayein, har kuch minute mein chalatay hue aur zaroorat ke mutabiq aanch adjust kartay hue. Pyaaz gehray caramelized, sunahre-bhooray aur jam jaisi meethi ho jani chahiye.",
+    "Bareek kata lehsun aur 2 tbsp maida milayein. Kachay maiday ka zaiqa janay ke liye 2 minute pakayein.",
+    "Bartan ko sookhi safed wine se deglaze karein, talay mein chipkay saaray mazaydaar bhooray fond ko khurach kar nikalein.",
+    "Garam beef bone broth, Worcestershire sauce, taza thyme ki tehniyan aur tezpattay daalein. Ubaal layein, juzvi taur par dhakein aur dheere dheere 25 minute pakayein.",
+    "Tezpattay aur thyme ki tehniyan nikaal dein, phir shorbay mein hasb-e-zaiqa namak aur pisi kaali mirch daalein.",
+    "Oven broiler ko tez aanch par garam karein. Garam pyaaz soup ko baking sheet par rakhay oven-safe ceramic katoron mein daalein.",
+    "Har katoray ke oopar 1 ya 2 toast kiye baguette slices tairayein, phir bread aur katoray ke kinaron par farakh dili se kaddukas kiya Gruyère cheese bichayein.",
+    "Heating element se 6 inch door 3 se 4 minute broil karein, jab tak cheese poori tarah pighal na jaye, tezi se bulbulay na uthen aur sunahra-bhoora phaphola na paray. Taza thyme ke saath ehtiyaat se parosein."
+   ],
+   "tip": "Pyaaz ko tez aanch ya cheeni se jaldi na karein. Asli French zaiqa sirf 45 minute se zyada dheemay, sabar walay caramelization se aata hai, jab tak qudrati pyaaz ki shakkar gehri mahogany mithaas mein na badal jaye.",
+   "alt": "Bulbulay daar pighlay Gruyere cheese aur toast kiye baguette croutons ke saath Classic French onion soup gratinée"
+  }
+ }
+}

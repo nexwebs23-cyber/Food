@@ -1,0 +1,77 @@
+{
+ "id": "zafrani-mutton-korma",
+ "name": "Shahi Zafrani Mutton Korma",
+ "desc": "Tender bone-in mutton pieces cooked in a rich, velvety browned-onion and yoghurt gravy infused with aromatic saffron threads, mace, and kewra water.",
+ "alt": "Shahi Zafrani Mutton Korma in golden aromatic gravy with ZaikaWorlds logo",
+ "cat": "desi",
+ "catLabel_en": "Desi Dishes",
+ "servings": "5 people",
+ "diff_en": "Medium",
+ "time": 70,
+ "extra_en": {
+  "faq": [
+   [
+    "What is the secret to making the best Shahi Zafrani Mutton Korma?",
+    "Honestly, it's patience. Follow the technique and don't rush the resting times, use fresh ingredients, and keep everything balanced the way the method lays out."
+   ],
+   [
+    "Can I prepare Shahi Zafrani Mutton Korma in advance or freeze leftovers?",
+    "Yes. Leftovers keep in an airtight container in the fridge for up to 3 to 4 days. Reheat gently on low heat or in the oven so the texture stays right."
+   ],
+   [
+    "Can I make a vegetarian or lighter version of Shahi Zafrani Mutton Korma?",
+    "Yes, you can swap the meat for firm tofu, mushrooms, paneer or mixed vegetables. Just adjust the cooking times so nothing overcooks."
+   ],
+   [
+    "What is the most common mistake to avoid when cooking Shahi Zafrani Mutton Korma?",
+    "Rushing. Either the heat is too high or the resting step gets skipped. Cook at the recommended temperature and let the flavours settle properly."
+   ],
+   [
+    "What dishes or sides pair best with Shahi Zafrani Mutton Korma?",
+    "It goes beautifully with traditional regional sides, steamed rice, flatbreads or a fresh salad. Anything that cuts through the richness a little."
+   ],
+   [
+    "How should I reheat Shahi Zafrani Mutton Korma so it does not dry out?",
+    "Reheat it gently over medium-low heat with a small splash of water or broth, covered with a lid so the steam brings the moisture back."
+   ]
+  ],
+  "desc": "Tender bone-in mutton pieces cooked in a rich, velvety browned-onion and yoghurt gravy infused with aromatic saffron threads, mace, and kewra water.",
+  "intro": "Shahi Zafrani Korma is the kind of dish that used to come out of royal Mughlai kitchens. There's no tomato in it. The gravy gets its body from caramelised onions, whisked yoghurt and freshly ground whole spices, and it ends up glossy with that grainy danedar texture people chase.",
+  "ing": [
+   "Bone-in mutton (shoulder cuts) 800 g",
+   "Onions 3 large, thinly sliced and fried golden brown (birista)",
+   "Plain yoghurt 1 cup, whisked smoothly",
+   "Ghee 1/2 cup",
+   "Ginger-garlic paste 2 tbsp, Kashmiri red chilli powder 1 1/2 tbsp, coriander powder 2 tbsp",
+   "Whole spices: 2 black cardamoms, 5 green cardamoms, 1 cinnamon stick, 6 cloves",
+   "Saffron threads 1/4 tsp bloomed in 2 tbsp warm milk, kewra water 1 tsp",
+   "Mace and nutmeg powder 1/4 tsp, salt to taste"
+  ],
+  "steps": [
+   "Heat the ghee in a heavy-bottomed pot and fry the whole spices (cardamoms, cinnamon, cloves) for 30 seconds, just until they smell aromatic.",
+   "Add the mutton pieces and ginger-garlic paste. Sear it all on high heat (the bhunai) for 6-8 minutes until the meat changes colour.",
+   "Drop the heat, add the coriander powder, red chilli powder and salt. Stir it well.",
+   "Whisk the yoghurt until smooth and stir it into the pot. Cook it until the ghee separates from the masala.",
+   "Pour in 2 cups of hot water, cover tightly and simmer on low heat for 45-50 minutes, until the meat is tender.",
+   "Crush the golden fried onions with your fingers and stir them into the gravy. It thickens almost instantly and picks up that signature danedar texture.",
+   "Stir in the saffron milk, mace-nutmeg powder and kewra water.",
+   "Cover and let it simmer on low dum for 5 minutes. Serve with hot sheermaal or rogheni naan."
+  ],
+  "tip": "Don't blend the fried onions in a mixer with water. Crush them coarsely with your fingers or a rolling pin, that's how you get the proper grainy korma gravy.",
+  "alt": "Shahi Zafrani Mutton Korma in golden aromatic gravy with ZaikaWorlds logo",
+  "notes": [
+   "Brown onions slowly until evenly hazelnut golden; unevenly charred onions turn curry gravy bitter.",
+   "Bhunai (sautéing the masala until oil separates) is the non-negotiable step that develops true depth and mellows raw spice pungency.",
+   "Use bone-in meat pieces for gravies as marrow and gelatin yield rich, silky body that boneless meat lacks."
+  ],
+  "mistakes": [
+   "Adding cold tap water to simmering curry; always use warm or boiling water to keep cooking temperature steady.",
+   "Over-stirring tender braised meat towards the end, which shreds cooked pieces into the sauce."
+  ],
+  "variations": [
+   "Extra velvety: whisk 2 tbsp heavy cream or cashew paste into the gravy during the final 5 minutes of simmering.",
+   "Adjust spice: slit whole green chillies for fragrant aroma without raising sharp fiery heat."
+  ],
+  "storage": "Curries taste even better the next day as spices infuse into the gravy. Refrigerate airtight for up to 4 days. Reheat slowly in a covered pot over medium-low heat with a splash of hot water."
+ }
+}

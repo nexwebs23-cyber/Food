@@ -1,0 +1,73 @@
+{
+ "id": "spanish-roscon-de-reyes",
+ "name": "Spanish Roscón de Reyes",
+ "desc": "Soft, fragrant Spanish Three Kings Day brioche ring scented with orange blossom water, citrus zest, candied fruit, and pearl sugar.",
+ "alt": "Golden Spanish Roscon de Reyes ring bread topped with candied orange slices, cherries, pearl sugar, and almonds",
+ "cat": "desserts",
+ "catLabel_en": "Desserts",
+ "servings": "10",
+ "diff_en": "Hard",
+ "time": 160,
+ "extra_en": {
+  "desc": "Soft, fragrant Spanish Three Kings Day brioche ring scented with orange blossom water, citrus zest, candied fruit, and pearl sugar.",
+  "intro": "Roscón de Reyes is Spain's beloved holiday sweet bread, enjoyed from New Year's through Epiphany morning alongside thick cups of hot chocolate. Unlike heavy fruitcake, a proper Roscón is pillowy, airy, and delicately perfumed with fresh orange and lemon zest plus a spoonful of orange blossom water. Giving the dough time to rise slowly is what makes the crumb feather-light.",
+  "ing": [
+   "450g bread flour (strong white flour)",
+   "100g granulated sugar",
+   "7g (2.25 tsp) instant dry yeast",
+   "1/2 tsp fine sea salt",
+   "180ml warm whole milk",
+   "2 large eggs, at room temperature (plus 1 beaten egg for egg wash)",
+   "75g unsalted butter, softened",
+   "1.5 tbsp orange blossom water (agua de azahar)",
+   "1 tbsp finely grated orange zest and 1 tsp lemon zest",
+   "Topping: candied orange slices, candied cherries, 3 tbsp sliced almonds, 3 tbsp pearl sugar"
+  ],
+  "steps": [
+   "In a large bowl or stand mixer, combine the bread flour, sugar, instant yeast, salt, orange zest, and lemon zest.",
+   "Add the warm milk, 2 eggs, and orange blossom water. Knead on medium-low speed (or by hand) for 6 minutes until a cohesive dough forms.",
+   "Add the softened butter two tablespoons at a time, kneading for another 8 to 10 minutes until the dough is smooth, elastic, and pulls cleanly away from the sides of the bowl. Cover and let rise in a warm spot for 1.5 to 2 hours until doubled.",
+   "Punch the dough down gently and shape into a smooth ball. Poke a hole right through the center with your fingers and stretch gently into a wide ring (make the center hole larger than you think, about 12cm wide, as it shrinks while baking). Place on a parchment-lined baking sheet, cover, and rise for 45 to 60 minutes until puffy.",
+   "Preheat the oven to 180C (160C fan). Brush the ring gently with beaten egg wash, arrange the candied fruit, sliced almonds, and pearl sugar on top, and bake for 22 to 26 minutes until deeply golden brown. Cool on a wire rack."
+  ],
+  "tip": "Place a small oven-safe ramekin (greased) inside the center hole while the ring rises and bakes so the hole does not close up into a solid loaf.",
+  "alt": "Golden Spanish Roscon de Reyes ring bread topped with candied orange slices, cherries, pearl sugar, and almonds",
+  "faq": [
+   [
+    "What can I use if I cannot find orange blossom water?",
+    "Use an extra tablespoon of fresh orange zest plus 1 teaspoon of pure vanilla extract."
+   ],
+   [
+    "Why is my Roscón dough sticky?",
+    "Enriched doughs with butter, eggs, and sugar start out sticky; keep kneading for 8 to 10 minutes and the gluten will develop until it pulls away cleanly."
+   ],
+   [
+    "Can I let the dough rise overnight?",
+    "Yes! After kneading, let it rise in the fridge overnight, then shape the ring in the morning and let it rise for 1.5 hours before baking."
+   ],
+   [
+    "What is traditionally served with Roscón de Reyes?",
+    "Thick Spanish hot chocolate for dipping is the classic pairing on New Year's and January 6th morning."
+   ],
+   [
+    "Why did the top brown too fast?",
+    "Enriched sweet breads brown quickly—if it gets dark after 15 minutes, tent loosely with foil for the remaining baking time."
+   ]
+  ],
+  "notes": [
+   "Orange blossom water is the signature flavor of an authentic Roscón—a little goes a long way, so measure carefully.",
+   "For an extra treat, slice the cooled ring horizontally and pipe fresh whipped cream inside."
+  ],
+  "mistakes": [
+   "Making the center hole too small, causing the bread to puff shut in the oven.",
+   "Adding hot milk over 45C, which kills the yeast and stops the dough from rising.",
+   "Adding too much extra flour while kneading—enriched brioche dough should feel slightly tacky."
+  ],
+  "variations": [
+   "Split the cooled ring horizontally and fill with sweetened whipped cream (nata) or chocolate pastry cream.",
+   "Swap candied cherries for dried cranberries and candied ginger if you prefer less sweetness.",
+   "Make pearl sugar at home by dampening 3 tablespoons of granulated sugar with 1/2 teaspoon of water until clumpy."
+  ],
+  "storage": "Best eaten the day it is baked. Store tightly wrapped at room temperature for 2 days; warm slices lightly in a toaster oven before serving."
+ }
+}

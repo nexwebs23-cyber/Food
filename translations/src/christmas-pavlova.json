@@ -1,0 +1,73 @@
+{
+ "id": "christmas-pavlova",
+ "name": "Traditional Christmas Pavlova",
+ "desc": "A crisp meringue shell with a soft marshmallow centre, topped with whipped cream and summer fruits for the Australian Christmas table.",
+ "alt": "Christmas pavlova topped with whipped cream, fresh strawberries, kiwi, and passionfruit",
+ "cat": "desserts",
+ "catLabel_en": "Desserts",
+ "servings": "8",
+ "diff_en": "Medium",
+ "time": 100,
+ "extra_en": {
+  "desc": "A crisp meringue shell with a soft marshmallow centre, topped with whipped cream and summer fruits for the Australian Christmas table.",
+  "intro": "In Australia, Christmas falls in summer, and Pavlova is on the table in practically every home. The meringue should have a papery crust on the outside and a soft, almost chewy centre inside. The key is a low oven, no opening the door, and cooling slowly. Top it with whipped cream and whatever summer fruit is best at the market. Strawberries, kiwi, passionfruit, and mango are the classics.",
+  "ing": [
+   "6 large egg whites, at room temperature",
+   "300g caster sugar",
+   "2 tsp cornflour (cornstarch)",
+   "1 tsp white wine vinegar",
+   "1 tsp vanilla extract",
+   "300ml double cream, whipped to soft peaks",
+   "Fresh strawberries, kiwi, passionfruit, and mango to serve"
+  ],
+  "steps": [
+   "Preheat the oven to 150C (130C fan). Line a large baking tray with baking paper and draw a 24cm circle on it as a guide.",
+   "In a very clean bowl, whisk the egg whites with an electric mixer until stiff peaks form. Add the sugar a tablespoon at a time, whisking well between each addition, until the meringue is thick and glossy. This takes about 10 minutes.",
+   "Fold in the cornflour, vinegar, and vanilla with a large metal spoon. Do not overmix.",
+   "Spoon the meringue onto the circle, building up the edges slightly higher than the centre to create a well for the cream. Smooth the sides.",
+   "Bake for 1 hour and 15 minutes then turn off the oven and leave the meringue inside with the door closed until completely cool. At least 2 hours, ideally overnight.",
+   "Transfer to a serving plate, top with whipped cream and fruit just before serving."
+  ],
+  "tip": "Make sure your bowl and whisk are completely clean and grease-free before starting. Even a trace of fat will stop the egg whites whipping properly. Wipe the bowl with a cut lemon before you start if you are unsure.",
+  "alt": "Christmas pavlova topped with whipped cream, fresh strawberries, kiwi, and passionfruit",
+  "faq": [
+   [
+    "Why did my pavlova crack?",
+    "Some cracking is normal and expected as pavlova cools. Major cracking usually happens when the oven is too hot or when the meringue cools too quickly. Always cool it in the switched-off oven with the door closed."
+   ],
+   [
+    "Can I make pavlova the day before?",
+    "Yes. Make the meringue base the day before and store it in an airtight container or under an overturned bowl at room temperature. Add the cream and fruit just before serving."
+   ],
+   [
+    "Why did my meringue go chewy?",
+    "A chewy meringue that holds its shape is actually correct for pavlova. It should have a crisp outer shell and a soft, marshmallow-like interior."
+   ],
+   [
+    "What fruits work best on pavlova?",
+    "Passionfruit pulp, strawberries, kiwi, mango, raspberries, and blueberries all work well. The tartness balances the sweet meringue."
+   ],
+   [
+    "What do I do if my egg whites will not whip?",
+    "The most common cause is a trace of egg yolk or grease in the bowl. Any fat at all prevents egg whites from forming stiff peaks. Start again with a fresh clean bowl."
+   ],
+   [
+    "Can I freeze pavlova?",
+    "The meringue base can be frozen for up to 1 month. Freeze uncovered first until solid, then wrap in cling film. Thaw at room temperature and top with cream and fruit just before serving."
+   ]
+  ],
+  "notes": [
+   "Separate eggs while cold, then bring whites to room temperature for 30 minutes before whipping for maximum volume.",
+   "Vinegar and cornflour are essential stabilizers that create that pillowy, marshmallow interior while keeping shell glass-crisp."
+  ],
+  "mistakes": [
+   "Any trace of fat or yolk in the bowl prevents whites from reaching stiff glossy peaks. Clean bowl with lemon juice first.",
+   "Rushing cooling. Opening the hot oven door causes thermal shock and collapses the delicate dome."
+  ],
+  "variations": [
+   "Winter berry: top with pomegranate seeds, blackberries, and a spiced cranberry coulis instead of summer fruits.",
+   "Chocolate swirl: gently fold 2 tbsp cocoa powder through the meringue right before spooning onto the baking sheet."
+  ],
+  "storage": "Store undecorated meringue shell in a cool, airtight dry container or wrapped in parchment at room temperature for up to 2 days. Once whipped cream is added, serve within 2 hours."
+ }
+}

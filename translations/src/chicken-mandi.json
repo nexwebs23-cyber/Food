@@ -1,0 +1,79 @@
+{
+ "id": "chicken-mandi",
+ "name": "Arabian Chicken Mandi",
+ "desc": "Yemeni spiced roast chicken served over fragrant basmati rice infused with whole spices and charcoal smoke.",
+ "alt": "Spiced roast chicken atop smoked basmati rice with toasted nuts and ZaikaWorlds logo",
+ "cat": "middle-eastern",
+ "catLabel_en": "Middle Eastern Dishes",
+ "servings": "4 people",
+ "diff_en": "Medium",
+ "time": 70,
+ "extra_en": {
+  "faq": [
+   [
+    "What is the secret to making the best Arabian Chicken Mandi?",
+    "It's following the proper technique and the resting times. Use fresh ingredients, keep everything balanced, and stick to the step-by-step method."
+   ],
+   [
+    "Can I prepare Arabian Chicken Mandi in advance or freeze leftovers?",
+    "Yes. Leftover Arabian Chicken Mandi keeps in an airtight container in the fridge for up to 3 to 4 days. Reheat it gently on low heat, or in the oven, to keep its original texture."
+   ],
+   [
+    "Can I make a vegetarian or lighter version of Arabian Chicken Mandi?",
+    "Yes. You can swap the meat for firm tofu, mushrooms, paneer, or mixed vegetables. Just adjust the cooking times so they don't overcook."
+   ],
+   [
+    "What is the most common mistake to avoid when cooking Arabian Chicken Mandi?",
+    "Rushing the heat, or skipping the resting. Cooking at the recommended temperature lets the flavours come together properly."
+   ],
+   [
+    "What dishes or sides pair best with Arabian Chicken Mandi?",
+    "Arabian Chicken Mandi goes well with traditional regional sides, steamed rice, flatbreads, or fresh salads that set off its rich profile."
+   ],
+   [
+    "How should I reheat Arabian Chicken Mandi so it does not dry out?",
+    "Reheat it gently over medium-low heat with a small splash of water or broth, covered with a lid to trap the steam and bring back the moisture."
+   ]
+  ],
+  "desc": "Yemeni spiced roast chicken served over fragrant basmati rice infused with whole spices and charcoal smoke.",
+  "intro": "Chicken Mandi is a beloved Arabian rice dish. Chicken rubs with hawaij spices, turmeric, and lime before roasting gently, while the basmati rice cooks underneath in the spiced broth. A live coal with ghee gives the finished pot a hint of authentic wood smoke.",
+  "ing": [
+   "Whole chicken (cut into halves or skin-on bone-in quarters) 1.2 kg",
+   "Aged long-grain basmati rice 3 cups, soaked 30 mins",
+   "Mandi spice blend: 1 tbsp ground coriander, 1 tbsp cumin, 1 tsp turmeric, 1/2 tsp cardamom, 1/2 tsp cloves, 1 tsp black pepper",
+   "Saffron threads 1/4 tsp soaked in 2 tbsp warm rosewater or milk",
+   "Onion 2 medium, finely chopped",
+   "Green chillies 3 whole, dried black lime (loomi) 1 pierced",
+   "Butter or ghee 3 tbsp, olive oil 2 tbsp",
+   "Toasted slivered almonds and golden raisins for garnish",
+   "Lump of natural charcoal and 1 tsp ghee for the smoke dum"
+  ],
+  "steps": [
+   "Make the spice rub. Mix the ground Mandi spices with salt, 1 tablespoon olive oil, and half of the saffron mixture. Rub it thoroughly all over the chicken pieces, including under the skin. Leave to marinate for 30 minutes.",
+   "In an oven-safe heavy pot or Dutch oven, heat the butter and remaining olive oil. Sauté the onions until translucent and lightly golden.",
+   "Add the dried black lime, whole cardamoms, cinnamon, and whole green chillies. Sauté for 2 minutes until fragrant.",
+   "Add the drained soaked basmati rice, 4 1/2 cups boiling water, and salt. Stir once.",
+   "Place an oven wire rack directly over the pot and arrange the spiced chicken pieces on the rack. Or put the chicken on top of the rice, separated by parchment paper with holes.",
+   "Cover tightly with double foil to lock in the steam. Bake in a preheated oven at 190°C (375°F) for 45 minutes until the chicken is tender and the rice is cooked.",
+   "Take the chicken out and broil under high heat for 5 minutes until the skin turns crisp and golden.",
+   "Smoke finish: place a small heatproof bowl or foil cup in the middle of the rice pot. Drop a red-hot charcoal piece inside, drizzle 1/2 teaspoon ghee over it, and immediately seal the lid for 5 minutes to infuse that intense woodsmoke.",
+   "Fluff the rice, spread it onto a large serving platter, arrange the roast chicken on top, and scatter toasted almonds and raisins."
+  ],
+  "tip": "Trap the charcoal smoke with a tight lid for 5 minutes at the end. That quick smoking step gives home mandi authentic tandoor aroma.",
+  "alt": "Spiced roast chicken atop smoked basmati rice with toasted nuts and ZaikaWorlds logo",
+  "notes": [
+   "Use well-aged long grain basmati rice; soak for a minimum of 30 minutes to ensure grains elongate without snapping.",
+   "Ensure the cooking broth or salted water tastes noticeably salty like sea water before cooking rice, as starch absorbs seasoning deeply.",
+   "Gently fluff rice with a wide flat spatula from the edges inward to prevent breaking steaming grains."
+  ],
+  "mistakes": [
+   "Opening the sealed lid during the dum or steam-rest phase, allowing trapped aromatic heat to vent out.",
+   "Stirring vigorously while rice is boiling or steaming, which crushes tender grains into mush."
+  ],
+  "variations": [
+   "Protein swap: can be adapted with tender chicken, mutton cuts, or seasonal vegetables with adjusted cooking times.",
+   "Mild heat: reduce whole green chillies by half and balance with extra creamy cooling raita on the side."
+  ],
+  "storage": "Cool down within 1 hour and keep refrigerated in a shallow airtight container for up to 3 days. Reheat covered with 2 tbsp water sprinkled over the top in a pan on low heat until steaming hot."
+ }
+}

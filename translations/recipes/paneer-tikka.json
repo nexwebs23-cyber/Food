@@ -1,0 +1,861 @@
+{
+ "id": "paneer-tikka",
+ "extra": {
+  "hi": {
+   "intro": "तंदूरी पनीर टिक्का पूरे भारत और पाकिस्तान में शाकाहारी बारबेक्यू का सितारा है। पनीर के मोटे टुकड़े गाढ़े लटके दही, भुने बेसन, कश्मीरी मिर्च और सरसों के तेल से बने धुएँदार तंदूरी मैरिनेड को सोख लेते हैं।",
+   "ing": [
+    "पनीर (कॉटेज चीज़) 400 g, 1.5-इंच के टुकड़ों में कटा हुआ",
+    "शिमला मिर्च (कैप्सिकम) 2 कटी हुई, लाल प्याज़ 1 बड़ी पंखुड़ियों में कटी हुई",
+    "गाढ़ा लटका दही (ग्रीक योगर्ट) 1 कप",
+    "सरसों का तेल 2 बड़े चम्मच, भुना बेसन 2 बड़े चम्मच",
+    "अदरक-लहसुन का पेस्ट 1 1/2 बड़े चम्मच, कश्मीरी लाल मिर्च पाउडर 1 1/2 बड़े चम्मच",
+    "अजवाइन 1/2 छोटा चम्मच कुटी हुई, चाट मसाला 1 छोटा चम्मच, गरम मसाला 1/2 छोटा चम्मच",
+    "नींबू का रस 1 बड़ा चम्मच, स्वादानुसार नमक",
+    "लगाने के लिए पिघला मक्खन"
+   ],
+   "steps": [
+    "एक मिक्सिंग बाउल में सरसों का तेल और कश्मीरी लाल मिर्च पाउडर गहरा लाल होने तक फेंटें। लटका दही, भुना बेसन, अदरक-लहसुन का पेस्ट, अजवाइन, गरम मसाला, नींबू का रस और नमक मिलाकर फेंटें।",
+    "मैरिनेड में पनीर के टुकड़े, कटी शिमला मिर्च और प्याज़ की पंखुड़ियाँ डालें। हाथों से धीरे से लपेटें और 30 मिनट रख दें।",
+    "पनीर को शिमला मिर्च और प्याज़ की पंखुड़ियों के साथ बारी-बारी से सीखों पर लगाएँ।",
+    "ग्रिल पैन या बारबेक्यू ग्रिल गरम करें, या ओवन को 220°C (430°F) पर पहले से गरम करें।",
+    "सीखों को 10-12 मिनट तक ग्रिल या बेक करें, बीच में पलटते हुए और पिघला मक्खन लगाते हुए जब तक किनारे अच्छी तरह जल न जाएँ।",
+    "भरपूर चाट मसाला छिड़कें और मसालेदार पुदीना-धनिया चटनी और नींबू के टुकड़ों के साथ गरमागरम परोसें।"
+   ],
+   "tip": "दही में मिलाने से पहले सरसों के तेल को गरम करना ही वह खास ढाबा तंदूरी तीखापन और खुशबू पैदा करता है।",
+   "notes": [
+    "मांस को कम से कम 3 घंटे या रात भर मैरिनेट करें; दही और अम्लीय पपीता या खट्टे फल तंदूरी पनीर टिक्का के गहरे रेशों को नरम करते हैं।",
+    "मांस को सीखों पर समान रूप से लगाएँ, टुकड़ों को ज़्यादा कसकर न दबाएँ ताकि गर्मी सभी तरफ़ समान रूप से पहुँचे।",
+    "ग्रिलिंग के आख़िरी 2 मिनट में पिघला घी या मक्खन लगाएँ ताकि रस अंदर रहे और जली हुई परत बने।"
+   ],
+   "mistakes": [
+    "कोयलों के राख होने से पहले तेज़ खुली लपटों पर सीधे पकाना, जिससे बाहरी हिस्सा जल जाता है जबकि मांस अंदर से कच्चा रहता है।",
+    "ग्रिलिंग के बाद 5 मिनट का विश्राम छोड़ देना, जिससे रस थाली पर बह निकलता है।"
+   ],
+   "variations": [
+    "ओवन ब्रोइल तरीका: असली धुएँदार जलन के लिए दरवाज़ा थोड़ा खुला रखकर 240°C पर फ़ॉइल लगी तार रैक के ऊपर सबसे ऊपरी रैक पर ब्रोइल करें।",
+    "एयर फ्रायर: 200°C पर 12-14 मिनट तक पकाएँ, बीच में पलटें और एक बार चर्बी लगाएँ।"
+   ],
+   "storage": "एयरटाइट कांच के बर्तन में फ्रिज में 3 दिन तक रखें। गरम सूखे तवे पर तेल की एक बूंद के साथ 2 मिनट तक फिर से गरम करें ताकि छनछनाहट लौट आए।",
+   "faq": [
+    [
+     "सबसे अच्छा तंदूरी पनीर टिक्का बनाने का रहस्य क्या है?",
+     "यह सही तकनीक और विश्राम के समय का पालन करना है। ताज़ा सामग्री का उपयोग करें, सब कुछ संतुलित रखें, और चरण-दर-चरण विधि पर टिके रहें।"
+    ],
+    [
+     "क्या मैं तंदूरी पनीर टिक्का पहले से बना सकता हूँ या बचे हुए को जमा सकता हूँ?",
+     "हाँ। बचा हुआ तंदूरी पनीर टिक्का एयरटाइट बर्तन में फ्रिज में 3 से 4 दिन तक रहता है। इसकी असली बनावट बनाए रखने के लिए हल्की आँच पर या ओवन में धीरे से गरम करें।"
+    ],
+    [
+     "क्या मैं तंदूरी पनीर टिक्का में प्रोटीन जोड़ सकता हूँ या सब्ज़ियाँ बदल सकता हूँ?",
+     "बिल्कुल। तंदूरी पनीर टिक्का बहुमुखी है। आप असली मसाला आधार को बरकरार रखते हुए टोफू, पनीर, छोले या मौसमी सब्ज़ियाँ जोड़ सकते हैं।"
+    ],
+    [
+     "तंदूरी पनीर टिक्का बनाते समय सबसे आम गलती क्या है जिससे बचना चाहिए?",
+     "आँच में जल्दबाज़ी करना, या विश्राम छोड़ देना। सुझाए गए तापमान पर पकाने से स्वाद ठीक से मिल जाता है।"
+    ],
+    [
+     "तंदूरी पनीर टिक्का के साथ कौन से व्यंजन या साइड सबसे अच्छे लगते हैं?",
+     "तंदूरी पनीर टिक्का पारंपरिक क्षेत्रीय साइड, भाप में पके चावल, फ्लैटब्रेड या ताज़ा सलाद के साथ अच्छा लगता है जो इसके भारी स्वाद को उभारते हैं।"
+    ],
+    [
+     "तंदूरी पनीर टिक्का को कैसे फिर से गरम करूँ ताकि वह सूख न जाए?",
+     "इसे मध्यम-हल्की आँच पर थोड़े पानी या शोरबे के छींटे के साथ धीरे से गरम करें, ढक्कन से ढककर भाप को रोकें और नमी वापस लाएँ।"
+    ]
+   ]
+  },
+  "ru": {
+   "intro": "Tandoori Paneer Tikka puray India aur Pakistan mein sabzi walay barbecue ka sitara hai. Paneer ke motay tukre gaarhay latkay dahi, bhunay besan, Kashmiri mirch aur sarson ke tail se banay dhuwandar tandoori marinade ko sokh lete hain.",
+   "ing": [
+    "Paneer (cottage cheese) 400 g, 1.5-inch ke tukron mein kata hua",
+    "Shimla mirch (capsicum) 2 kati hui, lal pyaaz 1 bari pankhudiyon mein kati hui",
+    "Gaarha latka dahi (Greek yoghurt) 1 cup",
+    "Sarson ka tail 2 baray chamach, bhuna besan 2 baray chamach",
+    "Adrak-lehsun ka paste 1 1/2 baray chamach, Kashmiri lal mirch powder 1 1/2 baray chamach",
+    "Ajwain 1/2 chota chamach kuti hui, chaat masala 1 chota chamach, garam masala 1/2 chota chamach",
+    "Lemon ka ras 1 bara chamach, zaiqay ke mutabiq namak",
+    "Lagane ke liye pighla makkhan"
+   ],
+   "steps": [
+    "Ek mixing bowl mein sarson ka tail aur Kashmiri lal mirch powder gehra lal honay tak phentain. Latka dahi, bhuna besan, adrak-lehsun ka paste, ajwain, garam masala, lemon ka ras aur namak mila kar phentain.",
+    "Marinade mein paneer ke tukre, kati shimla mirch aur pyaaz ki pankhudiyan dalain. Hathon se aahista lapetain aur 30 minute rakh dein.",
+    "Paneer ko shimla mirch aur pyaaz ki pankhudiyon ke sath baari baari seekhon par lagain.",
+    "Grill pan ya barbecue grill garam karain, ya oven ko 220°C (430°F) par pehle se garam karain.",
+    "Seekhon ko 10-12 minute tak grill ya bake karain, beech mein palat'te hue aur pighla makkhan lagate hue jab tak kinaray achi tarah jal na jain.",
+    "Bharpur chaat masala chhirkein aur masaledar pudina-dhaniya chutney aur lemon ke tukron ke sath garam garam serve karain."
+   ],
+   "tip": "Dahi mein milane se pehle sarson ke tail ko garam karna hi woh khaas dhaba tandoori teekhapan aur khushbu paida karta hai.",
+   "notes": [
+    "Gosht ko kam az kam 3 ghantay ya raat bhar marinate karain; dahi aur tezabi papita ya khattay phal Tandoori Paneer Tikka ke gehray reshon ko naram karte hain.",
+    "Gosht ko seekhon par barabar lagain, tukron ko zyada kas kar na dabain taake garmi sab taraf barabar pohanchay.",
+    "Grilling ke akhri 2 minute mein pighla ghee ya makkhan lagain taake ras andar rahay aur jali hui parat banay."
+   ],
+   "mistakes": [
+    "Koylon ke raakh honay se pehle tez khuli lapton par seedha pakana, jis se bahari hissa jal jata hai jabke gosht andar se kacha rehta hai.",
+    "Grilling ke baad 5 minute ka rest chor dena, jis se ras plate par beh nikalta hai."
+   ],
+   "variations": [
+    "Oven broil tareeqa: asli dhuwandar jalan ke liye darwaza thora khula rakh kar 240°C par foil lagi wire rack ke upar sab se upari rack par broil karain.",
+    "Air fryer: 200°C par 12-14 minute tak pakain, beech mein palten aur ek baar charbi lagain."
+   ],
+   "storage": "Airtight sheeshay ke bartan mein fridge mein 3 din tak rakhain. Garam sookhay taway par tail ki ek boond ke sath 2 minute tak dobara garam karain taake chhanchanahat wapas aye.",
+   "faq": [
+    [
+     "Sab se acha Tandoori Paneer Tikka banane ka raaz kya hai?",
+     "Ye sahi technique aur rest ke waqt par amal karna hai. Taza ajza istemal karain, sab kuch balanced rakhain, aur step-by-step tareeqay par qaim rahain."
+    ],
+    [
+     "Kya main Tandoori Paneer Tikka pehle se bana sakta hun ya bacha hua freeze kar sakta hun?",
+     "Han. Bacha hua Tandoori Paneer Tikka airtight bartan mein fridge mein 3 se 4 din tak rehta hai. Iski asli banawat barqarar rakhne ke liye halki aanch par ya oven mein aahista garam karain."
+    ],
+    [
+     "Kya main Tandoori Paneer Tikka mein protein shamil kar sakta hun ya sabziyan badal sakta hun?",
+     "Bilkul. Tandoori Paneer Tikka bohat versatile hai. Aap asli masala base ko barqarar rakhte hue tofu, paneer, cholay ya mausami sabziyan shamil kar sakte hain."
+    ],
+    [
+     "Tandoori Paneer Tikka banate waqt sab se aam ghalti kya hai jis se bachna chahiye?",
+     "Aanch mein jaldbazi karna, ya rest chor dena. Tajweez karda temperature par pakane se zaiqa theek se mil jata hai."
+    ],
+    [
+     "Tandoori Paneer Tikka ke sath kon se khane ya sides sab se achay lagte hain?",
+     "Tandoori Paneer Tikka riwayati ilaqai sides, bhanp mein pakay chawal, flatbread ya tazay salad ke sath acha lagta hai jo is ke bharay zaiqay ko ubharte hain."
+    ],
+    [
+     "Tandoori Paneer Tikka ko kaise dobara garam karun taake woh sookh na jaye?",
+     "Isay darmiyani-halki aanch par thoray pani ya shorbay ke chheentay ke sath aahista garam karain, dhakkan se dhak kar bhanp ko rokain aur nami wapas lain."
+    ]
+   ]
+  }
+ },
+ "extra_new": {
+  "es": {
+   "intro": "El tikka de paneer tandoori es la estrella de la barbacoa vegetariana en toda la India y Pakistán. Los gruesos bloques de paneer absorben la marinada tandoori ahumada hecha con cuajada espesa escurrida, harina de garbanzo tostada (besan), chile de Cachemira y aceite de mostaza.",
+   "ing": [
+    "Paneer (queso cottage) 400 g, cortado en cubos de 1.5 pulgadas",
+    "Pimientos (capsicum) 2 en cubos, cebolla roja 1 grande cortada en pétalos",
+    "Cuajada espesa escurrida (yogur griego) 1 taza",
+    "Aceite de mostaza 2 cucharadas, harina de garbanzo tostada (besan) 2 cucharadas",
+    "Pasta de jengibre y ajo 1 1/2 cucharadas, chile rojo en polvo de Cachemira 1 1/2 cucharadas",
+    "Semillas de ajwain 1/2 cucharadita machacadas, chaat masala 1 cucharadita, garam masala 1/2 cucharadita",
+    "Jugo de limón 1 cucharada, sal al gusto",
+    "Mantequilla fundida para pincelar"
+   ],
+   "steps": [
+    "En un bol, bate el aceite de mostaza y el chile rojo en polvo de Cachemira hasta que tome un rojo intenso. Incorpora batiendo la cuajada escurrida, la harina de garbanzo tostada, la pasta de jengibre y ajo, el ajwain, el garam masala, el jugo de limón y la sal.",
+    "Añade los cubos de paneer, el pimiento en cubos y los pétalos de cebolla a la marinada. Recubre suavemente con las manos y deja reposar 30 minutos.",
+    "Ensarta el paneer alternando con pimiento y pétalos de cebolla en las brochetas.",
+    "Calienta una plancha grill o una barbacoa, o precalienta el horno a 220°C (430°F).",
+    "Asa u hornea las brochetas durante 10-12 minutos, dándoles la vuelta a mitad de camino y pincelando con mantequilla fundida hasta que los bordes estén bien tostados.",
+    "Espolvorea generosamente con chaat masala y sirve bien caliente con chutney picante de menta y cilantro y gajos de limón."
+   ],
+   "tip": "Calentar el aceite de mostaza antes de mezclarlo con el yogur es lo que crea ese característico picante y aroma tandoori de dhaba.",
+   "notes": [
+    "Marina la carne al menos 3 horas o toda la noche; el yogur y la papaya ácida o los cítricos ablandan las fibras más profundas en el tikka de paneer tandoori.",
+    "Ensarta la carne en las brochetas de manera uniforme sin apretar demasiado los trozos para que el calor circule por igual por todos lados.",
+    "Pincela con ghee fundido o mantequilla durante los últimos 2 minutos de asado para sellar los jugos y formar una costra tostada."
+   ],
+   "mistakes": [
+    "Cocinar directamente sobre llamas abiertas rugientes antes de que las brasas se cubran de ceniza, lo que quema el exterior mientras la carne queda cruda por dentro.",
+    "Saltarse el reposo de 5 minutos después de asar, lo que hace que los jugos se escapen en la bandeja."
+   ],
+   "variations": [
+    "Método al horno con grill: asa en la rejilla superior sobre una rejilla con papel de aluminio a 240°C con la puerta entreabierta para un auténtico tostado ahumado.",
+    "Freidora de aire: cocina a 200°C durante 12-14 minutos, dándole la vuelta a mitad de camino y pincelando una vez."
+   ],
+   "storage": "Guárdalo refrigerado en un recipiente de vidrio hermético hasta 3 días. Recalienta en una plancha seca y caliente o tawa con una gota de aceite durante 2 minutos para recuperar el chisporroteo.",
+   "faq": [
+    [
+     "¿Cuál es el secreto para hacer el mejor tikka de paneer tandoori?",
+     "Es seguir la técnica adecuada y los tiempos de reposo. Usa ingredientes frescos, mantén todo equilibrado y sigue el método paso a paso."
+    ],
+    [
+     "¿Puedo preparar el tikka de paneer tandoori con antelación o congelar las sobras?",
+     "Sí. El tikka de paneer tandoori sobrante se conserva en un recipiente hermético en la nevera hasta 3 o 4 días. Recalienta suavemente a fuego lento, o en el horno, para mantener su textura original."
+    ],
+    [
+     "¿Puedo añadir proteína o personalizar las verduras en el tikka de paneer tandoori?",
+     "Absolutamente. El tikka de paneer tandoori es versátil. Puedes añadir tofu, paneer, garbanzos o verduras de temporada manteniendo intacta la base de especias auténtica."
+    ],
+    [
+     "¿Cuál es el error más común que hay que evitar al cocinar el tikka de paneer tandoori?",
+     "Apresurar el fuego, o saltarse el reposo. Cocinar a la temperatura recomendada permite que los sabores se integren bien."
+    ],
+    [
+     "¿Qué platos o guarniciones combinan mejor con el tikka de paneer tandoori?",
+     "El tikka de paneer tandoori va bien con guarniciones regionales tradicionales, arroz al vapor, panes planos o ensaladas frescas que realzan su perfil rico."
+    ],
+    [
+     "¿Cómo debo recalentar el tikka de paneer tandoori para que no se seque?",
+     "Recalienta suavemente a fuego medio-bajo con un pequeño chorro de agua o caldo, tapado con una tapa para atrapar el vapor y devolver la humedad."
+    ]
+   ]
+  },
+  "fr": {
+   "intro": "Le tikka de paneer tandoori est la star du barbecue végétarien dans toute l'Inde et le Pakistan. Les épais blocs de paneer absorbent la marinade tandoori fumée faite de caillé épais égoutté, de farine de pois chiche grillée (besan), de piment du Cachemire et d'huile de moutarde.",
+   "ing": [
+    "Paneer (fromage cottage) 400 g, coupé en cubes de 1.5 pouce",
+    "Poivrons (capsicum) 2 en dés, oignon rouge 1 gros coupé en pétales",
+    "Caillé épais égoutté (yaourt grec) 1 tasse",
+    "Huile de moutarde 2 cuillères à soupe, farine de pois chiche grillée (besan) 2 cuillères à soupe",
+    "Pâte de gingembre et d'ail 1 1/2 cuillère à soupe, piment rouge en poudre du Cachemire 1 1/2 cuillère à soupe",
+    "Graines d'ajwain 1/2 cuillère à café écrasées, chaat masala 1 cuillère à café, garam masala 1/2 cuillère à café",
+    "Jus de citron 1 cuillère à soupe, sel au goût",
+    "Beurre fondu pour badigeonner"
+   ],
+   "steps": [
+    "Dans un saladier, fouettez l'huile de moutarde et le piment rouge en poudre du Cachemire jusqu'à obtenir un rouge profond. Incorporez en fouettant le caillé égoutté, la farine de pois chiche grillée, la pâte de gingembre et d'ail, l'ajwain, le garam masala, le jus de citron et le sel.",
+    "Ajoutez les cubes de paneer, le poivron en dés et les pétales d'oignon à la marinade. Enrobez délicatement avec les mains et laissez reposer 30 minutes.",
+    "Enfilez le paneer en alternance avec le poivron et les pétales d'oignon sur les brochettes.",
+    "Chauffez une poêle grill ou un barbecue, ou préchauffez le four à 220°C (430°F).",
+    "Faites griller ou cuire les brochettes pendant 10-12 minutes, en les retournant à mi-cuisson et en les badigeonnant de beurre fondu jusqu'à ce que les bords soient bien grillés.",
+    "Saupoudrez généreusement de chaat masala et servez bien chaud avec un chutney épicé menthe-coriandre et des quartiers de citron."
+   ],
+   "tip": "Chauffer l'huile de moutarde avant de la mélanger au yaourt crée ce piquant et cet arôme tandoori de dhaba caractéristiques.",
+   "notes": [
+    "Faites mariner la viande au moins 3 heures ou toute la nuit ; le yaourt et la papaye acide ou les agrumes attendrissent les fibres profondes dans le tikka de paneer tandoori.",
+    "Enfilez la viande uniformément sur les brochettes sans trop serrer les morceaux pour que la chaleur circule uniformément de tous les côtés.",
+    "Badigeonnez de ghee fondu ou de beurre pendant les 2 dernières minutes de cuisson pour sceller les jus et former une croûte grillée."
+   ],
+   "mistakes": [
+    "Cuire directement sur des flammes ouvertes rugissantes avant que les braises ne soient recouvertes de cendre, ce qui brûle l'extérieur tandis que la viande reste crue à l'intérieur.",
+    "Sauter le repos de 5 minutes après la cuisson, ce qui fait couler les jus sur le plat."
+   ],
+   "variations": [
+    "Méthode au four avec grill : faites griller sur la grille supérieure au-dessus d'une grille recouverte de papier aluminium à 240°C, porte légèrement entrouverte, pour un vrai goût fumé grillé.",
+    "Friteuse à air : cuisez à 200°C pendant 12-14 minutes, en retournant à mi-cuisson et en badigeonnant une fois."
+   ],
+   "storage": "Conservez au réfrigérateur dans un récipient en verre hermétique jusqu'à 3 jours. Réchauffez sur une plaque sèche et chaude ou un tawa avec une goutte d'huile pendant 2 minutes pour retrouver le grésillement.",
+   "faq": [
+    [
+     "Quel est le secret pour réussir le meilleur tikka de paneer tandoori ?",
+     "C'est de suivre la bonne technique et les temps de repos. Utilisez des ingrédients frais, gardez tout équilibré et suivez la méthode étape par étape."
+    ],
+    [
+     "Puis-je préparer le tikka de paneer tandoori à l'avance ou congeler les restes ?",
+     "Oui. Le tikka de paneer tandoori restant se conserve dans un récipient hermétique au réfrigérateur jusqu'à 3 à 4 jours. Réchauffez doucement à feu doux, ou au four, pour garder sa texture d'origine."
+    ],
+    [
+     "Puis-je ajouter des protéines ou personnaliser les légumes dans le tikka de paneer tandoori ?",
+     "Absolument. Le tikka de paneer tandoori est polyvalent. Vous pouvez ajouter du tofu, du paneer, des pois chiches ou des légumes de saison tout en gardant la base d'épices authentique intacte."
+    ],
+    [
+     "Quelle est l'erreur la plus courante à éviter en cuisinant le tikka de paneer tandoori ?",
+     "Précipiter le feu, ou sauter le repos. Cuire à la température recommandée permet aux saveurs de bien se mélanger."
+    ],
+    [
+     "Quels plats ou accompagnements se marient le mieux avec le tikka de paneer tandoori ?",
+     "Le tikka de paneer tandoori se marie bien avec les accompagnements régionaux traditionnels, le riz vapeur, les pains plats ou les salades fraîches qui rehaussent son profil riche."
+    ],
+    [
+     "Comment réchauffer le tikka de paneer tandoori pour qu'il ne dessèche pas ?",
+     "Réchauffez doucement à feu moyen-doux avec un petit filet d'eau ou de bouillon, couvert d'un couvercle pour piéger la vapeur et ramener l'humidité."
+    ]
+   ]
+  },
+  "ar": {
+   "intro": "تيكا بانير تندوري هي نجمة الشواء النباتي في جميع أنحاء الهند وباكستان. تمتص قطع البانير السميكة تتبيلة التندوري المدخنة المصنوعة من اللبن الرائب السميك المصفى ودقيق الحمص المحمص (بيسان) وفلفل كشمير وزيت الخردل.",
+   "ing": [
+    "بانير (جبن قريش) 400 g، مقطع إلى مكعبات 1.5 بوصة",
+    "فلفل رومي (كابسيكوم) 2 مقطع مكعبات، بصل أحمر 1 كبير مقطع إلى بتلات",
+    "لبن رائب سميك مصفى (زبادي يوناني) 1 كوب",
+    "زيت خردل 2 ملعقة كبيرة، دقيق حمص محمص (بيسان) 2 ملعقة كبيرة",
+    "معجون زنجبيل وثوم 1 1/2 ملعقة كبيرة، مسحوق فلفل أحمر كشميري 1 1/2 ملعقة كبيرة",
+    "بذور أجوين 1/2 ملعقة صغيرة مهروسة، تشات ماسالا 1 ملعقة صغيرة، غارام ماسالا 1/2 ملعقة صغيرة",
+    "عصير ليمون 1 ملعقة كبيرة، ملح حسب الذوق",
+    "زبدة مذابة للدهن"
+   ],
+   "steps": [
+    "في وعاء خلط، اخفق زيت الخردل ومسحوق الفلفل الأحمر الكشميري حتى يتحول إلى لون أحمر عميق. اخفق معه اللبن الرائب المصفى ودقيق الحمص المحمص ومعجون الزنجبيل والثوم والأجوين والغارام ماسالا وعصير الليمون والملح.",
+    "أضف مكعبات البانير والفلفل الرومي المقطع وبتلات البصل إلى التتبيلة. غلّفها بلطف بيديك واتركها ترتاح لمدة 30 دقيقة.",
+    "ضع البانير بالتناوب مع الفلفل الرومي وبتلات البصل على الأسياخ.",
+    "سخّن مقلاة شواء أو شواية باربكيو، أو سخّن الفرن مسبقًا إلى 220°C (430°F).",
+    "اشوِ الأسياخ أو اخبزها لمدة 10-12 دقيقة، مع التقليب في المنتصف والدهن بالزبدة المذابة حتى تتفحم الحواف جيدًا.",
+    "رشّ بسخاء التشات ماسالا وقدّمها ساخنة جدًا مع صلصة النعناع والكزبرة الحارة وأوتاد الليمون."
+   ],
+   "tip": "تسخين زيت الخردل قبل خلطه بالزبادي هو ما يخلق تلك الحدّة والرائحة التندورية المميزة للمطاعم الشعبية.",
+   "notes": [
+    "انقع اللحم لمدة 3 ساعات على الأقل أو طوال الليل؛ فالزبادي والبابايا الحمضية أو الحمضيات تطرّي الألياف العميقة في تيكا بانير تندوري.",
+    "ضع اللحم على الأسياخ بالتساوي دون ضغط القطع بشدة حتى تدور الحرارة بالتساوي على جميع الجوانب.",
+    "ادهن بالسمن المذاب أو الزبدة خلال آخر 2 دقيقة من الشواء لحبس العصارة وتكوين قشرة متفحمة."
+   ],
+   "mistakes": [
+    "الطهي مباشرة فوق لهب مفتوح هائج قبل أن يتغطى الفحم بالرماد، مما يحرق الخارج بينما يبقى اللحم نيئًا من الداخل.",
+    "تخطي فترة الراحة لمدة 5 دقائق بعد الشواء، مما يجعل العصارة تتسرب على الطبق."
+   ],
+   "variations": [
+    "طريقة الشواء في الفرن: اشوِ على الرف العلوي فوق شبكة مغطاة بورق الألمنيوم عند 240°C مع ترك الباب مفتوحًا قليلًا للحصول على تفحم مدخن أصيل.",
+    "المقلاة الهوائية: اطبخ عند 200°C لمدة 12-14 دقيقة، مع التقليب في المنتصف والدهن مرة واحدة."
+   ],
+   "storage": "خزّنه في الثلاجة في وعاء زجاجي محكم الإغلاق لمدة تصل إلى 3 أيام. أعد تسخينه على صاج جاف ساخن أو تاوا مع قطرة زيت لمدة 2 دقيقة لاستعادة الأزيز.",
+   "faq": [
+    [
+     "ما سر صنع أفضل تيكا بانير تندوري؟",
+     "إنه اتباع التقنية الصحيحة وأوقات الراحة. استخدم مكونات طازجة، وحافظ على توازن كل شيء، والتزم بالطريقة خطوة بخطوة."
+    ],
+    [
+     "هل يمكنني تحضير تيكا بانير تندوري مسبقًا أو تجميد البقايا؟",
+     "نعم. تبقى تيكا بانير تندوري المتبقية في وعاء محكم الإغلاق في الثلاجة لمدة تصل إلى 3 إلى 4 أيام. أعد تسخينها بلطف على نار هادئة، أو في الفرن، للحفاظ على قوامها الأصلي."
+    ],
+    [
+     "هل يمكنني إضافة بروتين أو تخصيص الخضروات في تيكا بانير تندوري؟",
+     "بالتأكيد. تيكا بانير تندوري متعددة الاستخدامات. يمكنك إضافة التوفو أو البانير أو الحمص أو خضروات موسمية مع الحفاظ على قاعدة التوابل الأصيلة سليمة."
+    ],
+    [
+     "ما الخطأ الأكثر شيوعًا الذي يجب تجنبه عند طهي تيكا بانير تندوري؟",
+     "التسرع في الحرارة، أو تخطي الراحة. الطهي على درجة الحرارة الموصى بها يسمح للنكهات بالامتزاج بشكل صحيح."
+    ],
+    [
+     "ما الأطباق أو الأطباق الجانبية التي تناسب تيكا بانير تندوري بشكل أفضل؟",
+     "تناسب تيكا بانير تندوري الأطباق الجانبية الإقليمية التقليدية والأرز المطهو على البخار والخبز المسطح أو السلطات الطازجة التي تبرز طابعها الغني."
+    ],
+    [
+     "كيف أعيد تسخين تيكا بانير تندوري حتى لا تجف؟",
+     "أعد تسخينها بلطف على نار متوسطة إلى هادئة مع رشة صغيرة من الماء أو المرق، مغطاة بغطاء لحبس البخار وإعادة الرطوبة."
+    ]
+   ]
+  },
+  "pt": {
+   "intro": "O tikka de paneer tandoori é a estrela do churrasco vegetariano em toda a Índia e Paquistão. Blocos grossos de paneer absorvem a marinada tandoori defumada feita de coalhada espessa escorrida, farinha de grão-de-bico torrada (besan), pimenta da Caxemira e óleo de mostarda.",
+   "ing": [
+    "Paneer (queijo cottage) 400 g, cortado em cubos de 1.5 polegada",
+    "Pimentões (capsicum) 2 em cubos, cebola roxa 1 grande cortada em pétalas",
+    "Coalhada espessa escorrida (iogurte grego) 1 xícara",
+    "Óleo de mostarda 2 colheres de sopa, farinha de grão-de-bico torrada (besan) 2 colheres de sopa",
+    "Pasta de gengibre e alho 1 1/2 colheres de sopa, pimenta vermelha em pó da Caxemira 1 1/2 colheres de sopa",
+    "Sementes de ajwain 1/2 colher de chá amassadas, chaat masala 1 colher de chá, garam masala 1/2 colher de chá",
+    "Suco de limão 1 colher de sopa, sal a gosto",
+    "Manteiga derretida para pincelar"
+   ],
+   "steps": [
+    "Em uma tigela, bata o óleo de mostarda e a pimenta vermelha em pó da Caxemira até ficar um vermelho intenso. Bata junto a coalhada escorrida, a farinha de grão-de-bico torrada, a pasta de gengibre e alho, o ajwain, o garam masala, o suco de limão e o sal.",
+    "Adicione os cubos de paneer, o pimentão em cubos e as pétalas de cebola à marinada. Envolva delicadamente com as mãos e deixe descansar por 30 minutos.",
+    "Espete o paneer alternando com pimentão e pétalas de cebola nos espetos.",
+    "Aqueça uma frigideira grill ou churrasqueira, ou preaqueça o forno a 220°C (430°F).",
+    "Grelhe ou asse os espetos por 10-12 minutos, virando na metade e pincelando com manteiga derretida até as bordas ficarem bem tostadas.",
+    "Polvilhe generosamente com chaat masala e sirva bem quente com chutney picante de hortelã e coentro e fatias de limão."
+   ],
+   "tip": "Aquecer o óleo de mostarda antes de misturá-lo ao iogurte é o que cria aquele picante e aroma tandoori de dhaba característicos.",
+   "notes": [
+    "Marine a carne por pelo menos 3 horas ou durante a noite; o iogurte e o mamão ácido ou as frutas cítricas amaciam as fibras mais profundas no tikka de paneer tandoori.",
+    "Espete a carne uniformemente sem apertar demais os pedaços para que o calor circule igualmente por todos os lados.",
+    "Pincele com ghee derretido ou manteiga durante os últimos 2 minutos de grelha para selar os sucos e formar uma crosta tostada."
+   ],
+   "mistakes": [
+    "Cozinhar diretamente sobre chamas abertas rugindo antes que as brasas virem cinza, o que queima o exterior enquanto a carne permanece crua por dentro.",
+    "Pular o descanso de 5 minutos após grelhar, fazendo os sucos escorrerem na travessa."
+   ],
+   "variations": [
+    "Método de grelhar no forno: grelhe na prateleira superior sobre uma grelha forrada com papel-alumínio a 240°C com a porta entreaberta para um tostado defumado autêntico.",
+    "Air fryer: cozinhe a 200°C por 12-14 minutos, virando na metade e pincelando uma vez."
+   ],
+   "storage": "Guarde refrigerado em um recipiente de vidro hermético por até 3 dias. Reaqueça em uma chapa seca e quente ou tawa com uma gota de óleo por 2 minutos para restaurar o chiado.",
+   "faq": [
+    [
+     "Qual é o segredo para fazer o melhor tikka de paneer tandoori?",
+     "É seguir a técnica adequada e os tempos de descanso. Use ingredientes frescos, mantenha tudo equilibrado e siga o método passo a passo."
+    ],
+    [
+     "Posso preparar o tikka de paneer tandoori com antecedência ou congelar as sobras?",
+     "Sim. O tikka de paneer tandoori restante fica em um recipiente hermético na geladeira por até 3 a 4 dias. Reaqueça suavemente em fogo baixo, ou no forno, para manter sua textura original."
+    ],
+    [
+     "Posso adicionar proteína ou personalizar os legumes no tikka de paneer tandoori?",
+     "Absolutamente. O tikka de paneer tandoori é versátil. Você pode adicionar tofu, paneer, grão-de-bico ou legumes da estação mantendo intacta a base de especiarias autêntica."
+    ],
+    [
+     "Qual é o erro mais comum a evitar ao cozinhar o tikka de paneer tandoori?",
+     "Apressar o fogo, ou pular o descanso. Cozinhar na temperatura recomendada permite que os sabores se combinem direito."
+    ],
+    [
+     "Quais pratos ou acompanhamentos combinam melhor com o tikka de paneer tandoori?",
+     "O tikka de paneer tandoori combina bem com acompanhamentos regionais tradicionais, arroz no vapor, pães achatados ou saladas frescas que realçam seu perfil rico."
+    ],
+    [
+     "Como devo reaquecer o tikka de paneer tandoori para não ressecar?",
+     "Reaqueça suavemente em fogo médio-baixo com um pequeno fio de água ou caldo, tampado para reter o vapor e trazer a umidade de volta."
+    ]
+   ]
+  },
+  "rus": {
+   "intro": "Тандури панир тикка — звезда вегетарианского барбекю по всей Индии и Пакистану. Толстые куски панира впитывают дымный маринад тандури из густого отвешенного творога, жареной нутовой муки (бесан), кашмирского чили и горчичного масла.",
+   "ing": [
+    "Панир (творожный сыр) 400 g, нарезанный кубиками 1.5 дюйма",
+    "Болгарский перец (капсикум) 2 нарезанных кубиками, красный лук 1 большой, нарезанный лепестками",
+    "Густой отвешенный творог (греческий йогурт) 1 стакан",
+    "Горчичное масло 2 ст. л., жареная нутовая мука (бесан) 2 ст. л.",
+    "Имбирно-чесночная паста 1 1/2 ст. л., кашмирский красный перец молотый 1 1/2 ст. л.",
+    "Семена аджвайна 1/2 ч. л. давленых, чат масала 1 ч. л., гарам масала 1/2 ч. л.",
+    "Лимонный сок 1 ст. л., соль по вкусу",
+    "Растопленное сливочное масло для смазывания"
+   ],
+   "steps": [
+    "В миске взбейте горчичное масло и кашмирский красный перец, пока смесь не станет тёмно-красной. Вмешайте отвешенный творог, жареную нутовую муку, имбирно-чесночную пасту, аджвайн, гарам масалу, лимонный сок и соль.",
+    "Добавьте кубики панира, нарезанный кубиками перец и лепестки лука в маринад. Аккуратно обваляйте руками и оставьте на 30 минут.",
+    "Насадите панир, чередуя с болгарским перцем и лепестками лука, на шампуры.",
+    "Разогрейте сковороду-гриль или барбекю-гриль, или разогрейте духовку до 220°C (430°F).",
+    "Жарьте или запекайте шампуры в течение 10-12 минут, перевернув в середине и смазывая растопленным сливочным маслом, пока края хорошо не поджарятся.",
+    "Обильно посыпьте чат масалой и подавайте горячим с пряным чатни из мяты и кинзы и дольками лимона."
+   ],
+   "tip": "Нагревание горчичного масла перед смешиванием с йогуртом создаёт ту самую характерную остроту и аромат тандури в стиле дхабы.",
+   "notes": [
+    "Маринуйте мясо не менее 3 часов или всю ночь; йогурт и кислая папайя или цитрусовые размягчают глубокие волокна в тандури панир тикке.",
+    "Насаживайте мясо на шампуры равномерно, не прижимая куски слишком плотно, чтобы жар равномерно циркулировал со всех сторон.",
+    "Смазывайте топлёным гхи или сливочным маслом в последние 2 минуты жарки, чтобы сохранить соки и получить поджаристую корочку."
+   ],
+   "mistakes": [
+    "Готовить прямо над бушующим открытым пламенем до того, как угли покроются пеплом, что обугливает снаружи, пока мясо остаётся сырым внутри.",
+    "Пропускать 5-минутный отдых после жарки, из-за чего соки вытекают на блюдо."
+   ],
+   "variations": [
+    "Способ в духовке с грилем: жарьте на верхней решётке над решёткой, застеленной фольгой, при 240°C с слегка приоткрытой дверцей для подлинного дымного поджаривания.",
+    "Аэрогриль: готовьте при 200°C в течение 12-14 минут, перевернув в середине и смазав один раз."
+   ],
+   "storage": "Храните в холодильнике в герметичном стеклянном контейнере до 3 дней. Разогрейте на горячей сухой сковороде или таве с каплей масла в течение 2 минут, чтобы вернуть шипение.",
+   "faq": [
+    [
+     "В чём секрет приготовления лучшей тандури панир тикки?",
+     "В следовании правильной технике и времени отдыха. Используйте свежие ингредиенты, сохраняйте баланс и придерживайтесь пошагового метода."
+    ],
+    [
+     "Можно ли приготовить тандури панир тикку заранее или заморозить остатки?",
+     "Да. Оставшаяся тандури панир тикка хранится в герметичном контейнере в холодильнике до 3-4 дней. Разогревайте осторожно на слабом огне или в духовке, чтобы сохранить исходную текстуру."
+    ],
+    [
+     "Можно ли добавить белок или изменить овощи в тандури панир тикке?",
+     "Конечно. Тандури панир тикка универсальна. Вы можете добавить тофу, панир, нут или сезонные овощи, сохраняя подлинную пряную основу нетронутой."
+    ],
+    [
+     "Какую самую распространённую ошибку следует избегать при приготовлении тандури панир тикки?",
+     "Спешку с жаром или пропуск отдыха. Приготовление при рекомендованной температуре позволяет вкусам правильно соединиться."
+    ],
+    [
+     "Какие блюда или гарниры лучше всего сочетаются с тандури панир тиккой?",
+     "Тандури панир тикка хорошо сочетается с традиционными региональными гарнирами, рисом на пару, лепёшками или свежими салатами, которые подчёркивают её насыщенный профиль."
+    ],
+    [
+     "Как разогреть тандури панир тикку, чтобы она не высохла?",
+     "Разогревайте осторожно на средне-слабом огне с небольшим количеством воды или бульона, накрыв крышкой, чтобы удержать пар и вернуть влагу."
+    ]
+   ]
+  },
+  "zh": {
+   "intro": "坦杜里奶酪提卡是印度和巴基斯坦各地素食烧烤的明星。厚厚的奶酪块吸收了由浓稠的吊挂酸奶、烤鹰嘴豆粉（besan）、克什米尔辣椒和芥子油制成的烟熏坦杜里腌料。",
+   "ing": [
+    "奶酪（paneer）400 g，切成1.5英寸的块",
+    "甜椒（灯笼椒）2个切块，红洋葱1个大的切成瓣",
+    "浓稠的吊挂酸奶（希腊酸奶）1 杯",
+    "芥子油 2 汤匙，烤鹰嘴豆粉（besan）2 汤匙",
+    "姜蒜酱 1 1/2 汤匙，克什米尔红辣椒粉 1 1/2 汤匙",
+    "藏茴香籽（ajwain）1/2 茶匙捣碎，恰特香料 1 茶匙，印度综合香料 1/2 茶匙",
+    "柠檬汁 1 汤匙，盐适量",
+    "熔化的黄油用于涂抹"
+   ],
+   "steps": [
+    "在搅拌碗中，将芥子油和克什米尔红辣椒粉搅拌至深红色。拌入吊挂酸奶、烤鹰嘴豆粉、姜蒜酱、藏茴香籽、印度综合香料、柠檬汁和盐。",
+    "将奶酪块、甜椒块和洋葱瓣加入腌料。用手轻轻裹匀，静置30分钟。",
+    "将奶酪与甜椒和洋葱瓣交替穿在签上。",
+    "加热烤盘或烧烤架，或将烤箱预热至220°C (430°F)。",
+    "将串烤或烘烤10-12分钟，中途翻面并刷上熔化的黄油，直到边缘烤得焦香。",
+    "撒上大量恰特香料，配辛辣薄荷香菜酸辣酱和柠檬角，趁热上桌。"
+   ],
+   "tip": "在将芥子油拌入酸奶之前加热它，正是创造那种标志性的路边餐馆坦杜里辛辣和香气的原因。",
+   "notes": [
+    "将肉腌制至少3小时或过夜；酸奶和酸性木瓜或柑橘能使坦杜里奶酪提卡的深层纤维变嫩。",
+    "将肉均匀地穿在签上，不要把肉块挤得太紧，以便热量均匀地在各个侧面循环。",
+    "在烧烤的最后2分钟刷上熔化的酥油或黄油，以锁住肉汁并形成焦香的外皮。"
+   ],
+   "mistakes": [
+    "在炭火烧成灰之前直接在熊熊明火上烹饪，这会使外层烧焦而肉内部仍是生的。",
+    "跳过烧烤后的5分钟静置，导致肉汁流到盘子上。"
+   ],
+   "variations": [
+    "烤箱炙烤法：在240°C下，将食物放在铺有锡纸的烤架上方的顶层烤架上炙烤，烤箱门微开，以获得正宗的烟熏焦香。",
+    "空气炸锅：在200°C下烹饪12-14分钟，中途翻面并刷一次油。"
+   ],
+   "storage": "放在密封玻璃容器中冷藏保存最多3天。在热的干煎锅或塔瓦上加一滴油加热2分钟，以恢复滋滋声。",
+   "faq": [
+    [
+     "制作最佳坦杜里奶酪提卡的秘诀是什么？",
+     "是遵循正确的技巧和静置时间。使用新鲜食材，保持一切平衡，并坚持逐步的方法。"
+    ],
+    [
+     "我可以提前准备坦杜里奶酪提卡或冷冻剩菜吗？",
+     "可以。剩下的坦杜里奶酪提卡放在密封容器中冷藏可保存3到4天。用小火或在烤箱中轻轻加热，以保持其原有口感。"
+    ],
+    [
+     "我可以在坦杜里奶酪提卡中添加蛋白质或定制蔬菜吗？",
+     "当然可以。坦杜里奶酪提卡用途广泛。你可以添加豆腐、奶酪、鹰嘴豆或时令蔬菜，同时保持正宗的香料基底完整。"
+    ],
+    [
+     "烹饪坦杜里奶酪提卡时最常见的错误是什么？",
+     "急于加热，或跳过静置。按照推荐温度烹饪可让风味充分融合。"
+    ],
+    [
+     "哪些菜肴或配菜最适合坦杜里奶酪提卡？",
+     "坦杜里奶酪提卡与传统地区配菜、蒸米饭、扁面包或新鲜沙拉搭配得很好，能衬托其浓郁的风味。"
+    ],
+    [
+     "如何加热坦杜里奶酪提卡才不会变干？",
+     "用中小火轻轻加热，加一点水或高汤，盖上盖子锁住蒸汽，带回水分。"
+    ]
+   ]
+  },
+  "ja": {
+   "intro": "タンドーリ・パニール・ティッカは、インドとパキスタン全土のベジタリアンバーベキューのスターです。厚いパニールが、濃厚な水切りヨーグルト、ローストしたひよこ豆粉（ベサン）、カシミールチリ、マスタードオイルで作るスモーキーなタンドーリマリネを吸収します。",
+   "ing": [
+    "パニール（カッテージチーズ）400 g、1.5インチの角切りにしたもの",
+    "ピーマン（パプリカ）2個を角切りにし、赤玉ねぎ1個（大）を花びら状に切ったもの",
+    "濃厚な水切りヨーグルト（ギリシャヨーグルト）1 カップ",
+    "マスタードオイル 2 大さじ、ローストしたひよこ豆粉（ベサン）2 大さじ",
+    "しょうがにんにくペースト 1 1/2 大さじ、カシミール赤唐辛子粉 1 1/2 大さじ",
+    "アジョワンシード 1/2 小さじ（つぶしたもの）、チャートマサラ 1 小さじ、ガラムマサラ 1/2 小さじ",
+    "レモン汁 1 大さじ、塩適量",
+    "塗るための溶かしバター"
+   ],
+   "steps": [
+    "ボウルでマスタードオイルとカシミール赤唐辛子粉を深い赤色になるまで混ぜます。水切りヨーグルト、ローストしたひよこ豆粉、しょうがにんにくペースト、アジョワン、ガラムマサラ、レモン汁、塩を混ぜ込みます。",
+    "パニールの角切り、角切りのピーマン、玉ねぎの花びらをマリネに加えます。手で優しく絡め、30分休ませます。",
+    "パニールとピーマン、玉ねぎの花びらを交互に串に刺します。",
+    "グリルパンやバーベキューグリルを熱するか、オーブンを220°C (430°F) に予熱します。",
+    "串を10-12分焼くかグリルし、途中で裏返して溶かしバターを塗り、縁がよく焦げるまで焼きます。",
+    "チャートマサラをたっぷり振りかけ、スパイシーなミントコリアンダーチャツネとレモンのくし切りを添えて熱々で提供します。"
+   ],
+   "tip": "マスタードオイルをヨーグルトに混ぜる前に熱することが、あの特徴的なダバ風タンドーリの辛味と香りを生み出します。",
+   "notes": [
+    "肉を少なくとも3時間または一晩マリネします。ヨーグルトと酸性のパパイヤや柑橘類が、タンドーリ・パニール・ティッカの深い繊維を柔らかくします。",
+    "肉を串に均等に刺し、肉片を詰めすぎないようにして、熱がすべての面に均一に回るようにします。",
+    "焼き上げの最後の2分で溶かしたギーやバターを塗り、肉汁を閉じ込めて焦げた皮を作ります。"
+   ],
+   "mistakes": [
+    "炭が灰になる前に激しい直火で直接調理すること。外側が焦げる一方で肉の内側が生のままになります。",
+    "焼いた後の5分の休ませを省略すること。肉汁が皿に流れ出てしまいます。"
+   ],
+   "variations": [
+    "オーブンのブロイル方法：本格的なスモーキーな焦げ目をつけるため、ドアを少し開けたまま240°Cで、ホイルを敷いたワイヤーラックの上の最上段でブロイルします。",
+    "エアフライヤー：200°Cで12-14分調理し、途中で裏返して一度脂を塗ります。"
+   ],
+   "storage": "密閉したガラス容器に入れて冷蔵庫で最大3日間保存します。熱い乾いたグリドルやタワで油を少し落として2分温め直し、ジュージュー音を取り戻します。",
+   "faq": [
+    [
+     "最高のタンドーリ・パニール・ティッカを作る秘訣は何ですか？",
+     "適切なテクニックと休ませる時間に従うことです。新鮮な材料を使い、すべてをバランスよく保ち、手順通りの方法を守ってください。"
+    ],
+    [
+     "タンドーリ・パニール・ティッカを事前に作ったり、残りを冷凍したりできますか？",
+     "はい。残ったタンドーリ・パニール・ティッカは密閉容器に入れて冷蔵庫で3～4日保存できます。元の食感を保つため、弱火やオーブンで優しく温め直してください。"
+    ],
+    [
+     "タンドーリ・パニール・ティッカにタンパク質を追加したり、野菜をカスタマイズしたりできますか？",
+     "もちろんです。タンドーリ・パニール・ティッカは万能です。本格的なスパイスベースを保ちながら、豆腐、パニール、ひよこ豆、季節の野菜を追加できます。"
+    ],
+    [
+     "タンドーリ・パニール・ティッカを作る際に避けるべき最も一般的なミスは何ですか？",
+     "火加減を急ぐこと、または休ませを省略することです。推奨温度で調理すると風味がしっかりまとまります。"
+    ],
+    [
+     "タンドーリ・パニール・ティッカに最も合う料理や付け合わせは何ですか？",
+     "タンドーリ・パニール・ティッカは、伝統的な地域の付け合わせ、蒸しご飯、フラットブレッド、その濃厚な味わいを引き立てる新鮮なサラダとよく合います。"
+    ],
+    [
+     "タンドーリ・パニール・ティッカが乾かないように温め直すにはどうすればよいですか？",
+     "中弱火で少量の水やスープを加え、蓋をして蒸気を閉じ込め、水分を戻しながら優しく温め直してください。"
+    ]
+   ]
+  },
+  "de": {
+   "intro": "Tandoori Paneer Tikka ist der Star des vegetarischen Barbecues in ganz Indien und Pakistan. Dicke Paneer-Blöcke saugen die rauchige Tandoori-Marinade aus dickem abgetropftem Quark, geröstetem Kichererbsenmehl (Besan), Kaschmir-Chili und Senföl auf.",
+   "ing": [
+    "Paneer (Hüttenkäse) 400 g, in 1.5 Zoll große Würfel geschnitten",
+    "Paprika (Capsicum) 2 gewürfelt, rote Zwiebel 1 große in Blütenblätter geschnitten",
+    "Dicker abgetropfter Quark (griechischer Joghurt) 1 Tasse",
+    "Senföl 2 EL, geröstetes Kichererbsenmehl (Besan) 2 EL",
+    "Ingwer-Knoblauch-Paste 1 1/2 EL, Kaschmir-Rotchilipulver 1 1/2 EL",
+    "Ajwainsamen 1/2 TL zerdrückt, Chaat Masala 1 TL, Garam Masala 1/2 TL",
+    "Zitronensaft 1 EL, Salz nach Geschmack",
+    "Geschmolzene Butter zum Bestreichen"
+   ],
+   "steps": [
+    "Verquirlen Sie in einer Schüssel das Senföl und das Kaschmir-Rotchilipulver, bis es tiefrot wird. Rühren Sie den abgetropften Quark, das geröstete Kichererbsenmehl, die Ingwer-Knoblauch-Paste, Ajwain, Garam Masala, Zitronensaft und Salz ein.",
+    "Geben Sie die Paneer-Würfel, die gewürfelte Paprika und die Zwiebelblätter zur Marinade. Vorsichtig mit den Händen überziehen und 30 Minuten ruhen lassen.",
+    "Stecken Sie den Paneer abwechselnd mit Paprika und Zwiebelblättern auf Spieße.",
+    "Erhitzen Sie eine Grillpfanne oder einen Barbecue-Grill, oder heizen Sie den Ofen auf 220°C (430°F) vor.",
+    "Grillen oder backen Sie die Spieße 10-12 Minuten, wenden Sie sie auf halbem Weg und bestreichen Sie sie mit geschmolzener Butter, bis die Ränder schön geröstet sind.",
+    "Großzügig mit Chaat Masala bestreuen und dampfend heiß mit würzigem Minz-Koriander-Chutney und Zitronenspalten servieren."
+   ],
+   "tip": "Das Erhitzen des Senföls, bevor es in den Joghurt gemischt wird, erzeugt diese charakteristische Dhaba-Tandoori-Schärfe und das Aroma.",
+   "notes": [
+    "Marinieren Sie das Fleisch mindestens 3 Stunden oder über Nacht; Joghurt und säurehaltige Papaya oder Zitrusfrüchte machen die tieferen Fasern im Tandoori Paneer Tikka zart.",
+    "Stecken Sie das Fleisch gleichmäßig auf die Spieße, ohne die Stücke zu eng zu packen, damit die Hitze gleichmäßig auf allen Seiten zirkuliert.",
+    "Bestreichen Sie es in den letzten 2 Minuten des Grillens mit ausgelassenem Ghee oder Butter, um die Säfte zu versiegeln und eine geröstete Kruste zu entwickeln."
+   ],
+   "mistakes": [
+    "Direkt über lodernden offenen Flammen zu garen, bevor die Kohlen verascht sind, was das Äußere verkohlt, während das Fleisch innen roh bleibt.",
+    "Die 5-minütige Ruhezeit nach dem Grillen auszulassen, wodurch die Säfte auf der Platte auslaufen."
+   ],
+   "variations": [
+    "Ofen-Grill-Methode: Grillen Sie auf dem obersten Rost über einem mit Folie ausgelegten Gitterrost bei 240°C mit leicht geöffneter Tür für authentisches rauchiges Rösten.",
+    "Heißluftfritteuse: Bei 200°C 12-14 Minuten garen, dabei auf halbem Weg wenden und einmal bestreichen."
+   ],
+   "storage": "Gekühlt in einem luftdichten Glasbehälter bis zu 3 Tage aufbewahren. Auf einer heißen trockenen Grillplatte oder Tawa mit einem Tropfen Öl 2 Minuten aufwärmen, um das Zischen wiederherzustellen.",
+   "faq": [
+    [
+     "Was ist das Geheimnis für das beste Tandoori Paneer Tikka?",
+     "Es ist die richtige Technik und die Ruhezeiten zu befolgen. Verwenden Sie frische Zutaten, halten Sie alles im Gleichgewicht und halten Sie sich an die Schritt-für-Schritt-Methode."
+    ],
+    [
+     "Kann ich Tandoori Paneer Tikka im Voraus zubereiten oder Reste einfrieren?",
+     "Ja. Übrig gebliebenes Tandoori Paneer Tikka hält sich in einem luftdichten Behälter im Kühlschrank bis zu 3 bis 4 Tage. Wärmen Sie es vorsichtig bei niedriger Hitze oder im Ofen auf, um seine ursprüngliche Textur zu erhalten."
+    ],
+    [
+     "Kann ich Protein hinzufügen oder das Gemüse im Tandoori Paneer Tikka anpassen?",
+     "Absolut. Tandoori Paneer Tikka ist vielseitig. Sie können Tofu, Paneer, Kichererbsen oder saisonales Gemüse hinzufügen, während die authentische Gewürzbasis intakt bleibt."
+    ],
+    [
+     "Was ist der häufigste Fehler, den man beim Kochen von Tandoori Paneer Tikka vermeiden sollte?",
+     "Die Hitze zu überstürzen oder die Ruhezeit auszulassen. Das Garen bei der empfohlenen Temperatur lässt die Aromen richtig zusammenkommen."
+    ],
+    [
+     "Welche Gerichte oder Beilagen passen am besten zu Tandoori Paneer Tikka?",
+     "Tandoori Paneer Tikka passt gut zu traditionellen regionalen Beilagen, gedämpftem Reis, Fladenbrot oder frischen Salaten, die sein reichhaltiges Profil unterstreichen."
+    ],
+    [
+     "Wie sollte ich Tandoori Paneer Tikka aufwärmen, damit es nicht austrocknet?",
+     "Wärmen Sie es vorsichtig bei mittlerer bis niedriger Hitze mit einem kleinen Schuss Wasser oder Brühe auf, mit einem Deckel abgedeckt, um den Dampf einzuschließen und die Feuchtigkeit zurückzubringen."
+    ]
+   ]
+  },
+  "tr": {
+   "intro": "Tanduri Paneer Tikka, Hindistan ve Pakistan genelinde vejetaryen barbekünün yıldızıdır. Kalın paneer blokları, koyu süzme yoğurt, kavrulmuş nohut unu (besan), Keşmir biberi ve hardal yağından yapılan dumanlı tanduri marinadını emer.",
+   "ing": [
+    "Paneer (lor peyniri) 400 g, 1.5 inçlik küpler halinde kesilmiş",
+    "Dolmalık biber (capsicum) 2 adet doğranmış, kırmızı soğan 1 büyük taç yaprağı şeklinde kesilmiş",
+    "Koyu süzme yoğurt (Yunan yoğurdu) 1 su bardağı",
+    "Hardal yağı 2 yemek kaşığı, kavrulmuş nohut unu (besan) 2 yemek kaşığı",
+    "Zencefil-sarımsak ezmesi 1 1/2 yemek kaşığı, Keşmir kırmızı biber tozu 1 1/2 yemek kaşığı",
+    "Ajwain tohumu 1/2 çay kaşığı ezilmiş, chaat masala 1 çay kaşığı, garam masala 1/2 çay kaşığı",
+    "Limon suyu 1 yemek kaşığı, damak tadına göre tuz",
+    "Sürmek için eritilmiş tereyağı"
+   ],
+   "steps": [
+    "Bir karıştırma kabında hardal yağını ve Keşmir kırmızı biber tozunu koyu kırmızı olana kadar çırpın. Süzme yoğurdu, kavrulmuş nohut ununu, zencefil-sarımsak ezmesini, ajwain'i, garam masala'yı, limon suyunu ve tuzu çırparak ekleyin.",
+    "Paneer küplerini, doğranmış dolmalık biberi ve soğan taç yapraklarını marinada ekleyin. Ellerinizle nazikçe kaplayın ve 30 dakika dinlendirin.",
+    "Paneer'i dolmalık biber ve soğan taç yapraklarıyla dönüşümlü olarak şişlere dizin.",
+    "Bir ızgara tavası veya barbekü ızgarası ısıtın veya fırını 220°C (430°F) sıcaklığa önceden ısıtın.",
+    "Şişleri 10-12 dakika ızgara yapın veya pişirin, yarı yolda çevirin ve kenarları güzelce kömürleşene kadar eritilmiş tereyağı sürün.",
+    "Bolca chaat masala serpin ve baharatlı nane-kişniş chutney'si ve limon dilimleriyle sıcak servis edin."
+   ],
+   "tip": "Hardal yağını yoğurda karıştırmadan önce ısıtmak, o karakteristik dhaba tanduri keskinliğini ve aromasını yaratan şeydir.",
+   "notes": [
+    "Eti en az 3 saat veya bir gece marine edin; yoğurt ve asidik papaya veya narenciye, Tanduri Paneer Tikka'daki derin lifleri yumuşatır.",
+    "Eti şişlere eşit şekilde dizin, parçaları çok sıkı sıkıştırmayın, böylece ısı her tarafta eşit şekilde dolaşır.",
+    "Izgaranın son 2 dakikasında eritilmiş sade yağ veya tereyağı sürün, böylece suları hapseder ve kömürleşmiş bir kabuk oluşur."
+   ],
+   "mistakes": [
+    "Kömürler kül olmadan önce gürleyen açık alevlerin üzerinde doğrudan pişirmek, dışını yakarken etin içinin çiğ kalmasına neden olur.",
+    "Izgaradan sonra 5 dakikalık dinlendirmeyi atlamak, suların tabakta akmasına neden olur."
+   ],
+   "variations": [
+    "Fırında ızgara yöntemi: Otantik dumanlı kömürleşme için kapıyı hafif aralık bırakarak 240°C'de folyo kaplı tel ızgaranın üzerindeki en üst rafta ızgara yapın.",
+    "Hava fritözü: 200°C'de 12-14 dakika pişirin, yarı yolda çevirin ve bir kez yağ sürün."
+   ],
+   "storage": "Hava geçirmez cam kapta buzdolabında 3 güne kadar saklayın. Cızırtıyı geri getirmek için sıcak kuru ızgara veya tavada bir damla yağ ile 2 dakika ısıtın.",
+   "faq": [
+    [
+     "En iyi Tanduri Paneer Tikka'yı yapmanın sırrı nedir?",
+     "Doğru tekniği ve dinlendirme sürelerini izlemektir. Taze malzemeler kullanın, her şeyi dengeli tutun ve adım adım yönteme sadık kalın."
+    ],
+    [
+     "Tanduri Paneer Tikka'yı önceden hazırlayabilir veya artıkları dondurabilir miyim?",
+     "Evet. Artan Tanduri Paneer Tikka buzdolabında hava geçirmez bir kapta 3 ila 4 güne kadar saklanır. Orijinal dokusunu korumak için kısık ateşte veya fırında nazikçe ısıtın."
+    ],
+    [
+     "Tanduri Paneer Tikka'ya protein ekleyebilir veya sebzeleri özelleştirebilir miyim?",
+     "Kesinlikle. Tanduri Paneer Tikka çok yönlüdür. Otantik baharat tabanını koruyarak tofu, paneer, nohut veya mevsim sebzeleri ekleyebilirsiniz."
+    ],
+    [
+     "Tanduri Paneer Tikka pişirirken kaçınılması gereken en yaygın hata nedir?",
+     "Ateşi aceleye getirmek veya dinlendirmeyi atlamak. Önerilen sıcaklıkta pişirmek lezzetlerin düzgünce birleşmesini sağlar."
+    ],
+    [
+     "Tanduri Paneer Tikka ile en iyi hangi yemekler veya garnitürler eşleşir?",
+     "Tanduri Paneer Tikka, zengin profilini öne çıkaran geleneksel bölgesel garnitürler, buharda pişmiş pirinç, düz ekmekler veya taze salatalarla iyi gider."
+    ],
+    [
+     "Tanduri Paneer Tikka'yı kurumaması için nasıl ısıtmalıyım?",
+     "Orta-kısık ateşte, az miktarda su veya et suyu ile, buharı hapsetmek ve nemi geri getirmek için kapağı kapalı olarak nazikçe ısıtın."
+    ]
+   ]
+  },
+  "bn": {
+   "intro": "তান্দুরি পনির টিক্কা সারা ভারত ও পাকিস্তানে নিরামিষ বারবিকিউয়ের তারকা। পনিরের মোটা টুকরো ঘন ঝুলানো দই, ভাজা বেসন, কাশ্মীরি মরিচ ও সরিষার তেল দিয়ে তৈরি ধোঁয়াটে তান্দুরি মেরিনেড শোষণ করে।",
+   "ing": [
+    "পনির (ছানা) 400 g, 1.5-ইঞ্চি টুকরো করে কাটা",
+    "ক্যাপসিকাম 2টি কুচি করা, লাল পেঁয়াজ 1টি বড় পাপড়ি করে কাটা",
+    "ঘন ঝুলানো দই (গ্রিক দই) 1 কাপ",
+    "সরিষার তেল 2 টেবিল চামচ, ভাজা বেসন 2 টেবিল চামচ",
+    "আদা-রসুন বাটা 1 1/2 টেবিল চামচ, কাশ্মীরি লাল মরিচ গুঁড়ো 1 1/2 টেবিল চামচ",
+    "জোয়ান 1/2 চা চামচ থেঁতো করা, চাট মসলা 1 চা চামচ, গরম মসলা 1/2 চা চামচ",
+    "লেবুর রস 1 টেবিল চামচ, স্বাদমতো লবণ",
+    "মাখানোর জন্য গলানো মাখন"
+   ],
+   "steps": [
+    "একটি মিক্সিং বাটিতে সরিষার তেল ও কাশ্মীরি লাল মরিচ গুঁড়ো গাঢ় লাল না হওয়া পর্যন্ত ফেটান। ঝুলানো দই, ভাজা বেসন, আদা-রসুন বাটা, জোয়ান, গরম মসলা, লেবুর রস ও লবণ ফেটিয়ে মেশান।",
+    "মেরিনেডে পনিরের টুকরো, কুচি করা ক্যাপসিকাম ও পেঁয়াজের পাপড়ি যোগ করুন। হাত দিয়ে আলতো করে মাখিয়ে 30 মিনিট রেখে দিন।",
+    "পনিরকে ক্যাপসিকাম ও পেঁয়াজের পাপড়ির সাথে পর্যায়ক্রমে শিকে গাঁথুন।",
+    "গ্রিল প্যান বা বারবিকিউ গ্রিল গরম করুন, অথবা ওভেন 220°C (430°F)-এ আগে থেকে গরম করুন।",
+    "শিকগুলো 10-12 মিনিট গ্রিল বা বেক করুন, মাঝখানে উল্টে দিয়ে গলানো মাখন মাখিয়ে প্রান্তগুলো ভালোভাবে পোড়া না হওয়া পর্যন্ত।",
+    "প্রচুর চাট মসলা ছিটিয়ে মশলাদার পুদিনা-ধনিয়া চাটনি ও লেবুর টুকরোসহ গরম গরম পরিবেশন করুন।"
+   ],
+   "tip": "দইয়ে মেশানোর আগে সরিষার তেল গরম করাই সেই বৈশিষ্ট্যপূর্ণ ধাবা তান্দুরি ঝাঁঝ ও সুগন্ধ তৈরি করে।",
+   "notes": [
+    "মাংস কমপক্ষে 3 ঘণ্টা বা সারারাত মেরিনেট করুন; দই এবং অম্লীয় পেঁপে বা সাইট্রাস তান্দুরি পনির টিক্কার গভীর আঁশ নরম করে।",
+    "মাংস শিকে সমানভাবে গাঁথুন, টুকরোগুলো খুব শক্ত করে চাপবেন না যাতে তাপ সব দিকে সমানভাবে ঘোরে।",
+    "গ্রিলিংয়ের শেষ 2 মিনিটে গলানো ঘি বা মাখন মাখান যাতে রস ভেতরে থাকে এবং পোড়া আবরণ তৈরি হয়।"
+   ],
+   "mistakes": [
+    "কয়লা ছাই হওয়ার আগে গর্জনকারী খোলা শিখার ওপর সরাসরি রান্না করা, যা বাইরেটা পুড়িয়ে দেয় অথচ মাংস ভেতরে কাঁচা থেকে যায়।",
+    "গ্রিলিংয়ের পর 5 মিনিটের বিশ্রাম এড়িয়ে যাওয়া, যার ফলে রস প্লেটে বেরিয়ে যায়।"
+   ],
+   "variations": [
+    "ওভেন ব্রয়েল পদ্ধতি: খাঁটি ধোঁয়াটে পোড়ার জন্য দরজা সামান্য খোলা রেখে 240°C-এ ফয়েল-লাগানো তারের র্যাকের ওপরে সবচেয়ে ওপরের র্যাকে ব্রয়েল করুন।",
+    "এয়ার ফ্রায়ার: 200°C-এ 12-14 মিনিট রান্না করুন, মাঝখানে উল্টে দিন এবং একবার চর্বি মাখান।"
+   ],
+   "storage": "এয়ারটাইট কাচের পাত্রে ফ্রিজে 3 দিন পর্যন্ত রাখুন। গরম শুকনো গ্রিডল বা তাওয়ায় এক ফোঁটা তেল দিয়ে 2 মিনিট গরম করুন যাতে ছ্যাঁকছ্যাঁক ভাব ফিরে আসে।",
+   "faq": [
+    [
+     "সেরা তান্দুরি পনির টিক্কা তৈরির রহস্য কী?",
+     "এটি সঠিক কৌশল ও বিশ্রামের সময় অনুসরণ করা। তাজা উপকরণ ব্যবহার করুন, সবকিছু ভারসাম্য রাখুন এবং ধাপে ধাপে পদ্ধতিতে অটল থাকুন।"
+    ],
+    [
+     "আমি কি তান্দুরি পনির টিক্কা আগে থেকে তৈরি করতে বা অবশিষ্টাংশ ফ্রিজ করতে পারি?",
+     "হ্যাঁ। অবশিষ্ট তান্দুরি পনির টিক্কা এয়ারটাইট পাত্রে ফ্রিজে 3 থেকে 4 দিন পর্যন্ত থাকে। এর আসল গঠন রাখার জন্য হালকা আঁচে বা ওভেনে আলতো করে গরম করুন।"
+    ],
+    [
+     "আমি কি তান্দুরি পনির টিক্কায় প্রোটিন যোগ করতে বা সবজি কাস্টমাইজ করতে পারি?",
+     "অবশ্যই। তান্দুরি পনির টিক্কা বহুমুখী। আপনি খাঁটি মসলা ভিত্তি অক্ষত রেখে টোফু, পনির, ছোলা বা মৌসুমি সবজি যোগ করতে পারেন।"
+    ],
+    [
+     "তান্দুরি পনির টিক্কা রান্না করার সময় সবচেয়ে সাধারণ ভুল কী যা এড়ানো উচিত?",
+     "আঁচে তাড়াহুড়ো করা, বা বিশ্রাম এড়িয়ে যাওয়া। প্রস্তাবিত তাপমাত্রায় রান্না করলে স্বাদ ঠিকমতো মিলে যায়।"
+    ],
+    [
+     "তান্দুরি পনির টিক্কার সাথে কোন খাবার বা সাইড সবচেয়ে ভালো মানায়?",
+     "তান্দুরি পনির টিক্কা ঐতিহ্যবাহী আঞ্চলিক সাইড, ভাপে রান্না ভাত, ফ্ল্যাটব্রেড বা তাজা সালাদের সাথে ভালো মানায় যা এর ভারী স্বাদকে ফুটিয়ে তোলে।"
+    ],
+    [
+     "তান্দুরি পনির টিক্কা কীভাবে আবার গরম করব যাতে শুকিয়ে না যায়?",
+     "মাঝারি-হালকা আঁচে সামান্য পানি বা ঝোলের ছিটে দিয়ে আলতো করে গরম করুন, ঢাকনা দিয়ে ঢেকে বাষ্প আটকে আর্দ্রতা ফিরিয়ে আনুন।"
+    ]
+   ]
+  }
+ },
+ "lang_new": {
+  "es": [
+   "Tikka de paneer tandoori",
+   "Jugosos cubos de queso cottage firme (paneer), pimientos crujientes y cebollas rojas marinados en yogur especiado y semillas de ajwain, asados hasta una perfección ahumada y tostada.",
+   "Brochetas de tikka de paneer tandoori con pimientos asados, cebollas y el logo de ZaikaWorlds"
+  ],
+  "fr": [
+   "Tikka de paneer tandoori",
+   "Cubes juteux de fromage cottage ferme (paneer), poivrons croquants et oignons rouges marinés dans un yaourt épicé et des graines d'ajwain, grillés jusqu'à une perfection fumée et grillée.",
+   "Brochettes de tikka de paneer tandoori avec poivrons grillés, oignons et logo ZaikaWorlds"
+  ],
+  "ar": [
+   "تيكا بانير تندوري",
+   "مكعبات طرية من الجبن القريش الصلب (بانير) وفلفل رومي مقرمش وبصل أحمر منقوعة في زبادي متبل وبذور أجوين، مشوية حتى الكمال المدخن المتفحم.",
+   "أسياخ تيكا بانير تندوري مع فلفل رومي متفحم وبصل وشعار ZaikaWorlds"
+  ],
+  "pt": [
+   "Tikka de paneer tandoori",
+   "Cubos suculentos de queijo cottage firme (paneer), pimentões crocantes e cebolas roxas marinados em iogurte temperado e sementes de ajwain, grelhados até a perfeição defumada e tostada.",
+   "Espetinhos de tikka de paneer tandoori com pimentões tostados, cebolas e logotipo ZaikaWorlds"
+  ],
+  "rus": [
+   "Тандури панир тикка",
+   "Сочные кубики плотного творожного сыра (панир), хрустящий болгарский перец и красный лук, маринованные в пряном йогурте и семенах аджвайна, жаренные до дымного поджаристого совершенства.",
+   "Шампуры тандури панир тикки с поджаренным болгарским перцем, луком и логотипом ZaikaWorlds"
+  ],
+  "zh": [
+   "坦杜里奶酪提卡",
+   "多汁的硬奶酪（paneer）块、脆甜椒和红洋葱，用香料酸奶和藏茴香籽腌制，烤至烟熏焦香的完美状态。",
+   "坦杜里奶酪提卡串，配烤甜椒、洋葱和 ZaikaWorlds 标志"
+  ],
+  "ja": [
+   "タンドーリ・パニール・ティッカ",
+   "ジューシーな固いカッテージチーズ（パニール）の角切り、シャキシャキのピーマン、赤玉ねぎを、スパイスヨーグルトとアジョワンシードに漬け込み、スモーキーに焦がして完璧に焼き上げます。",
+   "焦がしたピーマンと玉ねぎを添えたタンドーリ・パニール・ティッカの串とZaikaWorldsのロゴ"
+  ],
+  "de": [
+   "Tandoori Paneer Tikka",
+   "Saftige Würfel aus festem Hüttenkäse (Paneer), knackige Paprika und rote Zwiebeln, mariniert in gewürztem Joghurt und Ajwainsamen, gegrillt bis zur rauchigen, gerösteten Perfektion.",
+   "Tandoori Paneer Tikka Spieße mit gerösteten Paprika, Zwiebeln und ZaikaWorlds-Logo"
+  ],
+  "tr": [
+   "Tanduri Paneer Tikka",
+   "Sulu sert lor peyniri (paneer) küpleri, çıtır dolmalık biberler ve kırmızı soğanlar, baharatlı yoğurt ve ajwain tohumlarında marine edilip dumanlı kömürleşmiş mükemmelliğe kadar ızgara edilir.",
+   "Kömürleşmiş dolmalık biberler, soğanlar ve ZaikaWorlds logosu ile Tanduri Paneer Tikka şişleri"
+  ],
+  "bn": [
+   "তান্দুরি পনির টিক্কা",
+   "শক্ত ছানার (পনির) রসালো টুকরো, মুচমুচে ক্যাপসিকাম ও লাল পেঁয়াজ, মশলাদার দই ও জোয়ানে মেরিনেট করে ধোঁয়াটে পোড়া পরিপূর্ণতায় গ্রিল করা।",
+   "পোড়া ক্যাপসিকাম, পেঁয়াজ ও ZaikaWorlds লোগোসহ তান্দুরি পনির টিক্কার শিক"
+  ]
+ },
+ "lang_data": {
+  "hi": {
+   "name": "तंदूरी पनीर टिक्का",
+   "catLabel": "बारबेक्यू",
+   "diff": "आसान",
+   "servings": "4 लोगों के लिए",
+   "desc": "सख्त पनीर के रसीले टुकड़े, कुरकुरी शिमला मिर्च और लाल प्याज़, मसालेदार दही और अजवाइन में मैरिनेट करके धुएँदार जली हुई पूर्णता तक ग्रिल किए गए।",
+   "intro": "तंदूरी पनीर टिक्का पूरे भारत और पाकिस्तान में शाकाहारी बारबेक्यू का सितारा है। पनीर के मोटे टुकड़े गाढ़े लटके दही, भुने बेसन, कश्मीरी मिर्च और सरसों के तेल से बने धुएँदार तंदूरी मैरिनेड को सोख लेते हैं।",
+   "ing": [
+    "पनीर (कॉटेज चीज़) 400 g, 1.5-इंच के टुकड़ों में कटा हुआ",
+    "शिमला मिर्च (कैप्सिकम) 2 कटी हुई, लाल प्याज़ 1 बड़ी पंखुड़ियों में कटी हुई",
+    "गाढ़ा लटका दही (ग्रीक योगर्ट) 1 कप",
+    "सरसों का तेल 2 बड़े चम्मच, भुना बेसन 2 बड़े चम्मच",
+    "अदरक-लहसुन का पेस्ट 1 1/2 बड़े चम्मच, कश्मीरी लाल मिर्च पाउडर 1 1/2 बड़े चम्मच",
+    "अजवाइन 1/2 छोटा चम्मच कुटी हुई, चाट मसाला 1 छोटा चम्मच, गरम मसाला 1/2 छोटा चम्मच",
+    "नींबू का रस 1 बड़ा चम्मच, स्वादानुसार नमक",
+    "लगाने के लिए पिघला मक्खन"
+   ],
+   "steps": [
+    "एक मिक्सिंग बाउल में सरसों का तेल और कश्मीरी लाल मिर्च पाउडर गहरा लाल होने तक फेंटें। लटका दही, भुना बेसन, अदरक-लहसुन का पेस्ट, अजवाइन, गरम मसाला, नींबू का रस और नमक मिलाकर फेंटें।",
+    "मैरिनेड में पनीर के टुकड़े, कटी शिमला मिर्च और प्याज़ की पंखुड़ियाँ डालें। हाथों से धीरे से लपेटें और 30 मिनट रख दें।",
+    "पनीर को शिमला मिर्च और प्याज़ की पंखुड़ियों के साथ बारी-बारी से सीखों पर लगाएँ।",
+    "ग्रिल पैन या बारबेक्यू ग्रिल गरम करें, या ओवन को 220°C (430°F) पर पहले से गरम करें।",
+    "सीखों को 10-12 मिनट तक ग्रिल या बेक करें, बीच में पलटते हुए और पिघला मक्खन लगाते हुए जब तक किनारे अच्छी तरह जल न जाएँ।",
+    "भरपूर चाट मसाला छिड़कें और मसालेदार पुदीना-धनिया चटनी और नींबू के टुकड़ों के साथ गरमागरम परोसें।"
+   ],
+   "tip": "दही में मिलाने से पहले सरसों के तेल को गरम करना ही वह खास ढाबा तंदूरी तीखापन और खुशबू पैदा करता है।",
+   "alt": "जली हुई शिमला मिर्च, प्याज़ और ZaikaWorlds लोगो के साथ तंदूरी पनीर टिक्का सीखें"
+  },
+  "ru": {
+   "name": "Tandoori Paneer Tikka",
+   "catLabel": "BBQ",
+   "diff": "Aasan",
+   "servings": "4 log",
+   "desc": "Sakht paneer ke raseelay tukre, kurkuri shimla mirch aur lal pyaaz, masaledar dahi aur ajwain mein marinate karke dhuwandar jali hui haalat tak grill kiye gaye.",
+   "intro": "Tandoori Paneer Tikka puray India aur Pakistan mein sabzi walay barbecue ka sitara hai. Paneer ke motay tukre gaarhay latkay dahi, bhunay besan, Kashmiri mirch aur sarson ke tail se banay dhuwandar tandoori marinade ko sokh lete hain.",
+   "ing": [
+    "Paneer (cottage cheese) 400 g, 1.5-inch ke tukron mein kata hua",
+    "Shimla mirch (capsicum) 2 kati hui, lal pyaaz 1 bari pankhudiyon mein kati hui",
+    "Gaarha latka dahi (Greek yoghurt) 1 cup",
+    "Sarson ka tail 2 baray chamach, bhuna besan 2 baray chamach",
+    "Adrak-lehsun ka paste 1 1/2 baray chamach, Kashmiri lal mirch powder 1 1/2 baray chamach",
+    "Ajwain 1/2 chota chamach kuti hui, chaat masala 1 chota chamach, garam masala 1/2 chota chamach",
+    "Lemon ka ras 1 bara chamach, zaiqay ke mutabiq namak",
+    "Lagane ke liye pighla makkhan"
+   ],
+   "steps": [
+    "Ek mixing bowl mein sarson ka tail aur Kashmiri lal mirch powder gehra lal honay tak phentain. Latka dahi, bhuna besan, adrak-lehsun ka paste, ajwain, garam masala, lemon ka ras aur namak mila kar phentain.",
+    "Marinade mein paneer ke tukre, kati shimla mirch aur pyaaz ki pankhudiyan dalain. Hathon se aahista lapetain aur 30 minute rakh dein.",
+    "Paneer ko shimla mirch aur pyaaz ki pankhudiyon ke sath baari baari seekhon par lagain.",
+    "Grill pan ya barbecue grill garam karain, ya oven ko 220°C (430°F) par pehle se garam karain.",
+    "Seekhon ko 10-12 minute tak grill ya bake karain, beech mein palat'te hue aur pighla makkhan lagate hue jab tak kinaray achi tarah jal na jain.",
+    "Bharpur chaat masala chhirkein aur masaledar pudina-dhaniya chutney aur lemon ke tukron ke sath garam garam serve karain."
+   ],
+   "tip": "Dahi mein milane se pehle sarson ke tail ko garam karna hi woh khaas dhaba tandoori teekhapan aur khushbu paida karta hai.",
+   "alt": "Jali hui shimla mirch, pyaaz aur ZaikaWorlds logo ke sath Tandoori Paneer Tikka seekhen"
+  }
+ }
+}

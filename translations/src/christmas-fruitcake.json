@@ -1,0 +1,78 @@
+{
+ "id": "christmas-fruitcake",
+ "name": "Traditional Christmas Fruitcake",
+ "desc": "A dense, dark fruit cake made with brandy-soaked mixed dried fruit, spices, and almonds, baked low and slow for a moist, rich result.",
+ "alt": "Dark dense Christmas fruitcake studded with dried fruit and glazed with apricot jam on a cake stand",
+ "cat": "desserts",
+ "catLabel_en": "Desserts",
+ "servings": "16",
+ "diff_en": "Medium",
+ "time": 240,
+ "extra_en": {
+  "desc": "A dense, dark fruit cake made with brandy-soaked mixed dried fruit, spices, and almonds, baked low and slow for a moist, rich result.",
+  "intro": "Traditional British Christmas fruitcake is a labour of love that improves with time. The fruit needs at least 24 hours of soaking and the cake itself benefits from being made weeks or even months before Christmas and fed with brandy as it matures. It is not a quick bake but the result is completely different from anything you can buy in a supermarket. The texture is dense, the flavour is deep, and a single slice goes a long way.",
+  "ing": [
+   "500g mixed dried fruit (raisins, sultanas, currants, glacé cherries)",
+   "100g mixed peel",
+   "200ml brandy or dark rum, plus extra for feeding",
+   "150g unsalted butter",
+   "150g dark brown sugar",
+   "3 large eggs",
+   "150g plain flour",
+   "1 tsp mixed spice",
+   "1 tsp cinnamon",
+   "50g ground almonds",
+   "50g whole almonds",
+   "Zest of 1 orange and 1 lemon"
+  ],
+  "steps": [
+   "The night before, combine all the dried fruit and mixed peel in a large bowl. Pour over the brandy or rum, stir well, cover, and leave to soak overnight or for up to 48 hours.",
+   "Preheat the oven to 150C (130C fan). Line a 20cm round deep cake tin with a double layer of greaseproof paper.",
+   "Beat the butter and sugar together until pale and fluffy. Add the eggs one at a time, beating well between each addition.",
+   "Fold in the flour, mixed spice, cinnamon, and ground almonds until just combined. Add the soaked fruit and all its liquid, the citrus zest, and the whole almonds. Stir until evenly mixed.",
+   "Spoon into the prepared tin and level the top. Bake for 2.5 to 3 hours. Check it is done by inserting a skewer into the centre. It should come out clean.",
+   "Leave in the tin to cool completely. Once cool, prick the top all over with a skewer and spoon over a tablespoon of brandy. Wrap in greaseproof paper and foil and store in a cool dark place. Feed with a tablespoon of brandy every 1 to 2 weeks until Christmas."
+  ],
+  "tip": "Do not rush the soaking. The longer the fruit soaks in the brandy, the plumper and more flavourful the cake will be. 48 hours of soaking is better than 24 hours.",
+  "alt": "Dark dense Christmas fruitcake studded with dried fruit and glazed with apricot jam on a cake stand",
+  "faq": [
+   [
+    "How far in advance can I make Christmas fruitcake?",
+    "Up to 3 months ahead. The cake improves significantly as it matures and absorbs the brandy. Feeding it weekly with a tablespoon of brandy deepens the flavour."
+   ],
+   [
+    "What does feeding the cake mean?",
+    "Feeding is the process of pouring a small amount of brandy or rum over the cooled cake every week or two. It keeps the cake moist and enriches the flavour."
+   ],
+   [
+    "Can I make it without alcohol?",
+    "Yes. Soak the fruit in strong cold black tea, orange juice, or apple juice instead of brandy. The cake will be less rich but it still works well and stores for 2 to 3 weeks."
+   ],
+   [
+    "Why did my fruitcake sink in the middle?",
+    "The most common causes are opening the oven door too early, using too much raising agent (not needed here), or underbaking. Bake it fully and test with a skewer before removing."
+   ],
+   [
+    "How do I know when the cake is done?",
+    "Insert a skewer or thin knife into the very centre of the cake. If it comes out clean with no batter stuck to it, the cake is done. If batter clings to it, bake for another 15 minutes and test again."
+   ],
+   [
+    "How should I store fruitcake?",
+    "Wrap in a double layer of greaseproof paper and then foil. Store in a cool, dark, dry cupboard. Never refrigerate it as the cold dries it out. Properly stored and fed, it keeps for months."
+   ]
+  ],
+  "notes": [
+   "Macerate dried fruits in dark rum or Cognac for at least 48 hours; plumped fruit keeps crumb moist without extra liquid.",
+   "Dark brown molasses sugar gives the signature mahogany color and deep toffee notes."
+  ],
+  "mistakes": [
+   "Baking at high temperature. Dense fruit cake requires gentle 140-150°C heat so exterior does not burn while center bakes.",
+   "Feeding hot cake. Allow cake to cool 100% before brushing liquor, otherwise alcohol cooks off."
+  ],
+  "variations": [
+   "Tea-soaked non-alcoholic: steep fruits in warm strong Earl Grey or English Breakfast tea with orange zest.",
+   "Nutty marzipan: layer a 1cm disc of almond marzipan in the middle of the batter before baking for traditional British Dundee style."
+  ],
+  "storage": "Double wrap in parchment paper then heavy foil. Store in a cool dark pantry container. Feed with 1 tbsp brandy every 10 days for up to 3 months. Do not refrigerate."
+ }
+}

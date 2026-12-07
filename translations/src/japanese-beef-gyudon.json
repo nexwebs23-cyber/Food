@@ -1,0 +1,81 @@
+{
+ "id": "japanese-beef-gyudon",
+ "name": "Japanese Beef Gyudon",
+ "desc": "Thinly sliced beef and sweet onions simmered in dashi, soy sauce, and mirin, served over warm short-grain rice.",
+ "alt": "Steaming bowl of Japanese beef gyudon with tender beef onions runny egg and scallions with ZaikaWorlds logo",
+ "cat": "asian",
+ "catLabel_en": "Asian",
+ "servings": "4 people",
+ "diff_en": "Easy",
+ "time": 20,
+ "extra_en": {
+  "faq": [
+   [
+    "What is the secret to making the best Japanese Beef Gyudon?",
+    "Honestly, it's patience. Follow the technique and the resting times, use fresh ingredients, and keep the balance between the beef and the broth as written in the method."
+   ],
+   [
+    "Can I prepare Japanese Beef Gyudon in advance or freeze leftovers?",
+    "Yes. Leftovers keep in an airtight container in the fridge for up to 3 to 4 days. Reheat gently, on low heat or in the oven, so the texture stays right."
+   ],
+   [
+    "Can I make a vegetarian or lighter version of Japanese Beef Gyudon?",
+    "Yes, you can swap the meat for firm tofu, mushrooms, paneer or mixed vegetables. Just adjust the cooking times so nothing overcooks."
+   ],
+   [
+    "What is the most common mistake to avoid when cooking Japanese Beef Gyudon?",
+    "Rushing. Either the heat is too high or the resting step gets skipped. Cook it at the recommended temperature and let the flavours come together properly."
+   ],
+   [
+    "What dishes or sides pair best with Japanese Beef Gyudon?",
+    "It goes beautifully with traditional regional sides, steamed rice, flatbreads, or a fresh salad. Anything that cuts through the richness a little."
+   ],
+   [
+    "How should I reheat Japanese Beef Gyudon so it does not dry out?",
+    "Reheat it gently over medium-low heat with a small splash of water or broth, covered with a lid so the steam brings the moisture back."
+   ]
+  ],
+  "desc": "Thinly sliced beef and sweet onions simmered in dashi, soy sauce, and mirin, served over warm short-grain rice.",
+  "intro": "Gyudon is Japan's classic quick comfort meal. Paper-thin beef and sweet onions simmer gently in a broth of dashi stock, soy sauce, mirin, and sake, then ladle hot over a bowl of steamed rice with pickled red ginger on top.",
+  "ing": [
+   "Thinly shaved beef ribeye or chuck roll 500g",
+   "Yellow onions thinly sliced 2 medium",
+   "Japanese dashi stock (kombu/bonito) 1 cup (240ml)",
+   "Japanese soy sauce (shoyu) 4 tbsp",
+   "Mirin (Japanese sweet rice wine) 3 tbsp",
+   "Cooking sake 2 tbsp",
+   "Sugar 1.5 tbsp",
+   "Grated fresh ginger 1 tsp",
+   "Steamed Japanese short-grain rice for 4 bowls",
+   "Soft-poached eggs (onsen tamago) or raw pasteurized egg yolks 4",
+   "Finely sliced scallions and Japanese red pickled ginger (beni shoga) for garnish",
+   "Shichimi togarashi (Japanese 7-spice) for sprinkling"
+  ],
+  "steps": [
+   "In a wide skillet, combine the dashi stock, soy sauce, mirin, sake, sugar and grated ginger. Bring to a gentle boil over medium heat.",
+   "Add the thinly sliced onions and spread them evenly in the broth. Cover with a drop lid (落とし蓋) or pan lid and simmer for 6 to 8 minutes, until translucent and tender.",
+   "Uncover and turn the heat up slightly. Spread the thinly shaved beef ribbons across the simmering broth so they don't clump together.",
+   "Simmer the beef gently for 3 to 4 minutes, until no longer pink. Skim off any foamy scum that rises so the broth stays clear and clean.",
+   "Taste the broth. Let it simmer for 1 more minute, until the beef has absorbed the sweet and savoury seasonings without overcooking.",
+   "Fill large donburi bowls with piping-hot steamed rice.",
+   "Using tongs, layer the tender beef ribbons and sweet onions evenly over the rice. Then spoon 2 to 3 tablespoons of the simmering seasoned broth over each bowl.",
+   "Top the center with a poached onsen egg or yolk, a mound of red beni shoga ginger, chopped green scallions and a dusting of shichimi togarashi."
+  ],
+  "tip": "Use well-marbled, thinly shaved beef and simmer only until just cooked through so the meat stays soft.",
+  "alt": "Steaming bowl of Japanese beef gyudon with tender beef onions runny egg and scallions with ZaikaWorlds logo",
+  "notes": [
+   "Use the freshest produce and authentic regional seasonings for the truest expression of Japanese Beef Gyudon.",
+   "Season in thoughtful layers during each cooking phase rather than dumping all salt and spices at the end.",
+   "Rest cooked proteins on a clean cutting board for 5-10 minutes before carving to allow juices to redistribute."
+  ],
+  "mistakes": [
+   "Overcrowding the skillet or baking tray, which leads to steaming rather than high-heat browning.",
+   "Using pre-ground dull spices instead of grinding or blooming fresh whole spices in hot oil."
+  ],
+  "variations": [
+   "Alternative protein or vegetarian option: adapt with paneer, tofu, or seasonal vegetables adjusted for shorter cooking time.",
+   "Lighter touch: reduce cooking oil or butter by one third without compromising core seasoning balance."
+  ],
+  "storage": "Keep leftovers in an airtight container in the refrigerator for up to 3 days. Reheat gently in a covered skillet or oven until heated through."
+ }
+}

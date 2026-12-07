@@ -1,0 +1,931 @@
+{
+ "id": "malai-kofta-curry",
+ "extra": {
+  "hi": {
+   "intro": "मलाई कोफ़्ता उत्सव भोजों का शाकाहारी केंद्रबिंदु है। कद्दूकस किए पनीर और आलू के नरम गोले काजू और किशमिश से भरे जाते हैं, सुनहरे तले जाते हैं और मसालेदार क्रीम सॉस में परोसे जाते हैं।",
+   "ing": [
+    "कद्दूकस किया ताज़ा पनीर 200g",
+    "उबले मैश किए आलू 2 मध्यम",
+    "कॉर्नस्टार्च 2.5 बड़े चम्मच",
+    "भरावन के लिए कटे काजू और किशमिश 2 बड़े चम्मच",
+    "टमाटर प्यूरी 1.5 कप",
+    "काजू का पेस्ट 0.25 कप",
+    "ताज़ा डेयरी क्रीम 0.25 कप",
+    "अदरक लहसुन पेस्ट 1 बड़ा चम्मच",
+    "कसूरी मेथी 1 बड़ा चम्मच",
+    "इलायची पाउडर 0.5 छोटा चम्मच",
+    "नमक और लाल मिर्च 1 छोटा चम्मच प्रत्येक",
+    "तलने के लिए तेल"
+   ],
+   "steps": [
+    "कद्दूकस किया पनीर, मैश किए आलू, कॉर्नस्टार्च और एक चुटकी नमक मिलाएँ। दरार-रहित आटा गूंधें।",
+    "गोले बनाएँ, हर एक में काजू के टुकड़े और किशमिश भरें, और चिकने गोल कोफ़्ते बेलें।",
+    "कोफ़्तों को मध्यम-गर्म तेल में हल्का सुनहरा और कुरकुरा होने तक गहरा तलें। कागज़ के तौलियों पर निकालें।",
+    "ग्रेवी के लिए: 2 बड़े चम्मच मक्खन गर्म करें, अदरक-लहसुन पेस्ट भूनें, टमाटर प्यूरी डालें, और मक्खन किनारों से अलग होने तक पकाएँ।",
+    "काजू पेस्ट, मसाले और आधा कप पानी मिलाएँ। रेशमी सॉस बनने तक 8 मिनट उबालें।",
+    "सॉस को ताज़ा क्रीम और कुचली कसूरी मेथी से समाप्त करें।",
+    "कोफ़्तों को परोसने की डिश में सजाएँ और खाने से ठीक पहले उन पर गर्म ग्रेवी डालें।"
+   ],
+   "faq": [
+    [
+     "शाही मलाई कोफ़्ता करी बनाने का राज़ क्या है?",
+     "तकनीक और आराम के समय का ठीक से पालन करें, और ताज़ा सामग्री सही संतुलन में इस्तेमाल करें। विधि में सब कुछ बताया गया है।"
+    ],
+    [
+     "क्या मैं शाही मलाई कोफ़्ता करी पहले से बना सकता हूँ या बचा हुआ खाना फ्रीज़ कर सकता हूँ?",
+     "हाँ। बचा हुआ खाना हवा-बंद डिब्बे में फ्रिज में 3 से 4 दिन तक रहता है। बनावट बनाए रखने के लिए धीमी आँच पर या ओवन में हल्के से गर्म करें।"
+    ],
+    [
+     "क्या मैं शाही मलाई कोफ़्ता करी में प्रोटीन डाल सकता हूँ या सब्ज़ियाँ अपनी पसंद से बदल सकता हूँ?",
+     "बिल्कुल। यह बहुउपयोगी है, इसलिए आप मसाला आधार वैसा ही रखते हुए टोफू, पनीर, चने या मौसमी सब्ज़ियाँ डाल सकते हैं।"
+    ],
+    [
+     "शाही मलाई कोफ़्ता करी बनाते समय सबसे आम गलती कौन सी है जिससे बचना चाहिए?",
+     "आँच में जल्दबाज़ी करना, या आराम का समय छोड़ देना। सुझाए गए तापमान पर पकाने से स्वाद ठीक से घुल-मिल जाते हैं।"
+    ],
+    [
+     "शाही मलाई कोफ़्ता करी के साथ कौन से व्यंजन या साइड सबसे अच्छे लगते हैं?",
+     "यह पारंपरिक क्षेत्रीय साइड, उबले चावल, रोटियों या ताज़ा सलाद के साथ बहुत अच्छा लगता है। जो कुछ भी इसके समृद्ध स्वाद को पूरक करे।"
+    ],
+    [
+     "शाही मलाई कोफ़्ता करी को दोबारा कैसे गर्म करूँ ताकि यह सूखे नहीं?",
+     "थोड़ा पानी या शोरबा डालकर मध्यम-धीमी आँच पर हल्के से गर्म करें, भाप रोकने और नमी लौटाने के लिए ढक्कन से ढक दें।"
+    ]
+   ],
+   "notes": [
+    "प्याज़ को धीरे-धीरे समान रूप से सुनहरा भूरा होने तक भूनें; असमान रूप से जली प्याज़ करी की ग्रेवी को कड़वा बना देती है।",
+    "भुनाई (मसाले को तेल अलग होने तक भूनना) वह ज़रूरी चरण है जो असली गहराई देता है और कच्चे मसालों की तीखापन को कम करता है।",
+    "ग्रेवी के लिए हड्डी वाले मांस के टुकड़े इस्तेमाल करें, क्योंकि गूदा और जिलेटिन गाढ़ा, मखमली शरीर देते हैं जो बिना हड्डी वाले मांस में नहीं होता।"
+   ],
+   "mistakes": [
+    "उबलती करी में ठंडा नल का पानी डालना; पकने का तापमान स्थिर रखने के लिए हमेशा गर्म या उबलता पानी इस्तेमाल करें।",
+    "अंत में नाज़ुक पके मांस को ज़्यादा चलाना, जिससे पके टुकड़े सॉस में बिखर जाते हैं।"
+   ],
+   "variations": [
+    "और मखमली: उबलने के अंतिम 5 मिनट में ग्रेवी में 2 बड़े चम्मच भारी क्रीम या काजू का पेस्ट मिलाएँ।",
+    "तीखापन बदलें: तेज़ जलन बढ़ाए बिना खुशबू के लिए साबुत हरी मिर्चें चीर कर डालें।"
+   ],
+   "storage": "करी अगले दिन और भी स्वादिष्ट लगती है क्योंकि मसाले ग्रेवी में घुल जाते हैं। हवा-बंद डिब्बे में 4 दिन तक फ्रिज में रखें। ढके बर्तन में मध्यम-धीमी आँच पर थोड़ा गर्म पानी डालकर धीरे-धीरे गर्म करें।",
+   "tip": "कोफ़्तों को उबलती ग्रेवी में सीधे कभी न उबालें वरना वे टूट जाएँगे। परोसने से ठीक पहले हमेशा उन पर गर्म ग्रेवी डालें।"
+  },
+  "ru": {
+   "intro": "Malai Kofta jashn ki daawaton ka sabzi wala markaz hai. Kaddukas kiye paneer aur aalu ke naram golay kaju aur kishmish se bharay jatay hain, sunahre talay jatay hain aur masaledar cream sauce mein parosay jatay hain.",
+   "ing": [
+    "Kaddukas kiya taza paneer 200g",
+    "Ublay mash kiye aalu 2 darmiyane",
+    "Cornstarch 2.5 tbsp",
+    "Bharawan ke liye katay kaju aur kishmish 2 tbsp",
+    "Tamatar puree 1.5 cup",
+    "Kaju ka paste 0.25 cup",
+    "Taza dairy cream 0.25 cup",
+    "Adrak lehsun paste 1 tbsp",
+    "Kasuri methi 1 tbsp",
+    "Elaichi powder 0.5 tsp",
+    "Namak aur lal mirch 1 tsp har ek",
+    "Talna ke liye tel"
+   ],
+   "steps": [
+    "Kaddukas kiya paneer, mash kiye aalu, cornstarch aur ek chutki namak milayen. Darar-rahit aata goondhen.",
+    "Golay banayen, har ek mein kaju ke tukray aur kishmish bharen, aur chikne gol koftay belen.",
+    "Kofton ko darmiyani-garam tel mein halka sunahra aur kurkura honay tak gehra talen. Kagaz ke toliyon par nikalen.",
+    "Gravy ke liye: 2 tbsp makhan garam karen, adrak-lehsun paste bhoonen, tamatar puree dalen, aur makhan kinaron se alag honay tak pakayen.",
+    "Kaju paste, masalay aur aadha cup pani milayen. Reshmi sauce bannay tak 8 minute ubalen.",
+    "Sauce ko taza cream aur kuchli kasuri methi se khatam karen.",
+    "Kofton ko parosnay ki dish mein sajayen aur khanay se theek pehlay un par garam gravy dalen."
+   ],
+   "faq": [
+    [
+     "Shahi Malai Kofta Curry bananay ka raaz kya hai?",
+     "Technique aur aaram ke waqt ki theek se pairwi karen, aur taza ajza sahi tawazun mein istemal karen. Tareeqay mein sab kuch bataya gaya hai."
+    ],
+    [
+     "Kya main Shahi Malai Kofta Curry pehlay se bana sakta hoon ya bacha hua khana freeze kar sakta hoon?",
+     "Ji haan. Bacha hua khana hawa-band dabay mein fridge mein 3 se 4 din tak rehta hai. Banawat barqarar rakhnay ke liye halki aanch par ya oven mein narmi se garam karen."
+    ],
+    [
+     "Kya main Shahi Malai Kofta Curry mein protein daal sakta hoon ya sabziyan apni pasand se badal sakta hoon?",
+     "Bilkul. Yeh bahu-istemal hai, is liye aap masala bunyad waisa hi rakhtay huay tofu, paneer, chanay ya mausami sabziyan daal saktay hain."
+    ],
+    [
+     "Shahi Malai Kofta Curry banatay waqt sab se aam ghalti konsi hai jis se bachna chahiye?",
+     "Aanch mein jaldbaazi karna, ya aaram ka waqt chor dena. Tajweez karda darja-e-hararat par pakaanay se zaiqay theek se ghul-mil jatay hain."
+    ],
+    [
+     "Shahi Malai Kofta Curry ke saath konsay khanay ya sides sab se achay lagtay hain?",
+     "Yeh riwayati ilaqai sides, ublay chawal, rotiyon ya taza salad ke saath bohat acha lagta hai. Jo kuch bhi is ke bharpoor zaiqay ko mukammal karay."
+    ],
+    [
+     "Shahi Malai Kofta Curry ko dobara kaisay garam karoon taake yeh sookhay nahi?",
+     "Thora pani ya shorba daal kar darmiyani-halki aanch par narmi se garam karen, bhaap roknay aur nami loutanay ke liye dhakkan se dhak den."
+    ]
+   ],
+   "notes": [
+    "Pyaaz ko aahista aahista barabar sunahra bhoora honay tak bhoonen; ghair barabar jali pyaaz curry ki gravy ko karwa bana deti hai.",
+    "Bhunai (masalay ko tel alag honay tak bhoonna) woh lazmi marhala hai jo asli gehraai deta hai aur kachay masalon ki teekhapan ko kam karta hai.",
+    "Gravy ke liye haddi walay gosht ke tukray istemal karen, kyunke gooda aur gelatin ghara, makhmali jism detay hain jo baghair haddi walay gosht mein nahi hota."
+   ],
+   "mistakes": [
+    "Ubalti curry mein thanda nal ka pani dalna; paknay ka darja-e-hararat mustaqil rakhnay ke liye hamesha garam ya ubalta pani istemal karen.",
+    "Aakhir mein nazuk pakay gosht ko zyada chalana, jis se pakay tukray sauce mein bikhar jatay hain."
+   ],
+   "variations": [
+    "Aur makhmali: ubalnay ke aakhri 5 minute mein gravy mein 2 tbsp heavy cream ya kaju ka paste milayen.",
+    "Teekhapan badlen: tez jalan barhaye baghair khushbu ke liye sabit hari mirchen cheer kar dalen."
+   ],
+   "storage": "Curry aglay din aur bhi mazaydar lagti hai kyunke masalay gravy mein ghul jatay hain. Hawa-band dabay mein 4 din tak fridge mein rakhen. Dhakay bartan mein darmiyani-halki aanch par thora garam pani dal kar aahista aahista garam karen.",
+   "tip": "Kofton ko ubalti gravy mein seedha kabhi na ubalen warna woh toot jayenge. Parosnay se theek pehlay hamesha un par garam gravy dalen."
+  }
+ },
+ "extra_new": {
+  "es": {
+   "intro": "El Malai Kofta es el plato vegetariano estrella de los banquetes de celebración. Albóndigas suaves de paneer rallado y patata se rellenan con anacardos y pasas, se fríen doradas y se sirven en una salsa de crema especiada.",
+   "ing": [
+    "Paneer fresco rallado 200g",
+    "Patatas hervidas y machacadas 2 medianas",
+    "Maicena 2.5 cucharadas",
+    "Anacardos picados y pasas para el relleno 2 cucharadas",
+    "Puré de tomate 1.5 tazas",
+    "Pasta de anacardo 0.25 taza",
+    "Crema láctea fresca 0.25 taza",
+    "Pasta de jengibre y ajo 1 cucharada",
+    "Kasuri methi 1 cucharada",
+    "Cardamomo en polvo 0.5 cucharadita",
+    "Sal y chile rojo 1 cucharadita de cada uno",
+    "Aceite para freír"
+   ],
+   "steps": [
+    "Combina el paneer rallado, las patatas machacadas, la maicena y una pizca de sal. Amasa hasta obtener una masa sin grietas.",
+    "Forma bolas, rellena cada una con trocitos de anacardo y pasas, y rueda koftas redondas y lisas.",
+    "Fríe las koftas en aceite medianamente caliente hasta que estén ligeramente doradas y crujientes. Escurre sobre papel absorbente.",
+    "Para la salsa: calienta 2 cucharadas de mantequilla, fríe la pasta de jengibre y ajo, añade el puré de tomate y cocina hasta que la mantequilla se separe por los lados.",
+    "Incorpora la pasta de anacardo, las especias y media taza de agua. Cocina a fuego lento 8 minutos hasta obtener una salsa sedosa.",
+    "Termina la salsa con crema fresca y kasuri methi triturado.",
+    "Coloca las koftas en una fuente y vierte la salsa caliente por encima justo antes de comer."
+   ],
+   "faq": [
+    [
+     "¿Cuál es el secreto para hacer el mejor Curry Shahi Malai Kofta?",
+     "Sigue la técnica y los tiempos de reposo al pie de la letra, y usa ingredientes frescos en el equilibrio adecuado. El método lo explica todo."
+    ],
+    [
+     "¿Puedo preparar Curry Shahi Malai Kofta con antelación o congelar las sobras?",
+     "Sí. Las sobras se conservan en un recipiente hermético en la nevera hasta 3 o 4 días. Recalienta suavemente a fuego bajo o en el horno para conservar la textura."
+    ],
+    [
+     "¿Puedo añadir proteína o personalizar las verduras en Curry Shahi Malai Kofta?",
+     "Por supuesto. Es versátil, así que puedes añadir tofu, paneer, garbanzos o verduras de temporada manteniendo intacta la base de especias."
+    ],
+    [
+     "¿Cuál es el error más común que hay que evitar al cocinar Curry Shahi Malai Kofta?",
+     "Apresurar el fuego o saltarse el reposo. Cocinar a la temperatura recomendada permite que los sabores se armonicen bien."
+    ],
+    [
+     "¿Qué platos o acompañamientos combinan mejor con Curry Shahi Malai Kofta?",
+     "Combina maravillosamente con acompañamientos regionales tradicionales, arroz al vapor, panes planos o ensaladas frescas. Cualquier cosa que complemente su perfil rico."
+    ],
+    [
+     "¿Cómo recaliento Curry Shahi Malai Kofta para que no se seque?",
+     "Recalienta suavemente a fuego medio-bajo con un chorrito de agua o caldo, tapado con una tapa para atrapar el vapor y devolver la humedad."
+    ]
+   ],
+   "notes": [
+    "Dora las cebollas lentamente hasta que estén uniformemente doradas color avellana; las cebollas quemadas de forma desigual amargan la salsa del curry.",
+    "El bhunai (sofreír el masala hasta que el aceite se separa) es el paso innegociable que desarrolla la verdadera profundidad y suaviza el picante crudo de las especias.",
+    "Usa trozos de carne con hueso para las salsas, ya que el tuétano y la gelatina dan un cuerpo rico y sedoso que la carne deshuesada no tiene."
+   ],
+   "mistakes": [
+    "Añadir agua fría del grifo a un curry que hierve a fuego lento; usa siempre agua tibia o hirviendo para mantener estable la temperatura de cocción.",
+    "Remover demasiado la carne tierna guisada hacia el final, lo que deshace los trozos cocidos en la salsa."
+   ],
+   "variations": [
+    "Extra aterciopelado: bate 2 cucharadas de nata espesa o pasta de anacardo en la salsa durante los últimos 5 minutos de cocción a fuego lento.",
+    "Ajusta el picante: abre chiles verdes enteros para un aroma fragante sin aumentar el picor intenso."
+   ],
+   "storage": "Los currys saben aún mejor al día siguiente, cuando las especias se infusionan en la salsa. Refrigera en un recipiente hermético hasta 4 días. Recalienta lentamente en una olla tapada a fuego medio-bajo con un chorrito de agua caliente.",
+   "tip": "Nunca hiervas las koftas directamente en la salsa a fuego lento o se desharán. Vierte siempre la salsa caliente por encima justo antes de servir."
+  },
+  "fr": {
+   "intro": "Le Malai Kofta est la pièce maîtresse végétarienne des festins de célébration. Des boulettes moelleuses de paneer râpé et de pomme de terre sont farcies de cajous et de raisins secs, frites dorées et servies dans une sauce crème épicée.",
+   "ing": [
+    "Paneer frais râpé 200g",
+    "Pommes de terre bouillies et écrasées 2 moyennes",
+    "Fécule de maïs 2.5 cuillères à soupe",
+    "Cajous hachées et raisins secs pour la farce 2 cuillères à soupe",
+    "Purée de tomate 1.5 tasse",
+    "Pâte de cajou 0.25 tasse",
+    "Crème laitière fraîche 0.25 tasse",
+    "Pâte de gingembre et d'ail 1 cuillère à soupe",
+    "Kasuri methi 1 cuillère à soupe",
+    "Cardamome en poudre 0.5 cuillère à café",
+    "Sel et piment rouge 1 cuillère à café de chaque",
+    "Huile pour friture"
+   ],
+   "steps": [
+    "Mélangez le paneer râpé, les pommes de terre écrasées, la fécule de maïs et une pincée de sel. Pétrissez en une pâte sans fissures.",
+    "Formez des boules, farcissez chacune de morceaux de cajou et de raisins secs, et roulez des koftas rondes et lisses.",
+    "Faites frire les koftas dans une huile moyennement chaude jusqu'à ce qu'elles soient légèrement dorées et croustillantes. Égouttez sur du papier absorbant.",
+    "Pour la sauce : chauffez 2 cuillères à soupe de beurre, faites revenir la pâte de gingembre et d'ail, ajoutez la purée de tomate et cuisez jusqu'à ce que le beurre se sépare sur les côtés.",
+    "Incorporez la pâte de cajou, les épices et une demi-tasse d'eau. Laissez mijoter 8 minutes pour obtenir une sauce soyeuse.",
+    "Terminez la sauce avec de la crème fraîche et du kasuri methi écrasé.",
+    "Disposez les koftas dans un plat de service et versez la sauce chaude dessus juste avant de manger."
+   ],
+   "faq": [
+    [
+     "Quel est le secret pour réussir le meilleur Curry Shahi Malai Kofta ?",
+     "Suivez la technique et les temps de repos de près, et utilisez des ingrédients frais dans le bon équilibre. La méthode explique tout."
+    ],
+    [
+     "Puis-je préparer Curry Shahi Malai Kofta à l'avance ou congeler les restes ?",
+     "Oui. Les restes se conservent dans un récipient hermétique au réfrigérateur jusqu'à 3 à 4 jours. Réchauffez doucement à feu doux ou au four pour préserver la texture."
+    ],
+    [
+     "Puis-je ajouter des protéines ou personnaliser les légumes dans Curry Shahi Malai Kofta ?",
+     "Absolument. C'est polyvalent, vous pouvez donc ajouter du tofu, du paneer, des pois chiches ou des légumes de saison tout en gardant la base d'épices intacte."
+    ],
+    [
+     "Quelle est l'erreur la plus courante à éviter en cuisinant Curry Shahi Malai Kofta ?",
+     "Précipiter le feu ou sauter le repos. Cuire à la température recommandée permet aux saveurs de bien s'harmoniser."
+    ],
+    [
+     "Quels plats ou accompagnements se marient le mieux avec Curry Shahi Malai Kofta ?",
+     "Il se marie merveilleusement avec des accompagnements régionaux traditionnels, du riz vapeur, des pains plats ou des salades fraîches. Tout ce qui complète son profil riche."
+    ],
+    [
+     "Comment réchauffer Curry Shahi Malai Kofta pour qu'il ne sèche pas ?",
+     "Réchauffez doucement à feu moyen-doux avec un filet d'eau ou de bouillon, couvert d'un couvercle pour piéger la vapeur et restaurer l'humidité."
+    ]
+   ],
+   "notes": [
+    "Faites dorer les oignons lentement jusqu'à une couleur noisette uniforme ; des oignons brûlés de façon inégale rendent la sauce du curry amère.",
+    "Le bhunai (faire revenir le masala jusqu'à ce que l'huile se sépare) est l'étape incontournable qui développe la vraie profondeur et adoucit le piquant brut des épices.",
+    "Utilisez des morceaux de viande avec os pour les sauces, car la moelle et la gélatine donnent un corps riche et soyeux que la viande désossée n'a pas."
+   ],
+   "mistakes": [
+    "Ajouter de l'eau froide du robinet à un curry qui mijote ; utilisez toujours de l'eau chaude ou bouillante pour garder une température de cuisson stable.",
+    "Trop remuer la viande braisée tendre vers la fin, ce qui effiloche les morceaux cuits dans la sauce."
+   ],
+   "variations": [
+    "Extra velouté : fouettez 2 cuillères à soupe de crème épaisse ou de pâte de cajou dans la sauce pendant les 5 dernières minutes de mijotage.",
+    "Ajustez le piquant : fendez des piments verts entiers pour un arôme parfumé sans augmenter la chaleur brûlante."
+   ],
+   "storage": "Les currys sont encore meilleurs le lendemain, lorsque les épices infusent dans la sauce. Réfrigérez hermétiquement jusqu'à 4 jours. Réchauffez lentement dans une casserole couverte à feu moyen-doux avec un filet d'eau chaude.",
+   "tip": "Ne faites jamais bouillir les koftas directement dans la sauce qui mijote, sinon elles se déferont. Versez toujours la sauce chaude dessus juste avant de servir."
+  },
+  "ar": {
+   "intro": "ملاي كوفتا هو الطبق النباتي الرئيسي في ولائم الاحتفالات. تُحشى كرات طرية من البانير المبشور والبطاطس بالكاجو والزبيب، وتُقلى ذهبية، وتُقدّم في صلصة كريمة متبلة.",
+   "ing": [
+    "بانير طازج مبشور 200g",
+    "بطاطس مسلوقة مهروسة 2 متوسطة",
+    "نشا الذرة 2.5 ملعقة كبيرة",
+    "كاجو مقطع وزبيب للحشو 2 ملعقة كبيرة",
+    "مهروس الطماطم 1.5 كوب",
+    "معجون الكاجو 0.25 كوب",
+    "كريمة ألبان طازجة 0.25 كوب",
+    "معجون الزنجبيل والثوم 1 ملعقة كبيرة",
+    "كسوري ميثي 1 ملعقة كبيرة",
+    "مسحوق الهيل 0.5 ملعقة صغيرة",
+    "ملح وفلفل أحمر 1 ملعقة صغيرة لكل منهما",
+    "زيت للقلي"
+   ],
+   "steps": [
+    "اخلط البانير المبشور والبطاطس المهروسة ونشا الذرة ورشة ملح. اعجن حتى تحصل على عجينة خالية من التشققات.",
+    "شكّل كرات، واحشُ كل واحدة بقطع الكاجو والزبيب، ولفّها كوفتا مستديرة ناعمة.",
+    "اقلِ الكوفتا في زيت متوسط الحرارة حتى تصبح ذهبية فاتحة ومقرمشة. صفّها على مناشف ورقية.",
+    "للمرق: سخّن 2 ملعقة كبيرة زبدة، واقلِ معجون الزنجبيل والثوم، وأضف مهروس الطماطم، واطهُ حتى تنفصل الزبدة عن الجوانب.",
+    "أضف معجون الكاجو والتوابل ونصف كوب ماء. اتركه يغلي ببطء 8 دقائق حتى يصبح صلصة حريرية.",
+    "اختم الصلصة بالكريمة الطازجة والكسوري ميثي المسحوق.",
+    "رتّب الكوفتا في طبق تقديم واسكب المرق الساخن فوقها قبل الأكل مباشرة."
+   ],
+   "faq": [
+    [
+     "ما سر صنع أفضل كاري شاهي ملاي كوفتا؟",
+     "اتبع التقنية وأوقات الراحة بدقة، واستخدم مكونات طازجة بالتوازن الصحيح. الطريقة تشرح كل شيء."
+    ],
+    [
+     "هل يمكنني تحضير كاري شاهي ملاي كوفتا مسبقًا أو تجميد البقايا؟",
+     "نعم. تبقى البقايا في وعاء محكم في الثلاجة حتى 3 إلى 4 أيام. أعد التسخين بلطف على نار هادئة أو في الفرن للحفاظ على القوام."
+    ],
+    [
+     "هل يمكنني إضافة بروتين أو تخصيص الخضار في كاري شاهي ملاي كوفتا؟",
+     "بالتأكيد. إنه متعدد الاستخدامات، لذا يمكنك إضافة التوفو أو البانير أو الحمص أو الخضار الموسمية مع الحفاظ على قاعدة التوابل كما هي."
+    ],
+    [
+     "ما الخطأ الأكثر شيوعًا الذي يجب تجنبه عند طهي كاري شاهي ملاي كوفتا؟",
+     "التعجل في الحرارة أو تخطي الراحة. الطهي على درجة الحرارة الموصى بها يسمح للنكهات بالانسجام بشكل صحيح."
+    ],
+    [
+     "ما الأطباق أو الجوانب التي تناسب كاري شاهي ملاي كوفتا أفضل؟",
+     "يناسبه بشكل رائع الجوانب الإقليمية التقليدية أو الأرز المطهو على البخار أو الخبز المسطح أو السلطات الطازجة. أي شيء يكمل طابعه الغني."
+    ],
+    [
+     "كيف أعيد تسخين كاري شاهي ملاي كوفتا حتى لا يجف؟",
+     "أعد التسخين بلطف على نار متوسطة منخفضة مع رشة صغيرة من الماء أو المرق، مغطى بغطاء لحبس البخار واستعادة الرطوبة."
+    ]
+   ],
+   "notes": [
+    "حمّر البصل ببطء حتى يصبح ذهبيًا بلون البندق بشكل متساوٍ؛ فالبصل المحروق بشكل غير متساوٍ يجعل مرق الكاري مرًا.",
+    "البوناي (قلي الماسالا حتى ينفصل الزيت) هو الخطوة التي لا غنى عنها والتي تمنح العمق الحقيقي وتخفف حدة التوابل النيئة.",
+    "استخدم قطع اللحم بالعظم للمرق، فالنخاع والجيلاتين يمنحان قوامًا غنيًا وحريريًا يفتقده اللحم بدون عظم."
+   ],
+   "mistakes": [
+    "إضافة ماء الصنبور البارد إلى الكاري الذي يغلي ببطء؛ استخدم دائمًا ماءً دافئًا أو مغليًا للحفاظ على حرارة الطهي ثابتة.",
+    "الإفراط في تقليب اللحم المطهو الطري في النهاية، مما يفتت القطع المطهية في الصلصة."
+   ],
+   "variations": [
+    "مخملي أكثر: اخفق 2 ملعقة كبيرة من الكريمة الثقيلة أو معجون الكاجو في المرق خلال آخر 5 دقائق من الغليان البطيء.",
+    "عدّل الحرارة: اشقق الفلفل الأخضر الكامل لرائحة عطرة دون رفع الحرارة الحارقة."
+   ],
+   "storage": "يكون طعم الكاري أفضل في اليوم التالي إذ تنقع التوابل في المرق. احفظه محكمًا في الثلاجة حتى 4 أيام. أعد تسخينه ببطء في قدر مغطى على نار متوسطة منخفضة مع رشة ماء ساخن.",
+   "tip": "لا تغلِ الكوفتا مباشرة في المرق الذي يغلي ببطء وإلا ستتفكك. اسكب دائمًا المرق الساخن فوقها قبل التقديم مباشرة."
+  },
+  "pt": {
+   "intro": "O Malai Kofta é a peça central vegetariana dos banquetes de celebração. Almôndegas macias de paneer ralado e batata são recheadas com cajus e passas, fritas douradas e servidas num molho de natas temperado.",
+   "ing": [
+    "Paneer fresco ralado 200g",
+    "Batatas cozidas e amassadas 2 médias",
+    "Amido de milho 2.5 colheres de sopa",
+    "Cajus picados e passas para o recheio 2 colheres de sopa",
+    "Puré de tomate 1.5 chávenas",
+    "Pasta de caju 0.25 chávena",
+    "Natas lácteas frescas 0.25 chávena",
+    "Pasta de gengibre e alho 1 colher de sopa",
+    "Kasuri methi 1 colher de sopa",
+    "Cardamomo em pó 0.5 colher de chá",
+    "Sal e malagueta vermelha 1 colher de chá de cada",
+    "Óleo para fritar"
+   ],
+   "steps": [
+    "Junte o paneer ralado, as batatas amassadas, o amido de milho e uma pitada de sal. Amasse até obter uma massa sem fissuras.",
+    "Forme bolas, recheie cada uma com pedaços de caju e passas, e enrole koftas redondas e lisas.",
+    "Frite as koftas em óleo moderadamente quente até ficarem levemente douradas e crocantes. Escorra em papel absorvente.",
+    "Para o molho: aqueça 2 colheres de sopa de manteiga, frite a pasta de gengibre e alho, junte o puré de tomate e cozinhe até a manteiga se separar dos lados.",
+    "Junte a pasta de caju, as especiarias e meia chávena de água. Ferva em fogo brando 8 minutos até obter um molho sedoso.",
+    "Finalize o molho com natas frescas e kasuri methi esmagado.",
+    "Disponha as koftas num prato de servir e deite o molho quente por cima mesmo antes de comer."
+   ],
+   "faq": [
+    [
+     "Qual é o segredo para fazer o melhor Caril Shahi Malai Kofta?",
+     "Siga a técnica e os tempos de descanso de perto, e use ingredientes frescos no equilíbrio certo. O método explica tudo."
+    ],
+    [
+     "Posso preparar Caril Shahi Malai Kofta com antecedência ou congelar as sobras?",
+     "Sim. As sobras conservam-se num recipiente hermético no frigorífico até 3 a 4 dias. Reaqueça suavemente em fogo baixo ou no forno para preservar a textura."
+    ],
+    [
+     "Posso adicionar proteína ou personalizar os legumes em Caril Shahi Malai Kofta?",
+     "Absolutamente. É versátil, por isso pode adicionar tofu, paneer, grão-de-bico ou legumes da época mantendo a base de especiarias intacta."
+    ],
+    [
+     "Qual é o erro mais comum a evitar ao cozinhar Caril Shahi Malai Kofta?",
+     "Apressar o fogo ou saltar o descanso. Cozinhar à temperatura recomendada permite que os sabores se harmonizem bem."
+    ],
+    [
+     "Que pratos ou acompanhamentos combinam melhor com Caril Shahi Malai Kofta?",
+     "Combina maravilhosamente com acompanhamentos regionais tradicionais, arroz a vapor, pães achatados ou saladas frescas. Qualquer coisa que complemente o seu perfil rico."
+    ],
+    [
+     "Como reaqueço Caril Shahi Malai Kofta para não secar?",
+     "Reaqueça suavemente em fogo médio-baixo com um fio de água ou caldo, tapado com uma tampa para prender o vapor e devolver a humidade."
+    ]
+   ],
+   "notes": [
+    "Doure as cebolas lentamente até ficarem uniformemente douradas cor de avelã; cebolas queimadas de forma desigual deixam o molho do caril amargo.",
+    "O bhunai (refogar o masala até o óleo se separar) é o passo inegociável que desenvolve a verdadeira profundidade e suaviza a pungência crua das especiarias.",
+    "Use pedaços de carne com osso para os molhos, pois o tutano e a gelatina dão um corpo rico e sedoso que a carne desossada não tem."
+   ],
+   "mistakes": [
+    "Adicionar água fria da torneira a um caril que ferve em fogo brando; use sempre água morna ou fervente para manter a temperatura de cozimento estável.",
+    "Mexer demais a carne tenra guisada no final, o que desfia os pedaços cozidos no molho."
+   ],
+   "variations": [
+    "Extra aveludado: bata 2 colheres de sopa de natas espessas ou pasta de caju no molho durante os últimos 5 minutos de fervura branda.",
+    "Ajuste o picante: abra malaguetas verdes inteiras para um aroma perfumado sem aumentar o ardor intenso."
+   ],
+   "storage": "Os caris ficam ainda melhores no dia seguinte, à medida que as especiarias se infundem no molho. Refrigere hermeticamente até 4 dias. Reaqueça lentamente numa panela tapada em fogo médio-baixo com um fio de água quente.",
+   "tip": "Nunca ferva as koftas diretamente no molho em fervura branda, senão desfazem-se. Deite sempre o molho quente por cima mesmo antes de servir."
+  },
+  "rus": {
+   "intro": "Малай Кофта — вегетарианское центральное блюдо праздничных застолий. Мягкие котлетки из тёртого панира и картофеля начиняют кешью и изюмом, обжаривают до золотистости и подают в пряном сливочном соусе.",
+   "ing": [
+    "Тёртый свежий панир 200g",
+    "Варёный размятый картофель 2 средних",
+    "Кукурузный крахмал 2.5 ст. ложки",
+    "Рубленый кешью и изюм для начинки 2 ст. ложки",
+    "Томатное пюре 1.5 стакана",
+    "Паста из кешью 0.25 стакана",
+    "Свежие молочные сливки 0.25 стакана",
+    "Паста из имбиря и чеснока 1 ст. ложка",
+    "Касури метхи 1 ст. ложка",
+    "Кардамон молотый 0.5 ч. ложки",
+    "Соль и красный чили по 1 ч. ложке",
+    "Масло для жарки"
+   ],
+   "steps": [
+    "Смешайте тёртый панир, размятый картофель, кукурузный крахмал и щепотку соли. Замесите тесто без трещин.",
+    "Сформируйте шарики, начините каждый кусочками кешью и изюмом и скатайте гладкие круглые кофты.",
+    "Обжарьте кофты во фритюре в средне-горячем масле до лёгкой золотистости и хрустящей корочки. Выложите на бумажные полотенца.",
+    "Для соуса: растопите 2 ст. ложки сливочного масла, обжарьте пасту из имбиря и чеснока, добавьте томатное пюре и готовьте, пока масло не отделится по краям.",
+    "Вмешайте пасту из кешью, специи и полстакана воды. Кипятите на медленном огне 8 минут до шёлковистого соуса.",
+    "Завершите соус свежими сливками и растёртым касури метхи.",
+    "Выложите кофты в сервировочное блюдо и полейте горячим соусом прямо перед подачей."
+   ],
+   "faq": [
+    [
+     "В чём секрет приготовления лучшего Карри Шахи Малай Кофта?",
+     "Строго следуйте технике и времени отдыха и используйте свежие ингредиенты в правильном балансе. Метод всё подробно описывает."
+    ],
+    [
+     "Можно ли приготовить Карри Шахи Малай Кофта заранее или заморозить остатки?",
+     "Да. Остатки хранятся в герметичном контейнере в холодильнике от 3 до 4 дней. Разогревайте бережно на слабом огне или в духовке, чтобы сохранить текстуру."
+    ],
+    [
+     "Можно ли добавить белок или изменить овощи в Карри Шахи Малай Кофта?",
+     "Конечно. Блюдо универсальное, поэтому можно добавить тофу, панир, нут или сезонные овощи, сохранив основу из специй неизменной."
+    ],
+    [
+     "Какую самую частую ошибку следует избегать при приготовлении Карри Шахи Малай Кофта?",
+     "Спешка с огнём или пропуск отдыха. Приготовление при рекомендованной температуре позволяет вкусам правильно гармонировать."
+    ],
+    [
+     "Какие блюда или гарниры лучше всего сочетаются с Карри Шахи Малай Кофта?",
+     "Оно прекрасно сочетается с традиционными региональными гарнирами, рисом на пару, лепёшками или свежими салатами. Всем, что дополняет его насыщенный профиль."
+    ],
+    [
+     "Как разогреть Карри Шахи Малай Кофта, чтобы оно не высохло?",
+     "Разогревайте бережно на средне-слабом огне с небольшим количеством воды или бульона, накрыв крышкой, чтобы удержать пар и вернуть влажность."
+    ]
+   ],
+   "notes": [
+    "Обжаривайте лук медленно до равномерного орехово-золотистого цвета; неравномерно подгоревший лук делает соус карри горьким.",
+    "Бхунай (обжаривание масалы до отделения масла) — обязательный шаг, который даёт настоящую глубину и смягчает резкость сырых специй.",
+    "Используйте для соусов куски мяса на кости, так как костный мозг и желатин дают богатое, шёлковистое тело, которого нет у мяса без кости."
+   ],
+   "mistakes": [
+    "Добавление холодной воды из-под крана в кипящее карри; всегда используйте тёплую или кипящую воду, чтобы температура готовки оставалась стабильной.",
+    "Слишком активное помешивание нежного тушёного мяса в конце, из-за чего приготовленные куски разваливаются в соусе."
+   ],
+   "variations": [
+    "Ещё бархатнее: вмешайте 2 ст. ложки густых сливок или пасты из кешью в соус в последние 5 минут кипения на медленном огне.",
+    "Регулируйте остроту: надрежьте целые зелёные чили для ароматного запаха без усиления жгучей остроты."
+   ],
+   "storage": "Карри на следующий день становится ещё вкуснее, так как специи пропитывают соус. Храните герметично в холодильнике до 4 дней. Разогревайте медленно в закрытой кастрюле на средне-слабом огне с небольшим количеством горячей воды.",
+   "tip": "Никогда не варите кофты прямо в кипящем соусе, иначе они развалятся. Всегда поливайте их горячим соусом прямо перед подачей."
+  },
+  "zh": {
+   "intro": "马莱科夫塔是庆典宴席上的素食主角。用磨碎的奶酪和土豆做成的柔软丸子，塞入腰果和葡萄干，炸至金黄，配上香料奶油酱上桌。",
+   "ing": [
+    "磨碎的新鲜奶酪 200g",
+    "煮熟压泥的土豆 2个中等大小",
+    "玉米淀粉 2.5汤匙",
+    "切碎的腰果和葡萄干（作馅料）2汤匙",
+    "番茄泥 1.5杯",
+    "腰果酱 0.25杯",
+    "新鲜乳奶油 0.25杯",
+    "姜蒜酱 1汤匙",
+    "干葫芦巴叶 1汤匙",
+    "小豆蔻粉 0.5茶匙",
+    "盐和红辣椒各1茶匙",
+    "油（用于油炸）"
+   ],
+   "steps": [
+    "将磨碎的奶酪、土豆泥、玉米淀粉和一撮盐混合。揉成无裂纹的面团。",
+    "捏成球，每个塞入腰果碎和葡萄干，滚成光滑的圆形丸子。",
+    "将丸子放入中热油中炸至浅金黄酥脆。放在纸巾上沥油。",
+    "做酱汁：加热2汤匙黄油，炒姜蒜酱，加入番茄泥，煮至黄油从边缘分离。",
+    "加入腰果酱、香料和半杯水。炖煮8分钟成丝滑酱汁。",
+    "最后加入新鲜奶油和碾碎的干葫芦巴叶。",
+    "将丸子摆在盘中，吃前将热酱汁浇在上面。"
+   ],
+   "faq": [
+    [
+     "制作最美味的沙希马莱科夫塔咖喱的秘诀是什么？",
+     "严格遵循技巧和静置时间，并以正确的比例使用新鲜食材。做法中都有详细说明。"
+    ],
+    [
+     "我可以提前准备沙希马莱科夫塔咖喱或冷冻剩菜吗？",
+     "可以。剩菜放在密封容器中冷藏可保存3到4天。用小火或烤箱轻轻加热，以保持口感。"
+    ],
+    [
+     "我可以在沙希马莱科夫塔咖喱中添加蛋白质或自选蔬菜吗？",
+     "当然可以。它用途广泛，您可以添加豆腐、奶酪、鹰嘴豆或时令蔬菜，同时保持香料基底不变。"
+    ],
+    [
+     "烹饪沙希马莱科夫塔咖喱时最常见要避免的错误是什么？",
+     "火候太急，或跳过静置。以推荐温度烹饪能让风味更好地融合。"
+    ],
+    [
+     "哪些菜肴或配菜与沙希马莱科夫塔咖喱最搭？",
+     "它与传统地方配菜、蒸米饭、扁面包或新鲜沙拉都非常搭配。任何能衬托其浓郁风味的食物都可以。"
+    ],
+    [
+     "我应该如何加热沙希马莱科夫塔咖喱才不会变干？",
+     "用中小火加少量水或高汤轻轻加热，盖上锅盖以锁住蒸汽并恢复水分。"
+    ]
+   ],
+   "notes": [
+    "将洋葱慢慢炒至均匀的榛子金黄色；炒得不均匀发焦的洋葱会让咖喱酱汁发苦。",
+    "Bhunai（将香料炒至出油）是不可省略的步骤，它能带来真正的深度，并缓和生香料的辛辣。",
+    "酱汁要用带骨肉块，因为骨髓和明胶能带来丰富的丝滑质地，这是去骨肉所缺乏的。"
+   ],
+   "mistakes": [
+    "往炖煮的咖喱里加冷自来水；务必使用温水或开水，以保持烹饪温度稳定。",
+    "在最后阶段过度搅拌嫩炖肉，会使煮熟的肉块在酱汁中散开。"
+   ],
+   "variations": [
+    "更加丝滑：在最后5分钟炖煮时，将2汤匙浓奶油或腰果酱搅入酱汁。",
+    "调整辣度：将整根青辣椒划开，带来芳香而不增加尖锐的辣味。"
+   ],
+   "storage": "咖喱隔夜更好吃，因为香料会融入酱汁。密封冷藏可保存4天。在盖盖的锅中以中小火慢慢加热，并加一点热水。",
+   "tip": "切勿将丸子直接放在炖煮的酱汁中煮，否则会散开。务必在上桌前将热酱汁浇在上面。"
+  },
+  "ja": {
+   "intro": "マライ・コフタはお祝いの宴のベジタリアンの主役です。すりおろしたパニールとじゃがいもの柔らかい団子にカシューナッツとレーズンを詰め、黄金色に揚げ、スパイスの効いたクリームソースで提供します。",
+   "ing": [
+    "すりおろした新鮮なパニール 200g",
+    "茹でて潰したじゃがいも 中2個",
+    "コーンスターチ 大さじ2.5",
+    "詰め物用の刻んだカシューナッツとレーズン 大さじ2",
+    "トマトピューレ 1.5カップ",
+    "カシューナッツペースト 0.25カップ",
+    "新鮮な乳クリーム 0.25カップ",
+    "生姜にんにくペースト 大さじ1",
+    "カスリメティ 大さじ1",
+    "カルダモンパウダー 小さじ0.5",
+    "塩と赤唐辛子 各小さじ1",
+    "揚げ油"
+   ],
+   "steps": [
+    "すりおろしたパニール、潰したじゃがいも、コーンスターチ、塩ひとつまみを混ぜます。ひびのない生地にこねます。",
+    "ボール状にし、それぞれにカシューナッツの小片とレーズンを詰め、滑らかな丸いコフタに丸めます。",
+    "コフタを中温の油で薄い黄金色でサクサクになるまで揚げます。ペーパータオルで油を切ります。",
+    "グレービー用：バター大さじ2を熱し、生姜にんにくペーストを炒め、トマトピューレを加え、バターが側面から離れるまで煮ます。",
+    "カシューナッツペースト、スパイス、水半カップを加えます。シルキーなソースになるまで8分間煮込みます。",
+    "ソースを新鮮なクリームと潰したカスリメティで仕上げます。",
+    "コフタを盛り付け皿に並べ、食べる直前に熱いグレービーをかけます。"
+   ],
+   "faq": [
+    [
+     "最高のシャーヒー・マライ・コフタ・カレーを作る秘訣は何ですか？",
+     "テクニックと休ませる時間をしっかり守り、新鮮な材料を適切なバランスで使ってください。作り方にすべて書かれています。"
+    ],
+    [
+     "シャーヒー・マライ・コフタ・カレーを事前に作ったり、残りを冷凍したりできますか？",
+     "はい。残りは密閉容器に入れて冷蔵庫で3〜4日保存できます。食感を保つため、弱火かオーブンで優しく温め直してください。"
+    ],
+    [
+     "シャーヒー・マライ・コフタ・カレーにタンパク質を加えたり、野菜をカスタマイズしたりできますか？",
+     "もちろんです。汎用性が高いので、スパイスベースはそのままに、豆腐、パニール、ひよこ豆、季節の野菜を加えられます。"
+    ],
+    [
+     "シャーヒー・マライ・コフタ・カレーを作るときに避けるべき最も一般的な間違いは何ですか？",
+     "火加減を急ぐこと、または休ませる時間を省略することです。推奨温度で調理すると風味がうまく調和します。"
+    ],
+    [
+     "シャーヒー・マライ・コフタ・カレーに最も合う料理やサイドは何ですか？",
+     "伝統的な地域のサイド、蒸しご飯、フラットブレッド、新鮮なサラダと素晴らしく合います。その豊かな味わいを引き立てるものなら何でも。"
+    ],
+    [
+     "シャーヒー・マライ・コフタ・カレーを乾燥させずに温め直すにはどうすればよいですか？",
+     "少量の水かブロスを加え、中弱火で優しく温め直し、蒸気を閉じ込めて水分を戻すために蓋をしてください。"
+    ]
+   ],
+   "notes": [
+    "玉ねぎをゆっくりと均一なヘーゼルナッツ色に炒めてください。焦げ方が不均一な玉ねぎはカレーのグレービーを苦くします。",
+    "ブーナイ（油が分離するまでマサラを炒めること）は、本当の深みを生み、生のスパイスの辛みを和らげる欠かせない工程です。",
+    "グレービーには骨付き肉を使ってください。骨髄とゼラチンが、骨なし肉にはない豊かでシルキーなコクを与えます。"
+   ],
+   "mistakes": [
+    "煮込んでいるカレーに冷たい水道水を加えること。調理温度を安定させるため、常に温水か熱湯を使ってください。",
+    "最後に柔らかく煮込んだ肉をかき混ぜすぎること。煮えた肉がソースの中で崩れてしまいます。"
+   ],
+   "variations": [
+    "さらにベルベットのように：生クリームまたはカシューナッツペースト大さじ2を、煮込みの最後の5分間にグレービーに混ぜてください。",
+    "辛さを調整：青唐辛子を丸ごと切れ目を入れると、鋭い辛さを増さずに香りが楽しめます。"
+   ],
+   "storage": "カレーは翌日さらに美味しくなります。スパイスがグレービーに染み込むからです。密閉して冷蔵で4日まで保存できます。蓋をした鍋で中弱火で、熱湯を少し加えてゆっくり温め直してください。",
+   "tip": "コフタを煮込んでいるグレービーの中で直接茹でないでください。崩れてしまいます。提供直前に熱いグレービーをかけてください。"
+  },
+  "de": {
+   "intro": "Malai Kofta ist das vegetarische Herzstück festlicher Gelage. Weiche Klößchen aus geriebenem Paneer und Kartoffeln werden mit Cashews und Rosinen gefüllt, goldbraun frittiert und in einer gewürzten Sahnesauce serviert.",
+   "ing": [
+    "Geriebener frischer Paneer 200g",
+    "Gekochte zerdrückte Kartoffeln 2 mittelgroße",
+    "Speisestärke 2.5 EL",
+    "Gehackte Cashews und Rosinen für die Füllung 2 EL",
+    "Tomatenpüree 1.5 Tassen",
+    "Cashewpaste 0.25 Tasse",
+    "Frische Sahne 0.25 Tasse",
+    "Ingwer-Knoblauch-Paste 1 EL",
+    "Kasuri Methi 1 EL",
+    "Kardamompulver 0.5 TL",
+    "Salz und rote Chili je 1 TL",
+    "Öl zum Frittieren"
+   ],
+   "steps": [
+    "Geriebenen Paneer, zerdrückte Kartoffeln, Speisestärke und eine Prise Salz vermischen. Zu einem rissfreien Teig kneten.",
+    "Zu Bällen formen, jeden mit Cashewstücken und Rosinen füllen und zu glatten runden Koftas rollen.",
+    "Die Koftas in mittelheißem Öl frittieren, bis sie leicht golden und knusprig sind. Auf Küchenpapier abtropfen lassen.",
+    "Für die Sauce: 2 EL Butter erhitzen, die Ingwer-Knoblauch-Paste anbraten, das Tomatenpüree hinzufügen und kochen, bis sich die Butter an den Seiten löst.",
+    "Cashewpaste, Gewürze und eine halbe Tasse Wasser einrühren. 8 Minuten zu einer seidigen Sauce köcheln lassen.",
+    "Die Sauce mit frischer Sahne und zerdrücktem Kasuri Methi vollenden.",
+    "Die Koftas in einer Servierschale anrichten und kurz vor dem Essen die heiße Sauce darüber schöpfen."
+   ],
+   "faq": [
+    [
+     "Was ist das Geheimnis für das beste Shahi Malai Kofta Curry?",
+     "Befolgen Sie die Technik und die Ruhezeiten genau und verwenden Sie frische Zutaten im richtigen Verhältnis. Die Methode erklärt alles."
+    ],
+    [
+     "Kann ich Shahi Malai Kofta Curry im Voraus zubereiten oder Reste einfrieren?",
+     "Ja. Reste halten sich in einem luftdichten Behälter im Kühlschrank bis zu 3 bis 4 Tage. Erwärmen Sie sie schonend bei niedriger Hitze oder im Ofen, um die Textur zu erhalten."
+    ],
+    [
+     "Kann ich bei Shahi Malai Kofta Curry Protein hinzufügen oder das Gemüse anpassen?",
+     "Absolut. Es ist vielseitig, sodass Sie Tofu, Paneer, Kichererbsen oder saisonales Gemüse hinzufügen können, während die Gewürzbasis unverändert bleibt."
+    ],
+    [
+     "Was ist der häufigste Fehler, den man beim Kochen von Shahi Malai Kofta Curry vermeiden sollte?",
+     "Die Hitze zu überstürzen oder das Ruhen auszulassen. Das Kochen bei der empfohlenen Temperatur lässt die Aromen richtig harmonieren."
+    ],
+    [
+     "Welche Gerichte oder Beilagen passen am besten zu Shahi Malai Kofta Curry?",
+     "Es passt wunderbar zu traditionellen regionalen Beilagen, gedämpftem Reis, Fladenbroten oder frischen Salaten. Alles, was sein reichhaltiges Profil ergänzt."
+    ],
+    [
+     "Wie wärme ich Shahi Malai Kofta Curry auf, damit es nicht austrocknet?",
+     "Erwärmen Sie es schonend bei mittlerer bis niedriger Hitze mit einem kleinen Schuss Wasser oder Brühe, mit einem Deckel abgedeckt, um Dampf einzuschließen und Feuchtigkeit wiederherzustellen."
+    ]
+   ],
+   "notes": [
+    "Braten Sie die Zwiebeln langsam, bis sie gleichmäßig haselnussgolden sind; ungleichmäßig verbrannte Zwiebeln machen die Currysauce bitter.",
+    "Bhunai (das Masala anbraten, bis sich das Öl trennt) ist der unverzichtbare Schritt, der echte Tiefe entwickelt und die Schärfe roher Gewürze mildert.",
+    "Verwenden Sie für Saucen Fleischstücke mit Knochen, da Mark und Gelatine einen reichen, seidigen Körper geben, den knochenloses Fleisch nicht hat."
+   ],
+   "mistakes": [
+    "Kaltes Leitungswasser in köchelndes Curry geben; verwenden Sie immer warmes oder kochendes Wasser, um die Gartemperatur stabil zu halten.",
+    "Zartes geschmortes Fleisch gegen Ende zu viel umrühren, wodurch gekochte Stücke in der Sauce zerfallen."
+   ],
+   "variations": [
+    "Extra samtig: Rühren Sie 2 EL Sahne oder Cashewpaste in den letzten 5 Minuten des Köchelns in die Sauce.",
+    "Schärfe anpassen: Schlitzen Sie ganze grüne Chilis auf für duftendes Aroma, ohne die scharfe Hitze zu erhöhen."
+   ],
+   "storage": "Currys schmecken am nächsten Tag noch besser, wenn die Gewürze in die Sauce ziehen. Luftdicht bis zu 4 Tage im Kühlschrank aufbewahren. Langsam in einem abgedeckten Topf bei mittlerer bis niedriger Hitze mit einem Schuss heißem Wasser aufwärmen.",
+   "tip": "Kochen Sie die Koftas niemals direkt in der köchelnden Sauce, sonst fallen sie auseinander. Gießen Sie die heiße Sauce immer erst kurz vor dem Servieren darüber."
+  },
+  "tr": {
+   "intro": "Malai Kofta, kutlama ziyafetlerinin vejetaryen merkezidir. Rendelenmiş paneer ve patatesten yumuşak köfteler kaju ve kuru üzümle doldurulur, altın rengi kızartılır ve baharatlı kremalı sosla servis edilir.",
+   "ing": [
+    "Rendelenmiş taze paneer 200g",
+    "Haşlanmış ezilmiş patates 2 orta boy",
+    "Mısır nişastası 2.5 yemek kaşığı",
+    "Dolgu için doğranmış kaju ve kuru üzüm 2 yemek kaşığı",
+    "Domates püresi 1.5 su bardağı",
+    "Kaju ezmesi 0.25 su bardağı",
+    "Taze süt kreması 0.25 su bardağı",
+    "Zencefil sarımsak ezmesi 1 yemek kaşığı",
+    "Kasuri methi 1 yemek kaşığı",
+    "Kakule tozu 0.5 çay kaşığı",
+    "Tuz ve kırmızı biber her biri 1 çay kaşığı",
+    "Kızartma yağı"
+   ],
+   "steps": [
+    "Rendelenmiş paneer, ezilmiş patates, mısır nişastası ve bir tutam tuzu birleştirin. Çatlaksız bir hamur yoğurun.",
+    "Toplar şekillendirin, her birini kaju parçaları ve kuru üzümle doldurun ve pürüzsüz yuvarlak koftalar yuvarlayın.",
+    "Koftaları orta sıcaklıktaki yağda açık altın rengi ve çıtır olana kadar kızartın. Kağıt havlu üzerinde süzdürün.",
+    "Sos için: 2 yemek kaşığı tereyağını ısıtın, zencefil-sarımsak ezmesini kavurun, domates püresini ekleyin ve tereyağı kenarlardan ayrılana kadar pişirin.",
+    "Kaju ezmesi, baharatlar ve yarım su bardağı su ekleyin. İpeksi bir sos olana kadar 8 dakika kaynatın.",
+    "Sosu taze krema ve ezilmiş kasuri methi ile bitirin.",
+    "Koftaları servis tabağına dizin ve yemeden hemen önce üzerine sıcak sos gezdirin."
+   ],
+   "faq": [
+    [
+     "En iyi Shahi Malai Kofta Köri yapmanın sırrı nedir?",
+     "Tekniği ve dinlendirme sürelerini yakından takip edin ve taze malzemeleri doğru dengede kullanın. Yöntem her şeyi anlatıyor."
+    ],
+    [
+     "Shahi Malai Kofta Köri önceden hazırlayabilir veya artanları dondurabilir miyim?",
+     "Evet. Artanlar hava geçirmez bir kapta buzdolabında 3 ila 4 gün saklanır. Dokuyu korumak için düşük ateşte veya fırında nazikçe ısıtın."
+    ],
+    [
+     "Shahi Malai Kofta Köri içine protein ekleyebilir veya sebzeleri özelleştirebilir miyim?",
+     "Kesinlikle. Çok yönlüdür, bu yüzden baharat bazını bozmadan tofu, paneer, nohut veya mevsim sebzeleri ekleyebilirsiniz."
+    ],
+    [
+     "Shahi Malai Kofta Köri pişirirken kaçınılması gereken en yaygın hata nedir?",
+     "Ateşi aceleye getirmek veya dinlendirmeyi atlamak. Önerilen sıcaklıkta pişirmek lezzetlerin düzgün şekilde uyum sağlamasına izin verir."
+    ],
+    [
+     "Shahi Malai Kofta Köri ile en iyi hangi yemekler veya yan ürünler eşleşir?",
+     "Geleneksel bölgesel yan ürünler, buharda pişmiş pirinç, yassı ekmekler veya taze salatalarla harika eşleşir. Zengin profilini tamamlayan her şey."
+    ],
+    [
+     "Shahi Malai Kofta Köri kurumaması için nasıl yeniden ısıtmalıyım?",
+     "Az miktarda su veya et suyu ile orta-düşük ateşte nazikçe ısıtın, buharı hapsetmek ve nemi geri kazandırmak için kapakla kapatın."
+    ]
+   ],
+   "notes": [
+    "Soğanları yavaşça eşit fındık altın rengine gelene kadar kavurun; eşit olmayan şekilde yanmış soğanlar köri sosunu acılaştırır.",
+    "Bhunai (masalayı yağ ayrılana kadar kavurmak), gerçek derinliği geliştiren ve çiğ baharatların keskinliğini yumuşatan vazgeçilmez adımdır.",
+    "Soslar için kemikli et parçaları kullanın; ilik ve jelatin, kemiksiz etin sahip olmadığı zengin, ipeksi bir kıvam verir."
+   ],
+   "mistakes": [
+    "Kaynayan köriye soğuk musluk suyu eklemek; pişirme sıcaklığını sabit tutmak için her zaman ılık veya kaynar su kullanın.",
+    "Sona doğru yumuşak haşlanmış eti fazla karıştırmak, pişmiş parçaları sosun içinde dağıtır."
+   ],
+   "variations": [
+    "Ekstra kadifemsi: 2 yemek kaşığı krema veya kaju ezmesini kaynamanın son 5 dakikasında sosa çırpın.",
+    "Acıyı ayarlayın: Keskin yakıcılığı artırmadan hoş koku için bütün yeşil biberleri yarın."
+   ],
+   "storage": "Köriler ertesi gün daha da lezzetli olur, çünkü baharatlar sosa işler. Hava geçirmez kapta buzdolabında 4 güne kadar saklayın. Kapaklı bir tencerede orta-düşük ateşte bir miktar sıcak su ile yavaşça ısıtın.",
+   "tip": "Koftaları kaynayan sosun içinde doğrudan asla kaynatmayın, yoksa dağılırlar. Sıcak sosu her zaman servis etmeden hemen önce üzerlerine dökün."
+  },
+  "bn": {
+   "intro": "মালাই কোফতা উৎসব ভোজের নিরামিষ কেন্দ্রবিন্দু। কুচানো পনির ও আলুর নরম বল কাজু ও কিশমিশ ভরে, সোনালি করে ভেজে, মসলাদার ক্রিম সসে পরিবেশন করা হয়।",
+   "ing": [
+    "কুচানো তাজা পনির 200g",
+    "সেদ্ধ ম্যাশ করা আলু 2 মাঝারি",
+    "কর্নস্টার্চ 2.5 টেবিল চামচ",
+    "পুরের জন্য কাটা কাজু ও কিশমিশ 2 টেবিল চামচ",
+    "টমেটো পিউরি 1.5 কাপ",
+    "কাজুর পেস্ট 0.25 কাপ",
+    "তাজা দুগ্ধ ক্রিম 0.25 কাপ",
+    "আদা রসুন পেস্ট 1 টেবিল চামচ",
+    "কসুরি মেথি 1 টেবিল চামচ",
+    "এলাচ গুঁড়া 0.5 চা চামচ",
+    "লবণ ও লাল মরিচ 1 চা চামচ করে",
+    "ভাজার তেল"
+   ],
+   "steps": [
+    "কুচানো পনির, ম্যাশ করা আলু, কর্নস্টার্চ ও এক চিমটি লবণ মেশান। ফাটলহীন মণ্ড মাখুন।",
+    "বল আকার দিন, প্রতিটিতে কাজুর টুকরো ও কিশমিশ ভরুন, এবং মসৃণ গোল কোফতা বেলুন।",
+    "কোফতাগুলো মাঝারি-গরম তেলে হালকা সোনালি ও মুচমুচে হওয়া পর্যন্ত গভীর ভাজুন। কাগজের তোয়ালেতে তুলুন।",
+    "গ্রেভির জন্য: 2 টেবিল চামচ মাখন গরম করুন, আদা-রসুন পেস্ট ভাজুন, টমেটো পিউরি দিন, এবং মাখন ধার থেকে আলাদা হওয়া পর্যন্ত রান্না করুন।",
+    "কাজুর পেস্ট, মসলা ও আধা কাপ পানি মেশান। রেশমি সস হওয়া পর্যন্ত 8 মিনিট ফুটান।",
+    "সস তাজা ক্রিম ও গুঁড়া করা কসুরি মেথি দিয়ে শেষ করুন।",
+    "কোফতাগুলো পরিবেশনের পাত্রে সাজান এবং খাওয়ার ঠিক আগে ওপরে গরম গ্রেভি ঢালুন।"
+   ],
+   "faq": [
+    [
+     "সেরা শাহি মালাই কোফতা কারি তৈরির রহস্য কী?",
+     "কৌশল ও বিশ্রামের সময় ঠিকমতো অনুসরণ করুন এবং সঠিক ভারসাম্যে তাজা উপকরণ ব্যবহার করুন। পদ্ধতিতে সবকিছু বলা আছে।"
+    ],
+    [
+     "আমি কি শাহি মালাই কোফতা কারি আগেই তৈরি করতে পারি বা বাকি খাবার ফ্রিজ করতে পারি?",
+     "হ্যাঁ। বাকি খাবার বায়ুরোধী পাত্রে ফ্রিজে 3 থেকে 4 দিন পর্যন্ত থাকে। গঠন বজায় রাখতে কম আঁচে বা ওভেনে আলতো করে গরম করুন।"
+    ],
+    [
+     "আমি কি শাহি মালাই কোফতা কারি-এ প্রোটিন যোগ করতে পারি বা সবজি নিজের পছন্দমতো বদলাতে পারি?",
+     "অবশ্যই। এটি বহুমুখী, তাই মসলার ভিত্তি অপরিবর্তিত রেখে আপনি টোফু, পনির, ছোলা বা মৌসুমি সবজি যোগ করতে পারেন।"
+    ],
+    [
+     "শাহি মালাই কোফতা কারি রান্না করার সময় সবচেয়ে সাধারণ ভুল কোনটি যা এড়ানো উচিত?",
+     "আঁচে তাড়াহুড়ো করা, বা বিশ্রাম বাদ দেওয়া। প্রস্তাবিত তাপমাত্রায় রান্না করলে স্বাদ ঠিকমতো মিশে যায়।"
+    ],
+    [
+     "শাহি মালাই কোফতা কারি-এর সঙ্গে কোন খাবার বা সাইড সবচেয়ে ভালো মানায়?",
+     "এটি ঐতিহ্যবাহী আঞ্চলিক সাইড, ভাপে রান্না করা ভাত, রুটি বা তাজা সালাদের সঙ্গে চমৎকার মানায়। যা কিছু এর সমৃদ্ধ স্বাদকে পরিপূর্ণ করে।"
+    ],
+    [
+     "শাহি মালাই কোফতা কারি যাতে শুকিয়ে না যায় সেভাবে কীভাবে আবার গরম করব?",
+     "অল্প পানি বা ঝোল দিয়ে মাঝারি-কম আঁচে আলতো করে গরম করুন, বাষ্প আটকে আর্দ্রতা ফিরিয়ে আনতে ঢাকনা দিয়ে ঢেকে দিন।"
+    ]
+   ],
+   "notes": [
+    "পেঁয়াজ ধীরে ধীরে সমানভাবে হ্যাজেলনাট সোনালি হওয়া পর্যন্ত ভাজুন; অসমানভাবে পোড়া পেঁয়াজ কারির গ্রেভিকে তেতো করে তোলে।",
+    "ভুনাই (তেল আলাদা না হওয়া পর্যন্ত মসলা ভাজা) হলো সেই অপরিহার্য ধাপ যা আসল গভীরতা তৈরি করে এবং কাঁচা মসলার ঝাঁঝ কমায়।",
+    "গ্রেভির জন্য হাড়সহ মাংসের টুকরো ব্যবহার করুন, কারণ মজ্জা ও জেলাটিন সমৃদ্ধ, রেশমি ঘনত্ব দেয় যা হাড়ছাড়া মাংসে থাকে না।"
+   ],
+   "mistakes": [
+    "ফুটন্ত কারিতে ঠান্ডা কলের পানি দেওয়া; রান্নার তাপমাত্রা স্থির রাখতে সবসময় গরম বা ফুটন্ত পানি ব্যবহার করুন।",
+    "শেষের দিকে নরম সেদ্ধ মাংস অতিরিক্ত নাড়াচাড়া করা, যাতে রান্না করা টুকরোগুলো সসে ভেঙে যায়।"
+   ],
+   "variations": [
+    "আরও মখমলি: 2 টেবিল চামচ ভারী ক্রিম বা কাজু পেস্ট ফুটানোর শেষ 5 মিনিটে গ্রেভিতে মেশান।",
+    "ঝাল ঠিক করুন: তীব্র ঝাঁঝ না বাড়িয়ে সুগন্ধের জন্য গোটা কাঁচা মরিচ চিরে দিন।"
+   ],
+   "storage": "কারি পরের দিন আরও সুস্বাদু লাগে, কারণ মসলা গ্রেভিতে মিশে যায়। বায়ুরোধী পাত্রে ফ্রিজে 4 দিন পর্যন্ত রাখুন। ঢাকা পাত্রে মাঝারি-কম আঁচে একটু গরম পানি দিয়ে ধীরে ধীরে গরম করুন।",
+   "tip": "কোফতাগুলো ফুটন্ত গ্রেভিতে সরাসরি কখনো ফুটাবেন না, নইলে ভেঙে যাবে। পরিবেশনের ঠিক আগে সবসময় ওপরে গরম গ্রেভি ঢালুন।"
+  }
+ },
+ "lang_new": {
+  "es": [
+   "Curry Shahi Malai Kofta",
+   "Albóndigas crujientes y doradas de paneer y patata rellenas de frutos secos, servidas nadando en una salsa aterciopelada de anacardo y tomate con crema.",
+   "Albóndigas de queso cottage y patata que se funden en la boca en salsa de crema de anacardo y tomate con el logo de ZaikaWorlds"
+  ],
+  "fr": [
+   "Curry Shahi Malai Kofta",
+   "Boulettes croustillantes et dorées de paneer et de pomme de terre farcies de fruits secs, servies nageant dans une sauce veloutée à la cajou et à la tomate-crème.",
+   "Boulettes fondantes de fromage cottage et de pomme de terre dans une sauce crème à la cajou et tomate avec le logo ZaikaWorlds"
+  ],
+  "ar": [
+   "كاري شاهي ملاي كوفتا",
+   "كرات مقرمشة ذهبية من البانير والبطاطس محشوة بالمكسرات، تُقدّم سابحة في مرق مخملي ناعم من الكاجو والطماطم والكريمة.",
+   "كرات جبن قريش وبطاطس تذوب في الفم في مرق كريمة الكاجو والطماطم مع شعار ZaikaWorlds"
+  ],
+  "pt": [
+   "Caril Shahi Malai Kofta",
+   "Almôndegas crocantes e douradas de paneer e batata recheadas com frutos secos, servidas a nadar num molho aveludado de caju e tomate com natas.",
+   "Almôndegas de queijo cottage e batata que se desfazem na boca em molho de natas de caju e tomate com o logótipo ZaikaWorlds"
+  ],
+  "rus": [
+   "Карри Шахи Малай Кофта",
+   "Хрустящие золотистые котлетки из панира и картофеля с ореховой начинкой, подающиеся в бархатисто-гладком соусе из кешью и томатов со сливками.",
+   "Тающие во рту котлетки из творожного сыра и картофеля в сливочном соусе из кешью и томатов с логотипом ZaikaWorlds"
+  ],
+  "zh": [
+   "沙希马莱科夫塔咖喱",
+   "酥脆金黄的奶酪土豆丸子，内馅坚果，浸泡在天鹅绒般顺滑的腰果番茄奶油酱汁中上桌。",
+   "入口即化的奶酪土豆丸子配腰果番茄奶油酱汁，带ZaikaWorlds标志"
+  ],
+  "ja": [
+   "シャーヒー・マライ・コフタ・カレー",
+   "ナッツを詰めたサクサク黄金色のパニールとじゃがいもの団子を、ベルベットのように滑らかなカシューナッツとトマトのクリームグレービーに浸して提供します。",
+   "カシューナッツトマトクリームグレービーの中の口どけの良いカッテージチーズとじゃがいもの団子、ZaikaWorldsロゴ付き"
+  ],
+  "de": [
+   "Shahi Malai Kofta Curry",
+   "Knusprige goldene Paneer-Kartoffel-Klößchen mit Nussfüllung, serviert in einer samtig-glatten Cashew-Tomaten-Sahnesauce.",
+   "Zartschmelzende Hüttenkäse-Kartoffel-Klößchen in Cashew-Tomaten-Sahnesauce mit ZaikaWorlds-Logo"
+  ],
+  "tr": [
+   "Shahi Malai Kofta Köri",
+   "Kuruyemişle doldurulmuş çıtır altın paneer ve patates köfteleri, kadife yumuşaklığında kaju ve domates kremalı sos içinde servis edilir.",
+   "Kaju domates kremalı sos içinde ağızda eriyen lor peyniri ve patates köfteleri, ZaikaWorlds logosu ile"
+  ],
+  "bn": [
+   "শাহি মালাই কোফতা কারি",
+   "বাদাম ভরা মুচমুচে সোনালি পনির ও আলুর বল, মখমল-মসৃণ কাজু ও টমেটো ক্রিম গ্রেভিতে ভাসিয়ে পরিবেশন করা হয়।",
+   "কাজু টমেটো ক্রিম গ্রেভিতে মুখে গলে যাওয়া ছানা ও আলুর বল, ZaikaWorlds লোগোসহ"
+  ]
+ },
+ "lang_data": {
+  "hi": {
+   "name": "शाही मलाई कोफ़्ता करी",
+   "catLabel": "देसी व्यंजन",
+   "diff": "मध्यम",
+   "servings": "4 लोगों के लिए",
+   "desc": "मेवों से भरे कुरकुरे सुनहरे पनीर और आलू के गोले, मखमली मुलायम काजू और टमाटर क्रीम ग्रेवी में तैरते हुए परोसे जाते हैं।",
+   "intro": "मलाई कोफ़्ता उत्सव भोजों का शाकाहारी केंद्रबिंदु है। कद्दूकस किए पनीर और आलू के नरम गोले काजू और किशमिश से भरे जाते हैं, सुनहरे तले जाते हैं और मसालेदार क्रीम सॉस में परोसे जाते हैं।",
+   "ing": [
+    "कद्दूकस किया ताज़ा पनीर 200g",
+    "उबले मैश किए आलू 2 मध्यम",
+    "कॉर्नस्टार्च 2.5 बड़े चम्मच",
+    "भरावन के लिए कटे काजू और किशमिश 2 बड़े चम्मच",
+    "टमाटर प्यूरी 1.5 कप",
+    "काजू का पेस्ट 0.25 कप",
+    "ताज़ा डेयरी क्रीम 0.25 कप",
+    "अदरक लहसुन पेस्ट 1 बड़ा चम्मच",
+    "कसूरी मेथी 1 बड़ा चम्मच",
+    "इलायची पाउडर 0.5 छोटा चम्मच",
+    "नमक और लाल मिर्च 1 छोटा चम्मच प्रत्येक",
+    "तलने के लिए तेल"
+   ],
+   "steps": [
+    "कद्दूकस किया पनीर, मैश किए आलू, कॉर्नस्टार्च और एक चुटकी नमक मिलाएँ। दरार-रहित आटा गूंधें।",
+    "गोले बनाएँ, हर एक में काजू के टुकड़े और किशमिश भरें, और चिकने गोल कोफ़्ते बेलें।",
+    "कोफ़्तों को मध्यम-गर्म तेल में हल्का सुनहरा और कुरकुरा होने तक गहरा तलें। कागज़ के तौलियों पर निकालें।",
+    "ग्रेवी के लिए: 2 बड़े चम्मच मक्खन गर्म करें, अदरक-लहसुन पेस्ट भूनें, टमाटर प्यूरी डालें, और मक्खन किनारों से अलग होने तक पकाएँ।",
+    "काजू पेस्ट, मसाले और आधा कप पानी मिलाएँ। रेशमी सॉस बनने तक 8 मिनट उबालें।",
+    "सॉस को ताज़ा क्रीम और कुचली कसूरी मेथी से समाप्त करें।",
+    "कोफ़्तों को परोसने की डिश में सजाएँ और खाने से ठीक पहले उन पर गर्म ग्रेवी डालें।"
+   ],
+   "tip": "कोफ़्तों को उबलती ग्रेवी में सीधे कभी न उबालें वरना वे टूट जाएँगे। परोसने से ठीक पहले हमेशा उन पर गर्म ग्रेवी डालें।",
+   "alt": "काजू टमाटर क्रीम ग्रेवी में मुँह में घुलने वाले पनीर और आलू के गोले, ZaikaWorlds लोगो के साथ"
+  },
+  "ru": {
+   "name": "Shahi Malai Kofta Curry",
+   "catLabel": "Desi Dishes",
+   "diff": "Darmiyana",
+   "servings": "4 log",
+   "desc": "Kurkure sunahre paneer aur aalu ke golay mevay se bharay, makhmali mulayam kaju aur tamatar cream gravy mein tairtay huay parosay jatay hain.",
+   "intro": "Malai Kofta jashn ki daawaton ka sabzi wala markaz hai. Kaddukas kiye paneer aur aalu ke naram golay kaju aur kishmish se bharay jatay hain, sunahre talay jatay hain aur masaledar cream sauce mein parosay jatay hain.",
+   "ing": [
+    "Kaddukas kiya taza paneer 200g",
+    "Ublay mash kiye aalu 2 darmiyane",
+    "Cornstarch 2.5 tbsp",
+    "Bharawan ke liye katay kaju aur kishmish 2 tbsp",
+    "Tamatar puree 1.5 cup",
+    "Kaju ka paste 0.25 cup",
+    "Taza dairy cream 0.25 cup",
+    "Adrak lehsun paste 1 tbsp",
+    "Kasuri methi 1 tbsp",
+    "Elaichi powder 0.5 tsp",
+    "Namak aur lal mirch 1 tsp har ek",
+    "Talna ke liye tel"
+   ],
+   "steps": [
+    "Kaddukas kiya paneer, mash kiye aalu, cornstarch aur ek chutki namak milayen. Darar-rahit aata goondhen.",
+    "Golay banayen, har ek mein kaju ke tukray aur kishmish bharen, aur chikne gol koftay belen.",
+    "Kofton ko darmiyani-garam tel mein halka sunahra aur kurkura honay tak gehra talen. Kagaz ke toliyon par nikalen.",
+    "Gravy ke liye: 2 tbsp makhan garam karen, adrak-lehsun paste bhoonen, tamatar puree dalen, aur makhan kinaron se alag honay tak pakayen.",
+    "Kaju paste, masalay aur aadha cup pani milayen. Reshmi sauce bannay tak 8 minute ubalen.",
+    "Sauce ko taza cream aur kuchli kasuri methi se khatam karen.",
+    "Kofton ko parosnay ki dish mein sajayen aur khanay se theek pehlay un par garam gravy dalen."
+   ],
+   "tip": "Kofton ko ubalti gravy mein seedha kabhi na ubalen warna woh toot jayenge. Parosnay se theek pehlay hamesha un par garam gravy dalen.",
+   "alt": "Kaju tamatar cream gravy mein munh mein ghulnay walay paneer aur aalu ke golay, ZaikaWorlds logo ke saath"
+  }
+ }
+}

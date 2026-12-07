@@ -1,0 +1,75 @@
+{
+ "id": "dal-makhani",
+ "name": "Restaurant-Style Dal Makhani",
+ "desc": "Slow-simmered whole black lentils (urad daal) and red kidney beans (rajma) cooked in a rich tomato, butter, and cream gravy with aromatic spices.",
+ "alt": "Creamy rich Dal Makhani with butter and ZaikaWorlds logo",
+ "cat": "desi",
+ "catLabel_en": "Desi Dishes",
+ "servings": "5 people",
+ "diff_en": "Medium",
+ "time": 75,
+ "extra_en": {
+  "faq": [
+   [
+    "What is the secret to making the best Restaurant-Style Dal Makhani?",
+    "It's following the proper technique and the resting times. Use fresh ingredients, keep everything balanced, and stick to the step-by-step method."
+   ],
+   [
+    "Can I prepare Restaurant-Style Dal Makhani in advance or freeze leftovers?",
+    "Yes. Leftover Restaurant-Style Dal Makhani keeps in an airtight container in the fridge for up to 3 to 4 days. Reheat it gently on low heat, or in the oven, to keep its original texture."
+   ],
+   [
+    "Can I add protein or customize the vegetables in Restaurant-Style Dal Makhani?",
+    "Absolutely. Restaurant-Style Dal Makhani is versatile. You can add tofu, paneer, chickpeas, or seasonal vegetables while keeping the authentic spice base intact."
+   ],
+   [
+    "What is the most common mistake to avoid when cooking Restaurant-Style Dal Makhani?",
+    "Rushing the heat, or skipping the resting. Cooking at the recommended temperature lets the flavours come together properly."
+   ],
+   [
+    "What dishes or sides pair best with Restaurant-Style Dal Makhani?",
+    "Restaurant-Style Dal Makhani goes well with traditional regional sides, steamed rice, flatbreads, or fresh salads that set off its rich profile."
+   ],
+   [
+    "How should I reheat Restaurant-Style Dal Makhani so it does not dry out?",
+    "Reheat it gently over medium-low heat with a small splash of water or broth, covered with a lid to trap the steam and bring back the moisture."
+   ]
+  ],
+  "desc": "Slow-simmered whole black lentils (urad daal) and red kidney beans (rajma) cooked in a rich tomato, butter, and cream gravy with aromatic spices.",
+  "intro": "Dal Makhani comes from Punjab, and it's famous for its velvety texture and deep, complex flavour, which you get from hours of gentle simmering with pure butter, cream, and subtle whole spices.",
+  "ing": [
+   "Whole black urad daal 1 cup, rajma (red kidney beans) 1/4 cup, soaked overnight (8-10 hours)",
+   "Butter 4 tbsp, heavy cream 1/3 cup",
+   "Tomato puree 1 1/2 cups (from 4 ripe pureed tomatoes)",
+   "Ginger-garlic paste 2 tbsp, Kashmiri red chilli powder 1 1/2 tbsp",
+   "Garam masala 1/2 tsp, kasuri methi 1 tsp lightly crushed",
+   "Salt to taste, green chillies 2 slit"
+  ],
+  "steps": [
+   "In a pressure cooker or deep pot, cook the soaked black lentils and kidney beans with 5 cups water and 1 tsp salt until completely soft and creamy, about 45 mins.",
+   "Using the back of a ladle, lightly mash some of the lentils against the side of the pot to release the starches and create creaminess.",
+   "In a separate saucepan, melt 2 tbsp butter. Add the ginger-garlic paste and sauté for 1 minute until fragrant.",
+   "Add the tomato puree, Kashmiri chilli powder, and slit green chillies. Cook on medium heat until the oil separates, about 10 mins.",
+   "Pour the cooked lentil mixture into the tomato masala. Mix well and bring to a simmer.",
+   "Simmer on very low heat for 30 minutes, stirring now and then and adding warm water as needed to keep a creamy gravy.",
+   "Finish by stirring in the remaining butter, heavy cream, garam masala, and crushed kasuri methi.",
+   "Serve hot, garnished with a swirl of cream, alongside garlic naan or jeera rice."
+  ],
+  "tip": "The secret to Dal Makhani's creamy silkiness is cooking it on very low heat and mashing gently, so the lentils' natural starch emulsifies with the butter.",
+  "alt": "Creamy rich Dal Makhani with butter and ZaikaWorlds logo",
+  "notes": [
+   "Brown onions slowly until evenly hazelnut golden; unevenly charred onions turn curry gravy bitter.",
+   "Bhunai (sautéing the masala until oil separates) is the non-negotiable step that develops true depth and mellows raw spice pungency.",
+   "Use bone-in meat pieces for gravies as marrow and gelatin yield rich, silky body that boneless meat lacks."
+  ],
+  "mistakes": [
+   "Adding cold tap water to simmering curry; always use warm or boiling water to keep cooking temperature steady.",
+   "Over-stirring tender braised meat towards the end, which shreds cooked pieces into the sauce."
+  ],
+  "variations": [
+   "Extra velvety: whisk 2 tbsp heavy cream or cashew paste into the gravy during the final 5 minutes of simmering.",
+   "Adjust spice: slit whole green chillies for fragrant aroma without raising sharp fiery heat."
+  ],
+  "storage": "Curries taste even better the next day as spices infuse into the gravy. Refrigerate airtight for up to 4 days. Reheat slowly in a covered pot over medium-low heat with a splash of hot water."
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "id": "lebanese-shish-tawook",
+ "name": "Lebanese Shish Tawook",
+ "desc": "Chicken breast skewers steeped in yogurt, lemon juice, garlic, and warm Mediterranean spices, grilled over coals.",
+ "alt": "Charcoal grilled skewered Lebanese chicken shish tawook with toum garlic sauce and pita with ZaikaWorlds logo",
+ "cat": "grill",
+ "catLabel_en": "Grill",
+ "servings": "4 people",
+ "diff_en": "Easy",
+ "time": 35,
+ "extra_en": {
+  "faq": [
+   [
+    "What is the secret to making the best Lebanese Shish Tawook?",
+    "Honestly, it's patience. Follow the technique and the resting times, use fresh ingredients, and keep the balance between the chicken and the marinade as written in the method."
+   ],
+   [
+    "Can I prepare Lebanese Shish Tawook in advance or freeze leftovers?",
+    "Yes. Leftovers keep in an airtight container in the fridge for up to 3 to 4 days. Reheat gently, on low heat or in the oven, so the texture stays right."
+   ],
+   [
+    "Can I make a vegetarian or lighter version of Lebanese Shish Tawook?",
+    "Yes, you can swap the meat for firm tofu, mushrooms, paneer or mixed vegetables. Just adjust the cooking times so nothing overcooks."
+   ],
+   [
+    "What is the most common mistake to avoid when cooking Lebanese Shish Tawook?",
+    "Rushing. Either the heat is too high or the resting step gets skipped. Cook it at the recommended temperature and let the flavours come together properly."
+   ],
+   [
+    "What dishes or sides pair best with Lebanese Shish Tawook?",
+    "It goes beautifully with traditional regional sides, steamed rice, flatbreads, or a fresh salad. Anything that cuts through the richness a little."
+   ],
+   [
+    "How should I reheat Lebanese Shish Tawook so it does not dry out?",
+    "Reheat it gently over medium-low heat with a small splash of water or broth, covered with a lid so the steam brings the moisture back."
+   ]
+  ],
+  "desc": "Chicken breast skewers steeped in yogurt, lemon juice, garlic, and warm Mediterranean spices, grilled over coals.",
+  "intro": "Shish Tawook is the benchmark of Lebanese chicken skewers. Cubes of chicken breast take on a bright marinade of yogurt, fresh lemon juice, garlic, tomato paste, and sumac before cooking fast over charcoal. Serve with toum garlic sauce and flatbread.",
+  "ing": [
+   "Boneless chicken breast or thigh cubes 750g",
+   "Thick Greek or hung yogurt 0.5 cup",
+   "Fresh lemon juice 3 tbsp",
+   "Tomato paste 1.5 tbsp",
+   "Minced fresh garlic 2 tbsp",
+   "Olive oil 3 tbsp",
+   "Paprika 1.5 tsp",
+   "Ground cumin 1 tsp",
+   "Ground coriander 1 tsp",
+   "Dried oregano 1 tsp",
+   "Sea salt 1.25 tsp",
+   "Authentic Lebanese Toum (garlic sauce) and warm pita for serving"
+  ],
+  "steps": [
+   "In a bowl, whisk the thick yogurt, lemon juice, olive oil, tomato paste, minced garlic, paprika, cumin, coriander, oregano and salt into an orange emulsion.",
+   "Coat the chicken cubes thoroughly in the marinade. Cover and chill for at least 2 hours.",
+   "Thread the chicken onto flat metal skewers, leaving a little breathing room between pieces so they cook evenly.",
+   "Preheat the grill or grill pan to medium-high heat. Brush the grates lightly with oil.",
+   "Grill the skewers for 12 to 14 minutes, turning every 3 to 4 minutes, until all sides have charred grill marks and the meat registers 75°C (165°F).",
+   "Rest the grilled chicken for 3 minutes under loose foil.",
+   "Serve warm on flatbread with generous smears of fluffy white toum garlic whip, pickled cucumbers and french fries."
+  ],
+  "tip": "Do not skip the lemon juice in the marinade; it tenderizes the chicken breast and balances the rich yogurt.",
+  "alt": "Charcoal grilled skewered Lebanese chicken shish tawook with toum garlic sauce and pita with ZaikaWorlds logo",
+  "notes": [
+   "Marinate meat for at least 3 hours or overnight; yogurt and acidic papaya or citrus tenderize deeper fibers in Lebanese Shish Tawook.",
+   "Thread meat onto skewers evenly without packing pieces too tightly so heat circulates uniformly across all sides.",
+   "Baste with melted ghee or butter during the final 2 minutes of grilling to seal in juices and develop a charred crust."
+  ],
+  "mistakes": [
+   "Cooking directly over roaring open flames before coals have ashed over, which chars the exterior while meat remains raw inside.",
+   "Skipping the 5-minute rest after grilling, causing juices to bleed out on the platter."
+  ],
+  "variations": [
+   "Oven broil method: broil on the top rack over a foil-lined wire rack at 240°C with door slightly ajar for authentic smoky char.",
+   "Air fryer: cook at 200°C for 12-14 minutes, turning halfway and basting once."
+  ],
+  "storage": "Store refrigerated in an airtight glass container for up to 3 days. Reheat on a hot dry griddle or tawa with a drop of oil for 2 minutes to restore sizzle."
+ }
+}

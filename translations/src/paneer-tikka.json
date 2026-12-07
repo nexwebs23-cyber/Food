@@ -1,0 +1,75 @@
+{
+ "id": "paneer-tikka",
+ "name": "Tandoori Paneer Tikka",
+ "desc": "Succulent cubes of firm cottage cheese (paneer), crunchy bell peppers, and red onions marinated in spiced yoghurt and carom seeds, grilled to smoky charred perfection.",
+ "alt": "Tandoori Paneer Tikka skewers with charred bell peppers, onions, and ZaikaWorlds logo",
+ "cat": "bbq",
+ "catLabel_en": "BBQ",
+ "servings": "4 people",
+ "diff_en": "Easy",
+ "time": 35,
+ "extra_en": {
+  "faq": [
+   [
+    "What is the secret to making the best Tandoori Paneer Tikka?",
+    "It's following the proper technique and the resting times. Use fresh ingredients, keep everything balanced, and stick to the step-by-step method."
+   ],
+   [
+    "Can I prepare Tandoori Paneer Tikka in advance or freeze leftovers?",
+    "Yes. Leftover Tandoori Paneer Tikka keeps in an airtight container in the fridge for up to 3 to 4 days. Reheat it gently on low heat, or in the oven, to keep its original texture."
+   ],
+   [
+    "Can I add protein or customize the vegetables in Tandoori Paneer Tikka?",
+    "Absolutely. Tandoori Paneer Tikka is versatile. You can add tofu, paneer, chickpeas, or seasonal vegetables while keeping the authentic spice base intact."
+   ],
+   [
+    "What is the most common mistake to avoid when cooking Tandoori Paneer Tikka?",
+    "Rushing the heat, or skipping the resting. Cooking at the recommended temperature lets the flavours come together properly."
+   ],
+   [
+    "What dishes or sides pair best with Tandoori Paneer Tikka?",
+    "Tandoori Paneer Tikka goes well with traditional regional sides, steamed rice, flatbreads, or fresh salads that set off its rich profile."
+   ],
+   [
+    "How should I reheat Tandoori Paneer Tikka so it does not dry out?",
+    "Reheat it gently over medium-low heat with a small splash of water or broth, covered with a lid to trap the steam and bring back the moisture."
+   ]
+  ],
+  "desc": "Succulent cubes of firm cottage cheese (paneer), crunchy bell peppers, and red onions marinated in spiced yoghurt and carom seeds, grilled to smoky charred perfection.",
+  "intro": "Tandoori Paneer Tikka is the star of vegetarian barbecue across India and Pakistan. Thick blocks of paneer soak up the smoky tandoori marinade made from thick hung curd, roasted gram flour (besan), Kashmiri chilli, and mustard oil.",
+  "ing": [
+   "Paneer (cottage cheese) 400 g, cut into 1.5-inch cubes",
+   "Bell peppers (capsicum) 2 diced, red onion 1 large cut into petals",
+   "Thick hung curd (Greek yoghurt) 1 cup",
+   "Mustard oil 2 tbsp, roasted gram flour (besan) 2 tbsp",
+   "Ginger-garlic paste 1 1/2 tbsp, Kashmiri red chilli powder 1 1/2 tbsp",
+   "Carom seeds (ajwain) 1/2 tsp crushed, chaat masala 1 tsp, garam masala 1/2 tsp",
+   "Lemon juice 1 tbsp, salt to taste",
+   "Melted butter for basting"
+  ],
+  "steps": [
+   "In a mixing bowl, whisk the mustard oil and Kashmiri red chilli powder until it turns a deep red. Whisk in the hung curd, roasted gram flour, ginger-garlic paste, ajwain, garam masala, lemon juice, and salt.",
+   "Add the paneer cubes, diced capsicum, and onion petals to the marinade. Coat gently with your hands and rest for 30 minutes.",
+   "Thread the paneer alternately with bell pepper and onion petals onto skewers.",
+   "Heat a grill pan or barbecue grill, or preheat the oven to 220°C (430°F).",
+   "Grill or bake the skewers for 10-12 minutes, turning halfway and basting with melted butter until the edges are nicely charred.",
+   "Sprinkle generously with chaat masala and serve piping hot with spicy mint-coriander chutney and lemon wedges."
+  ],
+  "tip": "Heating the mustard oil before mixing it into the yoghurt is what creates that signature dhaba tandoori pungency and aroma.",
+  "alt": "Tandoori Paneer Tikka skewers with charred bell peppers, onions, and ZaikaWorlds logo",
+  "notes": [
+   "Marinate meat for at least 3 hours or overnight; yogurt and acidic papaya or citrus tenderize deeper fibers in Tandoori Paneer Tikka.",
+   "Thread meat onto skewers evenly without packing pieces too tightly so heat circulates uniformly across all sides.",
+   "Baste with melted ghee or butter during the final 2 minutes of grilling to seal in juices and develop a charred crust."
+  ],
+  "mistakes": [
+   "Cooking directly over roaring open flames before coals have ashed over, which chars the exterior while meat remains raw inside.",
+   "Skipping the 5-minute rest after grilling, causing juices to bleed out on the platter."
+  ],
+  "variations": [
+   "Oven broil method: broil on the top rack over a foil-lined wire rack at 240°C with door slightly ajar for authentic smoky char.",
+   "Air fryer: cook at 200°C for 12-14 minutes, turning halfway and basting once."
+  ],
+  "storage": "Store refrigerated in an airtight glass container for up to 3 days. Reheat on a hot dry griddle or tawa with a drop of oil for 2 minutes to restore sizzle."
+ }
+}

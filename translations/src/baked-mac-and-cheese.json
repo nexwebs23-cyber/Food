@@ -1,0 +1,73 @@
+{
+ "id": "baked-mac-and-cheese",
+ "name": "Baked Mac and Cheese",
+ "desc": "Ultra-creamy Southern-style baked macaroni and cheese made with a velvety sharp cheddar and Gruyere sauce and a bubbling golden cheese crust.",
+ "alt": "Bubbling golden baked mac and cheese in a ceramic dish with a creamy scoop lifted on a spoon",
+ "cat": "world-food",
+ "catLabel_en": "World Food",
+ "servings": "8",
+ "diff_en": "Easy",
+ "time": 50,
+ "extra_en": {
+  "desc": "Ultra-creamy Southern-style baked macaroni and cheese made with a velvety sharp cheddar and Gruyere sauce and a bubbling golden cheese crust.",
+  "intro": "The classic mistake with baked mac and cheese is ending up with a dry pan where the pasta drank all the sauce in the oven. Undercooking the macaroni by two minutes, building a generous, silky bechamel with freshly shredded sharp cheddar and Gruyere, and baking it just long enough to bubble and brown on top keeps every single scoop rich and stretchy.",
+  "ing": [
+   "450g elbow macaroni or cavatappi pasta",
+   "60g unsalted butter",
+   "45g (1/3 cup) all-purpose flour",
+   "720ml whole milk, warmed",
+   "240ml heavy cream",
+   "1 tsp Dijon mustard",
+   "1/2 tsp garlic powder, 1/2 tsp smoked paprika, and 1/4 tsp nutmeg",
+   "340g sharp cheddar cheese, freshly grated",
+   "170g Gruyere or Monterey Jack cheese, freshly grated",
+   "1.5 tsp kosher salt and 1/2 tsp cracked black pepper"
+  ],
+  "steps": [
+   "Preheat the oven to 180C (160C fan) and butter a 23x33cm (9x13-inch) baking dish. Cook the macaroni in salted boiling water for 2 minutes LESS than the package says (very al dente), then drain.",
+   "In a large Dutch oven over medium heat, melt the butter. Whisk in the flour and cook for 1 minute until bubbling and lightly golden.",
+   "Gradually pour in the warm milk and heavy cream while whisking constantly so no lumps form. Simmer for 4 to 5 minutes until thickened enough to coat the back of a spoon.",
+   "Remove the pot from the heat. Whisk in the Dijon mustard, garlic powder, paprika, nutmeg, salt, and pepper, then stir in two-thirds of the grated cheddar and Gruyere a handful at a time until completely smooth.",
+   "Fold the drained pasta into the cheese sauce (it should look extra saucy). Pour half into the baking dish, scatter half the remaining cheese over the middle, add the rest of the pasta, and top with the final cheese. Bake uncovered for 22 to 25 minutes until bubbling and golden brown. Rest 5 minutes before serving."
+  ],
+  "tip": "Always grate your own blocks of cheese—pre-shredded bagged cheese is coated in cellulose powder that stops it from melting into a smooth sauce.",
+  "alt": "Bubbling golden baked mac and cheese in a ceramic dish with a creamy scoop lifted on a spoon",
+  "faq": [
+   [
+    "Why did my baked mac and cheese turn out dry?",
+    "Usually the pasta was cooked too long beforehand, or it was baked past 25 minutes. Make the sauce slightly looser than you think you need."
+   ],
+   [
+    "What is the best cheese combination for mac and cheese?",
+    "Sharp aged cheddar for punchy flavor paired with a great melting cheese like Gruyere, Monterey Jack, or Gouda."
+   ],
+   [
+    "Can I assemble baked mac and cheese ahead of time?",
+    "Yes, assemble up to 24 hours ahead, cover, and refrigerate. Add 10 extra minutes to the baking time (covered for the first 15 minutes)."
+   ],
+   [
+    "Can I skip baking and eat it straight from the pot?",
+    "Absolutely—it is already fully cooked and ultra-creamy on the stovetop."
+   ],
+   [
+    "Why add milk warm instead of cold to the roux?",
+    "Warm milk whisks into the hot butter-flour roux smoothly in seconds with zero lumps."
+   ]
+  ],
+  "notes": [
+   "Adding 1 teaspoon of Dijon mustard does not make it taste like mustard; it sharpens and deepens the cheddar flavor.",
+   "Pull the dish out as soon as the edges bubble and the top is golden—overbaking dries out the sauce."
+  ],
+  "mistakes": [
+   "Boiling the pasta until completely soft before baking, which turns it mushy in the oven.",
+   "Adding cheese while the pot is still boiling over high heat, causing the sauce to split.",
+   "Using mild cheddar only, which tastes flat once baked."
+  ],
+  "variations": [
+   "Top with 1 cup of panko breadcrumbs tossed in 2 tablespoons of melted butter for a crunchy crust.",
+   "Fold in roasted garlic cloves or diced jalapenos for extra kick.",
+   "Swap Gruyere for smoked Gouda for a rich smoky finish."
+  ],
+  "storage": "Keep covered in the fridge for up to 4 days. Reheat with a splash of milk covered in foil at 175C for 15 minutes."
+ }
+}

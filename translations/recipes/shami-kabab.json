@@ -1,0 +1,931 @@
+{
+ "id": "shami-kabab",
+ "extra": {
+  "hi": {
+   "intro": "शामी कबाब पाकिस्तानी और भारतीय घरों की मुख्य डिश हैं। गोमांस और चना दाल खड़े मसालों के साथ पूरी तरह सूखने तक उबाली जाती है, फिर ताज़ी जड़ी-बूटियों के साथ पीस कर चिकना, रेशेदार आटा बनाया जाता है। फेंटे अंडे में डुबोकर सुनहरा भूरा होने तक पैन में तलें।",
+   "ing": [
+    "बोनलेस गोमांस के टुकड़े (क्यूब में कटे) 750 g",
+    "चना दाल (स्प्लिट बंगाल ग्राम) 1 कप, धोकर 1 घंटा भिगोई हुई",
+    "प्याज़ 1 बड़ी, मोटी कटी हुई",
+    "अदरक 2 इंच का टुकड़ा कटा हुआ, लहसुन 10 साबुत कलियां",
+    "साबुत सूखी लाल मिर्च 8-10, जीरा 1 tbsp, काली मिर्च 1 tsp",
+    "बड़ी इलायची 2, दालचीनी की छड़ें 2, लौंग 6",
+    "नमक 1 1/2 tsp, हल्दी 1/2 tsp",
+    "ताज़े पुदीने के पत्ते 1/2 कप बारीक कटे, धनिये के पत्ते 1/2 कप बारीक कटे",
+    "हरी मिर्च 3, बारीक कटी हुई",
+    "अंडा 1 फेंटा हुआ बाइंडिंग के लिए, साथ में तलने के दौरान डुबोने के लिए 1 अंडा",
+    "शैलो फ्राइंग के लिए तेल"
+   ],
+   "steps": [
+    "प्रेशर कुकर या गहरे बर्तन में गोमांस के क्यूब, भिगोई चना दाल, कटी प्याज़, अदरक, लहसुन, साबुत सूखी लाल मिर्च, जीरा, खड़े मसाले, हल्दी, नमक और 2 1/2 कप पानी डालें।",
+    "तब तक पकाएं जब तक मांस और दाल पूरी तरह नरम न हो जाएं और सारा अतिरिक्त पानी पूरी तरह सूख न जाए। मिश्रण पूरी तरह सूखा होना चाहिए।",
+    "बड़ी दालचीनी की छड़ें और बड़ी इलायची के छिलके निकाल दें। गरम रहते ही मांस के मिश्रण को फूड प्रोसेसर या सिल-बट्टे से कुचलें या पीसें जब तक चिकना, रेशेदार पेस्ट (रेशे-दार) न बन जाए।",
+    "मिश्रण को पूरी तरह ठंडा होने दें, फिर कटा पुदीना, ताज़ा धनिया, हरी मिर्च और 1 फेंटा अंडा मिलाएं।",
+    "हथेलियों पर हल्का तेल लगाएं, गोल्फ-बॉल आकार के हिस्से लें और उन्हें चिकनी, गोल चपटी टिक्कियों का आकार दें।",
+    "नॉन-स्टिक फ्राइंग पैन में मध्यम आंच पर 3 बड़े चम्मच तेल गरम करें।",
+    "हर कबाब को हल्के से फेंटे अंडे में डुबोएं और हर तरफ 2-3 मिनट तक कुरकुरा और सुनहरा भूरा होने तक शैलो फ्राई करें।",
+    "पेपर टॉवल पर निकालें और ताज़े पुदीने के रायते, प्याज़ के छल्लों और नींबू के टुकड़ों के साथ गरम परोसें।"
+   ],
+   "faq": [
+    [
+     "सबसे अच्छे पारंपरिक बीफ़ शामी कबाब बनाने का राज़ क्या है?",
+     "सही तकनीक और आराम के समय का पालन करना। ताज़ी सामग्री इस्तेमाल करें, सब संतुलित रखें और चरण-दर-चरण विधि पर टिके रहें।"
+    ],
+    [
+     "क्या मैं पारंपरिक बीफ़ शामी कबाब पहले से बना कर या बचा हुआ फ्रीज़ कर सकती हूं?",
+     "हां। बचा हुआ पारंपरिक बीफ़ शामी कबाब एयरटाइट डिब्बे में फ्रिज में 3 से 4 दिन तक रहता है। इसकी मूल बनावट बनाए रखने के लिए धीमी आंच पर या ओवन में हल्के से दोबारा गरम करें।"
+    ],
+    [
+     "क्या मैं पारंपरिक बीफ़ शामी कबाब का शाकाहारी या हल्का संस्करण बना सकती हूं?",
+     "हां। आप मांस की जगह सख्त टोफू, मशरूम, पनीर या मिली-जुली सब्ज़ियां इस्तेमाल कर सकते हैं। बस पकाने का समय समायोजित करें ताकि वे ज़्यादा न पकें।"
+    ],
+    [
+     "पारंपरिक बीफ़ शामी कबाब बनाते समय सबसे आम गलती कौन सी है जिससे बचना चाहिए?",
+     "आंच में जल्दबाज़ी करना या आराम का कदम छोड़ना। सुझाए गए तापमान पर पकाने से स्वाद ठीक से घुल-मिल जाते हैं।"
+    ],
+    [
+     "पारंपरिक बीफ़ शामी कबाब के साथ कौन से व्यंजन या साइड्स सबसे अच्छे लगते हैं?",
+     "पारंपरिक बीफ़ शामी कबाब पारंपरिक क्षेत्रीय साइड्स, उबले चावल, रोटियों या ताज़े सलाद के साथ अच्छी लगती है जो इसके भरपूर स्वाद को उभारते हैं।"
+    ],
+    [
+     "पारंपरिक बीफ़ शामी कबाब को सूखने से बचाने के लिए कैसे दोबारा गरम करूं?",
+     "मध्यम-धीमी आंच पर थोड़ा पानी या शोरबा छिड़क कर हल्के से गरम करें, ढक्कन से ढक कर ताकि भाप अंदर रहे और नमी वापस आए।"
+    ]
+   ],
+   "notes": [
+    "मांस को कम से कम 3 घंटे या रात भर मैरीनेट करें; दही और अम्लीय पपीता या खट्टे फल पारंपरिक बीफ़ शामी कबाब में गहरे रेशों को नरम करते हैं।",
+    "मांस को सींक पर समान रूप से पिरोएं, टुकड़ों को बहुत कसकर न भरें ताकि गर्मी सभी तरफ समान रूप से घूमे।",
+    "ग्रिलिंग के अंतिम 2 मिनट में पिघला घी या मक्खन लगाएं ताकि रस अंदर रहे और जली हुई परत बने।"
+   ],
+   "mistakes": [
+    "कोयले के राख होने से पहले सीधे तेज़ खुली लपटों पर पकाना, जिससे बाहरी हिस्सा जल जाता है जबकि मांस अंदर कच्चा रहता है।",
+    "ग्रिलिंग के बाद 5 मिनट का आराम छोड़ना, जिससे प्लेट पर रस बह निकलता है।"
+   ],
+   "variations": [
+    "ओवन ब्रॉइल विधि: फॉयल-लाइन वायर रैक पर ऊपरी रैक में 240°C पर दरवाज़ा थोड़ा खुला रखकर ब्रॉइल करें, असली धुएंदार चार के लिए।",
+    "एयर फ्रायर: 200°C पर 12-14 मिनट पकाएं, बीच में पलटें और एक बार बेस्ट करें।"
+   ],
+   "storage": "एयरटाइट कांच के डिब्बे में फ्रिज में 3 दिन तक रखें। गरम सूखे तवे पर तेल की एक बूंद के साथ 2 मिनट दोबारा गरम करें ताकि सिज़ल वापस आए।",
+   "tip": "मांस और दाल को तब तक पकाएं जब तक सारा तरल सूख न जाए। अगर मिश्रण गीला होगा, तो टिक्कियां तलते समय टूट जाएंगी।"
+  },
+  "ru": {
+   "intro": "Shami Kabab Pakistani aur Indian gharon ki bunyadi dish hain. Beef aur chana daal khade masalon ke saath mukammal sookhne tak ubali jati hai, phir taaza jari-bootiyon ke saath pees kar chikna, reshedar aata banaya jata hai. Phente ande mein dubokar sunehra bhoora hone tak pan mein talen.",
+   "ing": [
+    "Boneless beef ke tukre (cube mein kate) 750 g",
+    "Chana daal (split Bengal gram) 1 cup, dho kar 1 ghanta bhigoyi hui",
+    "Pyaaz 1 bari, moti kati hui",
+    "Adrak 2 inch ka tukra kata hua, lehsun 10 sabit kaliyan",
+    "Sabit sookhi laal mirch 8-10, zeera 1 tbsp, kaali mirch 1 tsp",
+    "Bari elaichi 2, dalchini ki chharen 2, laung 6",
+    "Namak 1 1/2 tsp, haldi 1/2 tsp",
+    "Taaze pudine ke patte 1/2 cup bareek kate, dhaniye ke patte 1/2 cup bareek kate",
+    "Hari mirch 3, bareek kati hui",
+    "Anda 1 phenta hua binding ke liye, saath mein talne ke dauraan dubone ke liye 1 anda",
+    "Shallow frying ke liye tel"
+   ],
+   "steps": [
+    "Pressure cooker ya gehre bartan mein beef ke cube, bhigoyi chana daal, kati pyaaz, adrak, lehsun, sabit sookhi laal mirch, zeera, khade masale, haldi, namak aur 2 1/2 cup paani daalen.",
+    "Tab tak pakayen jab tak gosht aur daal mukammal naram na ho jayen aur saara izafi paani mukammal sookh na jaye. Mixture mukammal sookha hona chahiye.",
+    "Bari dalchini ki chharen aur bari elaichi ke chhilke nikaal dein. Garam rehte hi gosht ke mixture ko food processor ya sil-batte se kuchlen ya peesen jab tak chikna, reshedar paste (reshay-dar) na ban jaye.",
+    "Mixture ko mukammal thanda hone dein, phir kata pudina, taaza dhaniya, hari mirch aur 1 phenta anda milayen.",
+    "Hatheliyon par halka tel lagayen, golf-ball aakaar ke hisse lein aur unhen chikni, gol chapti tikkiyon ki shakal dein.",
+    "Non-stick frying pan mein darmiyani aanch par 3 bade chammach tel garam karen.",
+    "Har kabab ko halke se phente ande mein duboyen aur har taraf 2-3 minute tak kurkura aur sunehra bhoora hone tak shallow fry karen.",
+    "Paper towel par nikaalen aur taaze pudine ke raite, pyaaz ke challon aur lemon ke tukron ke saath garam parosen."
+   ],
+   "faq": [
+    [
+     "Sab se achhe Traditional Beef Shami Kabab banane ka raaz kya hai?",
+     "Sahi technique aur aaram ke waqt ki pabandi karna. Taaza ajza istemal karen, sab mutawazin rakhen aur step-by-step tareeqe par qaim rahen."
+    ],
+    [
+     "Kya mein Traditional Beef Shami Kabab pehle se bana kar ya bacha hua freeze kar sakti hoon?",
+     "Haan. Bacha hua Traditional Beef Shami Kabab airtight dabbe mein fridge mein 3 se 4 din tak rehta hai. Iski asal banawat barqarar rakhne ke liye dheemi aanch par ya oven mein halke se dobara garam karen."
+    ],
+    [
+     "Kya mein Traditional Beef Shami Kabab ka sabzi wala ya halka version bana sakti hoon?",
+     "Haan. Aap gosht ki jagah sakht tofu, mushroom, paneer ya mili-juli sabziyan istemal kar sakte hain. Bas pakane ka waqt adjust karen taake woh zyada na paken."
+    ],
+    [
+     "Traditional Beef Shami Kabab banate waqt sab se aam ghalti konsi hai jis se bachna chahiye?",
+     "Aanch mein jaldbaazi karna ya aaram ka qadam chhorna. Tajweez karda darja-e-hararat par pakane se zaiqe theek se ghul mil jate hain."
+    ],
+    [
+     "Traditional Beef Shami Kabab ke saath konsi dishes ya sides sab se achhi lagti hain?",
+     "Traditional Beef Shami Kabab riwayati ilaqai sides, uble chawal, rotiyon ya taaza salad ke saath achhi lagti hai jo is ke bharpoor zaiqe ko ubhaarti hain."
+    ],
+    [
+     "Traditional Beef Shami Kabab ko sookhne se bachane ke liye kaise dobara garam karoon?",
+     "Darmiyani-dheemi aanch par thoda paani ya shorba chhidak kar halke se garam karen, dhakkan se dhak kar taake bhaap andar rahe aur nami wapas aaye."
+    ]
+   ],
+   "notes": [
+    "Gosht ko kam az kam 3 ghante ya raat bhar marinate karen; dahi aur tezabi papita ya khatte phal Traditional Beef Shami Kabab mein gehre reshon ko naram karte hain.",
+    "Gosht ko seekh par barabar piroyen, tukron ko bohat kas kar na bharen taake garmi sab taraf barabar ghoome.",
+    "Grilling ke aakhri 2 minute mein pighla ghee ya makkhan lagayen taake ras andar rahe aur jali hui parat bane."
+   ],
+   "mistakes": [
+    "Koylon ke raakh hone se pehle seedha tez khuli lapton par pakana, jis se bahari hissa jal jata hai jabke gosht andar kacha rehta hai.",
+    "Grilling ke baad 5 minute ka aaram chhorna, jis se plate par ras beh nikalta hai."
+   ],
+   "variations": [
+    "Oven broil tareeqa: foil-lined wire rack par oopri rack mein 240°C par darwaza thoda khula rakh kar broil karen, asal dhuwendar char ke liye.",
+    "Air fryer: 200°C par 12-14 minute pakayen, beech mein palten aur ek baar baste karen."
+   ],
+   "storage": "Airtight sheeshe ke dabbe mein fridge mein 3 din tak rakhen. Garam sookhe tawe par tel ki ek boond ke saath 2 minute dobara garam karen taake sizzle wapas aaye.",
+   "tip": "Gosht aur daal ko tab tak pakayen jab tak saara liquid sookh na jaye. Agar mixture geela hoga, to tikkiyan talte waqt toot jayengi."
+  }
+ },
+ "extra_new": {
+  "es": {
+   "intro": "Los Shami Kababs son un clásico en los hogares pakistaníes e indios. La ternera y el chana dal se cocinan a fuego lento con especias enteras hasta quedar completamente secos, y luego se muelen hasta formar una masa suave y fibrosa con hierbas frescas. Se pasan por huevo batido y se fríen en sartén hasta dorarse.",
+   "ing": [
+    "Trozos de ternera sin hueso (cortados en cubos) 750 g",
+    "Chana dal (garbanzo partido de Bengala) 1 taza, enjuagado y remojado 1 hora",
+    "Cebolla 1 grande, picada gruesa",
+    "Jengibre trozo de 2 pulgadas picado, ajo 10 dientes enteros",
+    "Chiles rojos secos enteros 8-10, semillas de comino 1 cucharada, granos de pimienta negra 1 cucharadita",
+    "Cardamomo negro 2, ramas de canela 2, clavos 6",
+    "Sal 1 1/2 cucharaditas, cúrcuma 1/2 cucharadita",
+    "Hojas de menta fresca 1/2 taza finamente picadas, hojas de cilantro 1/2 taza finamente picadas",
+    "Chiles verdes 3, finamente picados",
+    "Huevo 1 batido para ligar, más 1 huevo para rebozar al freír",
+    "Aceite para freír en sartén"
+   ],
+   "steps": [
+    "En una olla a presión o una olla profunda, combina los cubos de ternera, el chana dal remojado, la cebolla picada, el jengibre, el ajo, los chiles rojos secos enteros, el comino, las especias enteras, la cúrcuma, la sal y 2 1/2 tazas de agua.",
+    "Cocina hasta que la carne y el dal estén completamente tiernos y todo el exceso de agua se haya evaporado por completo. La mezcla tiene que estar completamente seca.",
+    "Desecha las ramas grandes de canela y las cáscaras de cardamomo negro. Mientras aún está caliente, tritura o muele la mezcla de carne con un procesador de alimentos o mortero hasta formar una pasta suave, fibrosa y con hebras (reshay-dar).",
+    "Deja enfriar la mezcla por completo y luego incorpora la menta picada, el cilantro fresco, los chiles verdes y 1 huevo batido.",
+    "Engrasa ligeramente las palmas con aceite, toma porciones del tamaño de una pelota de golf y forma tortitas planas, redondas y suaves.",
+    "Calienta 3 cucharadas de aceite en una sartén antiadherente a fuego medio.",
+    "Pasa cada kabab suavemente por huevo batido y fríe en sartén 2-3 minutos por lado hasta que esté crujiente y dorado.",
+    "Escurre sobre papel de cocina y sirve caliente, con raita de menta fresca, aros de cebolla y gajos de limón."
+   ],
+   "faq": [
+    [
+     "¿Cuál es el secreto para hacer el mejor Shami Kabab de ternera tradicional?",
+     "Seguir la técnica adecuada y los tiempos de reposo. Usa ingredientes frescos, mantén todo equilibrado y sigue el método paso a paso."
+    ],
+    [
+     "¿Puedo preparar el Shami Kabab de ternera tradicional con anticipación o congelar las sobras?",
+     "Sí. Las sobras del Shami Kabab de ternera tradicional se conservan en un recipiente hermético en la nevera hasta 3 o 4 días. Recalienta suavemente a fuego bajo, o en el horno, para mantener su textura original."
+    ],
+    [
+     "¿Puedo hacer una versión vegetariana o más ligera del Shami Kabab de ternera tradicional?",
+     "Sí. Puedes cambiar la carne por tofu firme, champiñones, paneer o verduras mixtas. Solo ajusta los tiempos de cocción para que no se pasen."
+    ],
+    [
+     "¿Cuál es el error más común que hay que evitar al cocinar Shami Kabab de ternera tradicional?",
+     "Apresurar el fuego u omitir el reposo. Cocinar a la temperatura recomendada permite que los sabores se integren bien."
+    ],
+    [
+     "¿Qué platos o acompañamientos van mejor con el Shami Kabab de ternera tradicional?",
+     "El Shami Kabab de ternera tradicional va bien con acompañamientos regionales tradicionales, arroz al vapor, panes planos o ensaladas frescas que realzan su perfil rico."
+    ],
+    [
+     "¿Cómo recaliento el Shami Kabab de ternera tradicional para que no se seque?",
+     "Recalienta suavemente a fuego medio-bajo con un chorrito de agua o caldo, tapado con una tapa para atrapar el vapor y recuperar la humedad."
+    ]
+   ],
+   "notes": [
+    "Marina la carne al menos 3 horas o toda la noche; el yogur y la papaya ácida o los cítricos ablandan las fibras profundas en el Shami Kabab de ternera tradicional.",
+    "Ensarta la carne en brochetas de manera uniforme sin apretar demasiado los trozos, para que el calor circule uniformemente por todos lados.",
+    "Unta con ghee o mantequilla derretida durante los últimos 2 minutos de asado para sellar los jugos y desarrollar una corteza tostada."
+   ],
+   "mistakes": [
+    "Cocinar directamente sobre llamas abiertas rugientes antes de que las brasas se hayan cubierto de ceniza, lo que quema el exterior mientras la carne queda cruda por dentro.",
+    "Saltarse el reposo de 5 minutos después de asar, lo que hace que los jugos se escapen en el plato."
+   ],
+   "variations": [
+    "Método de asado en horno: asa en la rejilla superior sobre una rejilla forrada con papel aluminio a 240°C con la puerta entreabierta para un auténtico toque ahumado.",
+    "Freidora de aire: cocina a 200°C durante 12-14 minutos, dándole la vuelta a mitad de camino y untando una vez."
+   ],
+   "storage": "Guarda refrigerado en un recipiente de vidrio hermético hasta 3 días. Recalienta en una plancha o tawa caliente y seca con una gota de aceite durante 2 minutos para recuperar el chisporroteo.",
+   "tip": "Cocina la carne y el dal hasta que todo el líquido se haya evaporado. Si la mezcla está húmeda, las tortitas se romperán al freír."
+  },
+  "fr": {
+   "intro": "Les Shami Kababs sont un incontournable des foyers pakistanais et indiens. Le bœuf et le chana dal mijotent ensemble avec des épices entières jusqu'à être complètement secs, puis sont moulus en une pâte lisse et fibreuse avec des herbes fraîches. Trempez-les dans l'œuf battu et faites-les frire à la poêle jusqu'à ce qu'ils soient dorés.",
+   "ing": [
+    "Morceaux de bœuf sans os (coupés en cubes) 750 g",
+    "Chana dal (pois chiches cassés du Bengale) 1 tasse, rincé et trempé 1 heure",
+    "Oignon 1 gros, grossièrement haché",
+    "Gingembre morceau de 2 pouces haché, ail 10 gousses entières",
+    "Piments rouges secs entiers 8-10, graines de cumin 1 c. à soupe, grains de poivre noir 1 c. à café",
+    "Cardamome noire 2, bâtons de cannelle 2, clous de girofle 6",
+    "Sel 1 1/2 c. à café, curcuma 1/2 c. à café",
+    "Feuilles de menthe fraîche 1/2 tasse finement hachées, feuilles de coriandre 1/2 tasse finement hachées",
+    "Piments verts 3, finement hachés",
+    "Œuf 1 battu pour lier, plus 1 œuf pour tremper pendant la friture",
+    "Huile pour la friture à la poêle"
+   ],
+   "steps": [
+    "Dans un autocuiseur ou une marmite profonde, combinez les cubes de bœuf, le chana dal trempé, l'oignon haché, le gingembre, l'ail, les piments rouges secs entiers, le cumin, les épices entières, le curcuma, le sel et 2 1/2 tasses d'eau.",
+    "Cuisez jusqu'à ce que la viande et le dal soient parfaitement tendres et que tout l'excès d'eau se soit complètement évaporé. Le mélange doit être complètement sec.",
+    "Jetez les gros bâtons de cannelle et les coques de cardamome noire. Pendant que c'est encore chaud, écrasez ou moulez le mélange de viande au robot culinaire ou au mortier jusqu'à obtenir une pâte lisse, filandreuse et fibreuse (reshay-dar).",
+    "Laissez le mélange refroidir complètement, puis incorporez la menthe hachée, la coriandre fraîche, les piments verts et 1 œuf battu.",
+    "Huilez légèrement vos paumes, prenez des portions de la taille d'une balle de golf et façonnez-les en galettes plates, rondes et lisses.",
+    "Faites chauffer 3 cuillères à soupe d'huile dans une poêle antiadhésive à feu moyen.",
+    "Trempez chaque kabab délicatement dans l'œuf battu et faites-le frire à la poêle 2-3 minutes de chaque côté jusqu'à ce qu'il soit croustillant et doré.",
+    "Égouttez sur du papier absorbant et servez chaud, avec un raïta à la menthe fraîche, des rondelles d'oignon et des quartiers de citron."
+   ],
+   "faq": [
+    [
+     "Quel est le secret pour réussir le meilleur Shami Kabab de bœuf traditionnel ?",
+     "Suivre la bonne technique et les temps de repos. Utilisez des ingrédients frais, gardez tout équilibré et suivez la méthode étape par étape."
+    ],
+    [
+     "Puis-je préparer le Shami Kabab de bœuf traditionnel à l'avance ou congeler les restes ?",
+     "Oui. Les restes de Shami Kabab de bœuf traditionnel se conservent dans un récipient hermétique au réfrigérateur jusqu'à 3 à 4 jours. Réchauffez doucement à feu doux, ou au four, pour garder la texture d'origine."
+    ],
+    [
+     "Puis-je faire une version végétarienne ou plus légère du Shami Kabab de bœuf traditionnel ?",
+     "Oui. Vous pouvez remplacer la viande par du tofu ferme, des champignons, du paneer ou des légumes mélangés. Ajustez simplement les temps de cuisson pour ne pas trop les cuire."
+    ],
+    [
+     "Quelle est l'erreur la plus courante à éviter en cuisinant le Shami Kabab de bœuf traditionnel ?",
+     "Précipiter le feu ou sauter le repos. Cuire à la température recommandée permet aux saveurs de bien se mélanger."
+    ],
+    [
+     "Quels plats ou accompagnements vont le mieux avec le Shami Kabab de bœuf traditionnel ?",
+     "Le Shami Kabab de bœuf traditionnel va bien avec les accompagnements régionaux traditionnels, le riz vapeur, les pains plats ou les salades fraîches qui relèvent son profil riche."
+    ],
+    [
+     "Comment réchauffer le Shami Kabab de bœuf traditionnel pour qu'il ne se dessèche pas ?",
+     "Réchauffez-le doucement à feu moyen-doux avec un petit filet d'eau ou de bouillon, couvert d'un couvercle pour piéger la vapeur et retrouver l'humidité."
+    ]
+   ],
+   "notes": [
+    "Faites mariner la viande au moins 3 heures ou toute la nuit ; le yaourt et la papaye acide ou les agrumes attendrissent les fibres profondes dans le Shami Kabab de bœuf traditionnel.",
+    "Enfilez la viande sur les brochettes uniformément sans trop serrer les morceaux, pour que la chaleur circule uniformément de tous côtés.",
+    "Badigeonnez de ghee ou de beurre fondu pendant les 2 dernières minutes de grillade pour sceller les jus et développer une croûte grillée."
+   ],
+   "mistakes": [
+    "Cuire directement sur des flammes vives rugissantes avant que les braises ne soient cendrées, ce qui brûle l'extérieur pendant que la viande reste crue à l'intérieur.",
+    "Sauter le repos de 5 minutes après la grillade, ce qui fait couler les jus dans l'assiette."
+   ],
+   "variations": [
+    "Méthode grill au four : faites griller sur la grille du haut, sur une grille tapissée de papier aluminium, à 240°C avec la porte entrouverte pour un authentique goût fumé.",
+    "Friteuse à air : cuisez à 200°C pendant 12-14 minutes, en retournant à mi-cuisson et en badigeonnant une fois."
+   ],
+   "storage": "Conservez au réfrigérateur dans un récipient en verre hermétique jusqu'à 3 jours. Réchauffez sur une plaque ou un tawa chaud et sec avec une goutte d'huile pendant 2 minutes pour retrouver le grésillement.",
+   "tip": "Cuisez la viande et le dal jusqu'à ce que tout le liquide se soit évaporé. Si le mélange est humide, les galettes se briseront à la friture."
+  },
+  "ar": {
+   "intro": "شامي كباب هو طبق أساسي في البيوت الباكستانية والهندية. يُطهى لحم البقر وعدس الشانا معاً مع التوابل الكاملة حتى يجف تماماً، ثم يُطحن ليصبح عجينة ناعمة ليفية مع الأعشاب الطازجة. اغمسه في البيض المخفوق واقله في المقلاة حتى يصبح ذهبي اللون.",
+   "ing": [
+    "قطع لحم بقري بدون عظم (مقطعة مكعبات) 750 g",
+    "عدس شانا (حمص بنغالي مجروش) 1 كوب، مغسول ومنقوع 1 ساعة",
+    "بصل 1 كبير، مقطع خشناً",
+    "زنجبيل قطعة 2 بوصة مقطعة، ثوم 10 فصوص كاملة",
+    "فلفل أحمر جاف كامل 8-10، بذور كمون 1 ملعقة كبيرة، حبوب فلفل أسود 1 ملعقة صغيرة",
+    "هيل أسود 2، أعواد قرفة 2، قرنفل 6",
+    "ملح 1 1/2 ملعقة صغيرة، كركم 1/2 ملعقة صغيرة",
+    "أوراق نعناع طازجة 1/2 كوب مفرومة ناعماً، أوراق كزبرة 1/2 كوب مفرومة ناعماً",
+    "فلفل أخضر 3، مفروم ناعماً",
+    "بيضة 1 مخفوقة للربط، بالإضافة إلى 1 بيضة للغمس أثناء القلي",
+    "زيت للقلي في المقلاة"
+   ],
+   "steps": [
+    "في قدر ضغط أو قدر عميق، اجمع مكعبات اللحم البقري وعدس الشانا المنقوع والبصل المقطع والزنجبيل والثوم والفلفل الأحمر الجاف الكامل والكمون والتوابل الكاملة والكركم والملح و2 1/2 كوب ماء.",
+    "اطبخ حتى يصبح اللحم والعدس طريين تماماً ويتبخر كل الماء الزائد بالكامل. يجب أن يكون الخليط جافاً تماماً.",
+    "تخلّص من أعواد القرفة الكبيرة وقشور الهيل الأسود. وهو ما يزال دافئاً، اهرس أو اطحن خليط اللحم باستخدام محضرة طعام أو هاون حتى يصبح معجوناً ناعماً ليفياً (ريشاي-دار).",
+    "اترك الخليط يبرد تماماً، ثم اخلط النعناع المفروم والكزبرة الطازجة والفلفل الأخضر و1 بيضة مخفوقة.",
+    "ادهن راحتي يديك بالزيت قليلاً، وخذ حصصاً بحجم كرة الجولف، وشكّلها أقراصاً مسطحة مستديرة ناعمة.",
+    "سخّن 3 ملاعق كبيرة زيت في مقلاة غير لاصقة على نار متوسطة.",
+    "اغمس كل كباب بلطف في البيض المخفوق واقله في المقلاة 2-3 دقائق لكل جانب حتى يصبح مقرمشاً وذهبي اللون.",
+    "صفِّه على مناشف ورقية وقدّمه ساخناً، مع رايتا النعناع الطازج وحلقات البصل وأوتاد الليمون."
+   ],
+   "faq": [
+    [
+     "ما سر تحضير أفضل شامي كباب لحم بقري تقليدي؟",
+     "اتباع التقنية الصحيحة وأوقات الراحة. استخدم مكونات طازجة، وحافظ على التوازن، والتزم بالطريقة خطوة بخطوة."
+    ],
+    [
+     "هل يمكنني تحضير شامي كباب اللحم البقري التقليدي مسبقاً أو تجميد البقايا؟",
+     "نعم. تبقى بقايا شامي كباب اللحم البقري التقليدي في وعاء محكم في الثلاجة حتى 3 إلى 4 أيام. أعد تسخينها بلطف على نار هادئة، أو في الفرن، للحفاظ على قوامها الأصلي."
+    ],
+    [
+     "هل يمكنني عمل نسخة نباتية أو أخف من شامي كباب اللحم البقري التقليدي؟",
+     "نعم. يمكنك استبدال اللحم بالتوفو الصلب أو الفطر أو البانير أو الخضروات المشكلة. فقط اضبط أوقات الطهي حتى لا تفرط في طهيها."
+    ],
+    [
+     "ما الخطأ الأكثر شيوعاً الذي يجب تجنبه عند طهي شامي كباب اللحم البقري التقليدي؟",
+     "الاستعجال في النار أو تخطي الراحة. الطهي على درجة الحرارة الموصى بها يسمح للنكهات بالامتزاج بشكل صحيح."
+    ],
+    [
+     "ما الأطباق أو الأطباق الجانبية التي تناسب شامي كباب اللحم البقري التقليدي؟",
+     "يناسب شامي كباب اللحم البقري التقليدي الأطباق الجانبية الإقليمية التقليدية والأرز المطهو على البخار والخبز المسطح أو السلطات الطازجة التي تبرز غناه."
+    ],
+    [
+     "كيف أعيد تسخين شامي كباب اللحم البقري التقليدي حتى لا يجف؟",
+     "أعد تسخينه بلطف على نار متوسطة منخفضة مع رشفة صغيرة من الماء أو المرق، مغطى بغطاء لحبس البخار وإعادة الرطوبة."
+    ]
+   ],
+   "notes": [
+    "تبّل اللحم لمدة 3 ساعات على الأقل أو طوال الليل؛ فالزبادي والبابايا الحمضية أو الحمضيات تُطرّي الألياف العميقة في شامي كباب اللحم البقري التقليدي.",
+    "اشكّ اللحم على الأسياخ بالتساوي دون حشو القطع بإحكام شديد حتى تدور الحرارة بالتساوي على كل الجوانب.",
+    "ادهن بالسمن أو الزبدة المذابة خلال آخر 2 دقيقة من الشواء لحبس العصارة وتكوين قشرة مشوية."
+   ],
+   "mistakes": [
+    "الطهي مباشرة على ألسنة لهب مفتوحة هادرة قبل أن يتحول الفحم إلى رماد، مما يحرق الخارج بينما يبقى اللحم نيئاً من الداخل.",
+    "تخطي راحة 5 دقائق بعد الشواء، مما يجعل العصارة تتسرب على الطبق."
+   ],
+   "variations": [
+    "طريقة الشواء في الفرن: اشوِ على الرف العلوي فوق شبكة مبطنة بورق الألومنيوم عند 240°C مع باب مفتوح قليلاً لقشرة مدخنة أصيلة.",
+    "المقلاة الهوائية: اطبخ عند 200°C لمدة 12-14 دقيقة، مع القلب في المنتصف والدهن مرة واحدة."
+   ],
+   "storage": "احفظه في الثلاجة في وعاء زجاجي محكم حتى 3 أيام. أعد تسخينه على صاج أو تاوا ساخن جاف مع قطرة زيت لمدة 2 دقيقة لاستعادة الأزيز.",
+   "tip": "اطبخ اللحم والعدس حتى يتبخر كل السائل. إذا كان الخليط رطباً، ستتكسر الأقراص عند القلي."
+  },
+  "pt": {
+   "intro": "Os Shami Kababs são um clássico nas casas paquistanesas e indianas. A carne bovina e o chana dal cozinham juntos com especiarias inteiras até secar completamente, depois são moídos até formar uma massa lisa e fibrosa com ervas frescas. Passe no ovo batido e frite na frigideira até dourar.",
+   "ing": [
+    "Pedaços de carne bovina sem osso (cortados em cubos) 750 g",
+    "Chana dal (grão-de-bico partido de Bengala) 1 xícara, lavado e de molho por 1 hora",
+    "Cebola 1 grande, picada grosseiramente",
+    "Gengibre pedaço de 2 polegadas picado, alho 10 dentes inteiros",
+    "Pimentas vermelhas secas inteiras 8-10, sementes de cominho 1 colher de sopa, grãos de pimenta-do-reino 1 colher de chá",
+    "Cardamomo preto 2, paus de canela 2, cravos 6",
+    "Sal 1 1/2 colher de chá, cúrcuma 1/2 colher de chá",
+    "Folhas de hortelã fresca 1/2 xícara bem picadas, folhas de coentro 1/2 xícara bem picadas",
+    "Pimentas verdes 3, bem picadas",
+    "Ovo 1 batido para ligar, mais 1 ovo para passar ao fritar",
+    "Óleo para fritar na frigideira"
+   ],
+   "steps": [
+    "Numa panela de pressão ou panela funda, junte os cubos de carne, o chana dal de molho, a cebola picada, o gengibre, o alho, as pimentas vermelhas secas inteiras, o cominho, as especiarias inteiras, a cúrcuma, o sal e 2 1/2 xícaras de água.",
+    "Cozinhe até a carne e o dal ficarem bem macios e toda a água excedente evaporar por completo. A mistura tem de ficar completamente seca.",
+    "Descarte os paus grandes de canela e as cascas do cardamomo preto. Ainda morna, amasse ou moa a mistura de carne num processador ou pilão até formar uma pasta lisa, fibrosa e com fios (reshay-dar).",
+    "Deixe a mistura arrefecer por completo e depois junte a hortelã picada, o coentro fresco, as pimentas verdes e 1 ovo batido.",
+    "Unte levemente as palmas com óleo, pegue porções do tamanho de uma bola de golfe e modele bolinhos achatados, redondos e lisos.",
+    "Aqueça 3 colheres de sopa de óleo numa frigideira antiaderente em fogo médio.",
+    "Passe cada kabab delicadamente no ovo batido e frite na frigideira por 2-3 minutos de cada lado até ficar crocante e dourado.",
+    "Escorra em papel absorvente e sirva quente, com raita de hortelã fresca, rodelas de cebola e fatias de limão."
+   ],
+   "faq": [
+    [
+     "Qual é o segredo para fazer o melhor Shami Kabab de carne bovina tradicional?",
+     "Seguir a técnica adequada e os tempos de descanso. Use ingredientes frescos, mantenha tudo equilibrado e siga o método passo a passo."
+    ],
+    [
+     "Posso preparar o Shami Kabab de carne bovina tradicional com antecedência ou congelar as sobras?",
+     "Sim. As sobras do Shami Kabab de carne bovina tradicional duram num recipiente hermético na geladeira por até 3 a 4 dias. Reaqueça suavemente em fogo baixo, ou no forno, para manter a textura original."
+    ],
+    [
+     "Posso fazer uma versão vegetariana ou mais leve do Shami Kabab de carne bovina tradicional?",
+     "Sim. Pode trocar a carne por tofu firme, cogumelos, paneer ou legumes mistos. Basta ajustar os tempos de cozimento para não cozinhar demais."
+    ],
+    [
+     "Qual é o erro mais comum a evitar ao cozinhar Shami Kabab de carne bovina tradicional?",
+     "Apressar o fogo ou pular o descanso. Cozinhar na temperatura recomendada permite que os sabores se integrem bem."
+    ],
+    [
+     "Quais pratos ou acompanhamentos combinam melhor com o Shami Kabab de carne bovina tradicional?",
+     "O Shami Kabab de carne bovina tradicional combina bem com acompanhamentos regionais tradicionais, arroz no vapor, pães achatados ou saladas frescas que realçam seu perfil rico."
+    ],
+    [
+     "Como reaqueço o Shami Kabab de carne bovina tradicional para não ressecar?",
+     "Reaqueça suavemente em fogo médio-baixo com um fio de água ou caldo, tampado para prender o vapor e recuperar a umidade."
+    ]
+   ],
+   "notes": [
+    "Marine a carne por pelo menos 3 horas ou durante a noite; o iogurte e o mamão ácido ou os cítricos amaciam as fibras profundas no Shami Kabab de carne bovina tradicional.",
+    "Espete a carne de maneira uniforme sem apertar demais os pedaços, para o calor circular uniformemente por todos os lados.",
+    "Pincele com ghee ou manteiga derretida nos últimos 2 minutos de grelha para selar os sucos e formar uma crosta tostada."
+   ],
+   "mistakes": [
+    "Cozinhar diretamente sobre chamas abertas fortes antes de as brasas virarem cinza, o que queima o exterior enquanto a carne fica crua por dentro.",
+    "Pular o descanso de 5 minutos depois de grelhar, fazendo os sucos escorrerem no prato."
+   ],
+   "variations": [
+    "Método de grelha no forno: grelhe na prateleira de cima sobre uma grelha forrada com papel alumínio a 240°C com a porta entreaberta para um autêntico toque defumado.",
+    "Air fryer: cozinhe a 200°C por 12-14 minutos, virando na metade e pincelando uma vez."
+   ],
+   "storage": "Guarde na geladeira num recipiente de vidro hermético por até 3 dias. Reaqueça numa chapa ou tawa quente e seca com uma gota de óleo por 2 minutos para recuperar o chiado.",
+   "tip": "Cozinhe a carne e o dal até todo o líquido evaporar. Se a mistura estiver úmida, os bolinhos vão quebrar ao fritar."
+  },
+  "rus": {
+   "intro": "Шами-кебаб — основа пакистанских и индийских домов. Говядина и чана дал томятся вместе с цельными специями до полного высыхания, затем перемалываются в гладкое волокнистое тесто со свежими травами. Обмакните во взбитое яйцо и обжарьте на сковороде до золотистой корочки.",
+   "ing": [
+    "Куски говядины без кости (нарезанные кубиками) 750 g",
+    "Чана дал (колотый бенгальский горох) 1 стакан, промытый и замоченный на 1 час",
+    "Лук 1 большой, грубо нарезанный",
+    "Имбирь кусок 2 дюйма, нарезанный, чеснок 10 целых зубчиков",
+    "Целые сухие красные перцы 8-10, семена зиры 1 ст. л., чёрный перец горошком 1 ч. л.",
+    "Чёрный кардамон 2, палочки корицы 2, гвоздика 6",
+    "Соль 1 1/2 ч. л., куркума 1/2 ч. л.",
+    "Листья свежей мяты 1/2 стакана мелко нарезанные, листья кориандра 1/2 стакана мелко нарезанные",
+    "Зелёные перцы 3, мелко нарезанные",
+    "Яйцо 1 взбитое для связки, плюс 1 яйцо для обмакивания при жарке",
+    "Масло для жарки на сковороде"
+   ],
+   "steps": [
+    "В скороварке или глубокой кастрюле соедините кубики говядины, замоченный чана дал, нарезанный лук, имбирь, чеснок, целые сухие красные перцы, зиру, цельные специи, куркуму, соль и 2 1/2 стакана воды.",
+    "Готовьте, пока мясо и дал не станут полностью мягкими, а вся лишняя вода полностью не выпарится. Смесь должна быть полностью сухой.",
+    "Уберите большие палочки корицы и кожуру чёрного кардамона. Пока смесь ещё тёплая, разомните или перемолите мясную смесь в кухонном комбайне или ступке, пока не получится гладкая волокнистая паста (решай-дар).",
+    "Дайте смеси полностью остыть, затем вмешайте нарезанную мяту, свежий кориандр, зелёные перцы и 1 взбитое яйцо.",
+    "Слегка смажьте ладони маслом, берите порции размером с мяч для гольфа и формуйте гладкие круглые плоские котлеты.",
+    "Разогрейте 3 столовые ложки масла в антипригарной сковороде на среднем огне.",
+    "Аккуратно обмакните каждый кебаб во взбитое яйцо и жарьте на сковороде по 2-3 минуты с каждой стороны до хрустящей золотистой корочки.",
+    "Обсушите на бумажных полотенцах и подавайте горячими со свежей мятной райтой, кольцами лука и дольками лимона."
+   ],
+   "faq": [
+    [
+     "В чём секрет лучшего традиционного говяжьего шами-кебаба?",
+     "В соблюдении правильной техники и времени отдыха. Используйте свежие ингредиенты, держите всё в балансе и следуйте пошаговому методу."
+    ],
+    [
+     "Можно ли приготовить традиционный говяжий шами-кебаб заранее или заморозить остатки?",
+     "Да. Остатки традиционного говяжьего шами-кебаба хранятся в герметичном контейнере в холодильнике до 3-4 дней. Разогревайте мягко на слабом огне или в духовке, чтобы сохранить исходную текстуру."
+    ],
+    [
+     "Можно ли сделать вегетарианскую или более лёгкую версию традиционного говяжьего шами-кебаба?",
+     "Да. Можно заменить мясо твёрдым тофу, грибами, паниром или смешанными овощами. Просто скорректируйте время готовки, чтобы не переготовить."
+    ],
+    [
+     "Какая самая частая ошибка при готовке традиционного говяжьего шами-кебаба?",
+     "Спешить с огнём или пропускать отдых. Готовка при рекомендованной температуре позволяет вкусам правильно соединиться."
+    ],
+    [
+     "Какие блюда или гарниры лучше всего подходят к традиционному говяжьему шами-кебабу?",
+     "Традиционный говяжий шами-кебаб хорошо сочетается с традиционными региональными гарнирами, рисом на пару, лепёшками или свежими салатами, которые подчёркивают его богатый вкус."
+    ],
+    [
+     "Как разогреть традиционный говяжий шами-кебаб, чтобы он не пересох?",
+     "Разогревайте мягко на средне-слабом огне с небольшим количеством воды или бульона, накрыв крышкой, чтобы пар вернул влагу."
+    ]
+   ],
+   "notes": [
+    "Маринуйте мясо не менее 3 часов или всю ночь; йогурт и кислая папайя или цитрусовые размягчают глубокие волокна в традиционном говяжьем шами-кебабе.",
+    "Нанизывайте мясо на шампуры равномерно, не набивая куски слишком плотно, чтобы жар равномерно циркулировал со всех сторон.",
+    "Смазывайте растопленным гхи или сливочным маслом в последние 2 минуты жарки на гриле, чтобы запечатать соки и получить поджаристую корочку."
+   ],
+   "mistakes": [
+    "Готовка прямо над ревущим открытым пламенем до того, как угли покроются золой, — снаружи всё обугливается, а мясо внутри остаётся сырым.",
+    "Пропуск 5-минутного отдыха после гриля, из-за чего соки вытекают на блюдо."
+   ],
+   "variations": [
+    "Метод запекания в духовке: запекайте на верхней решётке над решёткой, застеленной фольгой, при 240°C с приоткрытой дверцей для подлинного дымного поджаривания.",
+    "Аэрогриль: готовьте при 200°C 12-14 минут, перевернув в середине и смазав один раз."
+   ],
+   "storage": "Храните в холодильнике в герметичном стеклянном контейнере до 3 дней. Разогревайте на горячей сухой сковороде или таве с каплей масла 2 минуты, чтобы вернуть шипение.",
+   "tip": "Готовьте мясо и дал, пока вся жидкость не выпарится. Если смесь влажная, котлеты развалятся при жарке."
+  },
+  "zh": {
+   "intro": "沙米烤肉饼是巴基斯坦和印度家庭的主食。牛肉和鹰嘴豆瓣与整粒香料一起炖煮至完全干透，然后与新鲜香草一起磨成顺滑的纤维状面团。蘸上蛋液，在平底锅中煎至金黄。",
+   "ing": [
+    "去骨牛肉块（切成立方块）750 g",
+    "鹰嘴豆瓣（孟加拉鹰嘴豆）1 杯，冲洗后浸泡 1 小时",
+    "洋葱 1 个大的，粗切",
+    "姜 2 英寸长一块切碎，大蒜 10 整瓣",
+    "整根干红辣椒 8-10，孜然籽 1 汤匙，黑胡椒粒 1 茶匙",
+    "黑豆蔻 2，肉桂棒 2，丁香 6",
+    "盐 1 1/2 茶匙，姜黄 1/2 茶匙",
+    "新鲜薄荷叶 1/2 杯切细，香菜叶 1/2 杯切细",
+    "青辣椒 3，切细",
+    "鸡蛋 1 个打散用于粘合，另加 1 个鸡蛋用于煎时蘸裹",
+    "平底锅煎用油"
+   ],
+   "steps": [
+    "在高压锅或深锅中，放入牛肉块、泡好的鹰嘴豆瓣、切好的洋葱、姜、大蒜、整根干红辣椒、孜然、整粒香料、姜黄、盐和 2 1/2 杯水。",
+    "煮至肉和豆瓣完全软烂，多余的水分完全蒸发。混合物必须完全干燥。",
+    "去掉大肉桂棒和黑豆蔻皮。趁热用食品加工机或研钵将肉混合物碾碎或磨碎，直到形成顺滑的纤维状糊（reshay-dar）。",
+    "让混合物完全冷却，然后拌入切好的薄荷、新鲜香菜、青辣椒和 1 个打散的鸡蛋。",
+    "手掌轻轻抹油，取高尔夫球大小的份量，捏成光滑的圆形扁饼。",
+    "在不粘煎锅中以中火加热 3 汤匙油。",
+    "将每个烤肉饼轻轻蘸上蛋液，平底锅煎每面 2-3 分钟，直到酥脆金黄。",
+    "在纸巾上沥干，趁热上桌，配新鲜薄荷酸奶酱、洋葱圈和柠檬角。"
+   ],
+   "faq": [
+    [
+     "做出最佳传统牛肉沙米烤肉饼的秘诀是什么？",
+     "遵循正确的技巧和静置时间。使用新鲜食材，保持一切平衡，并坚持分步方法。"
+    ],
+    [
+     "我可以提前准备传统牛肉沙米烤肉饼或冷冻剩菜吗？",
+     "可以。剩下的传统牛肉沙米烤肉饼在密封容器中冷藏可保存 3 到 4 天。用小火或烤箱轻轻加热，以保持原有口感。"
+    ],
+    [
+     "我可以做素食或更清淡版的传统牛肉沙米烤肉饼吗？",
+     "可以。您可以用硬豆腐、蘑菇、奶酪或混合蔬菜代替肉。只需调整烹饪时间，不要煮过头。"
+    ],
+    [
+     "烹饪传统牛肉沙米烤肉饼时最常见的错误是什么？",
+     "火太急或跳过静置。按推荐温度烹饪能让风味恰当融合。"
+    ],
+    [
+     "什么菜肴或配菜最配传统牛肉沙米烤肉饼？",
+     "传统牛肉沙米烤肉饼与传统地方配菜、蒸米饭、扁面包或新鲜沙拉很搭，能衬托其浓郁风味。"
+    ],
+    [
+     "如何加热传统牛肉沙米烤肉饼才不会变干？",
+     "用中小火加少许水或高汤轻轻加热，盖上盖子锁住蒸汽，恢复水分。"
+    ]
+   ],
+   "notes": [
+    "肉至少腌制 3 小时或过夜；酸奶和酸性木瓜或柑橘能软化传统牛肉沙米烤肉饼的深层纤维。",
+    "将肉均匀地串在签子上，不要塞得太紧，让热量在各面均匀循环。",
+    "在烤制的最后 2 分钟刷上融化的酥油或黄油，锁住肉汁并形成焦脆外壳。"
+   ],
+   "mistakes": [
+    "在炭火还没成灰之前直接在熊熊明火上烹饪，外面烤焦而里面还是生的。",
+    "跳过烤后 5 分钟的静置，导致肉汁流到盘子上。"
+   ],
+   "variations": [
+    "烤箱炙烤法：在衬有铝箔的烤架上层以 240°C 炙烤，烤箱门微开，获得正宗的烟熏焦香。",
+    "空气炸锅：以 200°C 烹饪 12-14 分钟，中途翻面并刷一次油。"
+   ],
+   "storage": "密封玻璃容器冷藏可保存 3 天。在热的干平底锅或塔瓦上加一滴油加热 2 分钟，恢复滋滋声。",
+   "tip": "将肉和豆瓣煮至所有液体蒸发。如果混合物是湿的，煎的时候饼会散开。"
+  },
+  "ja": {
+   "intro": "シャミケバブはパキスタンやインドの家庭の定番です。牛肉とチャナダルをホールスパイスと一緒に完全に乾くまで煮込み、新鮮なハーブと一緒に滑らかな繊維状の生地に挽きます。溶き卵にくぐらせて、黄金色になるまでフライパンで焼きます。",
+   "ing": [
+    "骨なし牛肉の塊（角切り）750 g",
+    "チャナダル（割りベンガル豆）1カップ、洗って1時間浸水",
+    "玉ねぎ 大1個、粗みじん切り",
+    "生姜 2インチの塊を刻んだもの、にんにく 10片まるごと",
+    "乾燥赤唐辛子 丸ごと8-10、クミンシード 大さじ1、黒こしょう 小さじ1",
+    "ブラックカルダモン 2、シナモンスティック 2、クローブ 6",
+    "塩 小さじ1 1/2、ターメリック 小さじ1/2",
+    "新鮮なミントの葉 1/2カップみじん切り、コリアンダーの葉 1/2カップみじん切り",
+    "青唐辛子 3本、みじん切り",
+    "卵 1個（つなぎ用に溶いたもの）、さらに焼く時にくぐらせる卵 1個",
+    "フライパン焼き用の油"
+   ],
+   "steps": [
+    "圧力鍋または深い鍋に、牛肉の角切り、浸水したチャナダル、刻んだ玉ねぎ、生姜、にんにく、乾燥赤唐辛子まるごと、クミン、ホールスパイス、ターメリック、塩、水 2 1/2カップを入れます。",
+    "肉とダルが完全に柔らかくなり、余分な水分が完全に蒸発するまで煮ます。混合物は完全に乾いていなければなりません。",
+    "大きなシナモンスティックとブラックカルダモンの皮を取り除きます。温かいうちに、肉の混合物をフードプロセッサーかすり鉢で潰すか挽いて、滑らかで繊維状のペースト（reshay-dar）にします。",
+    "混合物を完全に冷まし、刻んだミント、新鮮なコリアンダー、青唐辛子、溶き卵 1個を混ぜます。",
+    "手のひらに軽く油を塗り、ゴルフボール大の分量を取り、滑らかで丸い平らなパティに形作ります。",
+    "焦げ付きにくいフライパンで油 大さじ3を中火で熱します。",
+    "各ケバブを溶き卵にそっとくぐらせ、片面2-3分ずつ、サクサクの黄金色になるまでフライパンで焼きます。",
+    "ペーパータオルで油を切り、新鮮なミントライタ、玉ねぎの輪切り、レモンのくし切りと一緒に熱々で提供します。"
+   ],
+   "faq": [
+    [
+     "最高の伝統的な牛肉シャミケバブを作る秘密は何ですか？",
+     "正しい技術と休ませる時間を守ることです。新鮮な材料を使い、すべてをバランスよく保ち、手順通りの方法を守りましょう。"
+    ],
+    [
+     "伝統的な牛肉シャミケバブを前もって作ったり、残りを冷凍したりできますか？",
+     "はい。残りの伝統的な牛肉シャミケバブは密閉容器で冷蔵庫に3〜4日保存できます。元の食感を保つため、弱火かオーブンで優しく温め直してください。"
+    ],
+    [
+     "伝統的な牛肉シャミケバブのベジタリアン版や軽い版は作れますか？",
+     "はい。肉を固い豆腐、マッシュルーム、パニール、ミックス野菜に替えることができます。火が通り過ぎないよう調理時間を調整してください。"
+    ],
+    [
+     "伝統的な牛肉シャミケバブを作る時に避けるべき最も一般的な間違いは何ですか？",
+     "火を急いだり休ませる工程を省いたりすることです。推奨温度で調理すると味がきちんとまとまります。"
+    ],
+    [
+     "伝統的な牛肉シャミケバブに最も合う料理や付け合わせは何ですか？",
+     "伝統的な牛肉シャミケバブは、伝統的な地方の付け合わせ、蒸しご飯、フラットブレッド、濃厚な味わいを引き立てる新鮮なサラダとよく合います。"
+    ],
+    [
+     "伝統的な牛肉シャミケバブを乾燥させずに温め直すにはどうすればいいですか？",
+     "中弱火で水かスープを少し加えて優しく温め、蓋をして蒸気を閉じ込め、水分を戻します。"
+    ]
+   ],
+   "notes": [
+    "肉は少なくとも3時間か一晩マリネしましょう。ヨーグルトと酸性のパパイヤや柑橘類が、伝統的な牛肉シャミケバブの深い繊維を柔らかくします。",
+    "肉は串に均等に刺し、塊をきつく詰めすぎないようにして、熱がすべての面に均一に回るようにしましょう。",
+    "グリルの最後の2分で溶かしギーやバターを塗り、肉汁を閉じ込めて焦げた皮を作りましょう。"
+   ],
+   "mistakes": [
+    "炭が灰になる前に激しい直火で直接調理すること。外側が焦げて中身が生のままになります。",
+    "グリル後の5分の休ませを省くこと。肉汁が皿に流れ出てしまいます。"
+   ],
+   "variations": [
+    "オーブンブロイル法：アルミホイルを敷いたワイヤーラックの上段で、扉を少し開けて240°Cでブロイルし、本格的なスモーキーな焦げ目を付けます。",
+    "エアフライヤー：200°Cで12-14分調理し、途中で裏返して一度油を塗ります。"
+   ],
+   "storage": "密閉ガラス容器で冷蔵庫に最大3日保存できます。熱い乾いたグリドルかタワで油を一滴垂らして2分温め直し、ジュージュー音を戻します。",
+   "tip": "肉とダルは液体がすべて蒸発するまで煮ましょう。混合物が湿っていると、焼く時にパティが崩れてしまいます。"
+  },
+  "de": {
+   "intro": "Shami Kababs sind ein Grundpfeiler in pakistanischen und indischen Haushalten. Rindfleisch und Chana Dal köcheln zusammen mit ganzen Gewürzen, bis sie vollständig trocken sind, und werden dann mit frischen Kräutern zu einem glatten, faserigen Teig gemahlen. In geschlagenem Ei wenden und in der Pfanne goldbraun braten.",
+   "ing": [
+    "Rindfleischstücke ohne Knochen (in Würfel geschnitten) 750 g",
+    "Chana Dal (gespaltene Bengal-Kichererbsen) 1 Tasse, abgespült und 1 Stunde eingeweicht",
+    "Zwiebel 1 große, grob gehackt",
+    "Ingwer 2 Zoll großes Stück gehackt, Knoblauch 10 ganze Zehen",
+    "Ganze getrocknete rote Chilis 8-10, Kreuzkümmelsamen 1 EL, schwarze Pfefferkörner 1 TL",
+    "Schwarzer Kardamom 2, Zimtstangen 2, Nelken 6",
+    "Salz 1 1/2 TL, Kurkuma 1/2 TL",
+    "Frische Minzblätter 1/2 Tasse fein gehackt, Korianderblätter 1/2 Tasse fein gehackt",
+    "Grüne Chilis 3, fein gehackt",
+    "Ei 1 geschlagen zum Binden, plus 1 Ei zum Wenden beim Braten",
+    "Öl zum Braten in der Pfanne"
+   ],
+   "steps": [
+    "In einem Schnellkochtopf oder tiefen Topf die Rindfleischwürfel, das eingeweichte Chana Dal, die gehackte Zwiebel, Ingwer, Knoblauch, ganze getrocknete rote Chilis, Kreuzkümmel, ganze Gewürze, Kurkuma, Salz und 2 1/2 Tassen Wasser vermischen.",
+    "Kochen, bis Fleisch und Dal vollständig zart sind und alles überschüssige Wasser vollständig verdampft ist. Die Mischung muss vollständig trocken sein.",
+    "Die großen Zimtstangen und schwarzen Kardamomschalen entfernen. Noch warm die Fleischmischung mit einer Küchenmaschine oder einem Mörser zerdrücken oder mahlen, bis eine glatte, faserige Paste (reshay-dar) entsteht.",
+    "Die Mischung vollständig abkühlen lassen, dann gehackte Minze, frischen Koriander, grüne Chilis und 1 geschlagenes Ei untermischen.",
+    "Die Handflächen leicht mit Öl einfetten, Portionen in Golfballgröße nehmen und zu glatten, runden, flachen Bratlingen formen.",
+    "3 Esslöffel Öl in einer Antihaftpfanne bei mittlerer Hitze erhitzen.",
+    "Jeden Kabab vorsichtig in geschlagenem Ei wenden und 2-3 Minuten pro Seite in der Pfanne braten, bis er knusprig und goldbraun ist.",
+    "Auf Küchenpapier abtropfen lassen und heiß servieren, mit frischem Minz-Raita, Zwiebelringen und Zitronenspalten."
+   ],
+   "faq": [
+    [
+     "Was ist das Geheimnis für das beste traditionelle Rindfleisch-Shami-Kabab?",
+     "Die richtige Technik und die Ruhezeiten einhalten. Frische Zutaten verwenden, alles ausgewogen halten und die Schritt-für-Schritt-Methode befolgen."
+    ],
+    [
+     "Kann ich traditionelles Rindfleisch-Shami-Kabab im Voraus zubereiten oder Reste einfrieren?",
+     "Ja. Reste von traditionellem Rindfleisch-Shami-Kabab halten sich in einem luftdichten Behälter im Kühlschrank bis zu 3 bis 4 Tage. Sanft bei niedriger Hitze oder im Ofen aufwärmen, um die ursprüngliche Textur zu erhalten."
+    ],
+    [
+     "Kann ich eine vegetarische oder leichtere Version von traditionellem Rindfleisch-Shami-Kabab machen?",
+     "Ja. Sie können das Fleisch durch festen Tofu, Pilze, Paneer oder gemischtes Gemüse ersetzen. Passen Sie einfach die Kochzeiten an, damit nichts zu lange gart."
+    ],
+    [
+     "Was ist der häufigste Fehler, den man beim Kochen von traditionellem Rindfleisch-Shami-Kabab vermeiden sollte?",
+     "Die Hitze zu überstürzen oder die Ruhezeit zu überspringen. Kochen bei der empfohlenen Temperatur lässt die Aromen richtig zusammenkommen."
+    ],
+    [
+     "Welche Gerichte oder Beilagen passen am besten zu traditionellem Rindfleisch-Shami-Kabab?",
+     "Traditionelles Rindfleisch-Shami-Kabab passt gut zu traditionellen regionalen Beilagen, gedämpftem Reis, Fladenbroten oder frischen Salaten, die sein reiches Profil unterstreichen."
+    ],
+    [
+     "Wie wärme ich traditionelles Rindfleisch-Shami-Kabab auf, damit es nicht austrocknet?",
+     "Sanft bei mittlerer bis niedriger Hitze mit einem kleinen Spritzer Wasser oder Brühe aufwärmen, mit einem Deckel abgedeckt, um den Dampf einzuschließen und die Feuchtigkeit zurückzubringen."
+    ]
+   ],
+   "notes": [
+    "Fleisch mindestens 3 Stunden oder über Nacht marinieren; Joghurt und säurehaltige Papaya oder Zitrusfrüchte machen tiefere Fasern im traditionellen Rindfleisch-Shami-Kabab zart.",
+    "Fleisch gleichmäßig auf Spieße stecken, ohne die Stücke zu eng zu packen, damit die Hitze gleichmäßig auf allen Seiten zirkuliert.",
+    "In den letzten 2 Minuten des Grillens mit geschmolzenem Ghee oder Butter bestreichen, um die Säfte zu versiegeln und eine geröstete Kruste zu entwickeln."
+   ],
+   "mistakes": [
+    "Direkt über lodernden offenen Flammen kochen, bevor die Kohlen verascht sind, wodurch das Äußere verkohlt, während das Fleisch innen roh bleibt.",
+    "Die 5-minütige Ruhezeit nach dem Grillen überspringen, wodurch die Säfte auf dem Teller auslaufen."
+   ],
+   "variations": [
+    "Ofen-Grill-Methode: auf dem oberen Rost über einem mit Folie ausgelegten Gitterrost bei 240°C mit leicht geöffneter Tür grillen für authentische rauchige Röstaromen.",
+    "Heißluftfritteuse: bei 200°C 12-14 Minuten garen, auf halbem Weg wenden und einmal bestreichen."
+   ],
+   "storage": "In einem luftdichten Glasbehälter im Kühlschrank bis zu 3 Tage aufbewahren. Auf einer heißen trockenen Grillplatte oder Tawa mit einem Tropfen Öl 2 Minuten aufwärmen, um das Zischen zurückzubringen.",
+   "tip": "Fleisch und Dal kochen, bis alle Flüssigkeit verdampft ist. Wenn die Mischung nass ist, zerbrechen die Bratlinge beim Braten."
+  },
+  "tr": {
+   "intro": "Shami Kebabı, Pakistan ve Hindistan evlerinin temel yemeklerindendir. Dana eti ve chana dalı bütün baharatlarla tamamen kuruyana kadar birlikte pişer, sonra taze otlarla pürüzsüz, lifli bir hamur haline getirilir. Çırpılmış yumurtaya batırıp tavada altın kahverengi olana kadar kızartın.",
+   "ing": [
+    "Kemiksiz dana eti parçaları (küp doğranmış) 750 g",
+    "Chana dalı (yarılmış Bengal nohudu) 1 su bardağı, yıkanmış ve 1 saat ıslatılmış",
+    "Soğan 1 büyük, iri doğranmış",
+    "Zencefil 2 inç parça doğranmış, sarımsak 10 bütün diş",
+    "Bütün kuru kırmızı biber 8-10, kimyon tohumu 1 yemek kaşığı, karabiber tanesi 1 çay kaşığı",
+    "Siyah kakule 2, tarçın çubuğu 2, karanfil 6",
+    "Tuz 1 1/2 çay kaşığı, zerdeçal 1/2 çay kaşığı",
+    "Taze nane yaprağı 1/2 su bardağı ince doğranmış, kişniş yaprağı 1/2 su bardağı ince doğranmış",
+    "Yeşil biber 3, ince doğranmış",
+    "Yumurta 1 çırpılmış (bağlayıcı için), ayrıca kızartırken batırmak için 1 yumurta",
+    "Tavada kızartmak için yağ"
+   ],
+   "steps": [
+    "Düdüklü tencerede veya derin bir tencerede dana eti küplerini, ıslatılmış chana dalını, doğranmış soğanı, zencefili, sarımsağı, bütün kuru kırmızı biberleri, kimyonu, bütün baharatları, zerdeçalı, tuzu ve 2 1/2 su bardağı suyu birleştirin.",
+    "Et ve dal tamamen yumuşayana ve fazla suyun tamamı buharlaşana kadar pişirin. Karışım tamamen kuru olmalıdır.",
+    "Büyük tarçın çubuklarını ve siyah kakule kabuklarını atın. Hâlâ sıcakken et karışımını mutfak robotu veya havanla ezerek pürüzsüz, lifli bir macun (reshay-dar) haline getirin.",
+    "Karışımın tamamen soğumasını bekleyin, ardından doğranmış naneyi, taze kişnişi, yeşil biberleri ve 1 çırpılmış yumurtayı karıştırın.",
+    "Avuçlarınızı hafifçe yağlayın, golf topu büyüklüğünde parçalar alın ve pürüzsüz, yuvarlak, yassı köfteler şekillendirin.",
+    "Yapışmaz tavada orta ateşte 3 yemek kaşığı yağı ısıtın.",
+    "Her kebabı çırpılmış yumurtaya nazikçe batırın ve her tarafı 2-3 dakika, çıtır ve altın kahverengi olana kadar tavada kızartın.",
+    "Kağıt havluda süzdürün ve taze nane raitası, soğan halkaları ve limon dilimleriyle sıcak servis edin."
+   ],
+   "faq": [
+    [
+     "En iyi Geleneksel Dana Etli Shami Kebabı'nı yapmanın sırrı nedir?",
+     "Doğru tekniği ve dinlendirme sürelerini takip etmektir. Taze malzemeler kullanın, her şeyi dengeli tutun ve adım adım yönteme sadık kalın."
+    ],
+    [
+     "Geleneksel Dana Etli Shami Kebabı'nı önceden hazırlayabilir veya artıkları dondurabilir miyim?",
+     "Evet. Geleneksel Dana Etli Shami Kebabı'nın artıkları hava geçirmez kapta buzdolabında 3 ila 4 gün dayanır. Orijinal dokusunu korumak için kısık ateşte veya fırında nazikçe ısıtın."
+    ],
+    [
+     "Geleneksel Dana Etli Shami Kebabı'nın vejetaryen veya daha hafif bir versiyonunu yapabilir miyim?",
+     "Evet. Eti sert tofu, mantar, paneer veya karışık sebzelerle değiştirebilirsiniz. Sadece fazla pişmemeleri için pişirme sürelerini ayarlayın."
+    ],
+    [
+     "Geleneksel Dana Etli Shami Kebabı pişirirken kaçınılması gereken en yaygın hata nedir?",
+     "Ateşi aceleye getirmek veya dinlendirmeyi atlamak. Önerilen sıcaklıkta pişirmek lezzetlerin düzgünce birleşmesini sağlar."
+    ],
+    [
+     "Geleneksel Dana Etli Shami Kebabı'na en iyi hangi yemekler veya garnitürler uyar?",
+     "Geleneksel Dana Etli Shami Kebabı, geleneksel bölgesel garnitürler, buharda pişmiş pirinç, yassı ekmekler veya zengin profilini öne çıkaran taze salatalarla iyi gider."
+    ],
+    [
+     "Geleneksel Dana Etli Shami Kebabı'nı kurumaması için nasıl ısıtmalıyım?",
+     "Orta-kısık ateşte az miktarda su veya et suyuyla nazikçe ısıtın, buharı hapsetmek ve nemi geri getirmek için kapakla örtün."
+    ]
+   ],
+   "notes": [
+    "Eti en az 3 saat veya gece boyunca marine edin; yoğurt ve asidik papaya veya narenciye, Geleneksel Dana Etli Shami Kebabı'ndaki derin lifleri yumuşatır.",
+    "Eti şişlere eşit şekilde dizin, parçaları çok sıkı doldurmayın; böylece ısı her tarafta eşit dolaşır.",
+    "Izgaranın son 2 dakikasında eritilmiş ghee veya tereyağı sürün; böylece sular mühürlenir ve kömürleşmiş bir kabuk oluşur."
+   ],
+   "mistakes": [
+    "Kömürler kül olmadan doğrudan harlı açık alevde pişirmek; dışını yakarken et içerde çiğ kalır.",
+    "Izgaradan sonra 5 dakikalık dinlendirmeyi atlamak; suların tabağa akmasına yol açar."
+   ],
+   "variations": [
+    "Fırında ızgara yöntemi: folyo kaplı tel ızgara üzerinde üst rafta 240°C'de kapağı hafif aralık bırakarak ızgara yapın; otantik dumanlı kömürleşme için.",
+    "Air fryer: 200°C'de 12-14 dakika pişirin, yarıda çevirin ve bir kez yağ sürün."
+   ],
+   "storage": "Hava geçirmez cam kapta buzdolabında 3 güne kadar saklayın. Cızırtıyı geri getirmek için sıcak kuru ızgara veya tavada bir damla yağla 2 dakika ısıtın.",
+   "tip": "Eti ve dalı tüm sıvı buharlaşana kadar pişirin. Karışım ıslaksa köfteler kızarırken dağılır."
+  },
+  "bn": {
+   "intro": "শামি কাবাব পাকিস্তানি ও ভারতীয় বাড়ির প্রধান খাবার। গরুর মাংস ও ছোলার ডাল গোটা মশলা দিয়ে সম্পূর্ণ শুকিয়ে যাওয়া পর্যন্ত একসঙ্গে সেদ্ধ হয়, তারপর তাজা ভেষজ দিয়ে মসৃণ, আঁশযুক্ত খামিরে বেটে নেওয়া হয়। ফেটানো ডিমে ডুবিয়ে প্যানে সোনালি বাদামি হওয়া পর্যন্ত ভাজুন।",
+   "ing": [
+    "হাড়ছাড়া গরুর মাংসের টুকরো (কিউব করে কাটা) 750 g",
+    "ছোলার ডাল (বাংলা ছোলা ভাঙা) 1 কাপ, ধুয়ে 1 ঘণ্টা ভিজিয়ে রাখা",
+    "পেঁয়াজ 1টি বড়, মোটা করে কাটা",
+    "আদা 2 ইঞ্চি টুকরো কাটা, রসুন 10টি গোটা কোয়া",
+    "গোটা শুকনো লাল মরিচ 8-10, জিরা 1 টেবিল চামচ, গোলমরিচ 1 চা চামচ",
+    "কালো এলাচ 2, দারুচিনি কাঠি 2, লবঙ্গ 6",
+    "লবণ 1 1/2 চা চামচ, হলুদ 1/2 চা চামচ",
+    "তাজা পুদিনা পাতা 1/2 কাপ মিহি কাটা, ধনেপাতা 1/2 কাপ মিহি কাটা",
+    "কাঁচা মরিচ 3টি, মিহি কাটা",
+    "ডিম 1টি ফেটানো বাঁধার জন্য, সঙ্গে ভাজার সময় ডুবানোর জন্য 1টি ডিম",
+    "প্যানে ভাজার জন্য তেল"
+   ],
+   "steps": [
+    "প্রেশার কুকার বা গভীর হাঁড়িতে গরুর মাংসের কিউব, ভিজিয়ে রাখা ছোলার ডাল, কাটা পেঁয়াজ, আদা, রসুন, গোটা শুকনো লাল মরিচ, জিরা, গোটা মশলা, হলুদ, লবণ ও 2 1/2 কাপ পানি মেশান।",
+    "মাংস ও ডাল পুরোপুরি নরম হওয়া এবং সব অতিরিক্ত পানি সম্পূর্ণ বাষ্পীভূত হওয়া পর্যন্ত রান্না করুন। মিশ্রণটি সম্পূর্ণ শুকনো হতে হবে।",
+    "বড় দারুচিনি কাঠি ও কালো এলাচের খোসা ফেলে দিন। গরম থাকতেই মাংসের মিশ্রণ ফুড প্রসেসর বা শিল-পাটায় থেঁতো বা বেটে মসৃণ, আঁশযুক্ত পেস্ট (রেশে-দার) তৈরি করুন।",
+    "মিশ্রণটি সম্পূর্ণ ঠান্ডা হতে দিন, তারপর কাটা পুদিনা, তাজা ধনে, কাঁচা মরিচ ও 1টি ফেটানো ডিম মেশান।",
+    "হাতের তালুতে হালকা তেল মাখান, গলফ বল আকারের অংশ নিন এবং মসৃণ, গোল চ্যাপ্টা প্যাটি আকার দিন।",
+    "নন-স্টিক ফ্রাইং প্যানে মাঝারি আঁচে 3 টেবিল চামচ তেল গরম করুন।",
+    "প্রতিটি কাবাব আলতো করে ফেটানো ডিমে ডুবিয়ে প্রতি পাশ 2-3 মিনিট প্যানে ভাজুন, কুড়মুড়ে ও সোনালি বাদামি হওয়া পর্যন্ত।",
+    "কাগজের তোয়ালেতে ঝরিয়ে তাজা পুদিনার রায়তা, পেঁয়াজের রিং ও লেবুর ফালিসহ গরম পরিবেশন করুন।"
+   ],
+   "faq": [
+    [
+     "সেরা ঐতিহ্যবাহী গরুর মাংসের শামি কাবাব বানানোর রহস্য কী?",
+     "সঠিক কৌশল ও বিশ্রামের সময় মেনে চলা। তাজা উপকরণ ব্যবহার করুন, সবকিছু ভারসাম্যে রাখুন এবং ধাপে ধাপে পদ্ধতি অনুসরণ করুন।"
+    ],
+    [
+     "আমি কি ঐতিহ্যবাহী গরুর মাংসের শামি কাবাব আগে থেকে বানিয়ে বা বাকিটা ফ্রিজ করতে পারি?",
+     "হ্যাঁ। বাকি ঐতিহ্যবাহী গরুর মাংসের শামি কাবাব বায়ুরোধী পাত্রে ফ্রিজে 3 থেকে 4 দিন থাকে। আসল গঠন রাখতে কম আঁচে বা ওভেনে আলতো করে আবার গরম করুন।"
+    ],
+    [
+     "আমি কি ঐতিহ্যবাহী গরুর মাংসের শামি কাবাবের নিরামিষ বা হালকা সংস্করণ বানাতে পারি?",
+     "হ্যাঁ। মাংসের বদলে শক্ত টোফু, মাশরুম, পনির বা মিশ্র সবজি ব্যবহার করতে পারেন। শুধু রান্নার সময় ঠিক করুন যাতে বেশি সেদ্ধ না হয়।"
+    ],
+    [
+     "ঐতিহ্যবাহী গরুর মাংসের শামি কাবাব রান্নার সময় সবচেয়ে সাধারণ ভুল কোনটি যা এড়ানো উচিত?",
+     "আঁচে তাড়াহুড়ো করা বা বিশ্রামের ধাপ বাদ দেওয়া। প্রস্তাবিত তাপমাত্রায় রান্না করলে স্বাদ ঠিকমতো মিশে যায়।"
+    ],
+    [
+     "ঐতিহ্যবাহী গরুর মাংসের শামি কাবাবের সঙ্গে কোন খাবার বা সাইড সবচেয়ে ভালো যায়?",
+     "ঐতিহ্যবাহী গরুর মাংসের শামি কাবাব ঐতিহ্যবাহী আঞ্চলিক সাইড, সাদা ভাত, রুটি বা তাজা সালাদের সঙ্গে ভালো যায় যা এর সমৃদ্ধ স্বাদ ফুটিয়ে তোলে।"
+    ],
+    [
+     "ঐতিহ্যবাহী গরুর মাংসের শামি কাবাব শুকিয়ে না যাওয়ার জন্য কীভাবে আবার গরম করব?",
+     "মাঝারি-কম আঁচে অল্প পানি বা ঝোল ছিটিয়ে আলতো করে গরম করুন, ঢাকনা দিয়ে ঢেকে যাতে ভাপ ভেতরে থাকে ও আর্দ্রতা ফিরে আসে।"
+    ]
+   ],
+   "notes": [
+    "মাংস কমপক্ষে 3 ঘণ্টা বা সারারাত ম্যারিনেট করুন; দই ও অম্লীয় পেঁপে বা লেবুজাতীয় ফল ঐতিহ্যবাহী গরুর মাংসের শামি কাবাবের গভীর আঁশ নরম করে।",
+    "মাংস শিকে সমানভাবে গাঁথুন, টুকরো খুব শক্ত করে ভরবেন না যাতে তাপ সব দিকে সমানভাবে ঘোরে।",
+    "গ্রিলের শেষ 2 মিনিটে গলানো ঘি বা মাখন মাখান যাতে রস আটকে থাকে ও পোড়া খোলস তৈরি হয়।"
+   ],
+   "mistakes": [
+    "কয়লা ছাই হওয়ার আগে সরাসরি জ্বলন্ত খোলা আগুনে রান্না করা, এতে বাইরেটা পুড়ে যায় আর মাংস ভেতরে কাঁচা থাকে।",
+    "গ্রিলের পর 5 মিনিটের বিশ্রাম বাদ দেওয়া, যার ফলে প্লেটে রস ঝরে পড়ে।"
+   ],
+   "variations": [
+    "ওভেন ব্রয়ল পদ্ধতি: ফয়েল-ঢাকা তারের র্যাকের উপর উপরের র্যাকে 240°C-এ দরজা সামান্য খোলা রেখে ব্রয়ল করুন, আসল ধোঁয়াটে পোড়ার জন্য।",
+    "এয়ার ফ্রায়ার: 200°C-এ 12-14 মিনিট রান্না করুন, মাঝখানে উল্টে একবার তেল মাখান।"
+   ],
+   "storage": "বায়ুরোধী কাচের পাত্রে ফ্রিজে 3 দিন পর্যন্ত রাখুন। গরম শুকনো তাওয়া বা গ্রিডলে এক ফোঁটা তেল দিয়ে 2 মিনিট আবার গরম করুন যাতে ছ্যাঁকছ্যাঁক ফিরে আসে।",
+   "tip": "মাংস ও ডাল সব তরল বাষ্পীভূত হওয়া পর্যন্ত রান্না করুন। মিশ্রণ ভেজা হলে ভাজার সময় প্যাটি ভেঙে যাবে।"
+  }
+ },
+ "lang_new": {
+  "es": [
+   "Shami Kabab de ternera tradicional",
+   "Tortitas aterciopeladas de ternera especiada y chana dal fritas en sartén con rebozado de huevo, menta fresca y chiles verdes.",
+   "Shami Kababs de ternera tradicional crujientes y dorados en una fuente blanca con chutney de menta y el logo de ZaikaWorlds"
+  ],
+  "fr": [
+   "Shami Kabab de bœuf traditionnel",
+   "Galettes veloutées de bœuf épicé et de chana dal frites à la poêle avec un enrobage d'œuf, de la menthe fraîche et des piments verts.",
+   "Shami Kababs de bœuf traditionnel croustillants et dorés sur un plat blanc avec chutney à la menthe et le logo ZaikaWorlds"
+  ],
+  "ar": [
+   "شامي كباب لحم بقري تقليدي",
+   "أقراص مخملية من اللحم البقري المتبل وعدس الشانا مقلية في المقلاة بطبقة بيض ونعناع طازج وفلفل أخضر.",
+   "شامي كباب لحم بقري تقليدي مقرمش ذهبي اللون على طبق أبيض مع صلصة نعناع وشعار ZaikaWorlds"
+  ],
+  "pt": [
+   "Shami Kabab de carne bovina tradicional",
+   "Bolinhos aveludados de carne bovina temperada e chana dal fritos na frigideira com cobertura de ovo, hortelã fresca e pimentas verdes.",
+   "Shami Kababs de carne bovina tradicional crocantes e dourados numa travessa branca com chutney de hortelã e o logotipo ZaikaWorlds"
+  ],
+  "rus": [
+   "Традиционный говяжий шами-кебаб",
+   "Бархатистые котлеты из пряной говядины и чана дала, обжаренные на сковороде в яичной панировке, со свежей мятой и зелёным перцем.",
+   "Хрустящие золотисто-коричневые традиционные говяжьи шами-кебабы на белом блюде с мятным чатни и логотипом ZaikaWorlds"
+  ],
+  "zh": [
+   "传统牛肉沙米烤肉饼",
+   "天鹅绒般的香料牛肉和鹰嘴豆瓣饼，平底锅煎制，裹着蛋液，配新鲜薄荷和青辣椒。",
+   "白色盘子上酥脆金黄的传统牛肉沙米烤肉饼，配薄荷酸辣酱和 ZaikaWorlds 标志"
+  ],
+  "ja": [
+   "伝統的な牛肉シャミケバブ",
+   "卵の衣を付けてフライパンで焼いた、スパイスの効いた牛肉とチャナダルのベルベットのようなパティ。新鮮なミントと青唐辛子入り。",
+   "白い皿に盛られたサクサク黄金色の伝統的な牛肉シャミケバブ、ミントチャツネとZaikaWorldsロゴ付き"
+  ],
+  "de": [
+   "Traditionelles Rindfleisch-Shami-Kabab",
+   "Samtige Bratlinge aus gewürztem Rindfleisch und Chana Dal, in der Pfanne mit Ei-Hülle gebraten, mit frischer Minze und grünen Chilis.",
+   "Knusprige goldbraune traditionelle Rindfleisch-Shami-Kababs auf einer weißen Platte mit Minz-Chutney und ZaikaWorlds-Logo"
+  ],
+  "tr": [
+   "Geleneksel Dana Etli Shami Kebabı",
+   "Yumurta kaplaması, taze nane ve yeşil biberle tavada kızartılmış kadifemsi baharatlı dana eti ve chana dalı köfteleri.",
+   "Beyaz tabakta nane sosu ve ZaikaWorlds logosuyla çıtır altın kahverengi Geleneksel Dana Etli Shami Kebabları"
+  ],
+  "bn": [
+   "ঐতিহ্যবাহী গরুর মাংসের শামি কাবাব",
+   "ডিমের আবরণ, তাজা পুদিনা ও কাঁচা মরিচসহ প্যানে ভাজা মখমলি মশলাদার গরুর মাংস ও ছোলার ডালের প্যাটি।",
+   "সাদা প্লেটে পুদিনার চাটনি ও ZaikaWorlds লোগোসহ কুড়মুড়ে সোনালি-বাদামি ঐতিহ্যবাহী গরুর মাংসের শামি কাবাব"
+  ]
+ },
+ "lang_data": {
+  "hi": {
+   "name": "पारंपरिक बीफ़ शामी कबाब",
+   "catLabel": "देसी खाना",
+   "diff": "मध्यम",
+   "servings": "6 लोगों के लिए (18 कबाब)",
+   "desc": "अंडे की परत, ताज़े पुदीने और हरी मिर्च के साथ शैलो-फ्राइड मखमली मसालेदार गोमांस और चना दाल की टिक्कियां।",
+   "intro": "शामी कबाब पाकिस्तानी और भारतीय घरों की मुख्य डिश हैं। गोमांस और चना दाल खड़े मसालों के साथ पूरी तरह सूखने तक उबाली जाती है, फिर ताज़ी जड़ी-बूटियों के साथ पीस कर चिकना, रेशेदार आटा बनाया जाता है। फेंटे अंडे में डुबोकर सुनहरा भूरा होने तक पैन में तलें।",
+   "ing": [
+    "बोनलेस गोमांस के टुकड़े (क्यूब में कटे) 750 g",
+    "चना दाल (स्प्लिट बंगाल ग्राम) 1 कप, धोकर 1 घंटा भिगोई हुई",
+    "प्याज़ 1 बड़ी, मोटी कटी हुई",
+    "अदरक 2 इंच का टुकड़ा कटा हुआ, लहसुन 10 साबुत कलियां",
+    "साबुत सूखी लाल मिर्च 8-10, जीरा 1 tbsp, काली मिर्च 1 tsp",
+    "बड़ी इलायची 2, दालचीनी की छड़ें 2, लौंग 6",
+    "नमक 1 1/2 tsp, हल्दी 1/2 tsp",
+    "ताज़े पुदीने के पत्ते 1/2 कप बारीक कटे, धनिये के पत्ते 1/2 कप बारीक कटे",
+    "हरी मिर्च 3, बारीक कटी हुई",
+    "अंडा 1 फेंटा हुआ बाइंडिंग के लिए, साथ में तलने के दौरान डुबोने के लिए 1 अंडा",
+    "शैलो फ्राइंग के लिए तेल"
+   ],
+   "steps": [
+    "प्रेशर कुकर या गहरे बर्तन में गोमांस के क्यूब, भिगोई चना दाल, कटी प्याज़, अदरक, लहसुन, साबुत सूखी लाल मिर्च, जीरा, खड़े मसाले, हल्दी, नमक और 2 1/2 कप पानी डालें।",
+    "तब तक पकाएं जब तक मांस और दाल पूरी तरह नरम न हो जाएं और सारा अतिरिक्त पानी पूरी तरह सूख न जाए। मिश्रण पूरी तरह सूखा होना चाहिए।",
+    "बड़ी दालचीनी की छड़ें और बड़ी इलायची के छिलके निकाल दें। गरम रहते ही मांस के मिश्रण को फूड प्रोसेसर या सिल-बट्टे से कुचलें या पीसें जब तक चिकना, रेशेदार पेस्ट (रेशे-दार) न बन जाए।",
+    "मिश्रण को पूरी तरह ठंडा होने दें, फिर कटा पुदीना, ताज़ा धनिया, हरी मिर्च और 1 फेंटा अंडा मिलाएं।",
+    "हथेलियों पर हल्का तेल लगाएं, गोल्फ-बॉल आकार के हिस्से लें और उन्हें चिकनी, गोल चपटी टिक्कियों का आकार दें।",
+    "नॉन-स्टिक फ्राइंग पैन में मध्यम आंच पर 3 बड़े चम्मच तेल गरम करें।",
+    "हर कबाब को हल्के से फेंटे अंडे में डुबोएं और हर तरफ 2-3 मिनट तक कुरकुरा और सुनहरा भूरा होने तक शैलो फ्राई करें।",
+    "पेपर टॉवल पर निकालें और ताज़े पुदीने के रायते, प्याज़ के छल्लों और नींबू के टुकड़ों के साथ गरम परोसें।"
+   ],
+   "tip": "मांस और दाल को तब तक पकाएं जब तक सारा तरल सूख न जाए। अगर मिश्रण गीला होगा, तो टिक्कियां तलते समय टूट जाएंगी।",
+   "alt": "सफेद प्लेट पर कुरकुरे सुनहरे-भूरे पारंपरिक बीफ़ शामी कबाब, पुदीने की चटनी और ZaikaWorlds लोगो के साथ"
+  },
+  "ru": {
+   "name": "Traditional Beef Shami Kabab",
+   "catLabel": "Desi Khane",
+   "diff": "Darmiyana",
+   "servings": "6 log (18 kabab)",
+   "desc": "Ande ki parat, taaze pudine aur hari mirch ke saath shallow-fried makhmali masaledar beef aur chana daal ki tikkiyan.",
+   "intro": "Shami Kabab Pakistani aur Indian gharon ki bunyadi dish hain. Beef aur chana daal khade masalon ke saath mukammal sookhne tak ubali jati hai, phir taaza jari-bootiyon ke saath pees kar chikna, reshedar aata banaya jata hai. Phente ande mein dubokar sunehra bhoora hone tak pan mein talen.",
+   "ing": [
+    "Boneless beef ke tukre (cube mein kate) 750 g",
+    "Chana daal (split Bengal gram) 1 cup, dho kar 1 ghanta bhigoyi hui",
+    "Pyaaz 1 bari, moti kati hui",
+    "Adrak 2 inch ka tukra kata hua, lehsun 10 sabit kaliyan",
+    "Sabit sookhi laal mirch 8-10, zeera 1 tbsp, kaali mirch 1 tsp",
+    "Bari elaichi 2, dalchini ki chharen 2, laung 6",
+    "Namak 1 1/2 tsp, haldi 1/2 tsp",
+    "Taaze pudine ke patte 1/2 cup bareek kate, dhaniye ke patte 1/2 cup bareek kate",
+    "Hari mirch 3, bareek kati hui",
+    "Anda 1 phenta hua binding ke liye, saath mein talne ke dauraan dubone ke liye 1 anda",
+    "Shallow frying ke liye tel"
+   ],
+   "steps": [
+    "Pressure cooker ya gehre bartan mein beef ke cube, bhigoyi chana daal, kati pyaaz, adrak, lehsun, sabit sookhi laal mirch, zeera, khade masale, haldi, namak aur 2 1/2 cup paani daalen.",
+    "Tab tak pakayen jab tak gosht aur daal mukammal naram na ho jayen aur saara izafi paani mukammal sookh na jaye. Mixture mukammal sookha hona chahiye.",
+    "Bari dalchini ki chharen aur bari elaichi ke chhilke nikaal dein. Garam rehte hi gosht ke mixture ko food processor ya sil-batte se kuchlen ya peesen jab tak chikna, reshedar paste (reshay-dar) na ban jaye.",
+    "Mixture ko mukammal thanda hone dein, phir kata pudina, taaza dhaniya, hari mirch aur 1 phenta anda milayen.",
+    "Hatheliyon par halka tel lagayen, golf-ball aakaar ke hisse lein aur unhen chikni, gol chapti tikkiyon ki shakal dein.",
+    "Non-stick frying pan mein darmiyani aanch par 3 bade chammach tel garam karen.",
+    "Har kabab ko halke se phente ande mein duboyen aur har taraf 2-3 minute tak kurkura aur sunehra bhoora hone tak shallow fry karen.",
+    "Paper towel par nikaalen aur taaze pudine ke raite, pyaaz ke challon aur lemon ke tukron ke saath garam parosen."
+   ],
+   "tip": "Gosht aur daal ko tab tak pakayen jab tak saara liquid sookh na jaye. Agar mixture geela hoga, to tikkiyan talte waqt toot jayengi.",
+   "alt": "Safed plate par kurkure sunehre-bhoore Traditional Beef Shami Kabab, pudine ki chutney aur ZaikaWorlds logo ke saath"
+  }
+ }
+}

@@ -1,0 +1,835 @@
+{
+ "id": "candied-sweet-potatoes",
+ "extra": {
+  "hi": {
+   "intro": "कैंडिड शकरकंद क्रिसमस और थैंक्सगिविंग पर दक्षिणी अमेरिका की एक खास डिश है। मार्शमैलो वाले कैसरोल संस्करण के विपरीत, इस स्टोवटॉप विधि में शकरकंद सीधे मक्खन और ब्राउन शुगर की ग्लेज़ में पकती है, जिससे वह धीरे-धीरे कैरामेलाइज़ होते हुए ग्लेज़ सोख लेती है। नतीजा गाढ़ा, चिपचिपा और गहरा मीठा होता है, जिसमें दालचीनी और जायफल की हल्की मसालेदार खुशबू होती है। यह बनाना बहुत आसान है और पूरी तरह मज़ेदार है।",
+   "ing": [
+    "1kg शकरकंद, छीलकर 1.5cm के गोल टुकड़ों में कटी हुई",
+    "150g डार्क ब्राउन शुगर",
+    "80g नमक रहित मक्खन",
+    "1 tsp पिसी दालचीनी",
+    "1/4 tsp पिसा जायफल",
+    "1/4 tsp वनीला एक्सट्रैक्ट",
+    "एक चुटकी नमक",
+    "60ml पानी"
+   ],
+   "steps": [
+    "एक बड़े चौड़े पैन में मध्यम आँच पर मक्खन पिघलाएँ। ब्राउन शुगर, दालचीनी, जायफल, नमक, वनीला और पानी डालें। चीनी घुलने और मिश्रण में उबाल आने तक चलाते रहें।",
+    "शकरकंद के गोल टुकड़े एक ही परत में डालें। हर टुकड़े पर थोड़ी ग्लेज़ चम्मच से डालें।",
+    "आँच मध्यम-धीमी करें, पैन ढकें और 20 मिनट पकाएँ, बीच में एक बार शकरकंद पलट दें।",
+    "ढक्कन हटाएँ, आँच मध्यम करें और 15 से 20 मिनट और पकाएँ, नियमित रूप से ग्लेज़ ऊपर डालते हुए, जब तक आलू बहुत नरम हो जाएँ और ग्लेज़ गाढ़ी और चिपचिपी हो जाए।",
+    "सर्विंग डिश में निकालें और पैन की सारी ग्लेज़ ऊपर डाल दें।"
+   ],
+   "faq": [
+    [
+     "कैंडिड शकरकंद और शकरकंद कैसरोल में क्या अंतर है?",
+     "कैंडिड शकरकंद स्टोवटॉप पर मक्खन और ब्राउन शुगर की ग्लेज़ में पकती है। शकरकंद कैसरोल बेक किया जाता है और अक्सर ऊपर मार्शमैलो या पेकेन क्रंबल होता है।"
+    ],
+    [
+     "क्या मैं स्टोवटॉप की जगह ओवन इस्तेमाल कर सकता हूँ?",
+     "हाँ। शकरकंद को बेकिंग डिश में रखें, ग्लेज़ डालें, फॉयल से ढकें और 190C पर 30 मिनट बेक करें। फॉयल हटाकर और 20 मिनट बेक करें, बीच में ग्लेज़ डालते रहें।"
+    ],
+    [
+     "कौन सी शकरकंद किस्म सबसे अच्छी है?",
+     "गार्नेट और ब्यूरगार्ड किस्मों का स्वाद सबसे मीठा होता है और पकने के दौरान आकार बनाए रखती हैं। बहुत सूखी और स्टार्ची किस्मों से बचें।"
+    ],
+    [
+     "क्या मैं इन्हें पहले से बना सकता हूँ?",
+     "पूरी तरह पकाकर 2 दिनों तक फ्रिज में रखें। धीमी आँच पर थोड़े पानी के छींटे के साथ स्टोवटॉप पर, या फॉयल से ढककर ओवन में दोबारा गर्म करें।"
+    ],
+    [
+     "क्या मैं ग्लेज़ में संतरे का रस मिला सकता हूँ?",
+     "हाँ। पानी की जगह ताज़ा संतरे का रस इस्तेमाल करें, खट्टा स्वाद मिठास को बहुत अच्छी तरह संतुलित करता है।"
+    ],
+    [
+     "क्या कैंडिड शकरकंद वीगन है?",
+     "इसमें मक्खन है इसलिए यह वीगन नहीं है। वीगन मक्खन या नारियल तेल विकल्प के रूप में इस्तेमाल करें, यह अच्छी तरह काम करेगा।"
+    ]
+   ],
+   "notes": [
+    "तांबे जैसी छाल वाली ब्यूरगार्ड या गार्नेट शकरकंद इस्तेमाल करें; उनका गहरा नारंगी गूदा बिना गले मखमली और मीठा हो जाता है।",
+    "डार्क ब्राउन मस्कोवाडो चीनी गुड़ जैसी कैरामेल गहराई देती है जो दालचीनी और जायफल को संतुलित करती है।"
+   ],
+   "mistakes": [
+    "टुकड़े बहुत पतले काटना। 1.5cm से पतले टुकड़े ग्लेज़ डालने और घटने के दौरान टूट जाते हैं।",
+    "तेज़ आँच से जल्दी करना। चीनी-मक्खन का सिरप पहले धीरे-धीरे आलुओं को पकाए, फिर चिपचिपी परत में गाढ़ा हो।"
+   ],
+   "variations": [
+    "बर्बन पेकेन: आखिरी 5 मिनट में ग्लेज़ में 2 tbsp केंटकी बर्बन और 50g भुने कटे पेकेन मिलाएँ।",
+    "संतरा अदरक: आधे पानी की जगह ताज़ा संतरे का रस और 1 tsp कसा ताज़ा अदरक डालें।"
+   ],
+   "storage": "हवा-बंद डिब्बे में फ्रिज में 4 दिनों तक रहता है। धीमी आँच पर कड़ाही में थोड़े पानी के छींटे के साथ दोबारा गर्म करें, सिरप ढीला होकर उबलने तक ग्लेज़ डालते रहें।",
+   "tip": "ढक्कन के बिना आखिरी चरण में जल्दी न करें। यहीं ग्लेज़ घटकर आलुओं को ठीक से ढकती है। हर कुछ मिनट में ग्लेज़ ऊपर डालते रहें ताकि वह चिपक जाए।"
+  },
+  "ru": {
+   "intro": "Candied sweet potatoes Christmas aur Thanksgiving par Southern US ki khaas dish hai. Marshmallow wale casserole version se alag, is stovetop tareeqay mein shakarkandi seedha makhan aur brown sugar ki glaze mein pakti hai, aur caramelise hotay hue aahista aahista glaze sokh leti hai. Nateeja rich, sticky aur gehra meetha hota hai, jismein dalchini aur jaifal ki halki masalaydar khushbu hoti hai. Yeh banana bohat asan hai aur bilkul mazaydar hai.",
+   "ing": [
+    "1kg shakarkandi, chheel kar 1.5cm ke gol tukron mein kati hui",
+    "150g dark brown sugar",
+    "80g namak ke baghair makhan",
+    "1 tsp pisi dalchini",
+    "1/4 tsp pisa jaifal",
+    "1/4 tsp vanilla extract",
+    "Ek chutki namak",
+    "60ml pani"
+   ],
+   "steps": [
+    "Ek baray choray pan mein darmiyani aanch par makhan pighlayen. Brown sugar, dalchini, jaifal, namak, vanilla aur pani dalen. Cheeni ghulne aur mixture mein ubal aane tak hilatay rahen.",
+    "Shakarkandi ke gol tukray ek hi teh mein dalen. Har tukray par thori glaze chamach se dalen.",
+    "Aanch darmiyani-halki karen, pan dhaken aur 20 minute pakayen, beech mein ek baar shakarkandi palat den.",
+    "Dhakkan hatayen, aanch darmiyani karen aur 15 se 20 minute aur pakayen, baqaida glaze upar daltay hue, jab tak aalu bohat naram ho jayen aur glaze garhi aur sticky ho jaye.",
+    "Serving dish mein nikal len aur pan ki saari glaze upar daal den."
+   ],
+   "faq": [
+    [
+     "Candied sweet potatoes aur sweet potato casserole mein kya farq hai?",
+     "Candied sweet potatoes stovetop par makhan aur brown sugar ki glaze mein pakti hain. Sweet potato casserole bake kiya jata hai aur aksar upar marshmallows ya pecan crumble hota hai."
+    ],
+    [
+     "Kya mein stovetop ki jagah oven istemal kar sakta hun?",
+     "Han. Shakarkandi ko baking dish mein rakhen, glaze dalen, foil se dhaken aur 190C par 30 minute bake karen. Foil hata kar aur 20 minute bake karen, beech mein glaze daltay rahen."
+    ],
+    [
+     "Konsi shakarkandi ki qism sab se achi hai?",
+     "Garnet aur Beauregard qismon ka zaiqa sab se meetha hota hai aur pakne ke dauran shape barqarar rakhti hain. Bohat khushk aur starchy qismon se bachen."
+    ],
+    [
+     "Kya mein inhen pehle se bana sakta hun?",
+     "Poori tarah paka kar 2 din tak fridge mein rakhen. Halki aanch par thoray pani ke chheentay ke saath stovetop par, ya foil se dhak kar oven mein dobara garam karen."
+    ],
+    [
+     "Kya mein glaze mein santray ka ras mila sakta hun?",
+     "Han. Pani ki jagah taza santray ka ras istemal karen, khatta zaiqa mithas ko bohat achi tarah balance karta hai."
+    ],
+    [
+     "Kya candied sweet potatoes vegan hain?",
+     "In mein makhan hai is liye yeh vegan nahi hain. Vegan makhan ya nariyal ka tel badal ke tor par istemal karen, yeh achi tarah kaam karega."
+    ]
+   ],
+   "notes": [
+    "Tambay jaisi chhaal wali Beauregard ya Garnet shakarkandi istemal karen; unka gehra narangi gooda baghair galay makhmali aur meetha ho jata hai.",
+    "Dark brown muscovado cheeni gur jaisi caramel gehraai deti hai jo dalchini aur jaifal ko balance karti hai."
+   ],
+   "mistakes": [
+    "Tukray bohat patlay kaatna. 1.5cm se patlay tukray glaze dalne aur kam honay ke dauran toot jatay hain.",
+    "Taiz aanch se jaldi karna. Cheeni-makhan ka syrup pehle aahista aahista aaluon ko pakaye, phir sticky teh mein garha ho."
+   ],
+   "variations": [
+    "Bourbon pecan: aakhri 5 minute mein glaze mein 2 tbsp Kentucky bourbon aur 50g bhunay katay pecans milayen.",
+    "Santra adrak: aadhay pani ki jagah taza santray ka ras aur 1 tsp kasa taza adrak dalen."
+   ],
+   "storage": "Hawa-band dibbay mein fridge mein 4 din tak rehta hai. Halki aanch par karahi mein thoray pani ke chheentay ke saath dobara garam karen, syrup dheela ho kar ubalne tak glaze daltay rahen.",
+   "tip": "Dhakkan ke baghair aakhri marhalay mein jaldi na karen. Yahi woh jagah hai jahan glaze kam ho kar aaluon ko theek se dhakti hai. Har kuch minute mein glaze upar daltay rahen takay woh chipak jaye."
+  }
+ },
+ "extra_new": {
+  "es": {
+   "intro": "Las batatas confitadas son un clásico del sur de Estados Unidos en Navidad y Acción de Gracias. A diferencia de la versión en cazuela con malvaviscos, este método en la cocina cuece las batatas directamente en el glaseado de mantequilla y azúcar moreno, dejándolas absorberlo poco a poco mientras se caramelizan. El resultado es rico, pegajoso y profundamente dulce, con un ligero toque especiado de la canela y la nuez moscada. Son muy sencillas de hacer e irresistiblemente indulgentes.",
+   "ing": [
+    "1kg de batatas, peladas y cortadas en rodajas de 1.5cm",
+    "150g de azúcar moreno oscuro",
+    "80g de mantequilla sin sal",
+    "1 tsp de canela molida",
+    "1/4 tsp de nuez moscada molida",
+    "1/4 tsp de extracto de vainilla",
+    "Una pizca de sal",
+    "60ml de agua"
+   ],
+   "steps": [
+    "Derrite la mantequilla en una sartén grande y ancha a fuego medio. Añade el azúcar moreno, la canela, la nuez moscada, la sal, la vainilla y el agua. Remueve hasta que el azúcar se disuelva y la mezcla empiece a hervir a fuego lento.",
+    "Añade las rodajas de batata en una sola capa. Vierte un poco de glaseado sobre cada pieza con una cuchara.",
+    "Reduce el fuego a medio-bajo, tapa la sartén y cocina 20 minutos, dando la vuelta a las batatas una vez a mitad de cocción.",
+    "Retira la tapa, sube el fuego a medio y sigue cocinando de 15 a 20 minutos, bañando con el glaseado con regularidad, hasta que las batatas estén muy tiernas y el glaseado espeso y pegajoso.",
+    "Pasa a una fuente para servir y vierte todo el glaseado de la sartén por encima."
+   ],
+   "faq": [
+    [
+     "¿Cuál es la diferencia entre las batatas confitadas y la cazuela de batata?",
+     "Las batatas confitadas se cocinan en la cocina en un glaseado de mantequilla y azúcar moreno. La cazuela de batata se hornea y suele llevar malvaviscos o un crumble de nueces pecanas por encima."
+    ],
+    [
+     "¿Puedo usar el horno en lugar de la cocina?",
+     "Sí. Coloca las batatas en una fuente para horno, vierte el glaseado, tapa con papel de aluminio y hornea a 190C durante 30 minutos. Retira el papel y hornea otros 20 minutos, bañando a mitad de cocción."
+    ],
+    [
+     "¿Qué variedad de batata es la mejor?",
+     "Las variedades Garnet y Beauregard tienen el sabor más dulce y mantienen bien su forma durante la cocción. Evita las variedades demasiado secas y harinosas."
+    ],
+    [
+     "¿Puedo prepararlas con antelación?",
+     "Cocínalas por completo y refrigéralas hasta 2 días. Recalienta en la cocina a fuego bajo con un chorrito de agua, o en el horno tapadas con papel de aluminio."
+    ],
+    [
+     "¿Puedo añadir zumo de naranja al glaseado?",
+     "Sí. Sustituye el agua por zumo de naranja fresco para un toque cítrico que equilibra muy bien el dulzor."
+    ],
+    [
+     "¿Son veganas las batatas confitadas?",
+     "Contienen mantequilla, así que no son veganas. Usa mantequilla vegana o aceite de coco como sustituto y funcionará bien."
+    ]
+   ],
+   "notes": [
+    "Usa batatas Beauregard o Garnet de piel cobriza; su pulpa naranja intensa se vuelve aterciopelada y dulce sin deshacerse.",
+    "El azúcar muscovado moreno oscuro aporta una profundidad de caramelo de melaza que equilibra la canela y la nuez moscada."
+   ],
+   "mistakes": [
+    "Cortar las rodajas demasiado finas. Las rodajas de menos de 1.5cm se deshacen durante el bañado y la reducción.",
+    "Apresurarse con fuego alto. El almíbar de azúcar y mantequilla debe guisar suavemente las batatas antes de espesarse en una capa pegajosa."
+   ],
+   "variations": [
+    "Bourbon y pecanas: incorpora 2 tbsp de bourbon de Kentucky y 50g de nueces pecanas tostadas picadas al glaseado durante los últimos 5 minutos.",
+    "Naranja y jengibre: sustituye la mitad del agua por zumo de naranja fresco y 1 tsp de jengibre fresco rallado."
+   ],
+   "storage": "Se conserva en la nevera 4 días en un recipiente hermético. Recalienta en una sartén a fuego bajo con un chorrito de agua, bañando hasta que el almíbar se suelte y burbujee.",
+   "tip": "No te apresures en el último paso sin tapa. Es ahí donde el glaseado se reduce y cubre bien las batatas. Sigue bañándolas con el glaseado cada pocos minutos para que se adhiera."
+  },
+  "fr": {
+   "intro": "Les patates douces confites sont un incontournable du Sud des États-Unis à Noël et à Thanksgiving. Contrairement à la version en gratin aux marshmallows, cette méthode à la casserole cuit les patates douces directement dans le glaçage au beurre et à la cassonade, en les laissant l'absorber lentement pendant qu'elles caramélisent. Le résultat est riche, collant et profondément sucré, avec une légère note épicée de cannelle et de muscade. Elles sont très simples à préparer et résolument gourmandes.",
+   "ing": [
+    "1kg de patates douces, pelées et coupées en rondelles de 1.5cm",
+    "150g de cassonade foncée",
+    "80g de beurre doux",
+    "1 tsp de cannelle moulue",
+    "1/4 tsp de muscade moulue",
+    "1/4 tsp d'extrait de vanille",
+    "Une pincée de sel",
+    "60ml d'eau"
+   ],
+   "steps": [
+    "Faites fondre le beurre dans une grande poêle large à feu moyen. Ajoutez la cassonade, la cannelle, la muscade, le sel, la vanille et l'eau. Remuez jusqu'à ce que le sucre fonde et que le mélange commence à frémir.",
+    "Ajoutez les rondelles de patate douce en une seule couche. Nappez chaque morceau d'un peu de glaçage à la cuillère.",
+    "Réduisez le feu à moyen-doux, couvrez la poêle et cuisez 20 minutes, en retournant les patates douces une fois à mi-cuisson.",
+    "Retirez le couvercle, remontez le feu à moyen et poursuivez la cuisson 15 à 20 minutes, en nappant régulièrement de glaçage, jusqu'à ce que les patates soient très tendres et le glaçage épais et collant.",
+    "Transférez dans un plat de service et versez tout le glaçage de la poêle par-dessus."
+   ],
+   "faq": [
+    [
+     "Quelle est la différence entre les patates douces confites et le gratin de patates douces ?",
+     "Les patates douces confites cuisent à la casserole dans un glaçage au beurre et à la cassonade. Le gratin de patates douces cuit au four et est souvent recouvert de marshmallows ou d'un crumble aux noix de pécan."
+    ],
+    [
+     "Puis-je utiliser le four plutôt que la casserole ?",
+     "Oui. Disposez les patates douces dans un plat à four, versez le glaçage, couvrez de papier aluminium et cuisez à 190C pendant 30 minutes. Retirez le papier et cuisez encore 20 minutes, en arrosant à mi-cuisson."
+    ],
+    [
+     "Quelle variété de patate douce est la meilleure ?",
+     "Les variétés Garnet et Beauregard ont la saveur la plus sucrée et tiennent bien leur forme à la cuisson. Évitez les variétés trop sèches et farineuses."
+    ],
+    [
+     "Puis-je les préparer à l'avance ?",
+     "Cuisez-les entièrement et réfrigérez jusqu'à 2 jours. Réchauffez à la casserole à feu doux avec un filet d'eau, ou au four couvertes de papier aluminium."
+    ],
+    [
+     "Puis-je ajouter du jus d'orange au glaçage ?",
+     "Oui. Remplacez l'eau par du jus d'orange frais pour une note d'agrumes qui équilibre très bien le sucre."
+    ],
+    [
+     "Les patates douces confites sont-elles véganes ?",
+     "Elles contiennent du beurre, donc elles ne sont pas véganes. Utilisez du beurre végan ou de l'huile de coco en remplacement, cela fonctionne bien."
+    ]
+   ],
+   "notes": [
+    "Utilisez des patates douces Beauregard ou Garnet à peau cuivrée ; leur chair orange foncé devient veloutée et sucrée sans partir en purée.",
+    "La cassonade muscovado foncée apporte une profondeur de caramel de mélasse qui équilibre la cannelle et la muscade."
+   ],
+   "mistakes": [
+    "Couper les rondelles trop fines. Les tranches de moins de 1.5cm se désagrègent pendant l'arrosage et la réduction.",
+    "Se précipiter à feu vif. Le sirop sucre-beurre doit mijoter doucement les patates avant d'épaissir en une couche collante."
+   ],
+   "variations": [
+    "Bourbon pécan : incorporez 2 tbsp de bourbon du Kentucky et 50g de noix de pécan grillées hachées au glaçage pendant les 5 dernières minutes.",
+    "Orange gingembre : remplacez la moitié de l'eau par du jus d'orange frais et 1 tsp de gingembre frais râpé."
+   ],
+   "storage": "Se conserve au réfrigérateur 4 jours dans un récipient hermétique. Réchauffez dans une poêle à feu doux avec un filet d'eau, en arrosant jusqu'à ce que le sirop se détende et bouillonne.",
+   "tip": "Ne précipitez pas la dernière étape sans couvercle. C'est là que le glaçage réduit et enrobe bien les patates. Continuez à les napper de glaçage toutes les quelques minutes pour qu'il adhère."
+  },
+  "ar": {
+   "intro": "البطاطا الحلوة المسكرة طبق أساسي في جنوب الولايات المتحدة في عيد الميلاد وعيد الشكر. وعلى عكس نسخة الكاسرول المغطاة بالمارشميلو، تطهى هذه الطريقة على الموقد البطاطا الحلوة مباشرة في صلصة الزبدة والسكر البني، وتتركها تمتصها ببطء أثناء تكرملها. والنتيجة غنية ولزجة وحلوة بعمق مع لمحة خفيفة من التوابل من القرفة وجوزة الطيب. وهي سهلة التحضير جدا وممتعة بلا اعتذار.",
+   "ing": [
+    "1kg بطاطا حلوة، مقشرة ومقطعة إلى دوائر 1.5cm",
+    "150g سكر بني داكن",
+    "80g زبدة غير مملحة",
+    "1 tsp قرفة مطحونة",
+    "1/4 tsp جوزة الطيب مطحونة",
+    "1/4 tsp مستخلص الفانيليا",
+    "رشة ملح",
+    "60ml ماء"
+   ],
+   "steps": [
+    "ذوّبي الزبدة في مقلاة واسعة كبيرة على نار متوسطة. أضيفي السكر البني والقرفة وجوزة الطيب والملح والفانيليا والماء. قلّبي حتى يذوب السكر ويبدأ الخليط في الغليان الخفيف.",
+    "أضيفي دوائر البطاطا الحلوة في طبقة واحدة. اسكبي بعض الصلصة بالملعقة فوق كل قطعة.",
+    "خففي النار إلى متوسطة منخفضة، وغطي المقلاة، واطهي لمدة 20 دقيقة، مع قلب البطاطا الحلوة مرة واحدة في المنتصف.",
+    "أزيلي الغطاء، وارفعي النار إلى متوسطة، وتابعي الطهي لمدة 15 إلى 20 دقيقة، مع سكب الصلصة بانتظام، حتى تصبح البطاطا طرية جدا والصلصة سميكة ولزجة.",
+    "انقليها إلى طبق تقديم واسكبي كل الصلصة من المقلاة فوقها."
+   ],
+   "faq": [
+    [
+     "ما الفرق بين البطاطا الحلوة المسكرة وكاسرول البطاطا الحلوة؟",
+     "تطهى البطاطا الحلوة المسكرة على الموقد في صلصة الزبدة والسكر البني. أما كاسرول البطاطا الحلوة فيخبز وغالبا ما يغطى بالمارشميلو أو فتات البقان."
+    ],
+    [
+     "هل يمكنني استخدام الفرن بدلا من الموقد؟",
+     "نعم. رتبي البطاطا الحلوة في طبق خبز، واسكبي الصلصة، وغطي بورق الألومنيوم، واخبزي عند 190C لمدة 30 دقيقة. أزيلي الورق واخبزي 20 دقيقة أخرى، مع السقي في المنتصف."
+    ],
+    [
+     "ما أفضل صنف من البطاطا الحلوة؟",
+     "صنفا غارنت وبوريغارد لهما النكهة الأحلى ويحافظان على شكلهما جيدا أثناء الطهي. تجنبي الأصناف الجافة والنشوية جدا."
+    ],
+    [
+     "هل يمكنني تحضيرها مسبقا؟",
+     "اطهيها تماما واحفظيها في الثلاجة حتى 2 يوم. أعيدي تسخينها على الموقد على نار خفيفة مع رشة ماء، أو في الفرن مغطاة بورق الألومنيوم."
+    ],
+    [
+     "هل يمكنني إضافة عصير البرتقال إلى الصلصة؟",
+     "نعم. استبدلي الماء بعصير برتقال طازج لنكهة حمضية توازن الحلاوة بشكل جيد جدا."
+    ],
+    [
+     "هل البطاطا الحلوة المسكرة نباتية؟",
+     "تحتوي على الزبدة لذا ليست نباتية. استخدمي زبدة نباتية أو زيت جوز الهند كبديل وستنجح جيدا."
+    ]
+   ],
+   "notes": [
+    "استخدمي بطاطا حلوة بوريغارد أو غارنت ذات القشرة النحاسية؛ فلبها البرتقالي الداكن يصبح مخمليا وحلوا دون أن يتحول إلى هريس.",
+    "سكر موسكوفادو البني الداكن يعطي عمق كراميل الدبس الذي يوازن القرفة وجوزة الطيب."
+   ],
+   "mistakes": [
+    "تقطيع الدوائر رقيقة جدا. الشرائح الأقل من 1.5cm تتفكك أثناء السقي والتقليل.",
+    "الاستعجال على نار عالية. يجب أن يطهى شراب السكر والزبدة البطاطا بلطف قبل أن يثخن إلى طبقة لزجة."
+   ],
+   "variations": [
+    "بقان البوربون: قلّبي 2 tbsp بوربون كنتاكي و50g بقان محمص مقطع في الصلصة خلال آخر 5 دقائق.",
+    "برتقال وزنجبيل: استبدلي نصف الماء بعصير برتقال طازج و1 tsp زنجبيل طازج مبشور."
+   ],
+   "storage": "يحفظ في الثلاجة 4 أيام في علبة محكمة. أعيدي التسخين في مقلاة على نار خفيفة مع رشة ماء، مع السقي حتى يرتخي الشراب ويغلي.",
+   "tip": "لا تستعجلي الخطوة الأخيرة دون غطاء. هنا تقل الصلصة وتغطي البطاطا بشكل صحيح. واصلي سكب الصلصة فوقها كل بضع دقائق حتى تلتصق."
+  },
+  "pt": {
+   "intro": "As batatas-doces caramelizadas são um clássico do sul dos EUA no Natal e no Dia de Ação de Graças. Ao contrário da versão em caçarola com marshmallows, este método no fogão cozinha as batatas-doces diretamente na cobertura de manteiga e açúcar mascavo, deixando-as absorvê-la lentamente enquanto caramelizam. O resultado é rico, pegajoso e profundamente doce, com um leve toque de especiarias da canela e da noz-moscada. São muito simples de fazer e assumidamente indulgentes.",
+   "ing": [
+    "1kg de batatas-doces, descascadas e cortadas em rodelas de 1.5cm",
+    "150g de açúcar mascavo escuro",
+    "80g de manteiga sem sal",
+    "1 tsp de canela em pó",
+    "1/4 tsp de noz-moscada em pó",
+    "1/4 tsp de extrato de baunilha",
+    "Uma pitada de sal",
+    "60ml de água"
+   ],
+   "steps": [
+    "Derreta a manteiga numa frigideira grande e larga em fogo médio. Adicione o açúcar mascavo, a canela, a noz-moscada, o sal, a baunilha e a água. Mexa até o açúcar dissolver e a mistura começar a ferver em fogo brando.",
+    "Adicione as rodelas de batata-doce numa única camada. Coloque um pouco da cobertura sobre cada pedaço com uma colher.",
+    "Reduza o fogo para médio-baixo, tape a frigideira e cozinhe por 20 minutos, virando as batatas-doces uma vez a meio.",
+    "Retire a tampa, aumente o fogo para médio e continue a cozinhar por 15 a 20 minutos, regando com a cobertura regularmente, até as batatas ficarem muito macias e a cobertura espessa e pegajosa.",
+    "Transfira para um prato de servir e deite toda a cobertura da frigideira por cima."
+   ],
+   "faq": [
+    [
+     "Qual é a diferença entre batatas-doces caramelizadas e caçarola de batata-doce?",
+     "As batatas-doces caramelizadas são cozinhadas no fogão numa cobertura de manteiga e açúcar mascavo. A caçarola de batata-doce é assada e muitas vezes coberta com marshmallows ou crumble de nozes-pecã."
+    ],
+    [
+     "Posso usar o forno em vez do fogão?",
+     "Sim. Disponha as batatas-doces numa assadeira, deite a cobertura, tape com papel de alumínio e asse a 190C por 30 minutos. Retire o papel e asse por mais 20 minutos, regando a meio."
+    ],
+    [
+     "Qual é a melhor variedade de batata-doce?",
+     "As variedades Garnet e Beauregard têm o sabor mais doce e mantêm bem a forma durante a cozedura. Evite variedades demasiado secas e farinhentas."
+    ],
+    [
+     "Posso prepará-las com antecedência?",
+     "Cozinhe-as totalmente e refrigere até 2 dias. Reaqueça no fogão em fogo baixo com um salpico de água, ou no forno tapadas com papel de alumínio."
+    ],
+    [
+     "Posso adicionar sumo de laranja à cobertura?",
+     "Sim. Substitua a água por sumo de laranja fresco para uma nota cítrica que equilibra muito bem a doçura."
+    ],
+    [
+     "As batatas-doces caramelizadas são veganas?",
+     "Contêm manteiga, por isso não são veganas. Use manteiga vegana ou óleo de coco como substituto e funcionará bem."
+    ]
+   ],
+   "notes": [
+    "Use batatas-doces Beauregard ou Garnet de pele acobreada; a sua polpa laranja escura fica aveludada e doce sem se desfazer.",
+    "O açúcar muscovado mascavo escuro dá profundidade de caramelo de melaço que equilibra a canela e a noz-moscada."
+   ],
+   "mistakes": [
+    "Cortar as rodelas demasiado finas. Fatias com menos de 1.5cm desintegram-se durante o regar e a redução.",
+    "Apressar com fogo alto. A calda de açúcar e manteiga deve guisar suavemente as batatas antes de engrossar numa camada pegajosa."
+   ],
+   "variations": [
+    "Bourbon e pecã: misture 2 tbsp de bourbon do Kentucky e 50g de nozes-pecã torradas picadas na cobertura durante os últimos 5 minutos.",
+    "Laranja e gengibre: troque metade da água por sumo de laranja fresco e 1 tsp de gengibre fresco ralado."
+   ],
+   "storage": "Conserva-se no frigorífico por 4 dias num recipiente hermético. Reaqueça numa frigideira em fogo baixo com um salpico de água, regando até a calda soltar e borbulhar.",
+   "tip": "Não apresse o último passo sem tampa. É aí que a cobertura reduz e reveste bem as batatas. Continue a regar com a cobertura a cada poucos minutos para ela aderir."
+  },
+  "rus": {
+   "intro": "Карамелизированный батат — традиционное блюдо юга США на Рождество и День благодарения. В отличие от запеканки с маршмеллоу, этот способ на плите готовит батат прямо в глазури из масла и коричневого сахара, позволяя ему медленно впитывать её по мере карамелизации. Результат богатый, липкий и глубоко сладкий, с лёгкой пряной нотой корицы и мускатного ореха. Готовится очень просто и беззастенчиво калорийно.",
+   "ing": [
+    "1kg батата, очищенного и нарезанного кружочками 1.5cm",
+    "150g тёмного коричневого сахара",
+    "80g несолёного сливочного масла",
+    "1 tsp молотой корицы",
+    "1/4 tsp молотого мускатного ореха",
+    "1/4 tsp экстракта ванили",
+    "Щепотка соли",
+    "60ml воды"
+   ],
+   "steps": [
+    "Растопите масло в большой широкой сковороде на среднем огне. Добавьте коричневый сахар, корицу, мускатный орех, соль, ваниль и воду. Помешивайте, пока сахар не растворится и смесь не начнёт кипеть на медленном огне.",
+    "Добавьте кружочки батата в один слой. Полейте каждый кусочек небольшим количеством глазури ложкой.",
+    "Уменьшите огонь до средне-слабого, накройте сковороду крышкой и готовьте 20 минут, перевернув батат один раз в середине.",
+    "Снимите крышку, увеличьте огонь до среднего и продолжайте готовить 15–20 минут, регулярно поливая глазурью, пока батат не станет очень мягким, а глазурь густой и липкой.",
+    "Переложите в сервировочное блюдо и полейте всей глазурью из сковороды."
+   ],
+   "faq": [
+    [
+     "В чём разница между карамелизированным бататом и запеканкой из батата?",
+     "Карамелизированный батат готовится на плите в глазури из масла и коричневого сахара. Запеканка из батата запекается и часто покрывается маршмеллоу или крошкой из пекана."
+    ],
+    [
+     "Можно ли использовать духовку вместо плиты?",
+     "Да. Разложите батат в форме для запекания, полейте глазурью, накройте фольгой и запекайте при 190C 30 минут. Снимите фольгу и запекайте ещё 20 минут, поливая в середине."
+    ],
+    [
+     "Какой сорт батата лучший?",
+     "Сорта Garnet и Beauregard имеют самый сладкий вкус и хорошо держат форму при готовке. Избегайте слишком сухих и крахмалистых сортов."
+    ],
+    [
+     "Можно ли приготовить заранее?",
+     "Полностью приготовьте и храните в холодильнике до 2 дней. Разогрейте на плите на слабом огне с небольшим количеством воды или в духовке под фольгой."
+    ],
+    [
+     "Можно ли добавить апельсиновый сок в глазурь?",
+     "Да. Замените воду свежим апельсиновым соком — цитрусовая нота очень хорошо уравновешивает сладость."
+    ],
+    [
+     "Веганский ли карамелизированный батат?",
+     "Он содержит масло, поэтому не веганский. Используйте веганское масло или кокосовое масло в качестве замены — получится хорошо."
+    ]
+   ],
+   "notes": [
+    "Используйте батат Beauregard или Garnet с медной кожицей; его тёмно-оранжевая мякоть становится бархатистой и сладкой, не превращаясь в пюре.",
+    "Тёмный коричневый сахар мусковадо даёт глубину карамели из патоки, которая уравновешивает корицу и мускатный орех."
+   ],
+   "mistakes": [
+    "Нарезать кружочки слишком тонко. Ломтики тоньше 1.5cm разваливаются при поливании и уваривании.",
+    "Спешить на сильном огне. Сироп из сахара и масла должен мягко тушить батат, прежде чем загустеть в липкое покрытие."
+   ],
+   "variations": [
+    "Бурбон и пекан: вмешайте 2 tbsp кентуккского бурбона и 50g поджаренного рубленого пекана в глазурь в последние 5 минут.",
+    "Апельсин и имбирь: замените половину воды свежим апельсиновым соком и 1 tsp тёртого свежего имбиря."
+   ],
+   "storage": "Хранится в холодильнике 4 дня в герметичном контейнере. Разогрейте на сковороде на слабом огне с небольшим количеством воды, поливая, пока сироп не разойдётся и не закипит.",
+   "tip": "Не спешите на последнем этапе без крышки. Именно здесь глазурь уваривается и правильно покрывает батат. Продолжайте поливать глазурью каждые несколько минут, чтобы она прилипла."
+  },
+  "zh": {
+   "intro": "糖渍红薯是美国南方圣诞节和感恩节的经典菜肴。与上面放棉花糖的砂锅版本不同，这种炉灶做法直接在黄油和红糖釉汁中烹煮红薯，让红薯在焦糖化的同时慢慢吸收釉汁。成品浓郁、黏稠、甜味深厚，带有肉桂和肉豆蔻的淡淡香料味。做法非常简单，而且毫不掩饰地放纵美味。",
+   "ing": [
+    "1kg 红薯，去皮切成 1.5cm 厚的圆片",
+    "150g 深红糖",
+    "80g 无盐黄油",
+    "1 tsp 肉桂粉",
+    "1/4 tsp 肉豆蔻粉",
+    "1/4 tsp 香草精",
+    "一撮盐",
+    "60ml 水"
+   ],
+   "steps": [
+    "在宽大的平底锅中用中火融化黄油。加入红糖、肉桂、肉豆蔻、盐、香草精和水。搅拌至糖溶解，混合物开始微沸。",
+    "将红薯圆片单层放入锅中。用勺子在每片上浇一些釉汁。",
+    "转中小火，盖上锅盖，煮 20 分钟，中途将红薯翻面一次。",
+    "取下锅盖，转中火，继续煮 15 至 20 分钟，经常浇釉汁，直到红薯非常软烂，釉汁浓稠黏稠。",
+    "盛入盘中，将锅中所有釉汁浇在上面。"
+   ],
+   "faq": [
+    [
+     "糖渍红薯和红薯砂锅有什么区别？",
+     "糖渍红薯是在炉灶上用黄油和红糖釉汁烹煮的。红薯砂锅是烤制的，上面通常放棉花糖或山核桃碎。"
+    ],
+    [
+     "我可以用烤箱代替炉灶吗？",
+     "可以。将红薯放入烤盘，浇上釉汁，盖上铝箔，以 190C 烤 30 分钟。取下铝箔再烤 20 分钟，中途浇汁。"
+    ],
+    [
+     "哪种红薯品种最好？",
+     "Garnet 和 Beauregard 品种味道最甜，烹煮时能很好地保持形状。避免太干、淀粉太多的品种。"
+    ],
+    [
+     "我可以提前准备吗？",
+     "完全煮好后冷藏最多 2 天。在炉灶上用小火加少许水重新加热，或在烤箱中盖铝箔加热。"
+    ],
+    [
+     "我可以在釉汁中加橙汁吗？",
+     "可以。用新鲜橙汁代替水，柑橘味能很好地平衡甜味。"
+    ],
+    [
+     "糖渍红薯是纯素的吗？",
+     "它含有黄油，所以不是纯素的。用纯素黄油或椰子油代替，效果也很好。"
+    ]
+   ],
+   "notes": [
+    "使用铜皮的 Beauregard 或 Garnet 红薯；其深橙色果肉会变得天鹅绒般柔软甜美，不会煮成糊。",
+    "深色 muscovado 红糖提供糖蜜焦糖的深度，平衡肉桂和肉豆蔻。"
+   ],
+   "mistakes": [
+    "圆片切得太薄。小于 1.5cm 的片在浇汁和收汁时会散开。",
+    "用大火赶时间。糖黄油糖浆必须先温和地炖煮红薯，然后才变稠成黏稠的外层。"
+   ],
+   "variations": [
+    "波本山核桃：在最后 5 分钟将 2 tbsp 肯塔基波本威士忌和 50g 烤过的山核桃碎拌入釉汁。",
+    "橙姜：将一半水换成新鲜橙汁和 1 tsp 磨碎的新鲜姜。"
+   ],
+   "storage": "在密封容器中冷藏可保存 4 天。在平底锅中用小火加少许水重新加热，浇汁直到糖浆松动并冒泡。",
+   "tip": "不要在无盖的最后一步赶时间。釉汁正是在这一步收浓并好好包裹红薯。每隔几分钟继续浇釉汁，让它粘住。"
+  },
+  "ja": {
+   "intro": "キャンディード・スイートポテトは、クリスマスと感謝祭の米国南部定番料理です。マシュマロをのせたキャセロール版とは異なり、このコンロ調理法ではさつまいもをバターとブラウンシュガーのグレーズの中で直接煮て、キャラメリゼしながらゆっくり吸収させます。結果は濃厚でねっとりと深い甘さになり、シナモンとナツメグのほのかなスパイスが効いています。作り方はとても簡単で、遠慮なく濃厚です。",
+   "ing": [
+    "1kg さつまいも、皮をむいて1.5cmの輪切りにしたもの",
+    "150g ダークブラウンシュガー",
+    "80g 無塩バター",
+    "1 tsp シナモンパウダー",
+    "1/4 tsp ナツメグパウダー",
+    "1/4 tsp バニラエクストラクト",
+    "塩ひとつまみ",
+    "60ml 水"
+   ],
+   "steps": [
+    "大きな広いフライパンで中火でバターを溶かします。ブラウンシュガー、シナモン、ナツメグ、塩、バニラ、水を加えます。砂糖が溶けて混合物が煮立ち始めるまで混ぜます。",
+    "さつまいもの輪切りを一層に並べます。各ピースにグレーズをスプーンでかけます。",
+    "火を中弱火にし、蓋をして20分煮ます。途中で一度さつまいもを裏返します。",
+    "蓋を取り、中火にして15〜20分煮続け、定期的にグレーズをかけながら、さつまいもがとても柔らかくなりグレーズが濃くねっとりするまで煮ます。",
+    "盛り付け皿に移し、フライパンのグレーズをすべてかけます。"
+   ],
+   "faq": [
+    [
+     "キャンディード・スイートポテトとスイートポテトキャセロールの違いは何ですか？",
+     "キャンディード・スイートポテトはコンロでバターとブラウンシュガーのグレーズで煮ます。スイートポテトキャセロールは焼いて作り、よくマシュマロやピーカンクランブルをのせます。"
+    ],
+    [
+     "コンロの代わりにオーブンを使えますか？",
+     "はい。さつまいもをベーキングディッシュに並べ、グレーズをかけ、ホイルで覆って190Cで30分焼きます。ホイルを取り、さらに20分焼き、途中でグレーズをかけます。"
+    ],
+    [
+     "どのさつまいもの品種が最適ですか？",
+     "GarnetとBeauregard品種は最も甘い風味で、調理中も形をよく保ちます。乾きすぎてでんぷん質の品種は避けてください。"
+    ],
+    [
+     "事前に準備できますか？",
+     "完全に調理して最大2日冷蔵できます。弱火で水を少し加えてコンロで温め直すか、ホイルで覆ってオーブンで温めます。"
+    ],
+    [
+     "グレーズにオレンジジュースを加えられますか？",
+     "はい。水の代わりに新鮮なオレンジジュースを使うと、柑橘の風味が甘さをとてもよく引き締めます。"
+    ],
+    [
+     "キャンディード・スイートポテトはヴィーガンですか？",
+     "バターを含むのでヴィーガンではありません。ヴィーガンバターやココナッツオイルで代用すればうまくいきます。"
+    ]
+   ],
+   "notes": [
+    "銅色の皮のBeauregardまたはGarnetさつまいもを使います。濃いオレンジ色の果肉は崩れずにベルベットのように甘くなります。",
+    "ダークブラウンのマスコバド糖は、シナモンとナツメグを引き締める糖蜜キャラメルの深みを与えます。"
+   ],
+   "mistakes": [
+    "輪切りを薄く切りすぎること。1.5cm未満のスライスは、グレーズをかけたり煮詰めたりする間に崩れます。",
+    "強火で急ぐこと。砂糖バターシロップは、ねっとりしたコーティングに濃くなる前に、さつまいもを優しく煮込む必要があります。"
+   ],
+   "variations": [
+    "バーボンピーカン：最後の5分で、2 tbspのケンタッキーバーボンと50gのローストした刻みピーカンをグレーズに混ぜます。",
+    "オレンジジンジャー：水の半分を新鮮なオレンジジュースと1 tspのすりおろし生姜に替えます。"
+   ],
+   "storage": "密閉容器で冷蔵庫で4日保存できます。弱火のフライパンで水を少し加えて温め直し、シロップが緩んで泡立つまでグレーズをかけます。",
+   "tip": "蓋なしの最後の工程を急がないでください。ここでグレーズが煮詰まり、さつまいもをしっかりコーティングします。数分ごとにグレーズをかけ続け、くっつくようにします。"
+  },
+  "de": {
+   "intro": "Glasierte Süßkartoffeln sind zu Weihnachten und Thanksgiving ein Klassiker im Süden der USA. Anders als die Auflaufversion mit Marshmallows gart diese Herdmethode die Süßkartoffeln direkt in der Glasur aus Butter und braunem Zucker und lässt sie diese langsam aufnehmen, während sie karamellisieren. Das Ergebnis ist reichhaltig, klebrig und tief süß, mit einer leichten Würze von Zimt und Muskat. Sie sind sehr einfach zu machen und herrlich üppig.",
+   "ing": [
+    "1kg Süßkartoffeln, geschält und in 1.5cm dicke Scheiben geschnitten",
+    "150g dunkler brauner Zucker",
+    "80g ungesalzene Butter",
+    "1 tsp gemahlener Zimt",
+    "1/4 tsp gemahlene Muskatnuss",
+    "1/4 tsp Vanilleextrakt",
+    "Eine Prise Salz",
+    "60ml Wasser"
+   ],
+   "steps": [
+    "Die Butter in einer großen weiten Pfanne bei mittlerer Hitze schmelzen. Braunen Zucker, Zimt, Muskat, Salz, Vanille und Wasser dazugeben. Rühren, bis sich der Zucker auflöst und die Mischung zu köcheln beginnt.",
+    "Die Süßkartoffelscheiben in einer Schicht dazugeben. Etwas Glasur über jedes Stück löffeln.",
+    "Hitze auf mittel-niedrig reduzieren, Pfanne abdecken und 20 Minuten garen, die Süßkartoffeln einmal zwischendurch wenden.",
+    "Deckel abnehmen, Hitze auf mittel erhöhen und weitere 15 bis 20 Minuten garen, dabei regelmäßig Glasur darüber löffeln, bis die Kartoffeln sehr zart und die Glasur dick und klebrig ist.",
+    "In eine Servierschüssel geben und die gesamte Glasur aus der Pfanne darüber löffeln."
+   ],
+   "faq": [
+    [
+     "Was ist der Unterschied zwischen glasierten Süßkartoffeln und Süßkartoffelauflauf?",
+     "Glasierte Süßkartoffeln werden auf dem Herd in einer Glasur aus Butter und braunem Zucker gegart. Süßkartoffelauflauf wird gebacken und oft mit Marshmallows oder einer Pekannussstreusel bedeckt."
+    ],
+    [
+     "Kann ich statt des Herds den Ofen verwenden?",
+     "Ja. Die Süßkartoffeln in eine Backform legen, Glasur darüber gießen, mit Folie abdecken und bei 190C 30 Minuten backen. Folie abnehmen und weitere 20 Minuten backen, zwischendurch begießen."
+    ],
+    [
+     "Welche Süßkartoffelsorte ist am besten?",
+     "Die Sorten Garnet und Beauregard haben den süßesten Geschmack und behalten beim Garen gut ihre Form. Vermeiden Sie Sorten, die zu trocken und stärkehaltig sind."
+    ],
+    [
+     "Kann ich sie im Voraus zubereiten?",
+     "Vollständig garen und bis zu 2 Tage kühlen. Auf dem Herd bei schwacher Hitze mit einem Spritzer Wasser oder im Ofen mit Folie abgedeckt aufwärmen."
+    ],
+    [
+     "Kann ich Orangensaft zur Glasur geben?",
+     "Ja. Ersetzen Sie das Wasser durch frischen Orangensaft für eine Zitrusnote, die die Süße sehr gut ausgleicht."
+    ],
+    [
+     "Sind glasierte Süßkartoffeln vegan?",
+     "Sie enthalten Butter, sind also nicht vegan. Verwenden Sie vegane Butter oder Kokosöl als Ersatz, das funktioniert gut."
+    ]
+   ],
+   "notes": [
+    "Verwenden Sie kupferschalige Beauregard- oder Garnet-Süßkartoffeln; ihr tief oranges Fruchtfleisch wird samtig und süß, ohne zu zerfallen.",
+    "Dunkler brauner Muscovadozucker liefert Melasse-Karamelltiefe, die Zimt und Muskat ausgleicht."
+   ],
+   "mistakes": [
+    "Scheiben zu dünn schneiden. Scheiben unter 1.5cm zerfallen beim Begießen und Reduzieren.",
+    "Mit starker Hitze hetzen. Der Zucker-Butter-Sirup muss die Kartoffeln sanft schmoren, bevor er zu einer klebrigen Schicht eindickt."
+   ],
+   "variations": [
+    "Bourbon-Pekannuss: 2 tbsp Kentucky-Bourbon und 50g geröstete gehackte Pekannüsse in den letzten 5 Minuten in die Glasur rühren.",
+    "Orange-Ingwer: Die Hälfte des Wassers durch frischen Orangensaft und 1 tsp geriebenen frischen Ingwer ersetzen."
+   ],
+   "storage": "Hält sich im Kühlschrank 4 Tage in einem luftdichten Behälter. In einer Pfanne bei schwacher Hitze mit einem Spritzer Wasser aufwärmen und begießen, bis sich der Sirup löst und blubbert.",
+   "tip": "Hetzen Sie den letzten Schritt ohne Deckel nicht. Hier reduziert die Glasur und überzieht die Kartoffeln richtig. Löffeln Sie alle paar Minuten weiter Glasur darüber, damit sie haftet."
+  },
+  "tr": {
+   "intro": "Şekerlenmiş tatlı patates, Noel ve Şükran Günü'nde Güney ABD'nin temel yemeklerindendir. Marshmallow ile kaplı güveç versiyonunun aksine, bu ocak yöntemi tatlı patatesleri doğrudan tereyağı ve esmer şeker sosunda pişirir ve karamelize olurken sosu yavaşça emmesini sağlar. Sonuç zengin, yapışkan ve derin tatlıdır; tarçın ve muskatın hafif baharatı vardır. Yapımı çok kolaydır ve çekinmeden şımartıcıdır.",
+   "ing": [
+    "1kg tatlı patates, soyulmuş ve 1.5cm yuvarlak dilimlenmiş",
+    "150g koyu esmer şeker",
+    "80g tuzsuz tereyağı",
+    "1 tsp öğütülmüş tarçın",
+    "1/4 tsp öğütülmüş muskat",
+    "1/4 tsp vanilya özütü",
+    "Bir tutam tuz",
+    "60ml su"
+   ],
+   "steps": [
+    "Tereyağını büyük geniş bir tavada orta ateşte eritin. Esmer şekeri, tarçını, muskatı, tuzu, vanilyayı ve suyu ekleyin. Şeker eriyene ve karışım kaynamaya başlayana kadar karıştırın.",
+    "Tatlı patates dilimlerini tek katman halinde ekleyin. Her parçanın üzerine kaşıkla biraz sos dökün.",
+    "Ateşi orta-düşüğe indirin, tavayı kapatın ve 20 dakika pişirin, tatlı patatesleri yarıda bir kez çevirin.",
+    "Kapağı çıkarın, ateşi orta seviyeye yükseltin ve 15 ila 20 dakika daha pişirin, düzenli olarak sos dökerek, patatesler çok yumuşayana ve sos koyu ve yapışkan olana kadar.",
+    "Servis tabağına aktarın ve tavada ki tüm sosu üzerine dökün."
+   ],
+   "faq": [
+    [
+     "Şekerlenmiş tatlı patates ile tatlı patates güveci arasındaki fark nedir?",
+     "Şekerlenmiş tatlı patates ocakta tereyağı ve esmer şeker sosunda pişirilir. Tatlı patates güveci fırında pişirilir ve genellikle marshmallow veya pekan kırıntısı ile kaplanır."
+    ],
+    [
+     "Ocak yerine fırın kullanabilir miyim?",
+     "Evet. Tatlı patatesleri bir fırın kabına dizin, sosu dökün, folyoyla kapatın ve 190C'de 30 dakika pişirin. Folyoyu çıkarıp 20 dakika daha pişirin, yarıda sos dökün."
+    ],
+    [
+     "En iyi tatlı patates çeşidi hangisidir?",
+     "Garnet ve Beauregard çeşitleri en tatlı tada sahiptir ve pişerken şekillerini iyi korur. Çok kuru ve nişastalı çeşitlerden kaçının."
+    ],
+    [
+     "Önceden hazırlayabilir miyim?",
+     "Tamamen pişirip 2 güne kadar buzdolabında saklayın. Ocakta kısık ateşte bir miktar suyla veya fırında folyoyla kaplı olarak yeniden ısıtın."
+    ],
+    [
+     "Sosa portakal suyu ekleyebilir miyim?",
+     "Evet. Suyu taze portakal suyuyla değiştirin; narenciye notası tatlılığı çok iyi dengeler."
+    ],
+    [
+     "Şekerlenmiş tatlı patates vegan mı?",
+     "Tereyağı içerdiği için vegan değildir. Vegan tereyağı veya hindistancevizi yağı kullanın, iyi sonuç verir."
+    ]
+   ],
+   "notes": [
+    "Bakır kabuklu Beauregard veya Garnet tatlı patates kullanın; koyu turuncu etleri püreye dönüşmeden kadifemsi ve tatlı olur.",
+    "Koyu esmer muscovado şekeri, tarçın ve muskatı dengeleyen pekmez karamel derinliği sağlar."
+   ],
+   "mistakes": [
+    "Dilimleri çok ince kesmek. 1.5cm'den ince dilimler sos dökme ve azaltma sırasında dağılır.",
+    "Yüksek ateşle acele etmek. Şeker-tereyağı şurubu, yapışkan bir kaplamaya koyulaşmadan önce patatesleri nazikçe pişirmelidir."
+   ],
+   "variations": [
+    "Bourbon pekan: son 5 dakikada sosa 2 tbsp Kentucky bourbon ve 50g kavrulmuş doğranmış pekan karıştırın.",
+    "Portakal zencefil: suyun yarısını taze portakal suyu ve 1 tsp rendelenmiş taze zencefille değiştirin."
+   ],
+   "storage": "Hava geçirmez kapta buzdolabında 4 gün saklanır. Kısık ateşte tavada bir miktar suyla yeniden ısıtın, şurup gevşeyip kabarana kadar sos dökün.",
+   "tip": "Kapaksız son adımı acele etmeyin. Sos burada azalır ve patatesleri düzgün kaplar. Yapışması için her birkaç dakikada bir sos dökmeye devam edin."
+  },
+  "bn": {
+   "intro": "ক্যান্ডিড মিষ্টি আলু বড়দিন ও থ্যাঙ্কসগিভিংয়ে দক্ষিণ মার্কিন যুক্তরাষ্ট্রের প্রধান খাবার। মার্শম্যালো-ঢাকা ক্যাসারোল সংস্করণের বিপরীতে, এই স্টোভটপ পদ্ধতিতে মিষ্টি আলু সরাসরি মাখন ও ব্রাউন সুগারের গ্লেজে রান্না হয়, ক্যারামেলাইজ হতে হতে ধীরে ধীরে গ্লেজ শোষণ করে। ফলাফল সমৃদ্ধ, আঠালো এবং গভীর মিষ্টি, দারুচিনি ও জায়ফলের হালকা মসলা সহ। এগুলো তৈরি করা খুব সহজ এবং নির্ভয়ে উপভোগ্য।",
+   "ing": [
+    "1kg মিষ্টি আলু, খোসা ছাড়িয়ে 1.5cm গোল টুকরো করা",
+    "150g গাঢ় ব্রাউন সুগার",
+    "80g লবণহীন মাখন",
+    "1 tsp গুঁড়ো দারুচিনি",
+    "1/4 tsp গুঁড়ো জায়ফল",
+    "1/4 tsp ভ্যানিলা এক্সট্র্যাক্ট",
+    "এক চিমটি লবণ",
+    "60ml পানি"
+   ],
+   "steps": [
+    "একটি বড় চওড়া প্যানে মাঝারি আঁচে মাখন গলান। ব্রাউন সুগার, দারুচিনি, জায়ফল, লবণ, ভ্যানিলা ও পানি যোগ করুন। চিনি গলে মিশ্রণ ফুটতে শুরু না করা পর্যন্ত নাড়ুন।",
+    "মিষ্টি আলুর গোল টুকরো এক স্তরে যোগ করুন। প্রতিটি টুকরোর উপর চামচে কিছু গ্লেজ দিন।",
+    "আঁচ মাঝারি-কম করুন, প্যান ঢেকে 20 মিনিট রান্না করুন, মাঝপথে একবার মিষ্টি আলু উল্টে দিন।",
+    "ঢাকনা সরান, আঁচ মাঝারি করুন এবং 15 থেকে 20 মিনিট আরও রান্না করুন, নিয়মিত গ্লেজ দিতে দিতে, যতক্ষণ না আলু খুব নরম হয় এবং গ্লেজ ঘন ও আঠালো হয়।",
+    "পরিবেশনের পাত্রে তুলুন এবং প্যানের সব গ্লেজ উপরে দিন।"
+   ],
+   "faq": [
+    [
+     "ক্যান্ডিড মিষ্টি আলু ও মিষ্টি আলুর ক্যাসারোলের মধ্যে পার্থক্য কী?",
+     "ক্যান্ডিড মিষ্টি আলু স্টোভটপে মাখন ও ব্রাউন সুগারের গ্লেজে রান্না হয়। মিষ্টি আলুর ক্যাসারোল বেক করা হয় এবং প্রায়ই উপরে মার্শম্যালো বা পেকান ক্রাম্বল থাকে।"
+    ],
+    [
+     "আমি কি স্টোভটপের বদলে ওভেন ব্যবহার করতে পারি?",
+     "হ্যাঁ। মিষ্টি আলু বেকিং ডিশে সাজান, গ্লেজ ঢালুন, ফয়েল দিয়ে ঢেকে 190C-এ 30 মিনিট বেক করুন। ফয়েল সরিয়ে আরও 20 মিনিট বেক করুন, মাঝপথে গ্লেজ দিন।"
+    ],
+    [
+     "কোন মিষ্টি আলুর জাত সবচেয়ে ভালো?",
+     "গারনেট ও বিউরগার্ড জাতের স্বাদ সবচেয়ে মিষ্টি এবং রান্নার সময় আকার ভালো ধরে রাখে। খুব শুকনো ও স্টার্চি জাত এড়িয়ে চলুন।"
+    ],
+    [
+     "আমি কি আগে থেকে তৈরি করতে পারি?",
+     "সম্পূর্ণ রান্না করে 2 দিন পর্যন্ত ফ্রিজে রাখুন। কম আঁচে সামান্য পানির ছিটা দিয়ে স্টোভটপে, বা ফয়েল দিয়ে ঢেকে ওভেনে পুনরায় গরম করুন।"
+    ],
+    [
+     "আমি কি গ্লেজে কমলার রস যোগ করতে পারি?",
+     "হ্যাঁ। পানির বদলে তাজা কমলার রস ব্যবহার করুন, সাইট্রাস স্বাদ মিষ্টিকে খুব ভালোভাবে ভারসাম্য করে।"
+    ],
+    [
+     "ক্যান্ডিড মিষ্টি আলু কি ভেগান?",
+     "এতে মাখন আছে তাই ভেগান নয়। ভেগান মাখন বা নারকেল তেল বিকল্প হিসেবে ব্যবহার করুন, ভালো কাজ করবে।"
+    ]
+   ],
+   "notes": [
+    "তামা-খোসার বিউরগার্ড বা গারনেট মিষ্টি আলু ব্যবহার করুন; তাদের গাঢ় কমলা শাঁস মাখনের মতো না ভেঙে মখমলি ও মিষ্টি হয়।",
+    "গাঢ় ব্রাউন মাসকোভাডো চিনি গুড়ের ক্যারামেল গভীরতা দেয় যা দারুচিনি ও জায়ফলকে ভারসাম্য করে।"
+   ],
+   "mistakes": [
+    "টুকরো খুব পাতলা কাটা। 1.5cm-এর কম টুকরো গ্লেজ দেওয়া ও কমানোর সময় ভেঙে যায়।",
+    "উচ্চ আঁচে তাড়াহুড়ো করা। চিনি-মাখনের সিরাপকে আঠালো আবরণে ঘন হওয়ার আগে আলুগুলোকে আলতোভাবে সেদ্ধ করতে হবে।"
+   ],
+   "variations": [
+    "বার্বন পেকান: শেষ 5 মিনিটে গ্লেজে 2 tbsp কেন্টাকি বার্বন ও 50g ভাজা কাটা পেকান মেশান।",
+    "কমলা আদা: অর্ধেক পানির বদলে তাজা কমলার রস ও 1 tsp কোরানো তাজা আদা দিন।"
+   ],
+   "storage": "বায়ুরোধী পাত্রে ফ্রিজে 4 দিন থাকে। কম আঁচে কড়াইয়ে সামান্য পানির ছিটা দিয়ে পুনরায় গরম করুন, সিরাপ ঢিলা হয়ে ফুটতে শুরু না করা পর্যন্ত গ্লেজ দিন।",
+   "tip": "ঢাকনা ছাড়া শেষ ধাপে তাড়াহুড়ো করবেন না। এখানেই গ্লেজ কমে আলুগুলোকে ঠিকভাবে ঢাকে। প্রতি কয়েক মিনিটে গ্লেজ দিতে থাকুন যাতে এটি লেগে থাকে।"
+  }
+ },
+ "lang_new": {
+  "es": [
+   "Batatas Confitadas del Sur",
+   "Rodajas gruesas de batata cocinadas a fuego lento en la cocina en un rico glaseado de azúcar moreno y mantequilla hasta quedar tiernas y caramelizadas.",
+   "Batatas confitadas en una sartén de hierro fundido glaseadas con salsa de mantequilla y azúcar moreno"
+  ],
+  "fr": [
+   "Patates Douces Confites du Sud",
+   "Rondelles épaisses de patate douce mijotées à la casserole dans un riche glaçage au beurre et à la cassonade jusqu'à tendreté et caramélisation.",
+   "Patates douces confites dans une poêle en fonte glacées à la sauce beurre-cassonade"
+  ],
+  "ar": [
+   "بطاطا حلوة مسكرة جنوبية",
+   "دوائر بطاطا حلوة سميكة تطهى ببطء على الموقد في صلصة غنية من السكر البني والزبدة حتى تصبح طرية ومكرملة.",
+   "بطاطا حلوة مسكرة في مقلاة حديدية مغطاة بصلصة زبدة السكر البني"
+  ],
+  "pt": [
+   "Batatas-Doces Caramelizadas do Sul",
+   "Rodelas grossas de batata-doce cozinhadas lentamente no fogão numa rica cobertura de açúcar mascavo e manteiga até ficarem macias e caramelizadas.",
+   "Batatas-doces caramelizadas numa frigideira de ferro fundido com molho de manteiga e açúcar mascavo"
+  ],
+  "rus": [
+   "Карамелизированный батат по-южному",
+   "Толстые кружочки батата, медленно приготовленные на плите в богатой глазури из коричневого сахара и масла до мягкости и карамелизации.",
+   "Карамелизированный батат в чугунной сковороде в глазури из коричневого сахара и масла"
+  ],
+  "zh": [
+   "南方糖渍红薯",
+   "厚红薯圆片在炉灶上用浓郁的红糖黄油釉汁慢煮至软烂焦糖化。",
+   "铸铁煎锅中的糖渍红薯，裹着红糖黄油酱"
+  ],
+  "ja": [
+   "南部のキャンディード・スイートポテト",
+   "厚切りのさつまいも輪切りを、濃厚なブラウンシュガーとバターのグレーズでコンロでゆっくり煮て、柔らかくキャラメリゼしたもの。",
+   "鋳鉄のフライパンでブラウンシュガーバターソースをかけたキャンディード・スイートポテト"
+  ],
+  "de": [
+   "Glasierte Süßkartoffeln nach Südstaaten-Art",
+   "Dicke Süßkartoffelscheiben, langsam auf dem Herd in einer reichhaltigen Glasur aus braunem Zucker und Butter gegart, bis sie zart und karamellisiert sind.",
+   "Glasierte Süßkartoffeln in einer Gusseisenpfanne mit Butter-Braunzucker-Sauce"
+  ],
+  "tr": [
+   "Güney Usulü Şekerlenmiş Tatlı Patates",
+   "Kalın tatlı patates dilimleri, ocakta zengin esmer şeker ve tereyağı sosunda yumuşak ve karamelize olana kadar yavaş pişirilir.",
+   "Döküm tavada esmer şekerli tereyağı sosuyla şekerlenmiş tatlı patates"
+  ],
+  "bn": [
+   "দক্ষিণী ক্যান্ডিড মিষ্টি আলু",
+   "মোটা মিষ্টি আলুর গোল টুকরো স্টোভটপে সমৃদ্ধ ব্রাউন সুগার ও মাখনের গ্লেজে ধীরে রান্না করে নরম ও ক্যারামেলাইজ করা।",
+   "ঢালাই লোহার কড়াইয়ে ব্রাউন সুগার মাখনের সসে গ্লেজ করা ক্যান্ডিড মিষ্টি আলু"
+  ]
+ },
+ "lang_data": {
+  "hi": {
+   "name": "दक्षिणी कैंडिड शकरकंद",
+   "catLabel": "वर्ल्ड फूड",
+   "diff": "आसान",
+   "servings": "6 लोगों के लिए",
+   "desc": "मोटे शकरकंद के गोल टुकड़े स्टोवटॉप पर गाढ़ी ब्राउन शुगर और मक्खन की ग्लेज़ में धीरे-धीरे पकाकर नरम और कैरामेलाइज़ किए जाते हैं।",
+   "intro": "कैंडिड शकरकंद क्रिसमस और थैंक्सगिविंग पर दक्षिणी अमेरिका की एक खास डिश है। मार्शमैलो वाले कैसरोल संस्करण के विपरीत, इस स्टोवटॉप विधि में शकरकंद सीधे मक्खन और ब्राउन शुगर की ग्लेज़ में पकती है, जिससे वह धीरे-धीरे कैरामेलाइज़ होते हुए ग्लेज़ सोख लेती है। नतीजा गाढ़ा, चिपचिपा और गहरा मीठा होता है, जिसमें दालचीनी और जायफल की हल्की मसालेदार खुशबू होती है। यह बनाना बहुत आसान है और पूरी तरह मज़ेदार है।",
+   "ing": [
+    "1kg शकरकंद, छीलकर 1.5cm के गोल टुकड़ों में कटी हुई",
+    "150g डार्क ब्राउन शुगर",
+    "80g नमक रहित मक्खन",
+    "1 tsp पिसी दालचीनी",
+    "1/4 tsp पिसा जायफल",
+    "1/4 tsp वनीला एक्सट्रैक्ट",
+    "एक चुटकी नमक",
+    "60ml पानी"
+   ],
+   "steps": [
+    "एक बड़े चौड़े पैन में मध्यम आँच पर मक्खन पिघलाएँ। ब्राउन शुगर, दालचीनी, जायफल, नमक, वनीला और पानी डालें। चीनी घुलने और मिश्रण में उबाल आने तक चलाते रहें।",
+    "शकरकंद के गोल टुकड़े एक ही परत में डालें। हर टुकड़े पर थोड़ी ग्लेज़ चम्मच से डालें।",
+    "आँच मध्यम-धीमी करें, पैन ढकें और 20 मिनट पकाएँ, बीच में एक बार शकरकंद पलट दें।",
+    "ढक्कन हटाएँ, आँच मध्यम करें और 15 से 20 मिनट और पकाएँ, नियमित रूप से ग्लेज़ ऊपर डालते हुए, जब तक आलू बहुत नरम हो जाएँ और ग्लेज़ गाढ़ी और चिपचिपी हो जाए।",
+    "सर्विंग डिश में निकालें और पैन की सारी ग्लेज़ ऊपर डाल दें।"
+   ],
+   "tip": "ढक्कन के बिना आखिरी चरण में जल्दी न करें। यहीं ग्लेज़ घटकर आलुओं को ठीक से ढकती है। हर कुछ मिनट में ग्लेज़ ऊपर डालते रहें ताकि वह चिपक जाए।",
+   "alt": "कास्ट आयरन कड़ाही में ब्राउन शुगर मक्खन सॉस से ग्लेज़ की हुई कैंडिड शकरकंद"
+  },
+  "ru": {
+   "name": "Southern Candied Sweet Potatoes",
+   "catLabel": "World Food",
+   "diff": "Aasan",
+   "servings": "6 log",
+   "desc": "Motay shakarkandi ke gol tukray stovetop par garhi brown sugar aur makhan ki glaze mein aahista aahista paka kar naram aur caramelise kiye jatay hain.",
+   "intro": "Candied sweet potatoes Christmas aur Thanksgiving par Southern US ki khaas dish hai. Marshmallow wale casserole version se alag, is stovetop tareeqay mein shakarkandi seedha makhan aur brown sugar ki glaze mein pakti hai, aur caramelise hotay hue aahista aahista glaze sokh leti hai. Nateeja rich, sticky aur gehra meetha hota hai, jismein dalchini aur jaifal ki halki masalaydar khushbu hoti hai. Yeh banana bohat asan hai aur bilkul mazaydar hai.",
+   "ing": [
+    "1kg shakarkandi, chheel kar 1.5cm ke gol tukron mein kati hui",
+    "150g dark brown sugar",
+    "80g namak ke baghair makhan",
+    "1 tsp pisi dalchini",
+    "1/4 tsp pisa jaifal",
+    "1/4 tsp vanilla extract",
+    "Ek chutki namak",
+    "60ml pani"
+   ],
+   "steps": [
+    "Ek baray choray pan mein darmiyani aanch par makhan pighlayen. Brown sugar, dalchini, jaifal, namak, vanilla aur pani dalen. Cheeni ghulne aur mixture mein ubal aane tak hilatay rahen.",
+    "Shakarkandi ke gol tukray ek hi teh mein dalen. Har tukray par thori glaze chamach se dalen.",
+    "Aanch darmiyani-halki karen, pan dhaken aur 20 minute pakayen, beech mein ek baar shakarkandi palat den.",
+    "Dhakkan hatayen, aanch darmiyani karen aur 15 se 20 minute aur pakayen, baqaida glaze upar daltay hue, jab tak aalu bohat naram ho jayen aur glaze garhi aur sticky ho jaye.",
+    "Serving dish mein nikal len aur pan ki saari glaze upar daal den."
+   ],
+   "tip": "Dhakkan ke baghair aakhri marhalay mein jaldi na karen. Yahi woh jagah hai jahan glaze kam ho kar aaluon ko theek se dhakti hai. Har kuch minute mein glaze upar daltay rahen takay woh chipak jaye.",
+   "alt": "Cast iron karahi mein brown sugar makhan sauce se glaze ki hui candied shakarkandi"
+  }
+ }
+}

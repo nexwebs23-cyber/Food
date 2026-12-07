@@ -1,0 +1,78 @@
+{
+ "id": "traditional-christmas-roast-turkey",
+ "name": "Traditional Christmas Roast Turkey",
+ "desc": "Whole roast turkey with garlic-herb butter under the skin, savory stuffing, and homemade pan dripping gravy.",
+ "alt": "Golden-brown herb-butter roasted Christmas turkey on silver platter with cranberries rosemary and gravy",
+ "cat": "world",
+ "catLabel_en": "World Food",
+ "servings": "10 people",
+ "diff_en": "Medium",
+ "time": 180,
+ "extra_en": {
+  "desc": "Whole roast turkey with garlic-herb butter under the skin, savory stuffing, and homemade pan dripping gravy.",
+  "intro": "Roast turkey is the one meal the whole holiday gets planned around. The trick is garlic and herb butter pushed right under the skin. It keeps the breast juicy while the outside goes deep golden and crisp. Fill the cavity with fresh herbs, onion and lemon for aroma, then roast it low and steady until it's done. And those pan drippings? They make the best gravy you'll ever taste. Just let it rest before carving, so every slice stays tender and moist.",
+  "ing": [
+   "Whole fresh turkey (cleaned and giblets removed) 5 to 6 kg (11 to 13 lbs)",
+   "Unsalted European butter softened 200g (7 oz)",
+   "Fresh herbs finely chopped: rosemary 2 tbsp, thyme 2 tbsp, sage 2 tbsp, parsley 2 tbsp",
+   "Garlic minced 6 cloves, fresh lemon zest 1 tbsp",
+   "Cavity aromatics: 1 onion quartered, 1 lemon halved, 1 head garlic halved, fresh herb sprigs",
+   "Coarse sea salt 2 tbsp, freshly cracked black pepper 1.5 tbsp",
+   "Olive oil 2 tbsp for rubbing the skin",
+   "Chicken or turkey stock 3 cups for the roasting pan",
+   "Giblet Pan Gravy: Pan drippings, flour 3 tbsp, turkey stock 2 cups, splash of dry white wine"
+  ],
+  "steps": [
+   "Heat the oven to 350°F (175°C). Pat the turkey dry inside and out with paper towels, then leave it at room temperature for 45 minutes.",
+   "In a bowl, mix the softened butter with the chopped rosemary, thyme, sage and parsley, plus the minced garlic, lemon zest, salt and pepper. That's your herb butter.",
+   "Slide your fingers under the skin over the breasts and thighs to loosen it, then spread half the herb butter right onto the meat underneath.",
+   "Rub the rest of the herb butter and the olive oil all over the outside skin, and season with a little extra salt and pepper.",
+   "Fill the cavity loosely with the onion wedges, lemon halves, garlic head and herb sprigs. Tie the legs together tightly with butcher's twine.",
+   "Set the turkey on a rack in a heavy roasting pan and pour 3 cups of stock into the bottom, so the drippings don't burn.",
+   "Roast at 350°F (175°C) for 2.5 to 3 hours, basting every 45 minutes. It's done when a thermometer in the thickest part of the thigh reads 165°F (74°C).",
+   "Tent it loosely with foil and rest for 30 minutes before carving. Don't skip this, it's what keeps it juicy. Whisk the pan drippings with flour and stock for a rich gravy."
+  ],
+  "tip": "Give it at least 30 minutes of rest before you carve. Slice into it straight from the oven and the juices run all over the board, and the meat dries out fast.",
+  "alt": "Golden-brown herb-butter roasted Christmas turkey on silver platter with cranberries rosemary and gravy",
+  "faq": [
+   [
+    "How do I keep the turkey breast from drying out while roasting?",
+    "Spread the herb butter right under the skin, against the breast meat, and roast at a steady 350°F (175°C). It shields the lean white meat and locks the moisture in."
+   ],
+   [
+    "How many pounds of turkey do I need per person?",
+    "Plan on about 1 to 1.25 pounds of whole turkey per guest. That covers the bones and leaves you plenty of holiday leftovers."
+   ],
+   [
+    "Should I wash the raw turkey before cooking?",
+    "No. Food safety experts advise against washing raw poultry, because the splashing water spreads bacteria around your sink and counters. Cooking it through properly kills the germs."
+   ],
+   [
+    "How long can leftover roast turkey be safely refrigerated?",
+    "Keep carved leftovers in airtight containers in the fridge for up to 4 days, or freeze them in gravy for up to 3 months."
+   ],
+   [
+    "What is the best way to reheat carved roast turkey without drying it out?",
+    "Lay the slices in a baking dish, spoon warm gravy or chicken stock over them, cover tightly with foil, and warm at 300°F (150°C) for 15 minutes."
+   ],
+   [
+    "What classic side dishes pair best with Christmas turkey?",
+    "The classics are sage stuffing, creamy mashed potatoes, honey-glazed carrots, Brussels sprouts with bacon, and tart cranberry sauce."
+   ]
+  ],
+  "notes": [
+   "Use the freshest produce and authentic regional seasonings for the truest expression of Traditional Christmas Roast Turkey.",
+   "Season in thoughtful layers during each cooking phase rather than dumping all salt and spices at the end.",
+   "Rest cooked proteins on a clean cutting board for 5-10 minutes before carving to allow juices to redistribute."
+  ],
+  "mistakes": [
+   "Overcrowding the skillet or baking tray, which leads to steaming rather than high-heat browning.",
+   "Using pre-ground dull spices instead of grinding or blooming fresh whole spices in hot oil."
+  ],
+  "variations": [
+   "Alternative protein or vegetarian option: adapt with paneer, tofu, or seasonal vegetables adjusted for shorter cooking time.",
+   "Lighter touch: reduce cooking oil or butter by one third without compromising core seasoning balance."
+  ],
+  "storage": "Keep leftovers in an airtight container in the refrigerator for up to 3 days. Reheat gently in a covered skillet or oven until heated through."
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "british-mince-pies",
+ "name": "Traditional British Mince Pies",
+ "desc": "Buttery shortcrust pastry tarts filled with spiced dried fruit mincemeat, topped with pastry stars and powdered sugar.",
+ "alt": "Golden flaky British Christmas mince pies with star cutouts and sweet spiced dried fruit mincemeat",
+ "cat": "meetha",
+ "catLabel_en": "Dessert",
+ "servings": "12 pies",
+ "diff_en": "Easy",
+ "time": 45,
+ "extra_en": {
+  "desc": "Buttery shortcrust pastry tarts filled with spiced dried fruit mincemeat, topped with pastry stars and powdered sugar.",
+  "intro": "Mince pies are the taste of a British holiday season. Crisp, all-butter pastry shells hold a spoonful of rich mincemeat made with raisins, currants, candied peel, apples, and spices soaked in citrus juice. Bake until the pastry turns pale golden, then dust lightly with powdered sugar.",
+  "ing": [
+   "All-purpose flour 2 cups (250g), pinch of fine salt",
+   "Cold unsalted European butter diced 125g (0.5 cup plus 1 tbsp)",
+   "Powdered sugar 2 tbsp (for sweet shortcrust pastry)",
+   "Ice-cold water 3 to 4 tbsp",
+   "Traditional fruit mincemeat 1.5 cups (400g): raisins, currants, sultanas, grated apple, candied peel, nutmeg, cinnamon, brandy",
+   "Large egg beaten with 1 tbsp milk (for egg wash)",
+   "Granulated sugar or powdered sugar for dusting"
+  ],
+  "steps": [
+   "In a food processor or large bowl, pulse cold diced butter into flour, salt, and powdered sugar until mixture resembles fine breadcrumbs.",
+   "Drizzle in ice-cold water one tablespoon at a time, pulsing just until dough comes together; shape into a disc, wrap in plastic, and chill for 30 minutes.",
+   "Preheat oven to 375°F (190°C) and lightly butter a 12-hole standard muffin or tart tin.",
+   "Roll chilled pastry on a lightly floured surface to 1/8-inch thickness; cut out 12 fluted circles (approx. 3 inches) to line the base of each hole.",
+   "Spoon 1 rounded tablespoon of spiced fruit mincemeat into each pastry cup (do not overfill).",
+   "Cut out 12 festive star shapes from the remaining dough scraps and place gently on top of the mincemeat.",
+   "Brush the stars lightly with egg wash and bake at 375°F (190°C) for 18 to 20 minutes until the pastry is crisp and pale golden brown.",
+   "Cool in the tin for 5 minutes, transfer to a wire cooling rack, and dust generously with powdered sugar snow before serving warm."
+  ],
+  "tip": "Keep the butter and water cold when making the pastry, and handle the dough as little as possible. Cold fat creates tiny pockets in the oven that make the crust flaky and crisp.",
+  "alt": "Golden flaky British Christmas mince pies with star cutouts and sweet spiced dried fruit mincemeat",
+  "faq": [
+   [
+    "Is there real meat in modern British mince pies?",
+    "No. While medieval mince pies originally contained minced mutton or beef with dried fruits and suet, modern British mince pies are purely sweet confections filled with spiced dried fruits, citrus peel, and brandy."
+   ],
+   [
+    "Can I make Christmas mince pies ahead of time?",
+    "Yes! Mince pies can be baked up to 4 days ahead and stored in an airtight container, or frozen unbaked or baked for up to 3 months."
+   ],
+   [
+    "How do I reheat mince pies before serving?",
+    "Warm baked mince pies in a preheated oven at 300°F (150°C) for 6 to 8 minutes to re-crisp the buttery shortcrust pastry."
+   ],
+   [
+    "Can I make gluten-free mince pies?",
+    "Yes. Simply substitute the all-purpose flour with a 1:1 gluten-free baking flour blend containing xanthan gum."
+   ],
+   [
+    "What is the folklore tradition behind eating mince pies at Christmas?",
+    "According to British folklore, eating a mince pie on each of the Twelve Days of Christmas brings twelve months of good luck and happiness in the new year."
+   ],
+   [
+    "What is traditionally served with warm mince pies?",
+    "Warm mince pies are customarily accompanied by hot mulled wine, a cup of English breakfast tea, or a dollop of brandy butter."
+   ]
+  ],
+  "notes": [
+   "Use full-fat dairy and fresh whole spices for authentic richness in Traditional British Mince Pies.",
+   "Measure sweetening carefully; taste hot mixtures slightly warmer than room temperature as perceived sweetness drops upon cooling.",
+   "Use heavy-bottomed cookware to prevent scorching milk solids or sugar syrups."
+  ],
+  "mistakes": [
+   "Cooking over rushing high heat; Traditional British Mince Pies requires gentle simmering so sugar dissolves cleanly without burning.",
+   "Under-chilling before slicing or serving, which causes desserts to lose crisp or set structure."
+  ],
+  "variations": [
+   "Cardamom & saffron boost: steep crushed saffron threads in 2 tbsp warm milk and fold in at the end.",
+   "Nut substitute: swap almonds or pistachios with toasted cashews or chopped walnuts according to taste."
+  ],
+  "storage": "Store in an airtight container in the refrigerator for up to 4 days. Serve chilled or gently bring to room temperature before enjoying."
+ }
+}

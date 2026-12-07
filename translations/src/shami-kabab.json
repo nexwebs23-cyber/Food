@@ -1,0 +1,80 @@
+{
+ "id": "shami-kabab",
+ "name": "Traditional Beef Shami Kabab",
+ "desc": "Velvety spiced beef and chana dal patties shallow-fried with egg coating, fresh mint, and green chillies.",
+ "alt": "Crisp golden-brown Traditional Beef Shami Kababs on a white platter with mint chutney and ZaikaWorlds logo",
+ "cat": "desi",
+ "catLabel_en": "Desi Dishes",
+ "servings": "6 people (18 kababs)",
+ "diff_en": "Medium",
+ "time": 60,
+ "extra_en": {
+  "faq": [
+   [
+    "What is the secret to making the best Traditional Beef Shami Kabab?",
+    "It's following the proper technique and the resting times. Use fresh ingredients, keep everything balanced, and stick to the step-by-step method."
+   ],
+   [
+    "Can I prepare Traditional Beef Shami Kabab in advance or freeze leftovers?",
+    "Yes. Leftover Traditional Beef Shami Kabab keeps in an airtight container in the fridge for up to 3 to 4 days. Reheat it gently on low heat, or in the oven, to keep its original texture."
+   ],
+   [
+    "Can I make a vegetarian or lighter version of Traditional Beef Shami Kabab?",
+    "Yes. You can swap the meat for firm tofu, mushrooms, paneer, or mixed vegetables. Just adjust the cooking times so they don't overcook."
+   ],
+   [
+    "What is the most common mistake to avoid when cooking Traditional Beef Shami Kabab?",
+    "Rushing the heat, or skipping the resting. Cooking at the recommended temperature lets the flavours come together properly."
+   ],
+   [
+    "What dishes or sides pair best with Traditional Beef Shami Kabab?",
+    "Traditional Beef Shami Kabab goes well with traditional regional sides, steamed rice, flatbreads, or fresh salads that set off its rich profile."
+   ],
+   [
+    "How should I reheat Traditional Beef Shami Kabab so it does not dry out?",
+    "Reheat it gently over medium-low heat with a small splash of water or broth, covered with a lid to trap the steam and bring back the moisture."
+   ]
+  ],
+  "desc": "Velvety spiced beef and chana dal patties shallow-fried with egg coating, fresh mint, and green chillies.",
+  "intro": "Shami Kababs are a staple in Pakistani and Indian homes. Beef and chana dal simmer together with whole spices until completely dry, then grind down into a smooth, fibrous dough with fresh herbs. Dip in beaten egg and pan-fry until golden brown.",
+  "ing": [
+   "Boneless beef chunks (cut into cubes) 750 g",
+   "Chana daal (split Bengal gram) 1 cup, rinsed and soaked 1 hour",
+   "Onion 1 large, roughly chopped",
+   "Ginger 2-inch piece chopped, garlic 10 whole cloves",
+   "Whole dry red chillies 8-10, cumin seeds 1 tbsp, black peppercorns 1 tsp",
+   "Black cardamom 2, cinnamon sticks 2, cloves 6",
+   "Salt 1 1/2 tsp, turmeric 1/2 tsp",
+   "Fresh mint leaves 1/2 cup finely chopped, coriander leaves 1/2 cup finely chopped",
+   "Green chillies 3, finely chopped",
+   "Egg 1 beaten for binding, plus 1 egg for dipping during frying",
+   "Oil for shallow frying"
+  ],
+  "steps": [
+   "In a pressure cooker or deep pot, combine the beef cubes, soaked chana daal, chopped onion, ginger, garlic, whole dry red chillies, cumin, whole spices, turmeric, salt, and 2 1/2 cups water.",
+   "Cook until the meat and daal are thoroughly tender and all the excess water has completely evaporated. The mixture has to be completely dry.",
+   "Discard the large cinnamon sticks and black cardamom skins. While it's still warm, crush or grind the meat mixture using a food processor or mortar and pestle until it forms a smooth, stringy, fibrous paste (reshay-dar).",
+   "Let the mixture cool completely, then mix in the chopped mint, fresh coriander, green chillies, and 1 beaten egg.",
+   "Grease your palms lightly with oil, take golf-ball sized portions, and shape them into smooth, round flat patties.",
+   "Heat 3 tablespoons of oil in a non-stick frying pan over medium heat.",
+   "Dip each kabab gently into whisked egg and shallow fry for 2-3 minutes per side until crisp and golden brown.",
+   "Drain on paper towels and serve hot, with fresh mint raita, onion rings, and lemon wedges."
+  ],
+  "tip": "Cook the meat and dal until all liquid has evaporated. If the mixture is wet, the patties will break when frying.",
+  "alt": "Crisp golden-brown Traditional Beef Shami Kababs on a white platter with mint chutney and ZaikaWorlds logo",
+  "notes": [
+   "Marinate meat for at least 3 hours or overnight; yogurt and acidic papaya or citrus tenderize deeper fibers in Traditional Beef Shami Kabab.",
+   "Thread meat onto skewers evenly without packing pieces too tightly so heat circulates uniformly across all sides.",
+   "Baste with melted ghee or butter during the final 2 minutes of grilling to seal in juices and develop a charred crust."
+  ],
+  "mistakes": [
+   "Cooking directly over roaring open flames before coals have ashed over, which chars the exterior while meat remains raw inside.",
+   "Skipping the 5-minute rest after grilling, causing juices to bleed out on the platter."
+  ],
+  "variations": [
+   "Oven broil method: broil on the top rack over a foil-lined wire rack at 240°C with door slightly ajar for authentic smoky char.",
+   "Air fryer: cook at 200°C for 12-14 minutes, turning halfway and basting once."
+  ],
+  "storage": "Store refrigerated in an airtight glass container for up to 3 days. Reheat on a hot dry griddle or tawa with a drop of oil for 2 minutes to restore sizzle."
+ }
+}

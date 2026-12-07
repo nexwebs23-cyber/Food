@@ -1,0 +1,77 @@
+{
+ "id": "lahori-fried-chanay",
+ "name": "Lahori Murgh Chanay",
+ "desc": "Famous Lahore street-food breakfast of meltingly soft chickpeas and chicken cooked in a heavily spiced black pepper, cumin, and lentil gravy.",
+ "alt": "Soft spiced chickpeas and chicken stewed with black pepper gravy with ZaikaWorlds logo",
+ "cat": "breakfast",
+ "catLabel_en": "Breakfast",
+ "servings": "5 people",
+ "diff_en": "Medium",
+ "time": 50,
+ "extra_en": {
+  "faq": [
+   [
+    "What's the secret to making the best Lahori Murgh Chanay?",
+    "It's about following the technique and the resting times closely. Fresh ingredients, properly balanced, and the step-by-step method. That's really it."
+   ],
+   [
+    "Can I make Lahori Murgh Chanay ahead of time, or freeze leftovers?",
+    "Yes. Leftovers keep in an airtight container in the fridge for up to 3 to 4 days. Reheat gently on low heat or in the oven so the texture stays right."
+   ],
+   [
+    "Can I make a vegetarian or lighter version of Lahori Murgh Chanay?",
+    "Yes, swap the meat for firm tofu, mushrooms, paneer or mixed vegetables, and adjust the cooking times so nothing overcooks."
+   ],
+   [
+    "What's the most common mistake to avoid with Lahori Murgh Chanay?",
+    "Rushing the heat or skipping the resting step. Cook at the recommended temperature and let the flavors come together properly."
+   ],
+   [
+    "What goes well with Lahori Murgh Chanay?",
+    "It pairs nicely with traditional regional sides, steamed rice, flatbreads, or a fresh salad. Puri is the classic, of course."
+   ],
+   [
+    "How do I reheat Lahori Murgh Chanay without drying it out?",
+    "Reheat gently over medium-low heat with a small splash of water or broth, covered with a lid so the steam brings the moisture back."
+   ]
+  ],
+  "desc": "Famous Lahore street-food breakfast of meltingly soft chickpeas and chicken cooked in a heavily spiced black pepper, cumin, and lentil gravy.",
+  "intro": "Murgh Chanay is basically the heartbeat of Lahore's Sunday breakfast. Chickpeas get cooked with baking soda until they're completely tender, then braised with bone-in chicken in a black-pepper gravy that thickens naturally with masoor dal paste. If you've had it in Lahore, you know.",
+  "ing": [
+   "White chickpeas (kabuli chana) soaked overnight 2 cups",
+   "Chicken bone-in pieces 600g",
+   "Red masoor dal cooked and mashed 0.5 cup",
+   "Baking soda 0.5 tsp",
+   "Ginger garlic paste 2 tbsp",
+   "Coarsely crushed black pepper 1.5 tbsp",
+   "Roasted cumin powder 1 tbsp",
+   "Garam masala 1 tsp",
+   "Desi ghee or oil 0.5 cup",
+   "Salt 1.5 tsp"
+  ],
+  "steps": [
+   "Boil the soaked chickpeas with baking soda and salt until they're completely soft and creamy. Drain, but reserve 1 cup of the cooking broth.",
+   "Heat ghee in a pot, add the ginger-garlic paste and chicken. Saute for 8 minutes, until golden.",
+   "Add the crushed black pepper, cumin powder and garam masala. Saute with 2 tbsp water for 2 minutes.",
+   "Add the mashed masoor dal paste, boiled chickpeas and the reserved chickpea broth. Stir well to combine.",
+   "Bring it to a boil, cover, and simmer on the lowest heat (dum) for 20 minutes, until the ghee surfaces and the gravy turns thick and glossy.",
+   "Serve hot with crispy puri, rogheni naan and sliced raw onions."
+  ],
+  "tip": "Mashing half a cup of boiled red lentils into the gravy is the secret Lahori halwais use. It gives the sauce that rich, clinging body.",
+  "alt": "Soft spiced chickpeas and chicken stewed with black pepper gravy with ZaikaWorlds logo",
+  "notes": [
+   "Rinse lentils in 3 changes of clean water until run-off is clear to remove residual surface dust.",
+   "The final tarka (tempering of hot ghee, cumin, garlic, and whole red chillies) defines the signature restaurant-style flavor.",
+   "Season with salt only after lentils have softened tender, as salt can lengthen cooking times for certain pulses."
+  ],
+  "mistakes": [
+   "Burning the garlic or whole cumin seeds during the tarka sizzle; keep heat medium-low and pour immediately once fragrant.",
+   "Leaving cooked dal sitting uncovered, which forms a thick leathery skin on the surface."
+  ],
+  "variations": [
+   "Dhaba style: smoke with a red-hot charcoal piece placed in a small steel bowl with 1/2 tsp ghee for 3 minutes under a tight lid.",
+   "Tangy twist: finish with a squeeze of fresh lemon juice or a pinch of amchur (dry mango powder) right before serving."
+  ],
+  "storage": "Lentils thicken considerably in the cold. Refrigerate for up to 4 days. When reheating, thin with 3-4 tablespoons of boiling water and adjust salt."
+ }
+}

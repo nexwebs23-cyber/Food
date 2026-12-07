@@ -1,0 +1,71 @@
+{
+ "id": "potatoes-dauphinoise",
+ "name": "French Potatoes Dauphinoise",
+ "desc": "Thinly sliced potatoes slow-baked in garlic-and-thyme-infused cream until tender, velvety, and topped with a golden Gruyere crust.",
+ "alt": "Golden-brown French potatoes dauphinoise bubbling in a ceramic gratin dish with fresh thyme",
+ "cat": "world-food",
+ "catLabel_en": "World Food",
+ "servings": "6",
+ "diff_en": "Medium",
+ "time": 80,
+ "extra_en": {
+  "desc": "Thinly sliced potatoes slow-baked in garlic-and-thyme-infused cream until tender, velvety, and topped with a golden Gruyere crust.",
+  "intro": "Potatoes Dauphinoise is the kind of holiday side dish that quietly steals attention from the main roast. Thinly sliced starchy potatoes bake slowly in heavy cream infused with garlic, thyme, and nutmeg until the starch thickens the cream into a rich, velvety sauce. Do not rinse the potato slices after cutting—that surface starch is what binds the layers together so every square holds its shape cleanly on the plate.",
+  "ing": [
+   "1.2kg Maris Piper or Yukon Gold potatoes, peeled",
+   "350ml heavy (double) cream",
+   "150ml whole milk",
+   "2 garlic cloves, lightly crushed (plus 1 clove halved for rubbing the dish)",
+   "4 sprigs fresh thyme",
+   "1/4 tsp freshly grated nutmeg",
+   "100g Gruyere cheese, finely grated",
+   "20g unsalted butter",
+   "1.5 tsp fine sea salt and freshly cracked black pepper"
+  ],
+  "steps": [
+   "Preheat the oven to 170C (150C fan). Rub the inside of a 22x30cm baking dish with the cut garlic clove, then grease thoroughly with the butter.",
+   "Pour the cream and milk into a saucepan with the crushed garlic, thyme sprigs, nutmeg, salt, and black pepper. Bring just to a bare simmer over medium heat, then turn off the heat and let it infuse for 10 minutes.",
+   "Slice the peeled potatoes thinly and evenly (about 3mm thick) using a sharp knife or mandoline. Do not rinse them.",
+   "Arrange the potatoes in overlapping layers in the buttered dish, seasoning very lightly between layers. Strain the warm cream over the potatoes so it comes just below the top layer.",
+   "Cover tightly with foil and bake for 45 minutes. Remove the foil, scatter the grated Gruyere over the top, and bake uncovered for another 20 to 25 minutes until deeply golden and a knife slides through the center with zero resistance. Rest for 15 minutes before serving."
+  ],
+  "tip": "Always let the gratin rest for 15 minutes out of the oven before slicing. The cream settles and thickens so you get neat, layered portions instead of a runny puddle.",
+  "alt": "Golden-brown French potatoes dauphinoise bubbling in a ceramic gratin dish with fresh thyme",
+  "faq": [
+   [
+    "Which potatoes are best for Dauphinoise?",
+    "All-rounder or slightly starchy potatoes like Yukon Gold, Maris Piper, or King Edward hold their shape while releasing enough starch to thicken the cream."
+   ],
+   [
+    "Can I assemble Potatoes Dauphinoise ahead of time?",
+    "It is better to bake it fully ahead of time, chill it, and reheat before serving. Raw sliced potatoes sitting in cold cream can oxidize and turn grey."
+   ],
+   [
+    "Why did my cream curdle?",
+    "Usually the oven was too hot or low-fat milk was used instead of heavy cream. Keep the oven at 170C and use full-fat heavy cream."
+   ],
+   [
+    "Do I need a mandoline?",
+    "A mandoline makes 3mm slices fast and uniform, but a sharp chef's knife works fine as long as you keep the slices roughly the same thickness."
+   ],
+   [
+    "Can I freeze Potatoes Dauphinoise?",
+    "Freezing is not recommended because dairy-heavy potato dishes tend to turn grainy and watery when thawed."
+   ]
+  ],
+  "notes": [
+   "Infusing the cream with garlic and thyme before pouring ensures every single slice of potato absorbs the flavor evenly, rather than leaving pockets of raw garlic."
+  ],
+  "mistakes": [
+   "Rinsing the sliced potatoes in water, which washes away the starch needed to thicken the cream.",
+   "Baking at too high a temperature, which causes the cream to split and curdle before the potatoes are tender.",
+   "Cutting into the dish piping hot straight from the oven."
+  ],
+  "variations": [
+   "Omit the Gruyere cheese for the purist traditional Dauphiné version—the reduced cream still browns beautifully.",
+   "Add a layer of caramelized shallots between the middle potato layers for subtle sweetness.",
+   "Swap half the potatoes for thinly sliced celeriac for a nutty winter twist."
+  ],
+  "storage": "Keep covered in the fridge for up to 3 days. Reheat covered with foil at 180C for 20 minutes, uncovering for the last 5 minutes to re-crisp the top."
+ }
+}

@@ -1,0 +1,903 @@
+{
+ "id": "paneer-butter-masala",
+ "extra": {
+  "hi": {
+   "intro": "पनीर बटर मसाला, जिसे पनीर मखनी भी कहते हैं, अपनी समृद्ध, मखमली सॉस के लिए हर जगह पसंद किया जाता है। पनीर के नरम टुकड़े हरी इलायची, कसूरी मेथी और क्रीम की खुशबू वाली टमाटर-मक्खन ग्रेवी में रहते हैं।",
+   "ing": [
+    "ताज़ा पनीर के टुकड़े 300g",
+    "पके लाल टमाटर कटे हुए 4",
+    "भिगोए काजू 15",
+    "मक्खन 3 बड़े चम्मच",
+    "अदरक लहसुन पेस्ट 1 बड़ा चम्मच",
+    "भारी डेयरी क्रीम 3 बड़े चम्मच",
+    "कश्मीरी लाल मिर्च पाउडर 1.5 बड़े चम्मच",
+    "कुचली कसूरी मेथी 1 बड़ा चम्मच",
+    "गरम मसाला 0.5 छोटा चम्मच",
+    "चीनी 1 छोटा चम्मच",
+    "नमक 1 छोटा चम्मच"
+   ],
+   "steps": [
+    "कटे टमाटर और भिगोए काजू को 1 कप पानी में 10 मिनट नरम होने तक उबालें। चिकनी, मखमली प्यूरी में पीसकर छान लें।",
+    "कड़ाही में 2 बड़े चम्मच मक्खन पिघलाएँ। अदरक-लहसुन पेस्ट और कश्मीरी मिर्च पाउडर डालें, और 30 सेकंड भूनें।",
+    "छनी हुई टमाटर-काजू प्यूरी डालें। मध्यम आँच पर 12 मिनट उबालें जब तक मक्खन ऊपर न आने लगे।",
+    "चीनी, नमक, गरम मसाला और ताज़ा क्रीम डालें। अच्छी तरह मिलाएँ।",
+    "ताज़ा पनीर के टुकड़े धीरे से डालें और 3 मिनट उबालें। पनीर को ज़्यादा न पकाएँ।",
+    "कसूरी मेथी को हथेलियों के बीच कुचलें और परोसने से पहले ताज़ा मक्खन के टुकड़े के साथ ऊपर छिड़कें।"
+   ],
+   "faq": [
+    [
+     "रेस्टोरेंट पनीर बटर मसाला बनाने का राज़ क्या है?",
+     "तकनीक और आराम के समय का ठीक से पालन करें, और ताज़ा सामग्री सही संतुलन में इस्तेमाल करें। विधि में सब कुछ बताया गया है।"
+    ],
+    [
+     "क्या मैं रेस्टोरेंट पनीर बटर मसाला पहले से बना सकता हूँ या बचा हुआ खाना फ्रीज़ कर सकता हूँ?",
+     "हाँ। आप बचा हुआ खाना हवा-बंद डिब्बे में फ्रिज में 3 से 4 दिन तक रख सकते हैं। बनावट बनाए रखने के लिए धीमी आँच पर या ओवन में हल्के से गर्म करें।"
+    ],
+    [
+     "क्या मैं रेस्टोरेंट पनीर बटर मसाला में प्रोटीन डाल सकता हूँ या सब्ज़ियाँ अपनी पसंद से बदल सकता हूँ?",
+     "बिल्कुल। यह बहुउपयोगी है, इसलिए आप मसाला आधार वैसा ही रखते हुए टोफू, पनीर, चने या मौसमी सब्ज़ियाँ डाल सकते हैं।"
+    ],
+    [
+     "रेस्टोरेंट पनीर बटर मसाला बनाते समय सबसे आम गलती कौन सी है जिससे बचना चाहिए?",
+     "आँच में जल्दबाज़ी करना, या आराम का समय छोड़ देना। सुझाए गए तापमान पर पकाने से स्वाद ठीक से घुल-मिल जाते हैं।"
+    ],
+    [
+     "रेस्टोरेंट पनीर बटर मसाला के साथ कौन से व्यंजन या साइड सबसे अच्छे लगते हैं?",
+     "यह पारंपरिक क्षेत्रीय साइड, उबले चावल, रोटियों या ताज़ा सलाद के साथ बहुत अच्छा लगता है। जो कुछ भी इसके समृद्ध स्वाद को पूरक करे।"
+    ],
+    [
+     "रेस्टोरेंट पनीर बटर मसाला को दोबारा कैसे गर्म करूँ ताकि यह सूखे नहीं?",
+     "थोड़ा पानी या शोरबा डालकर मध्यम-धीमी आँच पर हल्के से गर्म करें, भाप रोकने और नमी लौटाने के लिए ढक्कन से ढक दें।"
+    ]
+   ],
+   "notes": [
+    "प्याज़ को धीरे-धीरे समान रूप से सुनहरा भूरा होने तक भूनें; असमान रूप से जली प्याज़ करी की ग्रेवी को कड़वा बना देती है।",
+    "भुनाई (मसाले को तेल अलग होने तक भूनना) वह ज़रूरी चरण है जो असली गहराई देता है और कच्चे मसालों की तीखापन को कम करता है।",
+    "ग्रेवी के लिए हड्डी वाले मांस के टुकड़े इस्तेमाल करें, क्योंकि गूदा और जिलेटिन गाढ़ा, मखमली शरीर देते हैं जो बिना हड्डी वाले मांस में नहीं होता।"
+   ],
+   "mistakes": [
+    "उबलती करी में ठंडा नल का पानी डालना; पकने का तापमान स्थिर रखने के लिए हमेशा गर्म या उबलता पानी इस्तेमाल करें।",
+    "अंत में नाज़ुक पके मांस को ज़्यादा चलाना, जिससे पके टुकड़े सॉस में बिखर जाते हैं।"
+   ],
+   "variations": [
+    "और मखमली: उबलने के अंतिम 5 मिनट में ग्रेवी में 2 बड़े चम्मच भारी क्रीम या काजू का पेस्ट मिलाएँ।",
+    "तीखापन बदलें: तेज़ जलन बढ़ाए बिना खुशबू के लिए साबुत हरी मिर्चें चीर कर डालें।"
+   ],
+   "storage": "करी अगले दिन और भी स्वादिष्ट लगती है क्योंकि मसाले ग्रेवी में घुल जाते हैं। हवा-बंद डिब्बे में 4 दिन तक फ्रिज में रखें। ढके बर्तन में मध्यम-धीमी आँच पर थोड़ा गर्म पानी डालकर धीरे-धीरे गर्म करें।",
+   "tip": "पनीर के टुकड़ों को ग्रेवी में डालने से पहले गर्म नमकीन पानी में 10 मिनट भिगोएँ। इससे वे बेहद नरम और स्पंजी रहते हैं।"
+  },
+  "ru": {
+   "intro": "Paneer Butter Masala, jise Paneer Makhani bhi kehte hain, apni bharpoor, makhmali sauce ke liye har jagah pasand kiya jata hai. Paneer ke naram tukray hari elaichi, kasuri methi aur cream ki khushbu wali tamatar-makhan gravy mein rehtay hain.",
+   "ing": [
+    "Taza paneer ke tukray 300g",
+    "Pakay lal tamatar katay huay 4",
+    "Bhigoye kaju 15",
+    "Makhan 3 tbsp",
+    "Adrak lehsun paste 1 tbsp",
+    "Heavy dairy cream 3 tbsp",
+    "Kashmiri lal mirch powder 1.5 tbsp",
+    "Kuchli kasuri methi 1 tbsp",
+    "Garam masala 0.5 tsp",
+    "Cheeni 1 tsp",
+    "Namak 1 tsp"
+   ],
+   "steps": [
+    "Katay tamatar aur bhigoye kaju ko 1 cup pani mein 10 minute naram honay tak ubalen. Chikni, makhmali puree mein pees kar chaan len.",
+    "Karahi mein 2 tbsp makhan pighlayen. Adrak-lehsun paste aur Kashmiri mirch powder dalen, aur 30 second bhoonen.",
+    "Chani hui tamatar-kaju puree dalen. Darmiyani aanch par 12 minute ubalen jab tak makhan oopar na aanay lagay.",
+    "Cheeni, namak, garam masala aur taza cream dalen. Achi tarah milayen.",
+    "Taza paneer ke tukray aahista se dalen aur 3 minute ubalen. Paneer ko zyada na pakayen.",
+    "Kasuri methi ko hatheliyon ke darmiyan kuchlen aur parosnay se pehlay taza makhan ke tukray ke saath oopar chhidken."
+   ],
+   "faq": [
+    [
+     "Restaurant Paneer Butter Masala bananay ka raaz kya hai?",
+     "Technique aur aaram ke waqt ki theek se pairwi karen, aur taza ajza sahi tawazun mein istemal karen. Tareeqay mein sab kuch bataya gaya hai."
+    ],
+    [
+     "Kya main Restaurant Paneer Butter Masala pehlay se bana sakta hoon ya bacha hua khana freeze kar sakta hoon?",
+     "Ji haan. Aap bacha hua khana hawa-band dabay mein fridge mein 3 se 4 din tak rakh saktay hain. Banawat barqarar rakhnay ke liye halki aanch par ya oven mein narmi se garam karen."
+    ],
+    [
+     "Kya main Restaurant Paneer Butter Masala mein protein daal sakta hoon ya sabziyan apni pasand se badal sakta hoon?",
+     "Bilkul. Yeh bahu-istemal hai, is liye aap masala bunyad waisa hi rakhtay huay tofu, paneer, chanay ya mausami sabziyan daal saktay hain."
+    ],
+    [
+     "Restaurant Paneer Butter Masala banatay waqt sab se aam ghalti konsi hai jis se bachna chahiye?",
+     "Aanch mein jaldbaazi karna, ya aaram ka waqt chor dena. Tajweez karda darja-e-hararat par pakaanay se zaiqay theek se ghul-mil jatay hain."
+    ],
+    [
+     "Restaurant Paneer Butter Masala ke saath konsay khanay ya sides sab se achay lagtay hain?",
+     "Yeh riwayati ilaqai sides, ublay chawal, rotiyon ya taza salad ke saath bohat acha lagta hai. Jo kuch bhi is ke bharpoor zaiqay ko mukammal karay."
+    ],
+    [
+     "Restaurant Paneer Butter Masala ko dobara kaisay garam karoon taake yeh sookhay nahi?",
+     "Thora pani ya shorba daal kar darmiyani-halki aanch par narmi se garam karen, bhaap roknay aur nami loutanay ke liye dhakkan se dhak den."
+    ]
+   ],
+   "notes": [
+    "Pyaaz ko aahista aahista barabar sunahra bhoora honay tak bhoonen; ghair barabar jali pyaaz curry ki gravy ko karwa bana deti hai.",
+    "Bhunai (masalay ko tel alag honay tak bhoonna) woh lazmi marhala hai jo asli gehraai deta hai aur kachay masalon ki teekhapan ko kam karta hai.",
+    "Gravy ke liye haddi walay gosht ke tukray istemal karen, kyunke gooda aur gelatin ghara, makhmali jism detay hain jo baghair haddi walay gosht mein nahi hota."
+   ],
+   "mistakes": [
+    "Ubalti curry mein thanda nal ka pani dalna; paknay ka darja-e-hararat mustaqil rakhnay ke liye hamesha garam ya ubalta pani istemal karen.",
+    "Aakhir mein nazuk pakay gosht ko zyada chalana, jis se pakay tukray sauce mein bikhar jatay hain."
+   ],
+   "variations": [
+    "Aur makhmali: ubalnay ke aakhri 5 minute mein gravy mein 2 tbsp heavy cream ya kaju ka paste milayen.",
+    "Teekhapan badlen: tez jalan barhaye baghair khushbu ke liye sabit hari mirchen cheer kar dalen."
+   ],
+   "storage": "Curry aglay din aur bhi mazaydar lagti hai kyunke masalay gravy mein ghul jatay hain. Hawa-band dabay mein 4 din tak fridge mein rakhen. Dhakay bartan mein darmiyani-halki aanch par thora garam pani dal kar aahista aahista garam karen.",
+   "tip": "Paneer ke tukron ko gravy mein daalnay se pehlay garam namkeen pani mein 10 minute bhigoyen. Is se woh intehai naram aur spongy rehtay hain."
+  }
+ },
+ "extra_new": {
+  "es": {
+   "intro": "El Paneer Butter Masala, también llamado Paneer Makhani, es adorado en todas partes por su salsa rica y aterciopelada. Cubos suaves de queso cottage reposan en una salsa de tomate y mantequilla perfumada con cardamomo verde, kasuri methi y crema.",
+   "ing": [
+    "Cubos de paneer fresco 300g",
+    "Tomates rojos maduros picados 4",
+    "Anacardos remojados 15",
+    "Mantequilla (makhan) 3 cucharadas",
+    "Pasta de jengibre y ajo 1 cucharada",
+    "Crema láctea espesa 3 cucharadas",
+    "Chile rojo de Cachemira en polvo 1.5 cucharadas",
+    "Kasuri methi triturado 1 cucharada",
+    "Garam masala 0.5 cucharadita",
+    "Azúcar 1 cucharadita",
+    "Sal 1 cucharadita"
+   ],
+   "steps": [
+    "Hierve los tomates picados y los anacardos remojados en 1 taza de agua durante 10 minutos hasta que estén blandos. Tritura hasta obtener un puré suave y aterciopelado y cuélalo.",
+    "Derrite 2 cucharadas de mantequilla en una kadai. Añade la pasta de jengibre y ajo y el chile de Cachemira en polvo, y sofríe 30 segundos.",
+    "Vierte el puré colado de tomate y anacardo. Cocina a fuego medio 12 minutos hasta que la mantequilla empiece a salir a la superficie.",
+    "Añade el azúcar, la sal, el garam masala y la crema fresca. Mezcla bien.",
+    "Desliza suavemente los cubos de paneer fresco y cocina a fuego lento 3 minutos. No cocines demasiado el paneer.",
+    "Tritura el kasuri methi entre las palmas y espolvoréalo por encima con una nuez de mantequilla fresca antes de servir."
+   ],
+   "faq": [
+    [
+     "¿Cuál es el secreto para hacer el mejor Paneer Butter Masala estilo restaurante?",
+     "Sigue la técnica y los tiempos de reposo al pie de la letra, y usa ingredientes frescos en el equilibrio adecuado. El método lo explica todo."
+    ],
+    [
+     "¿Puedo preparar Paneer Butter Masala estilo restaurante con antelación o congelar las sobras?",
+     "Sí. Puedes guardar las sobras en un recipiente hermético en la nevera hasta 3 o 4 días. Recalienta suavemente a fuego bajo o en el horno para conservar la textura."
+    ],
+    [
+     "¿Puedo añadir proteína o personalizar las verduras en Paneer Butter Masala estilo restaurante?",
+     "Por supuesto. Es versátil, así que puedes añadir tofu, paneer, garbanzos o verduras de temporada manteniendo intacta la base de especias."
+    ],
+    [
+     "¿Cuál es el error más común que hay que evitar al cocinar Paneer Butter Masala estilo restaurante?",
+     "Apresurar el fuego o saltarse el reposo. Cocinar a la temperatura recomendada permite que los sabores se armonicen bien."
+    ],
+    [
+     "¿Qué platos o acompañamientos combinan mejor con Paneer Butter Masala estilo restaurante?",
+     "Combina maravillosamente con acompañamientos regionales tradicionales, arroz al vapor, panes planos o ensaladas frescas. Cualquier cosa que complemente su perfil rico."
+    ],
+    [
+     "¿Cómo recaliento Paneer Butter Masala estilo restaurante para que no se seque?",
+     "Recalienta suavemente a fuego medio-bajo con un chorrito de agua o caldo, tapado con una tapa para atrapar el vapor y devolver la humedad."
+    ]
+   ],
+   "notes": [
+    "Dora las cebollas lentamente hasta que estén uniformemente doradas color avellana; las cebollas quemadas de forma desigual amargan la salsa del curry.",
+    "El bhunai (sofreír el masala hasta que el aceite se separa) es el paso innegociable que desarrolla la verdadera profundidad y suaviza el picante crudo de las especias.",
+    "Usa trozos de carne con hueso para las salsas, ya que el tuétano y la gelatina dan un cuerpo rico y sedoso que la carne deshuesada no tiene."
+   ],
+   "mistakes": [
+    "Añadir agua fría del grifo a un curry que hierve a fuego lento; usa siempre agua tibia o hirviendo para mantener estable la temperatura de cocción.",
+    "Remover demasiado la carne tierna guisada hacia el final, lo que deshace los trozos cocidos en la salsa."
+   ],
+   "variations": [
+    "Extra aterciopelado: bate 2 cucharadas de nata espesa o pasta de anacardo en la salsa durante los últimos 5 minutos de cocción a fuego lento.",
+    "Ajusta el picante: abre chiles verdes enteros para un aroma fragante sin aumentar el picor intenso."
+   ],
+   "storage": "Los currys saben aún mejor al día siguiente, cuando las especias se infusionan en la salsa. Refrigera en un recipiente hermético hasta 4 días. Recalienta lentamente en una olla tapada a fuego medio-bajo con un chorrito de agua caliente.",
+   "tip": "Remoja los cubos de paneer en agua tibia con sal durante 10 minutos antes de añadirlos a la salsa. Así quedan excepcionalmente suaves y esponjosos."
+  },
+  "fr": {
+   "intro": "Le Paneer Butter Masala, aussi appelé Paneer Makhani, est adoré partout pour sa sauce riche et veloutée. Des cubes moelleux de fromage cottage reposent dans une sauce tomate-beurre parfumée à la cardamome verte, au kasuri methi et à la crème.",
+   "ing": [
+    "Cubes de paneer frais 300g",
+    "Tomates rouges mûres hachées 4",
+    "Cajous trempées 15",
+    "Beurre (makhan) 3 cuillères à soupe",
+    "Pâte de gingembre et d'ail 1 cuillère à soupe",
+    "Crème laitière épaisse 3 cuillères à soupe",
+    "Piment rouge du Cachemire en poudre 1.5 cuillère à soupe",
+    "Kasuri methi écrasé 1 cuillère à soupe",
+    "Garam masala 0.5 cuillère à café",
+    "Sucre 1 cuillère à café",
+    "Sel 1 cuillère à café"
+   ],
+   "steps": [
+    "Faites bouillir les tomates hachées et les cajous trempées dans 1 tasse d'eau pendant 10 minutes jusqu'à ce qu'elles soient tendres. Mixez en une purée lisse et veloutée et filtrez-la.",
+    "Faites fondre 2 cuillères à soupe de beurre dans une kadai. Ajoutez la pâte de gingembre et d'ail et le piment du Cachemire en poudre, et faites revenir 30 secondes.",
+    "Versez la purée filtrée de tomate et cajou. Laissez mijoter à feu moyen 12 minutes jusqu'à ce que le beurre commence à remonter.",
+    "Ajoutez le sucre, le sel, le garam masala et la crème fraîche. Mélangez bien.",
+    "Glissez doucement les cubes de paneer frais et laissez mijoter 3 minutes. Ne cuisez pas trop le paneer.",
+    "Écrasez le kasuri methi entre vos paumes et parsemez-le sur le dessus avec une noix de beurre frais avant de servir."
+   ],
+   "faq": [
+    [
+     "Quel est le secret pour réussir le meilleur Paneer Butter Masala style restaurant ?",
+     "Suivez la technique et les temps de repos de près, et utilisez des ingrédients frais dans le bon équilibre. La méthode explique tout."
+    ],
+    [
+     "Puis-je préparer Paneer Butter Masala style restaurant à l'avance ou congeler les restes ?",
+     "Oui. Vous pouvez conserver les restes dans un récipient hermétique au réfrigérateur jusqu'à 3 à 4 jours. Réchauffez doucement à feu doux ou au four pour préserver la texture."
+    ],
+    [
+     "Puis-je ajouter des protéines ou personnaliser les légumes dans Paneer Butter Masala style restaurant ?",
+     "Absolument. C'est polyvalent, vous pouvez donc ajouter du tofu, du paneer, des pois chiches ou des légumes de saison tout en gardant la base d'épices intacte."
+    ],
+    [
+     "Quelle est l'erreur la plus courante à éviter en cuisinant Paneer Butter Masala style restaurant ?",
+     "Précipiter le feu ou sauter le repos. Cuire à la température recommandée permet aux saveurs de bien s'harmoniser."
+    ],
+    [
+     "Quels plats ou accompagnements se marient le mieux avec Paneer Butter Masala style restaurant ?",
+     "Il se marie merveilleusement avec des accompagnements régionaux traditionnels, du riz vapeur, des pains plats ou des salades fraîches. Tout ce qui complète son profil riche."
+    ],
+    [
+     "Comment réchauffer Paneer Butter Masala style restaurant pour qu'il ne sèche pas ?",
+     "Réchauffez doucement à feu moyen-doux avec un filet d'eau ou de bouillon, couvert d'un couvercle pour piéger la vapeur et restaurer l'humidité."
+    ]
+   ],
+   "notes": [
+    "Faites dorer les oignons lentement jusqu'à une couleur noisette uniforme ; des oignons brûlés de façon inégale rendent la sauce du curry amère.",
+    "Le bhunai (faire revenir le masala jusqu'à ce que l'huile se sépare) est l'étape incontournable qui développe la vraie profondeur et adoucit le piquant brut des épices.",
+    "Utilisez des morceaux de viande avec os pour les sauces, car la moelle et la gélatine donnent un corps riche et soyeux que la viande désossée n'a pas."
+   ],
+   "mistakes": [
+    "Ajouter de l'eau froide du robinet à un curry qui mijote ; utilisez toujours de l'eau chaude ou bouillante pour garder une température de cuisson stable.",
+    "Trop remuer la viande braisée tendre vers la fin, ce qui effiloche les morceaux cuits dans la sauce."
+   ],
+   "variations": [
+    "Extra velouté : fouettez 2 cuillères à soupe de crème épaisse ou de pâte de cajou dans la sauce pendant les 5 dernières minutes de mijotage.",
+    "Ajustez le piquant : fendez des piments verts entiers pour un arôme parfumé sans augmenter la chaleur brûlante."
+   ],
+   "storage": "Les currys sont encore meilleurs le lendemain, lorsque les épices infusent dans la sauce. Réfrigérez hermétiquement jusqu'à 4 jours. Réchauffez lentement dans une casserole couverte à feu moyen-doux avec un filet d'eau chaude.",
+   "tip": "Trempez les cubes de paneer dans de l'eau tiède salée pendant 10 minutes avant de les ajouter à la sauce. Cela les garde exceptionnellement moelleux et spongieux."
+  },
+  "ar": {
+   "intro": "بانير بتر ماسالا، ويُسمى أيضًا بانير مخني، محبوب في كل مكان لصلصته الغنية المخملية. تستقر مكعبات طرية من الجبن القريش في مرق طماطم وزبدة معطر بالهيل الأخضر والكسوري ميثي والكريمة.",
+   "ing": [
+    "مكعبات بانير طازجة 300g",
+    "طماطم حمراء ناضجة مقطعة 4",
+    "كاجو منقوع 15",
+    "زبدة (مخن) 3 ملاعق كبيرة",
+    "معجون الزنجبيل والثوم 1 ملعقة كبيرة",
+    "كريمة ألبان ثقيلة 3 ملاعق كبيرة",
+    "مسحوق الفلفل الأحمر الكشميري 1.5 ملعقة كبيرة",
+    "كسوري ميثي مسحوق 1 ملعقة كبيرة",
+    "غارام ماسالا 0.5 ملعقة صغيرة",
+    "سكر 1 ملعقة صغيرة",
+    "ملح 1 ملعقة صغيرة"
+   ],
+   "steps": [
+    "اسلق الطماطم المقطعة والكاجو المنقوع في 1 كوب ماء لمدة 10 دقائق حتى يلين. اخلطه حتى يصبح مهروسًا ناعمًا مخمليًا وصفّه.",
+    "ذوّب 2 ملعقة كبيرة زبدة في قدر كاداي. أضف معجون الزنجبيل والثوم ومسحوق الفلفل الكشميري، وقلّب 30 ثانية.",
+    "اسكب مهروس الطماطم والكاجو المصفى. اتركه يغلي ببطء على نار متوسطة 12 دقيقة حتى تبدأ الزبدة بالظهور على السطح.",
+    "أضف السكر والملح والغارام ماسالا والكريمة الطازجة. اخلط جيدًا.",
+    "أدخل مكعبات البانير الطازجة بلطف واتركها تغلي ببطء 3 دقائق. لا تفرط في طهي البانير.",
+    "اسحق الكسوري ميثي بين راحتيك ورشّه على الوجه مع قطعة زبدة طازجة قبل التقديم."
+   ],
+   "faq": [
+    [
+     "ما سر صنع أفضل بانير بتر ماسالا على طريقة المطاعم؟",
+     "اتبع التقنية وأوقات الراحة بدقة، واستخدم مكونات طازجة بالتوازن الصحيح. الطريقة تشرح كل شيء."
+    ],
+    [
+     "هل يمكنني تحضير بانير بتر ماسالا على طريقة المطاعم مسبقًا أو تجميد البقايا؟",
+     "نعم. يمكنك حفظ البقايا في وعاء محكم في الثلاجة حتى 3 إلى 4 أيام. أعد التسخين بلطف على نار هادئة أو في الفرن للحفاظ على القوام."
+    ],
+    [
+     "هل يمكنني إضافة بروتين أو تخصيص الخضار في بانير بتر ماسالا على طريقة المطاعم؟",
+     "بالتأكيد. إنه متعدد الاستخدامات، لذا يمكنك إضافة التوفو أو البانير أو الحمص أو الخضار الموسمية مع الحفاظ على قاعدة التوابل كما هي."
+    ],
+    [
+     "ما الخطأ الأكثر شيوعًا الذي يجب تجنبه عند طهي بانير بتر ماسالا على طريقة المطاعم؟",
+     "التعجل في الحرارة أو تخطي الراحة. الطهي على درجة الحرارة الموصى بها يسمح للنكهات بالانسجام بشكل صحيح."
+    ],
+    [
+     "ما الأطباق أو الجوانب التي تناسب بانير بتر ماسالا على طريقة المطاعم أفضل؟",
+     "يناسبه بشكل رائع الجوانب الإقليمية التقليدية أو الأرز المطهو على البخار أو الخبز المسطح أو السلطات الطازجة. أي شيء يكمل طابعه الغني."
+    ],
+    [
+     "كيف أعيد تسخين بانير بتر ماسالا على طريقة المطاعم حتى لا يجف؟",
+     "أعد التسخين بلطف على نار متوسطة منخفضة مع رشة صغيرة من الماء أو المرق، مغطى بغطاء لحبس البخار واستعادة الرطوبة."
+    ]
+   ],
+   "notes": [
+    "حمّر البصل ببطء حتى يصبح ذهبيًا بلون البندق بشكل متساوٍ؛ فالبصل المحروق بشكل غير متساوٍ يجعل مرق الكاري مرًا.",
+    "البوناي (قلي الماسالا حتى ينفصل الزيت) هو الخطوة التي لا غنى عنها والتي تمنح العمق الحقيقي وتخفف حدة التوابل النيئة.",
+    "استخدم قطع اللحم بالعظم للمرق، فالنخاع والجيلاتين يمنحان قوامًا غنيًا وحريريًا يفتقده اللحم بدون عظم."
+   ],
+   "mistakes": [
+    "إضافة ماء الصنبور البارد إلى الكاري الذي يغلي ببطء؛ استخدم دائمًا ماءً دافئًا أو مغليًا للحفاظ على حرارة الطهي ثابتة.",
+    "الإفراط في تقليب اللحم المطهو الطري في النهاية، مما يفتت القطع المطهية في الصلصة."
+   ],
+   "variations": [
+    "مخملي أكثر: اخفق 2 ملعقة كبيرة من الكريمة الثقيلة أو معجون الكاجو في المرق خلال آخر 5 دقائق من الغليان البطيء.",
+    "عدّل الحرارة: اشقق الفلفل الأخضر الكامل لرائحة عطرة دون رفع الحرارة الحارقة."
+   ],
+   "storage": "يكون طعم الكاري أفضل في اليوم التالي إذ تنقع التوابل في المرق. احفظه محكمًا في الثلاجة حتى 4 أيام. أعد تسخينه ببطء في قدر مغطى على نار متوسطة منخفضة مع رشة ماء ساخن.",
+   "tip": "انقع مكعبات البانير في ماء دافئ مملح لمدة 10 دقائق قبل إضافتها إلى المرق. هذا يبقيها طرية وإسفنجية بشكل استثنائي."
+  },
+  "pt": {
+   "intro": "O Paneer Butter Masala, também chamado Paneer Makhani, é adorado em todo o lado pelo seu molho rico e aveludado. Cubos macios de queijo cottage repousam num molho de tomate e manteiga perfumado com cardamomo verde, kasuri methi e natas.",
+   "ing": [
+    "Cubos de paneer fresco 300g",
+    "Tomates vermelhos maduros picados 4",
+    "Cajus demolhados 15",
+    "Manteiga (makhan) 3 colheres de sopa",
+    "Pasta de gengibre e alho 1 colher de sopa",
+    "Natas lácteas espessas 3 colheres de sopa",
+    "Malagueta vermelha de Caxemira em pó 1.5 colheres de sopa",
+    "Kasuri methi esmagado 1 colher de sopa",
+    "Garam masala 0.5 colher de chá",
+    "Açúcar 1 colher de chá",
+    "Sal 1 colher de chá"
+   ],
+   "steps": [
+    "Ferva os tomates picados e os cajus demolhados em 1 chávena de água durante 10 minutos até ficarem macios. Triture até obter um puré suave e aveludado e coe-o.",
+    "Derreta 2 colheres de sopa de manteiga numa kadai. Junte a pasta de gengibre e alho e a malagueta de Caxemira em pó, e salteie 30 segundos.",
+    "Deite o puré coado de tomate e caju. Ferva em fogo médio 12 minutos até a manteiga começar a vir à superfície.",
+    "Junte o açúcar, o sal, o garam masala e as natas frescas. Misture bem.",
+    "Deslize suavemente os cubos de paneer fresco e ferva em fogo brando 3 minutos. Não cozinhe demais o paneer.",
+    "Esmague o kasuri methi entre as palmas e polvilhe por cima com uma noz de manteiga fresca antes de servir."
+   ],
+   "faq": [
+    [
+     "Qual é o segredo para fazer o melhor Paneer Butter Masala estilo restaurante?",
+     "Siga a técnica e os tempos de descanso de perto, e use ingredientes frescos no equilíbrio certo. O método explica tudo."
+    ],
+    [
+     "Posso preparar Paneer Butter Masala estilo restaurante com antecedência ou congelar as sobras?",
+     "Sim. Pode guardar as sobras num recipiente hermético no frigorífico até 3 a 4 dias. Reaqueça suavemente em fogo baixo ou no forno para preservar a textura."
+    ],
+    [
+     "Posso adicionar proteína ou personalizar os legumes em Paneer Butter Masala estilo restaurante?",
+     "Absolutamente. É versátil, por isso pode adicionar tofu, paneer, grão-de-bico ou legumes da época mantendo a base de especiarias intacta."
+    ],
+    [
+     "Qual é o erro mais comum a evitar ao cozinhar Paneer Butter Masala estilo restaurante?",
+     "Apressar o fogo ou saltar o descanso. Cozinhar à temperatura recomendada permite que os sabores se harmonizem bem."
+    ],
+    [
+     "Que pratos ou acompanhamentos combinam melhor com Paneer Butter Masala estilo restaurante?",
+     "Combina maravilhosamente com acompanhamentos regionais tradicionais, arroz a vapor, pães achatados ou saladas frescas. Qualquer coisa que complemente o seu perfil rico."
+    ],
+    [
+     "Como reaqueço Paneer Butter Masala estilo restaurante para não secar?",
+     "Reaqueça suavemente em fogo médio-baixo com um fio de água ou caldo, tapado com uma tampa para prender o vapor e devolver a humidade."
+    ]
+   ],
+   "notes": [
+    "Doure as cebolas lentamente até ficarem uniformemente douradas cor de avelã; cebolas queimadas de forma desigual deixam o molho do caril amargo.",
+    "O bhunai (refogar o masala até o óleo se separar) é o passo inegociável que desenvolve a verdadeira profundidade e suaviza a pungência crua das especiarias.",
+    "Use pedaços de carne com osso para os molhos, pois o tutano e a gelatina dão um corpo rico e sedoso que a carne desossada não tem."
+   ],
+   "mistakes": [
+    "Adicionar água fria da torneira a um caril que ferve em fogo brando; use sempre água morna ou fervente para manter a temperatura de cozimento estável.",
+    "Mexer demais a carne tenra guisada no final, o que desfia os pedaços cozidos no molho."
+   ],
+   "variations": [
+    "Extra aveludado: bata 2 colheres de sopa de natas espessas ou pasta de caju no molho durante os últimos 5 minutos de fervura branda.",
+    "Ajuste o picante: abra malaguetas verdes inteiras para um aroma perfumado sem aumentar o ardor intenso."
+   ],
+   "storage": "Os caris ficam ainda melhores no dia seguinte, à medida que as especiarias se infundem no molho. Refrigere hermeticamente até 4 dias. Reaqueça lentamente numa panela tapada em fogo médio-baixo com um fio de água quente.",
+   "tip": "Demolhe os cubos de paneer em água morna com sal durante 10 minutos antes de os juntar ao molho. Isso mantém-nos excecionalmente macios e esponjosos."
+  },
+  "rus": {
+   "intro": "Панир Баттер Масала, также называемый Панир Макхани, любим повсюду за свой насыщенный бархатистый соус. Мягкие кубики творожного сыра лежат в томатно-сливочном соусе с ароматом зелёного кардамона, касури метхи и сливок.",
+   "ing": [
+    "Свежие кубики панира 300g",
+    "Спелые красные томаты, нарезанные 4",
+    "Замоченный кешью 15",
+    "Сливочное масло (макхан) 3 ст. ложки",
+    "Паста из имбиря и чеснока 1 ст. ложка",
+    "Густые молочные сливки 3 ст. ложки",
+    "Кашмирский красный перец чили молотый 1.5 ст. ложки",
+    "Растёртый касури метхи 1 ст. ложка",
+    "Гарам масала 0.5 ч. ложки",
+    "Сахар 1 ч. ложка",
+    "Соль 1 ч. ложка"
+   ],
+   "steps": [
+    "Отварите нарезанные томаты и замоченный кешью в 1 стакане воды 10 минут до мягкости. Взбейте в гладкое бархатистое пюре и процедите его.",
+    "Растопите 2 ст. ложки сливочного масла в кадай. Добавьте пасту из имбиря и чеснока и кашмирский перец чили и обжаривайте 30 секунд.",
+    "Влейте процеженное пюре из томатов и кешью. Кипятите на среднем огне 12 минут, пока масло не начнёт выступать на поверхность.",
+    "Добавьте сахар, соль, гарам масалу и свежие сливки. Хорошо перемешайте.",
+    "Аккуратно опустите свежие кубики панира и кипятите на медленном огне 3 минуты. Не переваривайте панир.",
+    "Растереть касури метхи между ладонями и посыпать сверху с кусочком свежего сливочного масла перед подачей."
+   ],
+   "faq": [
+    [
+     "В чём секрет приготовления лучшего Панир Баттер Масала в ресторанном стиле?",
+     "Строго следуйте технике и времени отдыха и используйте свежие ингредиенты в правильном балансе. Метод всё подробно описывает."
+    ],
+    [
+     "Можно ли приготовить Панир Баттер Масала в ресторанном стиле заранее или заморозить остатки?",
+     "Да. Вы можете хранить остатки в герметичном контейнере в холодильнике от 3 до 4 дней. Разогревайте бережно на слабом огне или в духовке, чтобы сохранить текстуру."
+    ],
+    [
+     "Можно ли добавить белок или изменить овощи в Панир Баттер Масала в ресторанном стиле?",
+     "Конечно. Блюдо универсальное, поэтому можно добавить тофу, панир, нут или сезонные овощи, сохранив основу из специй неизменной."
+    ],
+    [
+     "Какую самую частую ошибку следует избегать при приготовлении Панир Баттер Масала в ресторанном стиле?",
+     "Спешка с огнём или пропуск отдыха. Приготовление при рекомендованной температуре позволяет вкусам правильно гармонировать."
+    ],
+    [
+     "Какие блюда или гарниры лучше всего сочетаются с Панир Баттер Масала в ресторанном стиле?",
+     "Оно прекрасно сочетается с традиционными региональными гарнирами, рисом на пару, лепёшками или свежими салатами. Всем, что дополняет его насыщенный профиль."
+    ],
+    [
+     "Как разогреть Панир Баттер Масала в ресторанном стиле, чтобы оно не высохло?",
+     "Разогревайте бережно на средне-слабом огне с небольшим количеством воды или бульона, накрыв крышкой, чтобы удержать пар и вернуть влажность."
+    ]
+   ],
+   "notes": [
+    "Обжаривайте лук медленно до равномерного орехово-золотистого цвета; неравномерно подгоревший лук делает соус карри горьким.",
+    "Бхунай (обжаривание масалы до отделения масла) — обязательный шаг, который даёт настоящую глубину и смягчает резкость сырых специй.",
+    "Используйте для соусов куски мяса на кости, так как костный мозг и желатин дают богатое, шёлковистое тело, которого нет у мяса без кости."
+   ],
+   "mistakes": [
+    "Добавление холодной воды из-под крана в кипящее карри; всегда используйте тёплую или кипящую воду, чтобы температура готовки оставалась стабильной.",
+    "Слишком активное помешивание нежного тушёного мяса в конце, из-за чего приготовленные куски разваливаются в соусе."
+   ],
+   "variations": [
+    "Ещё бархатнее: вмешайте 2 ст. ложки густых сливок или пасты из кешью в соус в последние 5 минут кипения на медленном огне.",
+    "Регулируйте остроту: надрежьте целые зелёные чили для ароматного запаха без усиления жгучей остроты."
+   ],
+   "storage": "Карри на следующий день становится ещё вкуснее, так как специи пропитывают соус. Храните герметично в холодильнике до 4 дней. Разогревайте медленно в закрытой кастрюле на средне-слабом огне с небольшим количеством горячей воды.",
+   "tip": "Замочите кубики панира в тёплой подсоленной воде на 10 минут, прежде чем добавлять их в соус. Это сохраняет их исключительно мягкими и пористыми."
+  },
+  "zh": {
+   "intro": "黄油奶酪玛萨拉，也叫奶酪玛卡尼，因其浓郁丝滑的酱汁而广受喜爱。柔软的奶酪块浸在散发着绿豆蔻、干葫芦巴叶和奶油香气的番茄黄油酱汁中。",
+   "ing": [
+    "新鲜奶酪块 300g",
+    "切碎的成熟红番茄 4个",
+    "浸泡的腰果 15颗",
+    "黄油（makhan）3汤匙",
+    "姜蒜酱 1汤匙",
+    "浓乳奶油 3汤匙",
+    "克什米尔红辣椒粉 1.5汤匙",
+    "碾碎的干葫芦巴叶 1汤匙",
+    "综合香料粉（garam masala）0.5茶匙",
+    "糖 1茶匙",
+    "盐 1茶匙"
+   ],
+   "steps": [
+    "将切碎的番茄和浸泡的腰果放入1杯水中煮10分钟至软烂。打成顺滑丝滑的泥并过滤。",
+    "在锅中融化2汤匙黄油。加入姜蒜酱和克什米尔辣椒粉，炒30秒。",
+    "倒入过滤好的番茄腰果泥。用中火炖煮12分钟，直至黄油开始浮出表面。",
+    "加入糖、盐、综合香料粉和新鲜奶油。充分混合。",
+    "轻轻放入新鲜奶酪块，炖煮3分钟。不要把奶酪煮过头。",
+    "将干葫芦巴叶在掌心碾碎，上桌前撒在上面，并加一小块新鲜黄油。"
+   ],
+   "faq": [
+    [
+     "制作最美味的餐厅风味黄油奶酪玛萨拉的秘诀是什么？",
+     "严格遵循技巧和静置时间，并以正确的比例使用新鲜食材。做法中都有详细说明。"
+    ],
+    [
+     "我可以提前准备餐厅风味黄油奶酪玛萨拉或冷冻剩菜吗？",
+     "可以。您可以将剩菜放在密封容器中冷藏保存3到4天。用小火或烤箱轻轻加热，以保持口感。"
+    ],
+    [
+     "我可以在餐厅风味黄油奶酪玛萨拉中添加蛋白质或自选蔬菜吗？",
+     "当然可以。它用途广泛，您可以添加豆腐、奶酪、鹰嘴豆或时令蔬菜，同时保持香料基底不变。"
+    ],
+    [
+     "烹饪餐厅风味黄油奶酪玛萨拉时最常见要避免的错误是什么？",
+     "火候太急，或跳过静置。以推荐温度烹饪能让风味更好地融合。"
+    ],
+    [
+     "哪些菜肴或配菜与餐厅风味黄油奶酪玛萨拉最搭？",
+     "它与传统地方配菜、蒸米饭、扁面包或新鲜沙拉都非常搭配。任何能衬托其浓郁风味的食物都可以。"
+    ],
+    [
+     "我应该如何加热餐厅风味黄油奶酪玛萨拉才不会变干？",
+     "用中小火加少量水或高汤轻轻加热，盖上锅盖以锁住蒸汽并恢复水分。"
+    ]
+   ],
+   "notes": [
+    "将洋葱慢慢炒至均匀的榛子金黄色；炒得不均匀发焦的洋葱会让咖喱酱汁发苦。",
+    "Bhunai（将香料炒至出油）是不可省略的步骤，它能带来真正的深度，并缓和生香料的辛辣。",
+    "酱汁要用带骨肉块，因为骨髓和明胶能带来丰富的丝滑质地，这是去骨肉所缺乏的。"
+   ],
+   "mistakes": [
+    "往炖煮的咖喱里加冷自来水；务必使用温水或开水，以保持烹饪温度稳定。",
+    "在最后阶段过度搅拌嫩炖肉，会使煮熟的肉块在酱汁中散开。"
+   ],
+   "variations": [
+    "更加丝滑：在最后5分钟炖煮时，将2汤匙浓奶油或腰果酱搅入酱汁。",
+    "调整辣度：将整根青辣椒划开，带来芳香而不增加尖锐的辣味。"
+   ],
+   "storage": "咖喱隔夜更好吃，因为香料会融入酱汁。密封冷藏可保存4天。在盖盖的锅中以中小火慢慢加热，并加一点热水。",
+   "tip": "将奶酪块加入酱汁前，先在温盐水中浸泡10分钟。这样能让它们格外柔软多孔。"
+  },
+  "ja": {
+   "intro": "パニール・バター・マサラ（パニール・マカニとも呼ばれます）は、濃厚でベルベットのようなソースでどこでも愛されています。柔らかいカッテージチーズの角切りが、グリーンカルダモン、カスリメティ、クリームの香るトマトバターグレービーに浸っています。",
+   "ing": [
+    "新鮮なパニールの角切り 300g",
+    "刻んだ熟した赤トマト 4個",
+    "浸したカシューナッツ 15粒",
+    "バター（マカン）大さじ3",
+    "生姜にんにくペースト 大さじ1",
+    "濃い乳クリーム 大さじ3",
+    "カシミール赤唐辛子パウダー 大さじ1.5",
+    "潰したカスリメティ 大さじ1",
+    "ガラムマサラ 小さじ0.5",
+    "砂糖 小さじ1",
+    "塩 小さじ1"
+   ],
+   "steps": [
+    "刻んだトマトと浸したカシューナッツを水1カップで10分間柔らかくなるまで茹でます。滑らかでベルベットのようなピューレにブレンドして濾します。",
+    "カダイでバター大さじ2を溶かします。生姜にんにくペーストとカシミール唐辛子パウダーを加え、30秒炒めます。",
+    "濾したトマトとカシューナッツのピューレを注ぎます。中火で12分間、バターが表面に出始めるまで煮込みます。",
+    "砂糖、塩、ガラムマサラ、新鮮なクリームを加えます。よく混ぜます。",
+    "新鮮なパニールの角切りを優しく入れ、3分間煮込みます。パニールを煮すぎないでください。",
+    "カスリメティを手のひらで潰し、提供前に新鮮なバターの塊と一緒に上に振りかけます。"
+   ],
+   "faq": [
+    [
+     "最高のレストラン風パニール・バター・マサラを作る秘訣は何ですか？",
+     "テクニックと休ませる時間をしっかり守り、新鮮な材料を適切なバランスで使ってください。作り方にすべて書かれています。"
+    ],
+    [
+     "レストラン風パニール・バター・マサラを事前に作ったり、残りを冷凍したりできますか？",
+     "はい。残りは密閉容器に入れて冷蔵庫で3〜4日保存できます。食感を保つため、弱火かオーブンで優しく温め直してください。"
+    ],
+    [
+     "レストラン風パニール・バター・マサラにタンパク質を加えたり、野菜をカスタマイズしたりできますか？",
+     "もちろんです。汎用性が高いので、スパイスベースはそのままに、豆腐、パニール、ひよこ豆、季節の野菜を加えられます。"
+    ],
+    [
+     "レストラン風パニール・バター・マサラを作るときに避けるべき最も一般的な間違いは何ですか？",
+     "火加減を急ぐこと、または休ませる時間を省略することです。推奨温度で調理すると風味がうまく調和します。"
+    ],
+    [
+     "レストラン風パニール・バター・マサラに最も合う料理やサイドは何ですか？",
+     "伝統的な地域のサイド、蒸しご飯、フラットブレッド、新鮮なサラダと素晴らしく合います。その豊かな味わいを引き立てるものなら何でも。"
+    ],
+    [
+     "レストラン風パニール・バター・マサラを乾燥させずに温め直すにはどうすればよいですか？",
+     "少量の水かブロスを加え、中弱火で優しく温め直し、蒸気を閉じ込めて水分を戻すために蓋をしてください。"
+    ]
+   ],
+   "notes": [
+    "玉ねぎをゆっくりと均一なヘーゼルナッツ色に炒めてください。焦げ方が不均一な玉ねぎはカレーのグレービーを苦くします。",
+    "ブーナイ（油が分離するまでマサラを炒めること）は、本当の深みを生み、生のスパイスの辛みを和らげる欠かせない工程です。",
+    "グレービーには骨付き肉を使ってください。骨髄とゼラチンが、骨なし肉にはない豊かでシルキーなコクを与えます。"
+   ],
+   "mistakes": [
+    "煮込んでいるカレーに冷たい水道水を加えること。調理温度を安定させるため、常に温水か熱湯を使ってください。",
+    "最後に柔らかく煮込んだ肉をかき混ぜすぎること。煮えた肉がソースの中で崩れてしまいます。"
+   ],
+   "variations": [
+    "さらにベルベットのように：生クリームまたはカシューナッツペースト大さじ2を、煮込みの最後の5分間にグレービーに混ぜてください。",
+    "辛さを調整：青唐辛子を丸ごと切れ目を入れると、鋭い辛さを増さずに香りが楽しめます。"
+   ],
+   "storage": "カレーは翌日さらに美味しくなります。スパイスがグレービーに染み込むからです。密閉して冷蔵で4日まで保存できます。蓋をした鍋で中弱火で、熱湯を少し加えてゆっくり温め直してください。",
+   "tip": "パニールの角切りをグレービーに加える前に、温かい塩水に10分間浸してください。例外的に柔らかくスポンジ状に保てます。"
+  },
+  "de": {
+   "intro": "Paneer Butter Masala, auch Paneer Makhani genannt, wird überall für seine reichhaltige, samtige Sauce geliebt. Weiche Würfel aus Hüttenkäse liegen in einer Tomaten-Butter-Sauce, die mit grünem Kardamom, Kasuri Methi und Sahne duftet.",
+   "ing": [
+    "Frische Paneer-Würfel 300g",
+    "Reife rote Tomaten, gehackt 4",
+    "Eingeweichte Cashews 15",
+    "Butter (Makhan) 3 EL",
+    "Ingwer-Knoblauch-Paste 1 EL",
+    "Fette Sahne 3 EL",
+    "Kaschemir-Chilipulver 1.5 EL",
+    "Zerdrücktes Kasuri Methi 1 EL",
+    "Garam Masala 0.5 TL",
+    "Zucker 1 TL",
+    "Salz 1 TL"
+   ],
+   "steps": [
+    "Die gehackten Tomaten und eingeweichten Cashews in 1 Tasse Wasser 10 Minuten weich kochen. Zu einem glatten, samtigen Püree mixen und abseihen.",
+    "2 EL Butter in einer Kadai schmelzen. Die Ingwer-Knoblauch-Paste und das Kaschmir-Chilipulver hinzufügen und 30 Sekunden anbraten.",
+    "Das abgeseihte Tomaten-Cashew-Püree hineingießen. Bei mittlerer Flamme 12 Minuten köcheln lassen, bis die Butter an die Oberfläche kommt.",
+    "Zucker, Salz, Garam Masala und frische Sahne hinzufügen. Gründlich mischen.",
+    "Die frischen Paneer-Würfel vorsichtig hineingleiten lassen und 3 Minuten köcheln lassen. Den Paneer nicht überkochen.",
+    "Das Kasuri Methi zwischen den Handflächen zerreiben und vor dem Servieren mit einem Klecks frischer Butter darüber streuen."
+   ],
+   "faq": [
+    [
+     "Was ist das Geheimnis für das beste Paneer Butter Masala im Restaurantstil?",
+     "Befolgen Sie die Technik und die Ruhezeiten genau und verwenden Sie frische Zutaten im richtigen Verhältnis. Die Methode erklärt alles."
+    ],
+    [
+     "Kann ich Paneer Butter Masala im Restaurantstil im Voraus zubereiten oder Reste einfrieren?",
+     "Ja. Sie können Reste in einem luftdichten Behälter im Kühlschrank bis zu 3 bis 4 Tage aufbewahren. Erwärmen Sie sie schonend bei niedriger Hitze oder im Ofen, um die Textur zu erhalten."
+    ],
+    [
+     "Kann ich bei Paneer Butter Masala im Restaurantstil Protein hinzufügen oder das Gemüse anpassen?",
+     "Absolut. Es ist vielseitig, sodass Sie Tofu, Paneer, Kichererbsen oder saisonales Gemüse hinzufügen können, während die Gewürzbasis unverändert bleibt."
+    ],
+    [
+     "Was ist der häufigste Fehler, den man beim Kochen von Paneer Butter Masala im Restaurantstil vermeiden sollte?",
+     "Die Hitze zu überstürzen oder das Ruhen auszulassen. Das Kochen bei der empfohlenen Temperatur lässt die Aromen richtig harmonieren."
+    ],
+    [
+     "Welche Gerichte oder Beilagen passen am besten zu Paneer Butter Masala im Restaurantstil?",
+     "Es passt wunderbar zu traditionellen regionalen Beilagen, gedämpftem Reis, Fladenbroten oder frischen Salaten. Alles, was sein reichhaltiges Profil ergänzt."
+    ],
+    [
+     "Wie wärme ich Paneer Butter Masala im Restaurantstil auf, damit es nicht austrocknet?",
+     "Erwärmen Sie es schonend bei mittlerer bis niedriger Hitze mit einem kleinen Schuss Wasser oder Brühe, mit einem Deckel abgedeckt, um Dampf einzuschließen und Feuchtigkeit wiederherzustellen."
+    ]
+   ],
+   "notes": [
+    "Braten Sie die Zwiebeln langsam, bis sie gleichmäßig haselnussgolden sind; ungleichmäßig verbrannte Zwiebeln machen die Currysauce bitter.",
+    "Bhunai (das Masala anbraten, bis sich das Öl trennt) ist der unverzichtbare Schritt, der echte Tiefe entwickelt und die Schärfe roher Gewürze mildert.",
+    "Verwenden Sie für Saucen Fleischstücke mit Knochen, da Mark und Gelatine einen reichen, seidigen Körper geben, den knochenloses Fleisch nicht hat."
+   ],
+   "mistakes": [
+    "Kaltes Leitungswasser in köchelndes Curry geben; verwenden Sie immer warmes oder kochendes Wasser, um die Gartemperatur stabil zu halten.",
+    "Zartes geschmortes Fleisch gegen Ende zu viel umrühren, wodurch gekochte Stücke in der Sauce zerfallen."
+   ],
+   "variations": [
+    "Extra samtig: Rühren Sie 2 EL Sahne oder Cashewpaste in den letzten 5 Minuten des Köchelns in die Sauce.",
+    "Schärfe anpassen: Schlitzen Sie ganze grüne Chilis auf für duftendes Aroma, ohne die scharfe Hitze zu erhöhen."
+   ],
+   "storage": "Currys schmecken am nächsten Tag noch besser, wenn die Gewürze in die Sauce ziehen. Luftdicht bis zu 4 Tage im Kühlschrank aufbewahren. Langsam in einem abgedeckten Topf bei mittlerer bis niedriger Hitze mit einem Schuss heißem Wasser aufwärmen.",
+   "tip": "Weichen Sie die Paneer-Würfel 10 Minuten in warmem Salzwasser ein, bevor Sie sie in die Sauce geben. Das hält sie außergewöhnlich weich und schwammig."
+  },
+  "tr": {
+   "intro": "Paneer Makhani olarak da adlandırılan Paneer Butter Masala, zengin, kadifemsi sosuyla her yerde sevilir. Yumuşak lor peyniri küpleri, yeşil kakule, kasuri methi ve krema kokulu domates-tereyağı sosunda durur.",
+   "ing": [
+    "Taze paneer küpleri 300g",
+    "Doğranmış olgun kırmızı domatesler 4",
+    "Islatılmış kaju 15",
+    "Tereyağı (makhan) 3 yemek kaşığı",
+    "Zencefil sarımsak ezmesi 1 yemek kaşığı",
+    "Yoğun süt kreması 3 yemek kaşığı",
+    "Keşmir kırmızı biber tozu 1.5 yemek kaşığı",
+    "Ezilmiş kasuri methi 1 yemek kaşığı",
+    "Garam masala 0.5 çay kaşığı",
+    "Şeker 1 çay kaşığı",
+    "Tuz 1 çay kaşığı"
+   ],
+   "steps": [
+    "Doğranmış domatesleri ve ıslatılmış kajuları 1 su bardağı suda 10 dakika yumuşayana kadar kaynatın. Pürüzsüz, kadifemsi bir püre haline getirip süzün.",
+    "Bir kadaide 2 yemek kaşığı tereyağını eritin. Zencefil-sarımsak ezmesini ve Keşmir biber tozunu ekleyin ve 30 saniye kavurun.",
+    "Süzülmüş domates-kaju püresini dökün. Tereyağı yüzeye çıkmaya başlayana kadar orta ateşte 12 dakika kaynatın.",
+    "Şeker, tuz, garam masala ve taze kremayı ekleyin. İyice karıştırın.",
+    "Taze paneer küplerini nazikçe kaydırın ve 3 dakika kaynatın. Paneeri fazla pişirmeyin.",
+    "Kasuri methiyi avuçlarınız arasında ezin ve servis etmeden önce üzerine bir parça taze tereyağı ile serpin."
+   ],
+   "faq": [
+    [
+     "En iyi Restoran Usulü Paneer Butter Masala yapmanın sırrı nedir?",
+     "Tekniği ve dinlendirme sürelerini yakından takip edin ve taze malzemeleri doğru dengede kullanın. Yöntem her şeyi anlatıyor."
+    ],
+    [
+     "Restoran Usulü Paneer Butter Masala önceden hazırlayabilir veya artanları dondurabilir miyim?",
+     "Evet. Artanları hava geçirmez bir kapta buzdolabında 3 ila 4 gün saklayabilirsiniz. Dokuyu korumak için düşük ateşte veya fırında nazikçe ısıtın."
+    ],
+    [
+     "Restoran Usulü Paneer Butter Masala içine protein ekleyebilir veya sebzeleri özelleştirebilir miyim?",
+     "Kesinlikle. Çok yönlüdür, bu yüzden baharat bazını bozmadan tofu, paneer, nohut veya mevsim sebzeleri ekleyebilirsiniz."
+    ],
+    [
+     "Restoran Usulü Paneer Butter Masala pişirirken kaçınılması gereken en yaygın hata nedir?",
+     "Ateşi aceleye getirmek veya dinlendirmeyi atlamak. Önerilen sıcaklıkta pişirmek lezzetlerin düzgün şekilde uyum sağlamasına izin verir."
+    ],
+    [
+     "Restoran Usulü Paneer Butter Masala ile en iyi hangi yemekler veya yan ürünler eşleşir?",
+     "Geleneksel bölgesel yan ürünler, buharda pişmiş pirinç, yassı ekmekler veya taze salatalarla harika eşleşir. Zengin profilini tamamlayan her şey."
+    ],
+    [
+     "Restoran Usulü Paneer Butter Masala kurumaması için nasıl yeniden ısıtmalıyım?",
+     "Az miktarda su veya et suyu ile orta-düşük ateşte nazikçe ısıtın, buharı hapsetmek ve nemi geri kazandırmak için kapakla kapatın."
+    ]
+   ],
+   "notes": [
+    "Soğanları yavaşça eşit fındık altın rengine gelene kadar kavurun; eşit olmayan şekilde yanmış soğanlar köri sosunu acılaştırır.",
+    "Bhunai (masalayı yağ ayrılana kadar kavurmak), gerçek derinliği geliştiren ve çiğ baharatların keskinliğini yumuşatan vazgeçilmez adımdır.",
+    "Soslar için kemikli et parçaları kullanın; ilik ve jelatin, kemiksiz etin sahip olmadığı zengin, ipeksi bir kıvam verir."
+   ],
+   "mistakes": [
+    "Kaynayan köriye soğuk musluk suyu eklemek; pişirme sıcaklığını sabit tutmak için her zaman ılık veya kaynar su kullanın.",
+    "Sona doğru yumuşak haşlanmış eti fazla karıştırmak, pişmiş parçaları sosun içinde dağıtır."
+   ],
+   "variations": [
+    "Ekstra kadifemsi: 2 yemek kaşığı krema veya kaju ezmesini kaynamanın son 5 dakikasında sosa çırpın.",
+    "Acıyı ayarlayın: Keskin yakıcılığı artırmadan hoş koku için bütün yeşil biberleri yarın."
+   ],
+   "storage": "Köriler ertesi gün daha da lezzetli olur, çünkü baharatlar sosa işler. Hava geçirmez kapta buzdolabında 4 güne kadar saklayın. Kapaklı bir tencerede orta-düşük ateşte bir miktar sıcak su ile yavaşça ısıtın.",
+   "tip": "Paneer küplerini sosa eklemeden önce ılık tuzlu suda 10 dakika ıslatın. Bu onları olağanüstü yumuşak ve süngerimsi tutar."
+  },
+  "bn": {
+   "intro": "পনির বাটার মাসালা, যাকে পনির মাখনিও বলা হয়, এর সমৃদ্ধ, মখমলি সসের জন্য সর্বত্র প্রিয়। ছানার নরম টুকরো সবুজ এলাচ, কসুরি মেথি ও ক্রিমের সুগন্ধি টমেটো-মাখন গ্রেভিতে থাকে।",
+   "ing": [
+    "তাজা পনিরের টুকরো 300g",
+    "কাটা পাকা লাল টমেটো 4",
+    "ভেজানো কাজু 15",
+    "মাখন 3 টেবিল চামচ",
+    "আদা রসুন পেস্ট 1 টেবিল চামচ",
+    "ভারী দুগ্ধ ক্রিম 3 টেবিল চামচ",
+    "কাশ্মীরি লাল মরিচ গুঁড়া 1.5 টেবিল চামচ",
+    "গুঁড়া করা কসুরি মেথি 1 টেবিল চামচ",
+    "গরম মসলা 0.5 চা চামচ",
+    "চিনি 1 চা চামচ",
+    "লবণ 1 চা চামচ"
+   ],
+   "steps": [
+    "কাটা টমেটো ও ভেজানো কাজু 1 কাপ পানিতে 10 মিনিট নরম হওয়া পর্যন্ত সেদ্ধ করুন। মসৃণ, মখমলি পিউরিতে ব্লেন্ড করে ছেঁকে নিন।",
+    "কড়াইতে 2 টেবিল চামচ মাখন গলান। আদা-রসুন পেস্ট ও কাশ্মীরি মরিচ গুঁড়া দিন, এবং 30 সেকেন্ড ভাজুন।",
+    "ছাঁকা টমেটো-কাজু পিউরি ঢালুন। মাঝারি আঁচে 12 মিনিট ফুটান যতক্ষণ না মাখন ওপরে আসতে শুরু করে।",
+    "চিনি, লবণ, গরম মসলা ও তাজা ক্রিম দিন। ভালো করে মেশান।",
+    "তাজা পনিরের টুকরো আলতো করে দিন এবং 3 মিনিট ফুটান। পনির বেশি সেদ্ধ করবেন না।",
+    "কসুরি মেথি হাতের তালুর মধ্যে গুঁড়া করুন এবং পরিবেশনের আগে তাজা মাখনের টুকরোসহ ওপরে ছিটান।"
+   ],
+   "faq": [
+    [
+     "সেরা রেস্টুরেন্ট পনির বাটার মাসালা তৈরির রহস্য কী?",
+     "কৌশল ও বিশ্রামের সময় ঠিকমতো অনুসরণ করুন এবং সঠিক ভারসাম্যে তাজা উপকরণ ব্যবহার করুন। পদ্ধতিতে সবকিছু বলা আছে।"
+    ],
+    [
+     "আমি কি রেস্টুরেন্ট পনির বাটার মাসালা আগেই তৈরি করতে পারি বা বাকি খাবার ফ্রিজ করতে পারি?",
+     "হ্যাঁ। আপনি বাকি খাবার বায়ুরোধী পাত্রে ফ্রিজে 3 থেকে 4 দিন পর্যন্ত রাখতে পারেন। গঠন বজায় রাখতে কম আঁচে বা ওভেনে আলতো করে গরম করুন।"
+    ],
+    [
+     "আমি কি রেস্টুরেন্ট পনির বাটার মাসালা-এ প্রোটিন যোগ করতে পারি বা সবজি নিজের পছন্দমতো বদলাতে পারি?",
+     "অবশ্যই। এটি বহুমুখী, তাই মসলার ভিত্তি অপরিবর্তিত রেখে আপনি টোফু, পনির, ছোলা বা মৌসুমি সবজি যোগ করতে পারেন।"
+    ],
+    [
+     "রেস্টুরেন্ট পনির বাটার মাসালা রান্না করার সময় সবচেয়ে সাধারণ ভুল কোনটি যা এড়ানো উচিত?",
+     "আঁচে তাড়াহুড়ো করা, বা বিশ্রাম বাদ দেওয়া। প্রস্তাবিত তাপমাত্রায় রান্না করলে স্বাদ ঠিকমতো মিশে যায়।"
+    ],
+    [
+     "রেস্টুরেন্ট পনির বাটার মাসালা-এর সঙ্গে কোন খাবার বা সাইড সবচেয়ে ভালো মানায়?",
+     "এটি ঐতিহ্যবাহী আঞ্চলিক সাইড, ভাপে রান্না করা ভাত, রুটি বা তাজা সালাদের সঙ্গে চমৎকার মানায়। যা কিছু এর সমৃদ্ধ স্বাদকে পরিপূর্ণ করে।"
+    ],
+    [
+     "রেস্টুরেন্ট পনির বাটার মাসালা যাতে শুকিয়ে না যায় সেভাবে কীভাবে আবার গরম করব?",
+     "অল্প পানি বা ঝোল দিয়ে মাঝারি-কম আঁচে আলতো করে গরম করুন, বাষ্প আটকে আর্দ্রতা ফিরিয়ে আনতে ঢাকনা দিয়ে ঢেকে দিন।"
+    ]
+   ],
+   "notes": [
+    "পেঁয়াজ ধীরে ধীরে সমানভাবে হ্যাজেলনাট সোনালি হওয়া পর্যন্ত ভাজুন; অসমানভাবে পোড়া পেঁয়াজ কারির গ্রেভিকে তেতো করে তোলে।",
+    "ভুনাই (তেল আলাদা না হওয়া পর্যন্ত মসলা ভাজা) হলো সেই অপরিহার্য ধাপ যা আসল গভীরতা তৈরি করে এবং কাঁচা মসলার ঝাঁঝ কমায়।",
+    "গ্রেভির জন্য হাড়সহ মাংসের টুকরো ব্যবহার করুন, কারণ মজ্জা ও জেলাটিন সমৃদ্ধ, রেশমি ঘনত্ব দেয় যা হাড়ছাড়া মাংসে থাকে না।"
+   ],
+   "mistakes": [
+    "ফুটন্ত কারিতে ঠান্ডা কলের পানি দেওয়া; রান্নার তাপমাত্রা স্থির রাখতে সবসময় গরম বা ফুটন্ত পানি ব্যবহার করুন।",
+    "শেষের দিকে নরম সেদ্ধ মাংস অতিরিক্ত নাড়াচাড়া করা, যাতে রান্না করা টুকরোগুলো সসে ভেঙে যায়।"
+   ],
+   "variations": [
+    "আরও মখমলি: 2 টেবিল চামচ ভারী ক্রিম বা কাজু পেস্ট ফুটানোর শেষ 5 মিনিটে গ্রেভিতে মেশান।",
+    "ঝাল ঠিক করুন: তীব্র ঝাঁঝ না বাড়িয়ে সুগন্ধের জন্য গোটা কাঁচা মরিচ চিরে দিন।"
+   ],
+   "storage": "কারি পরের দিন আরও সুস্বাদু লাগে, কারণ মসলা গ্রেভিতে মিশে যায়। বায়ুরোধী পাত্রে ফ্রিজে 4 দিন পর্যন্ত রাখুন। ঢাকা পাত্রে মাঝারি-কম আঁচে একটু গরম পানি দিয়ে ধীরে ধীরে গরম করুন।",
+   "tip": "পনিরের টুকরো গ্রেভিতে দেওয়ার আগে গরম লবণাক্ত পানিতে 10 মিনিট ভিজিয়ে রাখুন। এতে সেগুলো অসাধারণ নরম ও স্পঞ্জি থাকে।"
+  }
+ },
+ "lang_new": {
+  "es": [
+   "Paneer Butter Masala estilo restaurante",
+   "Curry vegetariano indio ultrapopular de cubos suaves de paneer cocidos a fuego lento en una rica salsa de tomate, mantequilla y anacardo ligeramente dulce.",
+   "Cubos suaves de paneer en salsa cremosa de mantequilla makhani rojo anaranjado con el logo de ZaikaWorlds"
+  ],
+  "fr": [
+   "Paneer Butter Masala style restaurant",
+   "Curry végétarien indien ultra-populaire de cubes de paneer moelleux mijotés dans une sauce riche et légèrement douce à la tomate, au beurre et à la cajou.",
+   "Cubes de paneer moelleux dans une sauce crémeuse au beurre makhani rouge-orangé avec le logo ZaikaWorlds"
+  ],
+  "ar": [
+   "بانير بتر ماسالا على طريقة المطاعم",
+   "كاري هندي نباتي فائق الشعبية من مكعبات بانير طرية تُطهى ببطء في مرق غني حلو قليلًا من الطماطم والزبدة والكاجو.",
+   "مكعبات بانير طرية في مرق زبدة مخني كريمي برتقالي أحمر مع شعار ZaikaWorlds"
+  ],
+  "pt": [
+   "Paneer Butter Masala estilo restaurante",
+   "Caril vegetariano indiano ultra-popular de cubos macios de paneer cozidos em fogo brando num molho rico e levemente doce de tomate, manteiga e caju.",
+   "Cubos macios de paneer em molho cremoso de manteiga makhani laranja-avermelhado com o logótipo ZaikaWorlds"
+  ],
+  "rus": [
+   "Панир Баттер Масала в ресторанном стиле",
+   "Сверхпопулярное индийское вегетарианское карри из мягких кубиков панира, тушёных в слегка сладком насыщенном соусе из томатов, сливочного масла и кешью.",
+   "Мягкие кубики панира в сливочном оранжево-красном соусе из масла макхани с логотипом ZaikaWorlds"
+  ],
+  "zh": [
+   "餐厅风味黄油奶酪玛萨拉",
+   "超受欢迎的印度素食咖喱，柔软的奶酪块在微甜浓郁的番茄、黄油和腰果酱汁中炖煮。",
+   "奶油橙红色玛卡尼黄油酱汁中的柔软奶酪块，带ZaikaWorlds标志"
+  ],
+  "ja": [
+   "レストラン風パニール・バター・マサラ",
+   "ほんのり甘い濃厚なトマト、バター、カシューナッツのグレービーで煮込んだ柔らかいパニールの角切りを使った、大人気のインドのベジタリアンカレー。",
+   "クリーミーなオレンジ赤のマカニバターグレービーの中の柔らかいパニールの角切り、ZaikaWorldsロゴ付き"
+  ],
+  "de": [
+   "Paneer Butter Masala im Restaurantstil",
+   "Ultra-beliebtes indisches vegetarisches Curry aus weichen Paneer-Würfeln, geschmort in einer mild süßen, reichhaltigen Tomaten-Butter-Cashew-Sauce.",
+   "Weiche Paneer-Würfel in cremiger orange-roter Makhani-Buttersauce mit ZaikaWorlds-Logo"
+  ],
+  "tr": [
+   "Restoran Usulü Paneer Butter Masala",
+   "Hafif tatlı, zengin domates, tereyağı ve kaju sosunda pişirilmiş yumuşak paneer küplerinden oluşan ultra popüler Hint vejetaryen körisi.",
+   "Kremalı turuncu-kırmızı makhani tereyağı sosunda yumuşak paneer küpleri, ZaikaWorlds logosu ile"
+  ],
+  "bn": [
+   "রেস্টুরেন্ট পনির বাটার মাসালা",
+   "হালকা মিষ্টি, সমৃদ্ধ টমেটো, মাখন ও কাজুর গ্রেভিতে সেদ্ধ নরম পনিরের টুকরোর অতি জনপ্রিয় ভারতীয় নিরামিষ কারি।",
+   "ক্রিমি কমলা-লাল মাখনি বাটার গ্রেভিতে নরম পনিরের টুকরো, ZaikaWorlds লোগোসহ"
+  ]
+ },
+ "lang_data": {
+  "hi": {
+   "name": "रेस्टोरेंट पनीर बटर मसाला",
+   "catLabel": "देसी व्यंजन",
+   "diff": "आसान",
+   "servings": "4 लोगों के लिए",
+   "desc": "नरम पनीर के टुकड़ों की अत्यंत लोकप्रिय भारतीय शाकाहारी करी, हल्की मीठी, समृद्ध टमाटर, मक्खन और काजू ग्रेवी में उबली हुई।",
+   "intro": "पनीर बटर मसाला, जिसे पनीर मखनी भी कहते हैं, अपनी समृद्ध, मखमली सॉस के लिए हर जगह पसंद किया जाता है। पनीर के नरम टुकड़े हरी इलायची, कसूरी मेथी और क्रीम की खुशबू वाली टमाटर-मक्खन ग्रेवी में रहते हैं।",
+   "ing": [
+    "ताज़ा पनीर के टुकड़े 300g",
+    "पके लाल टमाटर कटे हुए 4",
+    "भिगोए काजू 15",
+    "मक्खन 3 बड़े चम्मच",
+    "अदरक लहसुन पेस्ट 1 बड़ा चम्मच",
+    "भारी डेयरी क्रीम 3 बड़े चम्मच",
+    "कश्मीरी लाल मिर्च पाउडर 1.5 बड़े चम्मच",
+    "कुचली कसूरी मेथी 1 बड़ा चम्मच",
+    "गरम मसाला 0.5 छोटा चम्मच",
+    "चीनी 1 छोटा चम्मच",
+    "नमक 1 छोटा चम्मच"
+   ],
+   "steps": [
+    "कटे टमाटर और भिगोए काजू को 1 कप पानी में 10 मिनट नरम होने तक उबालें। चिकनी, मखमली प्यूरी में पीसकर छान लें।",
+    "कड़ाही में 2 बड़े चम्मच मक्खन पिघलाएँ। अदरक-लहसुन पेस्ट और कश्मीरी मिर्च पाउडर डालें, और 30 सेकंड भूनें।",
+    "छनी हुई टमाटर-काजू प्यूरी डालें। मध्यम आँच पर 12 मिनट उबालें जब तक मक्खन ऊपर न आने लगे।",
+    "चीनी, नमक, गरम मसाला और ताज़ा क्रीम डालें। अच्छी तरह मिलाएँ।",
+    "ताज़ा पनीर के टुकड़े धीरे से डालें और 3 मिनट उबालें। पनीर को ज़्यादा न पकाएँ।",
+    "कसूरी मेथी को हथेलियों के बीच कुचलें और परोसने से पहले ताज़ा मक्खन के टुकड़े के साथ ऊपर छिड़कें।"
+   ],
+   "tip": "पनीर के टुकड़ों को ग्रेवी में डालने से पहले गर्म नमकीन पानी में 10 मिनट भिगोएँ। इससे वे बेहद नरम और स्पंजी रहते हैं।",
+   "alt": "मलाईदार नारंगी-लाल मखनी बटर ग्रेवी में नरम पनीर के टुकड़े, ZaikaWorlds लोगो के साथ"
+  },
+  "ru": {
+   "name": "Restaurant Paneer Butter Masala",
+   "catLabel": "Desi Dishes",
+   "diff": "Aasan",
+   "servings": "4 log",
+   "desc": "Naram paneer ke tukron ki intehai maqbool Indian sabzi curry, halki meethi, bharpoor tamatar, makhan aur kaju gravy mein ubli hui.",
+   "intro": "Paneer Butter Masala, jise Paneer Makhani bhi kehte hain, apni bharpoor, makhmali sauce ke liye har jagah pasand kiya jata hai. Paneer ke naram tukray hari elaichi, kasuri methi aur cream ki khushbu wali tamatar-makhan gravy mein rehtay hain.",
+   "ing": [
+    "Taza paneer ke tukray 300g",
+    "Pakay lal tamatar katay huay 4",
+    "Bhigoye kaju 15",
+    "Makhan 3 tbsp",
+    "Adrak lehsun paste 1 tbsp",
+    "Heavy dairy cream 3 tbsp",
+    "Kashmiri lal mirch powder 1.5 tbsp",
+    "Kuchli kasuri methi 1 tbsp",
+    "Garam masala 0.5 tsp",
+    "Cheeni 1 tsp",
+    "Namak 1 tsp"
+   ],
+   "steps": [
+    "Katay tamatar aur bhigoye kaju ko 1 cup pani mein 10 minute naram honay tak ubalen. Chikni, makhmali puree mein pees kar chaan len.",
+    "Karahi mein 2 tbsp makhan pighlayen. Adrak-lehsun paste aur Kashmiri mirch powder dalen, aur 30 second bhoonen.",
+    "Chani hui tamatar-kaju puree dalen. Darmiyani aanch par 12 minute ubalen jab tak makhan oopar na aanay lagay.",
+    "Cheeni, namak, garam masala aur taza cream dalen. Achi tarah milayen.",
+    "Taza paneer ke tukray aahista se dalen aur 3 minute ubalen. Paneer ko zyada na pakayen.",
+    "Kasuri methi ko hatheliyon ke darmiyan kuchlen aur parosnay se pehlay taza makhan ke tukray ke saath oopar chhidken."
+   ],
+   "tip": "Paneer ke tukron ko gravy mein daalnay se pehlay garam namkeen pani mein 10 minute bhigoyen. Is se woh intehai naram aur spongy rehtay hain.",
+   "alt": "Malaidar narangi-lal makhani butter gravy mein naram paneer ke tukray, ZaikaWorlds logo ke saath"
+  }
+ }
+}

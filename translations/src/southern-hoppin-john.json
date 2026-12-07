@@ -1,0 +1,75 @@
+{
+ "id": "southern-hoppin-john",
+ "name": "Southern Hoppin' John",
+ "desc": "Classic American Southern New Year's Day black-eyed peas simmered with smoky spices, aromatics, and thyme, served over fluffy white rice.",
+ "alt": "Southern Hoppin John black-eyed peas over fluffy white rice with sliced green onions and cornbread",
+ "cat": "rice",
+ "catLabel_en": "Rice Dishes",
+ "servings": "6",
+ "diff_en": "Easy",
+ "time": 60,
+ "extra_en": {
+  "desc": "Classic American Southern New Year's Day black-eyed peas simmered with smoky spices, aromatics, and thyme, served over fluffy white rice.",
+  "intro": "In the American South, New Year's Day dinner is incomplete without a big pot of Hoppin' John—black-eyed peas simmered until creamy with onion, bell pepper, celery, garlic, and smoky paprika, spooned over steaming white rice. Tradition pairs the peas (for coins) with collard greens (for paper money) and golden cornbread (for gold). This version builds deep, smoky savoriness from smoked paprika and bay leaf so everyone can enjoy it.",
+  "ing": [
+   "300g dried black-eyed peas, rinsed and picked over",
+   "2 tbsp olive oil or butter",
+   "1 large yellow onion, finely diced",
+   "1 green bell pepper, diced",
+   "2 celery stalks, diced",
+   "4 garlic cloves, minced",
+   "1.5 tsp smoked paprika",
+   "1/2 tsp dried thyme",
+   "1/4 tsp cayenne pepper (optional)",
+   "2 bay leaves",
+   "1.2L vegetable or chicken broth",
+   "300g long-grain white rice, cooked separately",
+   "3 green onions, thinly sliced, plus salt and black pepper"
+  ],
+  "steps": [
+   "Heat the oil in a Dutch oven over medium heat. Add the onion, green bell pepper, and celery and saute for 7 to 8 minutes until softened and lightly golden.",
+   "Stir in the minced garlic, smoked paprika, dried thyme, and cayenne pepper. Cook for 1 minute until fragrant.",
+   "Add the rinsed black-eyed peas, bay leaves, and broth. Bring to a boil, then reduce the heat to low, cover partially, and simmer for 40 to 50 minutes until the peas are tender and creamy.",
+   "Use the back of a spoon to mash a small scoop of peas against the side of the pot, then stir back in to thicken the pot liquor slightly. Remove the bay leaves and season well with salt and black pepper.",
+   "Spoon the steaming black-eyed peas and their smoky broth over warm cooked white rice, and top generously with sliced green onions."
+  ],
+  "tip": "Mashing just a spoonful of the cooked peas into the broth gives you that classic creamy Southern pot liquor without needing any flour or butter.",
+  "alt": "Southern Hoppin John black-eyed peas over fluffy white rice with sliced green onions and cornbread",
+  "faq": [
+   [
+    "Do I need to soak dried black-eyed peas?",
+    "No. Dried black-eyed peas are thin-skinned and cook in 40 to 50 minutes without soaking."
+   ],
+   [
+    "Can I use frozen or canned black-eyed peas?",
+    "Yes. Frozen peas take about 25 minutes; canned peas (2 cans, drained) need only 15 minutes with half the broth."
+   ],
+   [
+    "Why is Hoppin' John eaten on New Year's Day?",
+    "It is a cherished Southern tradition rooted in West African and Lowcountry heritage, symbolizing good luck and prosperity for the coming year."
+   ],
+   [
+    "What goes best alongside Hoppin' John?",
+    "Braised collard greens and warm skillet cornbread are the classic New Year's Day trio."
+   ],
+   [
+    "Is this recipe spicy?",
+    "Only mildly warm if you add the cayenne. Leave out the cayenne for a completely mild, family-friendly pot."
+   ]
+  ],
+  "notes": [
+   "Unlike larger dried beans, black-eyed peas do not require an overnight soak—they cook tender straight from dry in under an hour, making them easy to pull together on New Year's morning."
+  ],
+  "mistakes": [
+   "Cooking the rice directly in the peas without watching the liquid—cooking rice separately keeps the grains fluffy instead of gummy.",
+   "Under-seasoning the broth; black-eyed peas absorb a fair amount of salt, so taste right at the end.",
+   "Boiling too aggressively, which bursts all the peas into mush."
+  ],
+  "variations": [
+   "Add diced smoked turkey leg or beef sausage during the simmer for a meatier traditional pot.",
+   "Serve with hot pepper vinegar or a dash of hot sauce at the table.",
+   "Swap white rice for Carolina Gold rice if you can find it."
+  ],
+  "storage": "Store peas and rice separately in the fridge for up to 4 days. Reheat with a splash of broth or water."
+ }
+}

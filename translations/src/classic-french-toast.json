@@ -1,0 +1,73 @@
+{
+ "id": "classic-french-toast",
+ "name": "Classic Brioche French Toast",
+ "desc": "Custardy, golden-crusted brioche French toast soaked in vanilla-cinnamon cream and pan-fried slowly in butter.",
+ "alt": "Golden-brown brioche French toast slices with melting butter, fresh berries, and maple syrup",
+ "cat": "breakfast",
+ "catLabel_en": "Breakfast",
+ "servings": "4",
+ "diff_en": "Easy",
+ "time": 20,
+ "extra_en": {
+  "desc": "Custardy, golden-crusted brioche French toast soaked in vanilla-cinnamon cream and pan-fried slowly in butter.",
+  "intro": "Soggy French toast happens when thin sandwich bread is drowned in milky custard and cooked too fast. Use thick slices of day-old brioche or challah, whisk a rich custard with plenty of egg and a splash of cream, and cook slowly over medium-low heat in butter so the outside turns crisp and caramelized while the inside sets like warm vanilla custard.",
+  "ing": [
+   "8 thick slices (2.5cm) day-old brioche, challah, or Texas toast",
+   "4 large eggs",
+   "180ml whole milk",
+   "60ml heavy cream (or extra whole milk)",
+   "2 tbsp light brown sugar or maple syrup",
+   "1.5 tsp pure vanilla extract",
+   "1 tsp ground cinnamon and 1/4 tsp freshly grated nutmeg",
+   "1 pinch fine sea salt",
+   "3 tbsp unsalted butter for cooking",
+   "Maple syrup, powdered sugar, and fresh berries for serving"
+  ],
+  "steps": [
+   "In a wide shallow baking dish, whisk the eggs, milk, heavy cream, brown sugar, vanilla extract, cinnamon, nutmeg, and salt until completely smooth with no streaks of egg white.",
+   "Heat a large skillet or griddle over medium-low heat and melt 1 tablespoon of butter until foaming gently.",
+   "Dip each slice of bread into the custard for 15 to 20 seconds per side—long enough to soak into the center without falling apart. Let excess drip off.",
+   "Place the soaked slices on the buttered skillet and cook undisturbed for 3 to 4 minutes per side until deeply golden brown and puffed slightly.",
+   "Wipe the pan and add fresh butter for the next batch. Serve hot with butter, warm maple syrup, powdered sugar, and fresh berries."
+  ],
+  "tip": "If your brioche is brand new and very soft, toast the slices lightly in a 150C oven for 8 minutes first so they drink up the custard without turning mushy.",
+  "alt": "Golden-brown brioche French toast slices with melting butter, fresh berries, and maple syrup",
+  "faq": [
+   [
+    "What is the best bread for French toast?",
+    "Thick-cut brioche, challah, or sturdy sourdough—ideally a day old so it absorbs custard cleanly."
+   ],
+   [
+    "Why does my French toast taste eggy?",
+    "Usually too many eggs and not enough milk, or skipping vanilla and cinnamon. Keeping a 1 egg to 60ml dairy ratio gives a balanced custard."
+   ],
+   [
+    "Can I make French toast dairy-free?",
+    "Yes, full-fat oat milk or coconut milk works well, cooked in vegan butter or coconut oil."
+   ],
+   [
+    "How do I keep the butter from burning?",
+    "Cook over medium-low heat and add 1 teaspoon of neutral oil alongside the butter to raise the smoke point."
+   ],
+   [
+    "Can I make French toast in the oven?",
+    "Yes—arrange soaked slices on a buttered baking sheet and bake at 200C for 15 minutes, flipping halfway."
+   ]
+  ],
+  "notes": [
+   "A pinch of salt in the custard is crucial—it balances the sweetness and brings out the vanilla and butter.",
+   "Keep finished slices crisp on a wire rack in a 95C oven while you finish cooking the rest."
+  ],
+  "mistakes": [
+   "Cooking over medium-high heat, which scorches the butter and leaves a wet, uncooked egg center.",
+   "Using thin, soft grocery store sandwich bread that tears apart in the bowl.",
+   "Not whisking the eggs thoroughly, leaving cooked white egg bits on the surface of the toast."
+  ],
+  "variations": [
+   "Add 1 teaspoon of finely grated orange zest to the custard for bright citrus aroma.",
+   "Sandwich sweetened cream cheese and sliced strawberries between two slices before dipping for stuffed French toast.",
+   "Use thick slices of leftover panettone or cinnamon raisin bread during the holidays."
+  ],
+  "storage": "Cool leftovers and store in the fridge for 2 days or freeze for 1 month; reheat in a 190C oven or toaster oven for 5 minutes until crisp."
+ }
+}

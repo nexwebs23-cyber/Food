@@ -1,0 +1,76 @@
+{
+ "id": "chicken-malai-boti",
+ "name": "Creamy Chicken Malai Boti",
+ "desc": "Tender boneless chicken cubes marinated in fresh cream, yogurt, green chillies, white pepper, and roasted cumin.",
+ "alt": "Grilled Creamy Chicken Malai Boti skewers with fresh coriander and ZaikaWorlds logo",
+ "cat": "bbq",
+ "catLabel_en": "BBQ",
+ "servings": "4 log",
+ "diff_en": "Easy",
+ "time": 35,
+ "extra_en": {
+  "faq": [
+   [
+    "What is the secret to making the best Creamy Chicken Malai Boti?",
+    "Honestly, it's patience. Follow the technique and don't rush the resting times, use fresh ingredients, and keep everything balanced the way the method lays out."
+   ],
+   [
+    "Can I prepare Creamy Chicken Malai Boti in advance or freeze leftovers?",
+    "Yes. Leftovers keep in an airtight container in the fridge for up to 3 to 4 days. Reheat gently on low heat or in the oven so the texture stays right."
+   ],
+   [
+    "Can I make a vegetarian or lighter version of Creamy Chicken Malai Boti?",
+    "Yes, you can swap the meat for firm tofu, mushrooms, paneer or mixed vegetables. Just adjust the cooking times so nothing overcooks."
+   ],
+   [
+    "What is the most common mistake to avoid when cooking Creamy Chicken Malai Boti?",
+    "Rushing. Either the heat is too high or the resting step gets skipped. Cook at the recommended temperature and let the flavours settle properly."
+   ],
+   [
+    "What dishes or sides pair best with Creamy Chicken Malai Boti?",
+    "It goes beautifully with traditional regional sides, steamed rice, flatbreads or a fresh salad. Anything that cuts through the richness a little."
+   ],
+   [
+    "How should I reheat Creamy Chicken Malai Boti so it does not dry out?",
+    "Reheat it gently over medium-low heat with a small splash of water or broth, covered with a lid so the steam brings the moisture back."
+   ]
+  ],
+  "desc": "Tender boneless chicken cubes marinated in fresh cream, yogurt, green chillies, white pepper, and roasted cumin.",
+  "intro": "Malai Boti is a Pakistani barbecue favorite known for its mild, creamy flavor. Cubes of chicken thigh or breast steep in fresh cream, thick yogurt, garlic, white pepper, and roasted cumin, then grill until lightly charred and juicy.",
+  "ing": [
+   "Boneless chicken breast or thighs cut into cubes 750g",
+   "Fresh thick dairy cream 1/2 cup",
+   "Hung yogurt or thick curd 1/2 cup",
+   "Ginger-garlic paste 1 1/2 tbsp",
+   "Green chili paste 1 tbsp",
+   "White pepper powder 1 tsp, black pepper 1/2 tsp",
+   "Roasted cumin powder 1 tsp, garam masala powder 1/2 tsp",
+   "Lemon juice 2 tbsp, melted butter for basting, salt 1 tsp"
+  ],
+  "steps": [
+   "Pat the chicken cubes completely dry with paper towels.",
+   "In a large bowl, whisk together the heavy cream, yogurt, ginger-garlic paste, green chili paste, lemon juice, white pepper, cumin, garam masala and salt.",
+   "Coat the chicken well in the marinade. Cover and refrigerate for at least 3-4 hours, or overnight if you want it really tender.",
+   "Thread the marinated chicken onto skewers, leaving a little space between the pieces so they cook evenly.",
+   "Grill over hot coals, or use a cast-iron grill pan on medium-high heat, for 12-14 minutes. Keep turning the skewers.",
+   "Brush generously with melted butter during the last 2 minutes. That gives you the glossy golden char.",
+   "Serve it sizzling hot with mint-coriander chutney, sliced red onions and hot tandoori naan."
+  ],
+  "tip": "Using chicken thigh pieces gives juicier malai boti that stays tender even over direct charcoal heat.",
+  "alt": "Grilled Creamy Chicken Malai Boti skewers with fresh coriander and ZaikaWorlds logo",
+  "notes": [
+   "Marinate meat for at least 3 hours or overnight; yogurt and acidic papaya or citrus tenderize deeper fibers in Creamy Chicken Malai Boti.",
+   "Thread meat onto skewers evenly without packing pieces too tightly so heat circulates uniformly across all sides.",
+   "Baste with melted ghee or butter during the final 2 minutes of grilling to seal in juices and develop a charred crust."
+  ],
+  "mistakes": [
+   "Cooking directly over roaring open flames before coals have ashed over, which chars the exterior while meat remains raw inside.",
+   "Skipping the 5-minute rest after grilling, causing juices to bleed out on the platter."
+  ],
+  "variations": [
+   "Oven broil method: broil on the top rack over a foil-lined wire rack at 240°C with door slightly ajar for authentic smoky char.",
+   "Air fryer: cook at 200°C for 12-14 minutes, turning halfway and basting once."
+  ],
+  "storage": "Store refrigerated in an airtight glass container for up to 3 days. Reheat on a hot dry griddle or tawa with a drop of oil for 2 minutes to restore sizzle."
+ }
+}

@@ -1,0 +1,931 @@
+{
+ "id": "korean-beef-bulgogi",
+ "extra": {
+  "hi": {
+   "intro": "बुलगोगी का मतलब सचमुच 'आग का मांस' होता है, और यह कोरिया की सबसे पसंदीदा बारबेक्यू डिश है। पतले कटे बीफ़ रिबआई को कद्दूकस किए एशियाई नाशपाती और मिरिन से मीठे किए मैरिनेड में रखा जाता है, साथ में कुटा लहसुन और भुना तिल का तेल, फिर तेज़ आँच पर जल्दी से सेका जाता है। वे कैरामेलाइज़्ड किनारे ही पूरी बात हैं।",
+   "ing": [
+    "पतले कटे बीफ़ रिबआई या टॉप सरलॉइन 600g",
+    "कोरियाई सोया सॉस 4 बड़े चम्मच",
+    "कद्दूकस किया एशियाई नाशपाती या बॉस्क नाशपाती 0.5 कप",
+    "ब्राउन शुगर या शहद 2 बड़े चम्मच",
+    "भुना तिल का तेल 2 बड़े चम्मच",
+    "कुटा लहसुन 2 बड़े चम्मच",
+    "कद्दूकस किया ताज़ा अदरक 1 छोटा चम्मच",
+    "पतले कटे प्याज़ 1 मध्यम",
+    "कटी हरी प्याज़ 3 डंठल",
+    "भुने सफेद तिल 1 बड़ा चम्मच",
+    "खाना पकाने का तेल 1 बड़ा चम्मच",
+    "परोसने के लिए कुरकुरे सलाद पत्ते और उबले छोटे दाने वाले चावल"
+   ],
+   "steps": [
+    "एक मध्यम कटोरे में कोरियाई सोया सॉस, कद्दूकस नाशपाती, ब्राउन शुगर, तिल का तेल, कुटा लहसुन, अदरक और काली मिर्च को फेंटकर चिकना मैरिनेड बनाएँ।",
+    "पतले कटे बीफ़, कटे प्याज़ और आधी हरी प्याज़ डालें। अच्छी तरह मिलाएँ ताकि मांस की हर पट्टी लिपट जाए। कम से कम 30 मिनट मैरिनेट करें, या हो सके तो रात भर।",
+    "एक भारी कास्ट आयरन कड़ाही या आउटडोर ग्रिल पैन को धुआँ उठती तेज़ आँच पर 1 बड़ा चम्मच तेल के साथ गरम करें।",
+    "मैरिनेट किया बीफ़ एक ढीली एकल परत में डालें। इसे ज़्यादा न भरें। ज़रूरत हो तो बैच में पकाएँ।",
+    "हर तरफ 2 से 3 मिनट तक जल्दी से सेकें, जब तक मांस बस पक जाए और सॉस चिपचिपा होकर किनारों पर सिक जाए।",
+    "भुने तिल और बची हुई कटी हरी प्याज़ से भरपूर गार्निश करें।",
+    "कुरकुरे सलाद रैप्स, उबले चावल और तीखे सामजांग पेस्ट के साथ छनछनाता गरम परोसें।"
+   ],
+   "faq": [
+    [
+     "बेहतरीन कोरियाई बीफ़ बुलगोगी बनाने का राज़ क्या है?",
+     "सच कहूँ तो सब्र। तकनीक और आराम के समय का पालन करें, ताज़ा सामग्री इस्तेमाल करें, और विधि में बताए अनुसार बीफ़ और मैरिनेड के बीच संतुलन रखें।"
+    ],
+    [
+     "क्या मैं कोरियाई बीफ़ बुलगोगी पहले से बनाकर रख सकती हूँ या बचा हुआ खाना फ्रीज़ कर सकती हूँ?",
+     "हाँ। बचा खाना एयरटाइट डिब्बे में फ्रिज में 3 से 4 दिन तक रहता है। हल्के हाथ से दोबारा गरम करें, धीमी आँच पर या ओवन में, ताकि टेक्सचर ठीक रहे।"
+    ],
+    [
+     "क्या मैं कोरियाई बीफ़ बुलगोगी का शाकाहारी या हल्का वर्ज़न बना सकती हूँ?",
+     "हाँ, आप मांस की जगह सख्त टोफू, मशरूम, पनीर या मिली-जुली सब्ज़ियाँ ले सकती हैं। बस पकाने का समय इस हिसाब से रखें कि कुछ ज़्यादा न पक जाए।"
+    ],
+    [
+     "कोरियाई बीफ़ बुलगोगी बनाते समय सबसे आम गलती कौन सी है जिससे बचना चाहिए?",
+     "जल्दबाज़ी। या तो आँच बहुत तेज़ होती है या आराम का चरण छूट जाता है। सुझाए गए तापमान पर पकाएँ और स्वादों को अच्छी तरह घुलने दें।"
+    ],
+    [
+     "कोरियाई बीफ़ बुलगोगी के साथ कौन सी डिश या साइड सबसे अच्छी लगती है?",
+     "यह पारंपरिक क्षेत्रीय साइड्स, उबले चावल, रोटियों या ताज़ा सलाद के साथ बहुत अच्छी लगती है। कोई भी चीज़ जो इसकी भारीपन को थोड़ा काटे।"
+    ],
+    [
+     "कोरियाई बीफ़ बुलगोगी को कैसे दोबारा गरम करूँ ताकि वह सूख न जाए?",
+     "इसे मध्यम-धीमी आँच पर थोड़े से पानी या शोरबे के साथ हल्के हाथ से गरम करें, ढक्कन से ढककर ताकि भाप से नमी वापस आ जाए।"
+    ]
+   ],
+   "notes": [
+    "कोरियाई बीफ़ बुलगोगी के सबसे सच्चे स्वाद के लिए सबसे ताज़ा उत्पाद और असली क्षेत्रीय मसाले इस्तेमाल करें।",
+    "आखिर में सारा नमक और मसाले एक साथ डालने के बजाय हर पकाने के चरण में सोच-समझकर परतों में मसाला डालें।",
+    "पके हुए प्रोटीन को काटने से पहले साफ कटिंग बोर्ड पर 5-10 मिनट आराम दें ताकि रस फिर से फैल जाए।"
+   ],
+   "mistakes": [
+    "कड़ाही या बेकिंग ट्रे को ज़्यादा भरना, जिससे तेज़ आँच पर भूनने के बजाय भाप में पकता है।",
+    "गरम तेल में ताज़े साबुत मसाले पीसने या खिलाने के बजाय पहले से पिसे बेजान मसाले इस्तेमाल करना।"
+   ],
+   "variations": [
+    "वैकल्पिक प्रोटीन या शाकाहारी विकल्प: कम पकने के समय के हिसाब से पनीर, टोफू या मौसमी सब्ज़ियों के साथ बनाएँ।",
+    "हल्का स्पर्श: मुख्य मसाला संतुलन बिगाड़े बिना खाना पकाने का तेल या मक्खन एक तिहाई कम कर दें।"
+   ],
+   "storage": "बचा खाना एयरटाइट डिब्बे में फ्रिज में 3 दिन तक रखें। ढकी कड़ाही या ओवन में हल्के हाथ से गरम करें जब तक गरम न हो जाए।",
+   "tip": "कद्दूकस किया एशियाई नाशपाती सिर्फ मिठास के लिए नहीं है। इसमें प्राकृतिक कैलपेन एंज़ाइम होते हैं जो बीफ़ के रेशों को जल्दी नरम करते हैं और साथ में हल्की, साफ मिठास देते हैं।"
+  },
+  "ru": {
+   "intro": "Bulgogi ka matlab waqai 'aag ka gosht' hai, aur ye Korea ki sab se pasandeeda barbecue dish hai. Patle kate beef ribeye ko kaddookas kiye Asian nashpati aur mirin se meethe kiye marinade mein rakha jata hai, saath mein kuta lehsun aur bhuna til ka tel, phir tez aanch par jaldi se seka jata hai. Wo caramelized kinare hi poori baat hain.",
+   "ing": [
+    "Patle kate beef ribeye ya top sirloin 600g",
+    "Korean soy sauce 4 khane ke chamach",
+    "Kaddookas kiya Asian nashpati ya bosc nashpati 0.5 cup",
+    "Brown sugar ya shehed 2 khane ke chamach",
+    "Bhuna til ka tel 2 khane ke chamach",
+    "Kuta lehsun 2 khane ke chamach",
+    "Kaddookas kiya taza adrak 1 chai ka chamach",
+    "Patle kati pyaaz 1 darmiyani",
+    "Kati hari pyaaz 3 danthal",
+    "Bhune safed til 1 khane ka chamach",
+    "Khana pakane ka tel 1 khane ka chamach",
+    "Parosne ke liye kurkure salad patte aur uble chhote daane wale chawal"
+   ],
+   "steps": [
+    "Ek darmiyane katore mein Korean soy sauce, kaddookas nashpati, brown sugar, til ka tel, kuta lehsun, adrak aur kaali mirch ko phent kar chikna marinade banayen.",
+    "Patle kata beef, kati pyaaz aur aadhi hari pyaaz daalen. Achi tarah milayen taake gosht ki har patti lipat jaye. Kam az kam 30 minute marinate karen, ya ho sake to raat bhar.",
+    "Ek bhari cast iron karahi ya outdoor grill pan ko dhuwaan uthti tez aanch par 1 khane ka chamach tel ke saath garam karen.",
+    "Marinate kiya beef ek dheeli single layer mein daalen. Ise zyada na bharen. Zaroorat ho to batches mein pakayen.",
+    "Har taraf 2 se 3 minute tak jaldi se seken, jab tak gosht bas pak jaye aur sauce chipchipa ho kar kinaron par sik jaye.",
+    "Bhune til aur bachi hui kati hari pyaaz se bharpur garnish karen.",
+    "Kurkure salad wraps, uble chawal aur teekhe ssamjang paste ke saath chhanchhanata garam parosen."
+   ],
+   "faq": [
+    [
+     "Behtareen Korean Beef Bulgogi banane ka raaz kya hai?",
+     "Sach kahun to sabr. Technique aur aaram ke waqt ki pabandi karen, taza ajza istemal karen, aur tareeqay mein bataye mutabiq beef aur marinade ke darmiyan tawazun rakhen."
+    ],
+    [
+     "Kya main Korean Beef Bulgogi pehle se bana kar rakh sakti hoon ya bacha hua khana freeze kar sakti hoon?",
+     "Ji haan. Bacha khana airtight dabbe mein fridge mein 3 se 4 din tak rehta hai. Halke haath se dobara garam karen, halki aanch par ya oven mein, taake texture theek rahe."
+    ],
+    [
+     "Kya main Korean Beef Bulgogi ka sabzi wala ya halka version bana sakti hoon?",
+     "Ji haan, aap gosht ki jagah sakht tofu, mushroom, paneer ya mili juli sabziyan le sakti hain. Bas pakane ka waqt is hisaab se rakhen ke kuch zyada na pak jaye."
+    ],
+    [
+     "Korean Beef Bulgogi banate waqt sab se aam ghalti konsi hai jis se bachna chahiye?",
+     "Jaldbaazi. Ya to aanch bohat tez hoti hai ya aaram ka marhala choot jata hai. Tajweez karda temperature par pakayen aur zaiqon ko achi tarah ghulne den."
+    ],
+    [
+     "Korean Beef Bulgogi ke saath konsi dish ya side sab se achi lagti hai?",
+     "Ye riwayati ilaqai sides, uble chawal, rotiyon ya taza salad ke saath bohat achi lagti hai. Koi bhi cheez jo is ki bharpur richness ko thoda kaate."
+    ],
+    [
+     "Korean Beef Bulgogi ko kaise dobara garam karun taake wo sookh na jaye?",
+     "Ise darmiyani-halki aanch par thore se pani ya shorbay ke saath halke haath se garam karen, dhakkan se dhak kar taake bhaap se nami wapas aa jaye."
+    ]
+   ],
+   "notes": [
+    "Korean Beef Bulgogi ke sab se sache zaiqe ke liye sab se taza paidawaar aur asli ilaqai masale istemal karen.",
+    "Aakhir mein saara namak aur masale ek saath daalne ke bajaye har pakane ke marhale mein soch samajh kar tahon mein masala daalen.",
+    "Pake hue protein ko kaatne se pehle saaf cutting board par 5-10 minute aaram den taake ras dobara phail jaye."
+   ],
+   "mistakes": [
+    "Karahi ya baking tray ko zyada bharna, jis se tez aanch par bhoonne ke bajaye bhaap mein pakta hai.",
+    "Garam tel mein taza saabit masale peesne ya khilane ke bajaye pehle se pise bejaan masale istemal karna."
+   ],
+   "variations": [
+    "Mutabadil protein ya sabzi wala option: kam pakne ke waqt ke hisaab se paneer, tofu ya mausami sabziyon ke saath banayen.",
+    "Halka touch: asal masala tawazun bigaade baghair khana pakane ka tel ya makkhan ek tihai kam kar den."
+   ],
+   "storage": "Bacha khana airtight dabbe mein fridge mein 3 din tak rakhen. Dhaki karahi ya oven mein halke haath se garam karen jab tak garam na ho jaye.",
+   "tip": "Kaddookas kiya Asian nashpati sirf mithaas ke liye nahi hai. Is mein qudrati calpain enzymes hote hain jo beef ke reshon ko jaldi naram karte hain aur saath mein halki, saaf mithaas dete hain."
+  }
+ },
+ "extra_new": {
+  "es": {
+   "intro": "Bulgogi significa literalmente 'carne de fuego', y es el plato de barbacoa más querido de Corea. El ribeye de res cortado muy fino reposa en una marinada endulzada con pera asiática rallada y mirin, con ajo machacado y aceite de sésamo tostado, y luego se sella rápido a fuego alto. Esos bordes caramelizados son el punto clave.",
+   "ing": [
+    "Ribeye de res o solomillo cortado muy fino 600g",
+    "Salsa de soya coreana 4 cucharadas",
+    "Pera asiática rallada o pera bosc 0.5 taza",
+    "Azúcar morena o miel 2 cucharadas",
+    "Aceite de sésamo tostado 2 cucharadas",
+    "Ajo picado 2 cucharadas",
+    "Jengibre fresco rallado 1 cucharadita",
+    "Cebolla cortada en rodajas finas 1 mediana",
+    "Cebolletas picadas 3 tallos",
+    "Semillas de sésamo blanco tostadas 1 cucharada",
+    "Aceite de cocina 1 cucharada",
+    "Hojas crujientes de lechuga y arroz de grano corto al vapor para servir"
+   ],
+   "steps": [
+    "En un bol mediano, bate la salsa de soya coreana, la pera rallada, el azúcar morena, el aceite de sésamo, el ajo picado, el jengibre y la pimienta negra hasta obtener una marinada suave.",
+    "Agrega la res cortada fina, las cebollas en rodajas y la mitad de las cebolletas. Mezcla bien para que cada tira de carne quede cubierta. Marina al menos 30 minutos, o toda la noche si puedes.",
+    "Calienta una sartén pesada de hierro fundido o una parrilla exterior a fuego alto humeante con 1 cucharada de aceite.",
+    "Agrega la res marinada en una sola capa suelta. No la amontones. Cocina en tandas si hace falta.",
+    "Sella rápido de 2 a 3 minutos por lado, hasta que la carne esté justo cocida y la salsa se vuelva pegajosa y tostada en los bordes.",
+    "Decora generosamente con semillas de sésamo tostadas y el resto de las cebolletas picadas.",
+    "Sirve chisporroteante con wraps crujientes de lechuga, arroz al vapor y pasta picante ssamjang."
+   ],
+   "faq": [
+    [
+     "¿Cuál es el secreto para hacer el mejor Korean Beef Bulgogi?",
+     "Sinceramente, la paciencia. Sigue la técnica y los tiempos de reposo, usa ingredientes frescos y mantén el equilibrio entre la res y la marinada tal como indica el método."
+    ],
+    [
+     "¿Puedo preparar el Korean Beef Bulgogi con antelación o congelar las sobras?",
+     "Sí. Las sobras se conservan en un recipiente hermético en la nevera hasta 3 o 4 días. Recalienta con suavidad, a fuego bajo o en el horno, para que la textura se mantenga bien."
+    ],
+    [
+     "¿Puedo hacer una versión vegetariana o más ligera del Korean Beef Bulgogi?",
+     "Sí, puedes sustituir la carne por tofu firme, champiñones, paneer o verduras mixtas. Solo ajusta los tiempos de cocción para que nada se pase."
+    ],
+    [
+     "¿Cuál es el error más común que hay que evitar al cocinar Korean Beef Bulgogi?",
+     "Las prisas. O el fuego es demasiado alto o se salta el paso de reposo. Cocínalo a la temperatura recomendada y deja que los sabores se integren bien."
+    ],
+    [
+     "¿Qué platos o acompañamientos combinan mejor con el Korean Beef Bulgogi?",
+     "Va de maravilla con acompañamientos regionales tradicionales, arroz al vapor, panes planos o una ensalada fresca. Cualquier cosa que corte un poco la riqueza."
+    ],
+    [
+     "¿Cómo recaliento el Korean Beef Bulgogi para que no se seque?",
+     "Recalienta con suavidad a fuego medio-bajo con un chorrito de agua o caldo, tapado con una tapa para que el vapor devuelva la humedad."
+    ]
+   ],
+   "notes": [
+    "Usa los productos más frescos y condimentos regionales auténticos para la expresión más fiel del Korean Beef Bulgogi.",
+    "Sazona en capas cuidadosas durante cada fase de cocción en lugar de echar toda la sal y las especias al final.",
+    "Deja reposar las proteínas cocidas sobre una tabla de cortar limpia durante 5-10 minutos antes de cortarlas para que los jugos se redistribuyan."
+   ],
+   "mistakes": [
+    "Amontonar la sartén o la bandeja de horno, lo que lleva a cocinar al vapor en lugar de dorar a fuego alto.",
+    "Usar especias molidas sin vida en lugar de moler o activar especias enteras frescas en aceite caliente."
+   ],
+   "variations": [
+    "Proteína alternativa u opción vegetariana: adapta con paneer, tofu o verduras de temporada ajustadas a un tiempo de cocción más corto.",
+    "Toque más ligero: reduce el aceite de cocina o la mantequilla en un tercio sin comprometer el equilibrio básico de condimentos."
+   ],
+   "storage": "Guarda las sobras en un recipiente hermético en la nevera hasta 3 días. Recalienta con suavidad en una sartén tapada o en el horno hasta que esté caliente.",
+   "tip": "La pera asiática rallada no es solo para endulzar. Tiene enzimas calpaína naturales que ablandan las fibras de la res rápidamente y aportan un dulzor sutil y limpio."
+  },
+  "fr": {
+   "intro": "Bulgogi signifie littéralement « viande de feu », et c'est le plat de barbecue le plus aimé de Corée. Le ribeye de bœuf émincé très finement repose dans une marinade sucrée à la poire asiatique râpée et au mirin, avec de l'ail écrasé et de l'huile de sésame grillée, puis il est saisi rapidement à feu vif. Ces bords caramélisés, c'est tout l'intérêt.",
+   "ing": [
+    "Ribeye de bœuf ou faux-filet émincé très finement 600g",
+    "Sauce soja coréenne 4 cuillères à soupe",
+    "Poire asiatique râpée ou poire bosc 0.5 tasse",
+    "Sucre brun ou miel 2 cuillères à soupe",
+    "Huile de sésame grillée 2 cuillères à soupe",
+    "Ail émincé 2 cuillères à soupe",
+    "Gingembre frais râpé 1 cuillère à café",
+    "Oignon émincé finement 1 moyen",
+    "Oignons verts hachés 3 tiges",
+    "Graines de sésame blanc grillées 1 cuillère à soupe",
+    "Huile de cuisson 1 cuillère à soupe",
+    "Feuilles de laitue croquantes et riz à grain court vapeur pour servir"
+   ],
+   "steps": [
+    "Dans un bol moyen, fouette la sauce soja coréenne, la poire râpée, le sucre brun, l'huile de sésame, l'ail émincé, le gingembre et le poivre noir en une marinade lisse.",
+    "Ajoute le bœuf émincé finement, les oignons émincés et la moitié des oignons verts. Mélange bien pour que chaque lamelle de viande soit enrobée. Fais mariner au moins 30 minutes, ou toute la nuit si tu peux.",
+    "Chauffe une poêle en fonte lourde ou un gril extérieur à feu vif fumant avec 1 cuillère à soupe d'huile.",
+    "Ajoute le bœuf mariné en une seule couche lâche. Ne le surcharge pas. Fais cuire en plusieurs fois si nécessaire.",
+    "Saisis rapidement 2 à 3 minutes par côté, jusqu'à ce que la viande soit juste cuite et que la sauce devienne collante et grillée sur les bords.",
+    "Garnis généreusement de graines de sésame grillées et du reste des oignons verts hachés.",
+    "Sers grésillant avec des wraps de laitue croquants, du riz vapeur et de la pâte épicée ssamjang."
+   ],
+   "faq": [
+    [
+     "Quel est le secret pour réussir le meilleur Korean Beef Bulgogi ?",
+     "Honnêtement, c'est la patience. Suis la technique et les temps de repos, utilise des ingrédients frais et garde l'équilibre entre le bœuf et la marinade comme indiqué dans la méthode."
+    ],
+    [
+     "Puis-je préparer le Korean Beef Bulgogi à l'avance ou congeler les restes ?",
+     "Oui. Les restes se conservent dans un récipient hermétique au réfrigérateur jusqu'à 3 à 4 jours. Réchauffe doucement, à feu doux ou au four, pour que la texture reste bonne."
+    ],
+    [
+     "Puis-je faire une version végétarienne ou plus légère du Korean Beef Bulgogi ?",
+     "Oui, tu peux remplacer la viande par du tofu ferme, des champignons, du paneer ou des légumes mélangés. Ajuste simplement les temps de cuisson pour que rien ne soit trop cuit."
+    ],
+    [
+     "Quelle est l'erreur la plus fréquente à éviter en cuisinant le Korean Beef Bulgogi ?",
+     "La précipitation. Soit le feu est trop fort, soit l'étape de repos est sautée. Fais-le cuire à la température recommandée et laisse les saveurs bien se marier."
+    ],
+    [
+     "Quels plats ou accompagnements vont le mieux avec le Korean Beef Bulgogi ?",
+     "Il s'accorde à merveille avec les accompagnements régionaux traditionnels, le riz vapeur, les pains plats ou une salade fraîche. Tout ce qui coupe un peu la richesse."
+    ],
+    [
+     "Comment réchauffer le Korean Beef Bulgogi pour qu'il ne dessèche pas ?",
+     "Réchauffe-le doucement à feu moyen-doux avec un petit filet d'eau ou de bouillon, couvert d'un couvercle pour que la vapeur ramène l'humidité."
+    ]
+   ],
+   "notes": [
+    "Utilise les produits les plus frais et des assaisonnements régionaux authentiques pour l'expression la plus fidèle du Korean Beef Bulgogi.",
+    "Assaisonne en couches réfléchies pendant chaque phase de cuisson plutôt que de tout mettre, sel et épices, à la fin.",
+    "Laisse reposer les protéines cuites sur une planche à découper propre pendant 5-10 minutes avant de les trancher pour que les jus se redistribuent."
+   ],
+   "mistakes": [
+    "Surcharger la poêle ou la plaque de cuisson, ce qui mène à une cuisson à la vapeur plutôt qu'à un brunissement à feu vif.",
+    "Utiliser des épices moulues fades au lieu de moudre ou de faire fleurir des épices entières fraîches dans l'huile chaude."
+   ],
+   "variations": [
+    "Protéine alternative ou option végétarienne : adapte avec du paneer, du tofu ou des légumes de saison ajustés pour un temps de cuisson plus court.",
+    "Touche plus légère : réduis l'huile de cuisson ou le beurre d'un tiers sans compromettre l'équilibre de base des assaisonnements."
+   ],
+   "storage": "Conserve les restes dans un récipient hermétique au réfrigérateur jusqu'à 3 jours. Réchauffe doucement dans une poêle couverte ou au four jusqu'à ce que ce soit chaud.",
+   "tip": "La poire asiatique râpée n'est pas que pour le sucre. Elle contient des enzymes calpaïne naturelles qui attendrissent rapidement les fibres du bœuf tout en ajoutant une douceur subtile et nette."
+  },
+  "ar": {
+   "intro": "بولغوغي تعني حرفياً 'لحم النار'، وهو طبق الشواء الأكثر حباً في كوريا. يُنقع ريب آي لحم بقري مقطع رفيعاً جداً في تتبيلة محلاة بالكمثرى الآسيوية المبشورة والميرين، مع الثوم المهروس وزيت السمسم المحمص، ثم يُحمّر بسرعة على نار عالية. تلك الحواف المكرملة هي جوهر الطبق.",
+   "ing": [
+    "ريب آي لحم بقري أو سيرلوين مقطع رفيعاً جداً 600g",
+    "صلصة صويا كورية 4 ملاعق كبيرة",
+    "كمثرى آسيوية مبشورة أو كمثرى بوسك 0.5 كوب",
+    "سكر بني أو عسل 2 ملعقة كبيرة",
+    "زيت سمسم محمص 2 ملعقة كبيرة",
+    "ثوم مفروم 2 ملعقة كبيرة",
+    "زنجبيل طازج مبشور 1 ملعقة صغيرة",
+    "بصل مقطع شرائح رفيعة 1 متوسط",
+    "بصل أخضر مفروم 3 أعواد",
+    "بذور سمسم أبيض محمصة 1 ملعقة كبيرة",
+    "زيت طبخ 1 ملعقة كبيرة",
+    "أوراق خس مقرمشة وأرز قصير الحبة مطهو على البخار للتقديم"
+   ],
+   "steps": [
+    "في وعاء متوسط، اخفق صلصة الصويا الكورية والكمثرى المبشورة والسكر البني وزيت السمسم والثوم المفروم والزنجبيل والفلفل الأسود لتصبح تتبيلة ناعمة.",
+    "أضف اللحم البقري المقطع رفيعاً والبصل المقطع ونصف البصل الأخضر. قلّب جيداً حتى تتغطى كل شريحة لحم. انقعه لمدة 30 دقيقة على الأقل، أو طوال الليل إن استطعت.",
+    "سخّن مقلاة حديد زهر ثقيلة أو مقلاة شواء خارجية على نار عالية مدخنة مع 1 ملعقة كبيرة زيت.",
+    "أضف اللحم المتبل في طبقة واحدة رخوة. لا تكدّسه. اطبخ على دفعات إذا احتجت.",
+    "حمّر بسرعة لمدة 2 إلى 3 دقائق لكل جانب، حتى ينضج اللحم بالكاد وتصبح الصلصة لزجة ومشوية عند الحواف.",
+    "زيّن بسخاء ببذور السمسم المحمصة وما تبقى من البصل الأخضر المفروم.",
+    "قدّمه ساخناً يئز مع لفائف خس مقرمشة وأرز مطهو على البخار ومعجون سامجانغ الحار."
+   ],
+   "faq": [
+    [
+     "ما سر تحضير أفضل بولغوغي لحم بقري كوري؟",
+     "بصراحة، هو الصبر. اتبع التقنية وأوقات الراحة، واستخدم مكونات طازجة، وحافظ على التوازن بين اللحم والتتبيلة كما هو مكتوب في الطريقة."
+    ],
+    [
+     "هل يمكنني تحضير بولغوغي اللحم البقري الكوري مسبقاً أو تجميد البقايا؟",
+     "نعم. تبقى البقايا في وعاء محكم في الثلاجة حتى 3 إلى 4 أيام. أعد التسخين بلطف، على نار هادئة أو في الفرن، حتى يبقى القوام جيداً."
+    ],
+    [
+     "هل يمكنني عمل نسخة نباتية أو أخف من بولغوغي اللحم البقري الكوري؟",
+     "نعم، يمكنك استبدال اللحم بالتوفو المتماسك أو الفطر أو البانير أو الخضروات المشكلة. فقط عدّل أوقات الطبخ حتى لا يفرط أي شيء في النضج."
+    ],
+    [
+     "ما الخطأ الأكثر شيوعاً الذي يجب تجنبه عند طبخ بولغوغي اللحم البقري الكوري؟",
+     "الاستعجال. إما أن تكون الحرارة مرتفعة جداً أو تُتخطى خطوة الراحة. اطبخه على درجة الحرارة الموصى بها واترك النكهات تتجانس جيداً."
+    ],
+    [
+     "ما الأطباق أو الجوانب التي تناسب بولغوغي اللحم البقري الكوري أكثر؟",
+     "يناسب بشكل رائع الجوانب الإقليمية التقليدية أو الأرز المطهو على البخار أو الخبز المسطح أو سلطة طازجة. أي شيء يخفف الغنى قليلاً."
+    ],
+    [
+     "كيف أعيد تسخين بولغوغي اللحم البقري الكوري حتى لا يجف؟",
+     "أعد تسخينه بلطف على نار متوسطة إلى هادئة مع رشة صغيرة من الماء أو المرق، مغطى بغطاء حتى يعيد البخار الرطوبة."
+    ]
+   ],
+   "notes": [
+    "استخدم أطزج المنتجات والتوابل الإقليمية الأصيلة لأصدق تعبير عن بولغوغي اللحم البقري الكوري.",
+    "تبّل على طبقات مدروسة خلال كل مرحلة طبخ بدلاً من وضع كل الملح والتوابل في النهاية.",
+    "اترك البروتينات المطبوخة ترتاح على لوح تقطيع نظيف لمدة 5-10 دقائق قبل التقطيع حتى تتوزع العصارة من جديد."
+   ],
+   "mistakes": [
+    "تكديس المقلاة أو صينية الخبز، مما يؤدي إلى الطبخ بالبخار بدلاً من التحمير على نار عالية.",
+    "استخدام توابل مطحونة باهتة بدلاً من طحن أو تنشيط توابل كاملة طازجة في زيت ساخن."
+   ],
+   "variations": [
+    "بروتين بديل أو خيار نباتي: كيّف مع البانير أو التوفو أو خضروات موسمية معدلة لوقت طبخ أقصر.",
+    "لمسة أخف: قلّل زيت الطبخ أو الزبدة بمقدار الثلث دون المساس بتوازن التوابل الأساسي."
+   ],
+   "storage": "احفظ البقايا في وعاء محكم في الثلاجة حتى 3 أيام. أعد التسخين بلطف في مقلاة مغطاة أو في الفرن حتى يسخن.",
+   "tip": "الكمثرى الآسيوية المبشورة ليست للحلاوة فقط. فهي تحتوي على إنزيمات كالبين طبيعية تطرّي ألياف اللحم بسرعة وتضيف حلاوة خفيفة ونقية."
+  },
+  "pt": {
+   "intro": "Bulgogi significa literalmente 'carne de fogo', e é o prato de churrasco mais amado da Coreia. O ribeye de vaca fatiado muito fino repousa numa marinada adoçada com pera asiática ralada e mirin, com alho esmagado e óleo de sésamo tostado, e depois é selado rapidamente em lume alto. Aqueles bordos caramelizados são o ponto principal.",
+   "ing": [
+    "Ribeye de vaca ou lombo fatiado muito fino 600g",
+    "Molho de soja coreano 4 colheres de sopa",
+    "Pera asiática ralada ou pera bosc 0.5 chávena",
+    "Açúcar mascavo ou mel 2 colheres de sopa",
+    "Óleo de sésamo tostado 2 colheres de sopa",
+    "Alho picado 2 colheres de sopa",
+    "Gengibre fresco ralado 1 colher de chá",
+    "Cebola fatiada fina 1 média",
+    "Cebolinhas picadas 3 talos",
+    "Sementes de sésamo branco tostadas 1 colher de sopa",
+    "Óleo de cozinha 1 colher de sopa",
+    "Folhas crocantes de alface e arroz de grão curto a vapor para servir"
+   ],
+   "steps": [
+    "Numa tigela média, bate o molho de soja coreano, a pera ralada, o açúcar mascavo, o óleo de sésamo, o alho picado, o gengibre e a pimenta preta até obter uma marinada macia.",
+    "Junta a carne fatiada fina, as cebolas fatiadas e metade das cebolinhas. Mistura bem para cada fita de carne ficar coberta. Marina pelo menos 30 minutos, ou durante a noite se puderes.",
+    "Aquece uma frigideira pesada de ferro fundido ou uma grelha exterior em lume alto fumegante com 1 colher de sopa de óleo.",
+    "Junta a carne marinada numa única camada solta. Não a amontoes. Cozinha em lotes se precisares.",
+    "Sela rapidamente 2 a 3 minutos de cada lado, até a carne estar apenas cozida e o molho ficar pegajoso e tostado nas bordas.",
+    "Guarnece generosamente com sementes de sésamo tostadas e o resto das cebolinhas picadas.",
+    "Serve a chiar com wraps crocantes de alface, arroz a vapor e pasta picante ssamjang."
+   ],
+   "faq": [
+    [
+     "Qual é o segredo para fazer o melhor Korean Beef Bulgogi?",
+     "Sinceramente, é a paciência. Segue a técnica e os tempos de repouso, usa ingredientes frescos e mantém o equilíbrio entre a carne e a marinada como está escrito no método."
+    ],
+    [
+     "Posso preparar o Korean Beef Bulgogi com antecedência ou congelar as sobras?",
+     "Sim. As sobras aguentam num recipiente hermético no frigorífico até 3 a 4 dias. Reaquece com delicadeza, em lume baixo ou no forno, para a textura se manter certa."
+    ],
+    [
+     "Posso fazer uma versão vegetariana ou mais leve do Korean Beef Bulgogi?",
+     "Sim, podes trocar a carne por tofu firme, cogumelos, paneer ou legumes mistos. Só ajusta os tempos de cozedura para nada cozer demais."
+    ],
+    [
+     "Qual é o erro mais comum a evitar ao cozinhar Korean Beef Bulgogi?",
+     "A pressa. Ou o lume está alto demais ou o passo do repouso é saltado. Cozinha-o à temperatura recomendada e deixa os sabores ligarem-se bem."
+    ],
+    [
+     "Que pratos ou acompanhamentos combinam melhor com o Korean Beef Bulgogi?",
+     "Combina lindamente com acompanhamentos regionais tradicionais, arroz a vapor, pães achatados ou uma salada fresca. Qualquer coisa que corte um pouco a riqueza."
+    ],
+    [
+     "Como reaqueço o Korean Beef Bulgogi para não secar?",
+     "Reaquece-o com delicadeza em lume médio-baixo com um fio de água ou caldo, tapado com uma tampa para o vapor devolver a humidade."
+    ]
+   ],
+   "notes": [
+    "Usa os produtos mais frescos e temperos regionais autênticos para a expressão mais fiel do Korean Beef Bulgogi.",
+    "Tempera em camadas cuidadosas durante cada fase de cozedura em vez de deitar todo o sal e as especiarias no fim.",
+    "Deixa as proteínas cozidas repousar numa tábua de corte limpa durante 5-10 minutos antes de fatiar para os sucos se redistribuírem."
+   ],
+   "mistakes": [
+    "Amontoar a frigideira ou o tabuleiro, o que leva a cozinhar a vapor em vez de dourar em lume alto.",
+    "Usar especiarias moídas sem vida em vez de moer ou ativar especiarias inteiras frescas em óleo quente."
+   ],
+   "variations": [
+    "Proteína alternativa ou opção vegetariana: adapta com paneer, tofu ou legumes da estação ajustados para um tempo de cozedura mais curto.",
+    "Toque mais leve: reduz o óleo de cozinha ou a manteiga em um terço sem comprometer o equilíbrio básico de temperos."
+   ],
+   "storage": "Guarda as sobras num recipiente hermético no frigorífico até 3 dias. Reaquece com delicadeza numa frigideira tapada ou no forno até aquecer.",
+   "tip": "A pera asiática ralada não é só para doçura. Tem enzimas calpaína naturais que amolecem as fibras da carne rapidamente e acrescentam uma doçura subtil e limpa."
+  },
+  "rus": {
+   "intro": "Пулькоги буквально означает «огненное мясо», и это самое любимое блюдо барбекю в Корее. Тонко нарезанный говяжий рибай лежит в маринаде, подслащённом тёртой азиатской грушей и мирином, с измельчённым чесноком и жареным кунжутным маслом, а затем быстро обжаривается на сильном огне. Эти карамелизированные края — в них весь смысл.",
+   "ing": [
+    "Тонко нарезанный говяжий рибай или топ-сирлойн 600g",
+    "Корейский соевый соус 4 ст. ложки",
+    "Тёртая азиатская груша или груша боск 0.5 стакана",
+    "Коричневый сахар или мёд 2 ст. ложки",
+    "Жареное кунжутное масло 2 ст. ложки",
+    "Измельчённый чеснок 2 ст. ложки",
+    "Тёртый свежий имбирь 1 ч. ложка",
+    "Тонко нарезанный лук 1 средний",
+    "Нарезанный зелёный лук 3 стебля",
+    "Жареные белые семена кунжута 1 ст. ложка",
+    "Растительное масло 1 ст. ложка",
+    "Хрустящие листья салата и пропаренный короткозёрный рис для подачи"
+   ],
+   "steps": [
+    "В средней миске взбей корейский соевый соус, тёртую грушу, коричневый сахар, кунжутное масло, измельчённый чеснок, имбирь и чёрный перец в гладкий маринад.",
+    "Добавь тонко нарезанную говядину, нарезанный лук и половину зелёного лука. Хорошо перемешай, чтобы каждая ленточка мяса покрылась. Маринуй не менее 30 минут, а если можешь — всю ночь.",
+    "Разогрей тяжёлую чугунную сковороду или уличную гриль-сковороду на дымящемся сильном огне с 1 ст. ложкой масла.",
+    "Выложи маринованную говядину свободным одним слоем. Не переполняй. Готовь партиями, если нужно.",
+    "Обжаривай быстро по 2–3 минуты с каждой стороны, пока мясо не будет едва готово, а соус не станет липким и поджаристым по краям.",
+    "Щедро посыпь жареными семенами кунжута и оставшимся нарезанным зелёным луком.",
+    "Подавай шипящим с хрустящими листьями салата для заворачивания, пропаренным рисом и острой пастой ссамджанг."
+   ],
+   "faq": [
+    [
+     "В чём секрет лучшего Korean Beef Bulgogi?",
+     "Честно говоря, в терпении. Следуй технике и времени отдыха, используй свежие ингредиенты и соблюдай баланс между говядиной и маринадом, как написано в способе приготовления."
+    ],
+    [
+     "Можно ли приготовить Korean Beef Bulgogi заранее или заморозить остатки?",
+     "Да. Остатки хранятся в герметичном контейнере в холодильнике до 3–4 дней. Разогревай аккуратно, на слабом огне или в духовке, чтобы текстура осталась правильной."
+    ],
+    [
+     "Можно ли сделать вегетарианскую или более лёгкую версию Korean Beef Bulgogi?",
+     "Да, можно заменить мясо твёрдым тофу, грибами, паниром или смешанными овощами. Просто скорректируй время приготовления, чтобы ничего не переварилось."
+    ],
+    [
+     "Какая самая частая ошибка при приготовлении Korean Beef Bulgogi, которой следует избегать?",
+     "Спешка. Либо огонь слишком сильный, либо пропускается этап отдыха. Готовь при рекомендованной температуре и дай вкусам хорошо соединиться."
+    ],
+    [
+     "Какие блюда или гарниры лучше всего сочетаются с Korean Beef Bulgogi?",
+     "Оно прекрасно сочетается с традиционными региональными гарнирами, рисом на пару, лепёшками или свежим салатом. Всем, что немного срезает насыщенность."
+    ],
+    [
+     "Как разогреть Korean Beef Bulgogi, чтобы оно не пересохло?",
+     "Разогревай аккуратно на средне-слабом огне с небольшим количеством воды или бульона, накрыв крышкой, чтобы пар вернул влагу."
+    ]
+   ],
+   "notes": [
+    "Используй самые свежие продукты и аутентичные региональные приправы для самого верного выражения Korean Beef Bulgogi.",
+    "Приправляй продуманными слоями на каждом этапе готовки, а не высыпай всю соль и специи в конце.",
+    "Дай готовым белкам отдохнуть на чистой разделочной доске 5-10 минут перед нарезкой, чтобы соки перераспределились."
+   ],
+   "mistakes": [
+    "Переполнять сковороду или противень, из-за чего получается тушение на пару вместо подрумянивания на сильном огне.",
+    "Использовать выдохшиеся молотые специи вместо того, чтобы молоть или раскрывать свежие цельные специи в горячем масле."
+   ],
+   "variations": [
+    "Альтернативный белок или вегетарианский вариант: адаптируй с паниром, тофу или сезонными овощами, скорректировав время готовки в меньшую сторону.",
+    "Более лёгкий вариант: уменьши растительное масло или сливочное масло на треть, не нарушая основной баланс приправ."
+   ],
+   "storage": "Храни остатки в герметичном контейнере в холодильнике до 3 дней. Аккуратно разогревай в сковороде с крышкой или в духовке до полного прогрева.",
+   "tip": "Тёртая азиатская груша нужна не только для сладости. В ней есть природные ферменты кальпаины, которые быстро размягчают волокна говядины и добавляют тонкую, чистую сладость."
+  },
+  "zh": {
+   "intro": "Bulgogi 字面意思是“火肉”，是韩国最受欢迎的烧烤菜。切成薄片的牛肋眼浸泡在用磨碎的亚洲梨和味淋调甜的腌料中，加入蒜蓉和烤香的芝麻油，然后在高温下快速煎烤。那些焦糖化的边缘才是精髓所在。",
+   "ing": [
+    "切成薄片的牛肋眼或上等西冷 600g",
+    "韩式酱油 4 汤匙",
+    "磨碎的亚洲梨或 Bosc 梨 0.5 杯",
+    "红糖或蜂蜜 2 汤匙",
+    "烤香的芝麻油 2 汤匙",
+    "蒜末 2 汤匙",
+    "磨碎的鲜姜 1 茶匙",
+    "切成薄片的洋葱 1 个中等大小",
+    "切碎的葱 3 根",
+    "烤香的白芝麻 1 汤匙",
+    "食用油 1 汤匙",
+    "脆生菜叶和蒸好的短粒米饭用于上桌"
+   ],
+   "steps": [
+    "在一个中等大小的碗中，将韩式酱油、磨碎的梨、红糖、芝麻油、蒜末、姜和黑胡椒搅打成顺滑的腌料。",
+    "加入切成薄片的牛肉、洋葱片和一半的葱。拌匀，让每一条肉都裹上腌料。至少腌制 30 分钟，如果可以的话腌过夜。",
+    "用 1 汤匙油在冒烟的高温下加热厚重的铸铁煎锅或户外烤盘。",
+    "将腌好的牛肉松散地铺成一层。不要堆得太满。如有需要，分批烹饪。",
+    "每面快速煎 2 到 3 分钟，直到肉刚熟，酱汁变得粘稠且边缘焦香。",
+    "大方地撒上烤香的芝麻和剩余的葱碎。",
+    "趁热滋滋作响时，配脆生菜包、蒸米饭和辣味 ssamjang 酱上桌。"
+   ],
+   "faq": [
+    [
+     "制作最好的 Korean Beef Bulgogi 的秘诀是什么？",
+     "说实话，是耐心。遵循技巧和静置时间，使用新鲜食材，并按照方法中写的保持牛肉和腌料之间的平衡。"
+    ],
+    [
+     "我可以提前准备 Korean Beef Bulgogi 或冷冻剩菜吗？",
+     "可以。剩菜放在密封容器中冷藏可保存 3 到 4 天。用小火或烤箱轻轻加热，让口感保持恰当。"
+    ],
+    [
+     "我可以做素食版或清淡版的 Korean Beef Bulgogi 吗？",
+     "可以，你可以用硬豆腐、蘑菇、paneer 或混合蔬菜代替肉。只需调整烹饪时间，不要让任何东西煮过头。"
+    ],
+    [
+     "烹饪 Korean Beef Bulgogi 时最常见的错误是什么？",
+     "太赶。不是火太大，就是跳过了静置步骤。用推荐的温度烹饪，让味道充分融合。"
+    ],
+    [
+     "什么菜或配菜与 Korean Beef Bulgogi 最搭？",
+     "它与传统地区配菜、蒸米饭、扁面包或新鲜沙拉搭配都很美。任何能稍微中和浓郁口感的东西都可以。"
+    ],
+    [
+     "我应该如何加热 Korean Beef Bulgogi 才不会变干？",
+     "用中小火轻轻加热，加一点水或高汤，盖上盖子，让蒸汽把水分带回来。"
+    ]
+   ],
+   "notes": [
+    "使用最新鲜的食材和正宗的地区调味料，展现最真实的 Korean Beef Bulgogi。",
+    "在每个烹饪阶段有层次地调味，而不是在最后把所有盐和香料一股脑倒进去。",
+    "将煮好的蛋白质放在干净的砧板上静置 5-10 分钟再切，让肉汁重新分布。"
+   ],
+   "mistakes": [
+    "煎锅或烤盘装得太满，导致蒸煮而不是高温上色。",
+    "使用预先磨好的平淡香料，而不是在热油中现磨或激发新鲜的整粒香料。"
+   ],
+   "variations": [
+    "替代蛋白质或素食选项：用 paneer、豆腐或时令蔬菜调整，缩短烹饪时间。",
+    "清淡做法：将食用油或黄油减少三分之一，不影响核心调味平衡。"
+   ],
+   "storage": "将剩菜放在密封容器中冷藏，可保存 3 天。在加盖的煎锅或烤箱中轻轻加热至热透。",
+   "tip": "磨碎的亚洲梨不只是为了甜。它含有天然的钙蛋白酶，能快速嫩化牛肉纤维，同时带来淡淡的、干净的甜味。"
+  },
+  "ja": {
+   "intro": "プルコギは文字通り「火の肉」を意味し、韓国で最も愛されているバーベキュー料理です。薄くスライスした牛リブアイを、すりおろしたアジア梨とみりんで甘くしたマリネに、つぶしたにんにくと炒りごま油と一緒に漬け込み、高温でさっと焼きます。あのキャラメリゼされた縁こそが全体のポイントです。",
+   "ing": [
+    "薄くスライスした牛リブアイまたはトップサーロイン 600g",
+    "韓国醤油 大さじ 4",
+    "すりおろしたアジア梨またはボスク梨 0.5 カップ",
+    "ブラウンシュガーまたははちみつ 大さじ 2",
+    "炒りごま油 大さじ 2",
+    "みじん切りにんにく 大さじ 2",
+    "すりおろした生姜 小さじ 1",
+    "薄くスライスした玉ねぎ 1 個（中）",
+    "刻んだ青ねぎ 3 本",
+    "炒った白ごま 大さじ 1",
+    "食用油 大さじ 1",
+    "盛り付け用のパリッとしたレタスの葉と蒸した短粒米"
+   ],
+   "steps": [
+    "中くらいのボウルで、韓国醤油、すりおろした梨、ブラウンシュガー、ごま油、みじん切りにんにく、生姜、黒こしょうをなめらかなマリネに混ぜます。",
+    "薄くスライスした牛肉、スライスした玉ねぎ、青ねぎの半量を加えます。肉のすべてのリボンに絡むようによく混ぜます。少なくとも 30 分、できれば一晩マリネします。",
+    "重い鋳鉄のスキレットまたは屋外用グリルパンを大さじ 1 の油で煙が出るほどの高温に熱します。",
+    "マリネした牛肉をゆるく一層に広げます。詰め込みすぎないでください。必要なら数回に分けて調理します。",
+    "肉にちょうど火が通り、ソースがねばりついて縁が焦げるまで、片面 2 から 3 分ずつさっと焼きます。",
+    "炒りごまと残りの刻んだ青ねぎをたっぷり飾ります。",
+    "パリッとしたレタスラップ、蒸しご飯、辛いサムジャンペーストと一緒にジュージュー熱いうちに出します。"
+   ],
+   "faq": [
+    [
+     "最高の Korean Beef Bulgogi を作る秘訣は何ですか？",
+     "正直なところ、忍耐です。技術と休ませる時間を守り、新鮮な材料を使い、方法に書かれている通りに牛肉とマリネのバランスを保ってください。"
+    ],
+    [
+     "Korean Beef Bulgogi を事前に作ったり、残りを冷凍したりできますか？",
+     "はい。残りは密閉容器に入れて冷蔵庫で 3 から 4 日まで持ちます。食感が保たれるよう、弱火かオーブンでそっと温め直してください。"
+    ],
+    [
+     "Korean Beef Bulgogi のベジタリアン版や軽い版を作れますか？",
+     "はい、肉を固い豆腐、マッシュルーム、パニール、またはミックス野菜に置き換えられます。何も火が通り過ぎないよう調理時間を調整するだけです。"
+    ],
+    [
+     "Korean Beef Bulgogi を作る時に避けるべき最もよくある失敗は何ですか？",
+     "急ぐことです。火が強すぎるか、休ませる工程を飛ばしてしまいます。推奨温度で調理し、味がしっかりなじむようにしてください。"
+    ],
+    [
+     "Korean Beef Bulgogi に最も合う料理や付け合わせは何ですか？",
+     "伝統的な地方の付け合わせ、蒸しご飯、フラットブレッド、または新鮮なサラダと素晴らしく合います。濃厚さを少し切ってくれるものなら何でも。"
+    ],
+    [
+     "Korean Beef Bulgogi を乾かさずに温め直すにはどうすればいいですか？",
+     "水かスープを少し加え、蓋をして蒸気で水分が戻るようにしながら、中弱火でそっと温め直してください。"
+    ]
+   ],
+   "notes": [
+    "Korean Beef Bulgogi の最も本物の味わいのために、最も新鮮な農産物と本格的な地方の調味料を使ってください。",
+    "最後に塩とスパイスを全部入れるのではなく、各調理段階で考えながら層状に味付けしてください。",
+    "調理したタンパク質を切る前に清潔なまな板の上で 5-10 分休ませ、肉汁が再分配されるようにしてください。"
+   ],
+   "mistakes": [
+    "スキレットや天板を詰め込みすぎること。高温で焼き色をつける代わりに蒸してしまいます。",
+    "熱い油で新鮮なホールスパイスを挽いたり香りを立たせたりする代わりに、挽きたてでない香りの弱いスパイスを使うこと。"
+   ],
+   "variations": [
+    "代替タンパク質またはベジタリアンオプション：短い調理時間に合わせてパニール、豆腐、または季節の野菜でアレンジしてください。",
+    "軽い仕上がり：核となる味付けのバランスを損なわずに、食用油やバターを三分の一減らしてください。"
+   ],
+   "storage": "残りは密閉容器に入れて冷蔵庫で 3 日まで保存できます。蓋をしたスキレットやオーブンで温まるまでそっと温め直してください。",
+   "tip": "すりおろしたアジア梨は甘さのためだけではありません。天然のカルパイン酵素が含まれており、牛肉の繊維を素早く柔らかくしながら、ほのかでクリーンな甘さを加えます。"
+  },
+  "de": {
+   "intro": "Bulgogi bedeutet wörtlich „Feuerfleisch“ und ist Koreas beliebtestes Grillgericht. Dünn gehobeltes Rinder-Ribeye liegt in einer Marinade, die mit geriebener asiatischer Birne und Mirin gesüßt ist, mit zerstoßenem Knoblauch und geröstetem Sesamöl, und wird dann schnell bei starker Hitze angebraten. Diese karamellisierten Ränder sind der ganze Sinn der Sache.",
+   "ing": [
+    "Dünn gehobeltes Rinder-Ribeye oder oberes Lendenstück 600g",
+    "Koreanische Sojasauce 4 EL",
+    "Geriebene asiatische Birne oder Bosc-Birne 0.5 Tasse",
+    "Brauner Zucker oder Honig 2 EL",
+    "Geröstetes Sesamöl 2 EL",
+    "Gehackter Knoblauch 2 EL",
+    "Geriebener frischer Ingwer 1 TL",
+    "Dünn geschnittene Zwiebel 1 mittelgroße",
+    "Gehackte Frühlingszwiebeln 3 Stängel",
+    "Geröstete weiße Sesamsamen 1 EL",
+    "Speiseöl 1 EL",
+    "Knackige Salatblätter und gedämpfter Rundkornreis zum Servieren"
+   ],
+   "steps": [
+    "Verquirle in einer mittelgroßen Schüssel die koreanische Sojasauce, geriebene Birne, braunen Zucker, Sesamöl, gehackten Knoblauch, Ingwer und schwarzen Pfeffer zu einer glatten Marinade.",
+    "Gib das dünn gehobelte Rindfleisch, die geschnittenen Zwiebeln und die Hälfte der Frühlingszwiebeln dazu. Gut durchmischen, damit jedes Fleischband überzogen wird. Mindestens 30 Minuten marinieren, oder über Nacht, wenn du kannst.",
+    "Erhitze eine schwere Gusseisenpfanne oder eine Grillpfanne für draußen bei rauchend starker Hitze mit 1 EL Öl.",
+    "Gib das marinierte Rindfleisch in einer lockeren einzelnen Schicht dazu. Überfülle sie nicht. Gare bei Bedarf in Portionen.",
+    "Brate es schnell 2 bis 3 Minuten pro Seite an, bis das Fleisch gerade durchgegart ist und die Sauce klebrig wird und an den Rändern anröstet.",
+    "Garniere großzügig mit gerösteten Sesamsamen und den restlichen gehackten Frühlingszwiebeln.",
+    "Serviere es zischend heiß mit knackigen Salat-Wraps, gedämpftem Reis und scharfer Ssamjang-Paste."
+   ],
+   "faq": [
+    [
+     "Was ist das Geheimnis für das beste Korean Beef Bulgogi?",
+     "Ehrlich gesagt: Geduld. Folge der Technik und den Ruhezeiten, verwende frische Zutaten und halte das Gleichgewicht zwischen Rindfleisch und Marinade wie in der Methode beschrieben."
+    ],
+    [
+     "Kann ich Korean Beef Bulgogi im Voraus zubereiten oder Reste einfrieren?",
+     "Ja. Reste halten sich in einem luftdichten Behälter im Kühlschrank bis zu 3 bis 4 Tage. Wärm es sanft auf, bei schwacher Hitze oder im Ofen, damit die Textur stimmt."
+    ],
+    [
+     "Kann ich eine vegetarische oder leichtere Version von Korean Beef Bulgogi machen?",
+     "Ja, du kannst das Fleisch durch festen Tofu, Pilze, Paneer oder gemischtes Gemüse ersetzen. Passe einfach die Garzeiten an, damit nichts übergart."
+    ],
+    [
+     "Was ist der häufigste Fehler, den man beim Kochen von Korean Beef Bulgogi vermeiden sollte?",
+     "Hetzen. Entweder ist die Hitze zu hoch oder der Ruheschritt wird übersprungen. Gare es bei der empfohlenen Temperatur und lasse die Aromen richtig zusammenkommen."
+    ],
+    [
+     "Welche Gerichte oder Beilagen passen am besten zu Korean Beef Bulgogi?",
+     "Es passt wunderbar zu traditionellen regionalen Beilagen, gedämpftem Reis, Fladenbroten oder einem frischen Salat. Alles, was die Reichhaltigkeit ein wenig durchbricht."
+    ],
+    [
+     "Wie wärme ich Korean Beef Bulgogi auf, damit es nicht austrocknet?",
+     "Wärm es sanft bei mittlerer bis schwacher Hitze mit einem kleinen Schuss Wasser oder Brühe auf, mit einem Deckel abgedeckt, damit der Dampf die Feuchtigkeit zurückbringt."
+    ]
+   ],
+   "notes": [
+    "Verwende die frischesten Produkte und authentische regionale Gewürze für den wahrhaftigsten Ausdruck von Korean Beef Bulgogi.",
+    "Würze in durchdachten Schichten während jeder Garphase, statt am Ende alles Salz und alle Gewürze hineinzukippen.",
+    "Lasse gegarte Proteine vor dem Aufschneiden 5-10 Minuten auf einem sauberen Schneidebrett ruhen, damit sich die Säfte neu verteilen."
+   ],
+   "mistakes": [
+    "Die Pfanne oder das Backblech überfüllen, was eher zum Dämpfen als zum Bräunen bei starker Hitze führt.",
+    "Fertig gemahlene, fade Gewürze verwenden, statt frische ganze Gewürze zu mahlen oder in heißem Öl aufblühen zu lassen."
+   ],
+   "variations": [
+    "Alternative Protein- oder vegetarische Option: Mit Paneer, Tofu oder saisonalem Gemüse anpassen, abgestimmt auf kürzere Garzeit.",
+    "Leichtere Note: Speiseöl oder Butter um ein Drittel reduzieren, ohne das grundlegende Würzgleichgewicht zu gefährden."
+   ],
+   "storage": "Bewahre Reste in einem luftdichten Behälter im Kühlschrank bis zu 3 Tage auf. Wärm sie sanft in einer abgedeckten Pfanne oder im Ofen auf, bis sie durchgewärmt sind.",
+   "tip": "Die geriebene asiatische Birne ist nicht nur für die Süße da. Sie enthält natürliche Calpain-Enzyme, die die Rinderfasern schnell zart machen und zugleich eine subtile, saubere Süße geben."
+  },
+  "tr": {
+   "intro": "Bulgogi kelimenin tam anlamıyla 'ateş eti' demektir ve Kore'nin en sevilen barbekü yemeğidir. İncecik dilimlenmiş dana ribeye, rendelenmiş Asya armudu ve mirinle tatlandırılmış bir marinatta, ezilmiş sarımsak ve kavrulmuş susam yağıyla bekletilir, sonra yüksek ateşte hızla mühürlenir. O karamelize kenarlar işin bütün püf noktasıdır.",
+   "ing": [
+    "İncecik dilimlenmiş dana ribeye veya üst sirloin 600g",
+    "Kore soya sosu 4 yemek kaşığı",
+    "Rendelenmiş Asya armudu veya bosc armudu 0.5 su bardağı",
+    "Esmer şeker veya bal 2 yemek kaşığı",
+    "Kavrulmuş susam yağı 2 yemek kaşığı",
+    "Kıyılmış sarımsak 2 yemek kaşığı",
+    "Rendelenmiş taze zencefil 1 çay kaşığı",
+    "İnce dilimlenmiş soğan 1 orta boy",
+    "Doğranmış yeşil soğan 3 sap",
+    "Kavrulmuş beyaz susam 1 yemek kaşığı",
+    "Yemeklik yağ 1 yemek kaşığı",
+    "Servis için çıtır marul yaprakları ve buharda pişmiş kısa taneli pirinç"
+   ],
+   "steps": [
+    "Orta boy bir kasede Kore soya sosunu, rendelenmiş armudu, esmer şekeri, susam yağını, kıyılmış sarımsağı, zencefili ve karabiberi pürüzsüz bir marinata çırpın.",
+    "İncecik dilimlenmiş danayı, dilimlenmiş soğanları ve yeşil soğanın yarısını ekleyin. Her et şeridi kaplanacak şekilde iyice karıştırın. En az 30 dakika, yapabiliyorsanız bir gece marine edin.",
+    "Ağır bir döküm tavayı veya dış mekan ızgara tavasını 1 yemek kaşığı yağla dumanlı yüksek ateşte ısıtın.",
+    "Marine edilmiş danayı gevşek tek katman halinde ekleyin. Kalabalıklaştırmayın. Gerekirse partiler halinde pişirin.",
+    "Et tam pişene ve sos yapışkanlaşıp kenarlarda kızarana kadar her tarafı 2 ila 3 dakika hızla mühürleyin.",
+    "Kavrulmuş susam ve kalan doğranmış yeşil soğanla bolca süsleyin.",
+    "Çıtır marul dürümleri, buharda pişmiş pirinç ve acı ssamjang ezmesiyle cızırdayarak sıcak servis edin."
+   ],
+   "faq": [
+    [
+     "En iyi Korean Beef Bulgogi yapmanın sırrı nedir?",
+     "Dürüst olmak gerekirse, sabır. Tekniğe ve dinlenme sürelerine uyun, taze malzemeler kullanın ve dana ile marinad arasındaki dengeyi yöntemde yazıldığı gibi koruyun."
+    ],
+    [
+     "Korean Beef Bulgogi'yi önceden hazırlayabilir veya artanları dondurabilir miyim?",
+     "Evet. Artanlar hava geçirmez kapta buzdolabında 3 ila 4 gün dayanır. Dokusu doğru kalsın diye kısık ateşte veya fırında nazikçe ısıtın."
+    ],
+    [
+     "Korean Beef Bulgogi'nin vejetaryen veya daha hafif bir versiyonunu yapabilir miyim?",
+     "Evet, eti sert tofu, mantar, paneer veya karışık sebzelerle değiştirebilirsiniz. Hiçbir şey fazla pişmesin diye pişirme sürelerini ayarlayın."
+    ],
+    [
+     "Korean Beef Bulgogi pişirirken kaçınılması gereken en yaygın hata nedir?",
+     "Acele etmek. Ya ateş çok yüksektir ya da dinlenme adımı atlanır. Önerilen sıcaklıkta pişirin ve lezzetlerin güzelce bütünleşmesine izin verin."
+    ],
+    [
+     "Korean Beef Bulgogi ile hangi yemekler veya yanlar en iyi gider?",
+     "Geleneksel bölgesel yanlar, buharda pişmiş pirinç, yassı ekmekler veya taze bir salata ile harika gider. Zenginliği biraz kesen her şey."
+    ],
+    [
+     "Korean Beef Bulgogi'yi kurumaması için nasıl ısıtmalıyım?",
+     "Buhar nemi geri getirsin diye kapakla kapatarak, az miktarda su veya et suyu ile orta-kısık ateşte nazikçe ısıtın."
+    ]
+   ],
+   "notes": [
+    "Korean Beef Bulgogi'nin en gerçek ifadesi için en taze ürünleri ve otantik bölgesel baharatları kullanın.",
+    "Sonda tüm tuz ve baharatları dökmek yerine her pişirme aşamasında düşünceli katmanlar halinde baharatlayın.",
+    "Suların yeniden dağılması için pişmiş proteinleri kesmeden önce temiz bir kesme tahtasında 5-10 dakika dinlendirin."
+   ],
+   "mistakes": [
+    "Tavayı veya fırın tepsisini aşırı doldurmak; bu, yüksek ateşte kızartmak yerine buharda pişirmeye yol açar.",
+    "Taze bütün baharatları öğütmek veya sıcak yağda açmak yerine önceden öğütülmüş bayat baharatlar kullanmak."
+   ],
+   "variations": [
+    "Alternatif protein veya vejetaryen seçenek: daha kısa pişirme süresine uyarlanmış paneer, tofu veya mevsim sebzeleriyle uyarlayın.",
+    "Daha hafif dokunuş: temel baharat dengesini bozmadan yemeklik yağı veya tereyağını üçte bir azaltın."
+   ],
+   "storage": "Artanları hava geçirmez kapta buzdolabında 3 güne kadar saklayın. Kapaklı tavada veya fırında ısınana kadar nazikçe ısıtın.",
+   "tip": "Rendelenmiş Asya armudu sadece tatlılık için değildir. Dana liflerini hızla yumuşatan doğal kalpain enzimleri içerir ve hafif, temiz bir tatlılık katar."
+  },
+  "bn": {
+   "intro": "বুলগোগি মানে আক্ষরিকভাবে 'আগুনের মাংস', এবং এটি কোরিয়ার সবচেয়ে প্রিয় বারবিকিউ খাবার। পাতলা করে কাটা গরুর রিবআই কুচি করা এশীয় নাশপাতি ও মিরিন দিয়ে মিষ্টি করা ম্যারিনেডে রাখা হয়, সঙ্গে গুঁড়ো রসুন ও ভাজা তিলের তেল, তারপর উচ্চ আঁচে দ্রুত সেঁকা হয়। সেই ক্যারামেলাইজড কিনারাগুলোই পুরো ব্যাপার।",
+   "ing": [
+    "পাতলা করে কাটা গরুর রিবআই বা টপ সারলয়েন 600g",
+    "কোরীয় সয়া সস 4 টেবিল চামচ",
+    "কুচি করা এশীয় নাশপাতি বা বস্ক নাশপাতি 0.5 কাপ",
+    "ব্রাউন সুগার বা মধু 2 টেবিল চামচ",
+    "ভাজা তিলের তেল 2 টেবিল চামচ",
+    "কুচি করা রসুন 2 টেবিল চামচ",
+    "কুচি করা তাজা আদা 1 চা চামচ",
+    "পাতলা করে কাটা পেঁয়াজ 1 মাঝারি",
+    "কাটা পেঁয়াজকলি 3 ডাঁটা",
+    "ভাজা সাদা তিল 1 টেবিল চামচ",
+    "রান্নার তেল 1 টেবিল চামচ",
+    "পরিবেশনের জন্য কুড়মুড়ে লেটুস পাতা ও ভাপে রান্না ছোট দানার ভাত"
+   ],
+   "steps": [
+    "একটি মাঝারি বাটিতে কোরীয় সয়া সস, কুচি নাশপাতি, ব্রাউন সুগার, তিলের তেল, কুচি রসুন, আদা ও গোলমরিচ ফেটিয়ে মসৃণ ম্যারিনেড বানান।",
+    "পাতলা করে কাটা গরুর মাংস, কাটা পেঁয়াজ ও অর্ধেক পেঁয়াজকলি দিন। ভালো করে মেশান যাতে মাংসের প্রতিটি ফালি মেখে যায়। কমপক্ষে 30 মিনিট ম্যারিনেট করুন, বা পারলে সারারাত।",
+    "একটি ভারী কাস্ট আয়রন কড়াই বা আউটডোর গ্রিল প্যান ধোঁয়া ওঠা উচ্চ আঁচে 1 টেবিল চামচ তেল দিয়ে গরম করুন।",
+    "ম্যারিনেট করা গরুর মাংস ঢিলেঢালা এক স্তরে দিন। বেশি ভরবেন না। দরকার হলে ব্যাচে রান্না করুন।",
+    "প্রতিটি দিকে 2 থেকে 3 মিনিট দ্রুত সেঁকুন, যতক্ষণ না মাংস ঠিকমতো সেদ্ধ হয় এবং সস আঠালো হয়ে কিনারায় পোড়া ভাব ধরে।",
+    "ভাজা তিল ও বাকি কাটা পেঁয়াজকলি দিয়ে ভরপুর সাজান।",
+    "কুড়মুড়ে লেটুস র‍্যাপ, ভাপে রান্না ভাত ও ঝাল সামজাং পেস্টের সঙ্গে ছ্যাঁকছ্যাঁক গরম পরিবেশন করুন।"
+   ],
+   "faq": [
+    [
+     "সেরা কোরীয় বিফ বুলগোগি বানানোর রহস্য কী?",
+     "সত্যি বলতে, ধৈর্য। কৌশল ও বিশ্রামের সময় মেনে চলুন, তাজা উপকরণ ব্যবহার করুন, এবং পদ্ধতিতে লেখা অনুযায়ী গরুর মাংস ও ম্যারিনেডের মধ্যে ভারসাম্য রাখুন।"
+    ],
+    [
+     "আমি কি কোরীয় বিফ বুলগোগি আগে থেকে বানিয়ে রাখতে পারি বা বেঁচে যাওয়া খাবার ফ্রিজে রাখতে পারি?",
+     "হ্যাঁ। বেঁচে যাওয়া খাবার এয়ারটাইট পাত্রে ফ্রিজে 3 থেকে 4 দিন পর্যন্ত থাকে। টেক্সচার ঠিক রাখতে ধীর আঁচে বা ওভেনে আলতো করে গরম করুন।"
+    ],
+    [
+     "আমি কি কোরীয় বিফ বুলগোগির নিরামিষ বা হালকা সংস্করণ বানাতে পারি?",
+     "হ্যাঁ, আপনি মাংসের বদলে শক্ত টোফু, মাশরুম, পনির বা মিশ্র সবজি নিতে পারেন। শুধু রান্নার সময় এমনভাবে রাখুন যাতে কিছু বেশি সেদ্ধ না হয়।"
+    ],
+    [
+     "কোরীয় বিফ বুলগোগি রান্নার সময় সবচেয়ে সাধারণ ভুল কোনটি যা এড়ানো উচিত?",
+     "তাড়াহুড়ো। হয় আঁচ খুব বেশি হয় নয়তো বিশ্রামের ধাপ বাদ পড়ে যায়। প্রস্তাবিত তাপমাত্রায় রান্না করুন এবং স্বাদগুলোকে ভালোভাবে মিশতে দিন।"
+    ],
+    [
+     "কোরীয় বিফ বুলগোগির সঙ্গে কোন খাবার বা সাইড সবচেয়ে ভালো যায়?",
+     "এটি ঐতিহ্যবাহী আঞ্চলিক সাইড, ভাপে রান্না ভাত, রুটি বা তাজা সালাদের সঙ্গে দারুণ যায়। যা কিছু এর ভারী ভাব কিছুটা কাটে।"
+    ],
+    [
+     "কোরীয় বিফ বুলগোগি কীভাবে গরম করব যাতে শুকিয়ে না যায়?",
+     "সামান্য পানি বা ঝোল দিয়ে মাঝারি-ধীর আঁচে আলতো করে গরম করুন, ঢাকনা দিয়ে ঢেকে যাতে ভাপে আর্দ্রতা ফিরে আসে।"
+    ]
+   ],
+   "notes": [
+    "কোরীয় বিফ বুলগোগির সবচেয়ে খাঁটি স্বাদের জন্য সবচেয়ে তাজা পণ্য ও আসল আঞ্চলিক মশলা ব্যবহার করুন।",
+    "শেষে সব লবণ ও মশলা একসঙ্গে দেওয়ার বদলে প্রতিটি রান্নার ধাপে ভেবেচিন্তে স্তরে স্তরে মশলা দিন।",
+    "কাটার আগে রান্না করা প্রোটিন পরিষ্কার কাটিং বোর্ডে 5-10 মিনিট বিশ্রাম দিন যাতে রস আবার ছড়িয়ে যায়।"
+   ],
+   "mistakes": [
+    "কড়াই বা বেকিং ট্রে বেশি ভরা, যাতে উচ্চ আঁচে ভাজার বদলে ভাপে সেদ্ধ হয়।",
+    "গরম তেলে তাজা গোটা মশলা পিষে বা ফুটিয়ে নেওয়ার বদলে আগে থেকে পেষা বেজান মশলা ব্যবহার করা।"
+   ],
+   "variations": [
+    "বিকল্প প্রোটিন বা নিরামিষ বিকল্প: কম রান্নার সময় অনুযায়ী পনির, টোফু বা মৌসুমি সবজি দিয়ে বানান।",
+    "হালকা স্পর্শ: মূল মশলার ভারসাম্য না নষ্ট করে রান্নার তেল বা মাখন এক তৃতীয়াংশ কমিয়ে দিন।"
+   ],
+   "storage": "বেঁচে যাওয়া খাবার এয়ারটাইট পাত্রে ফ্রিজে 3 দিন পর্যন্ত রাখুন। ঢাকা কড়াই বা ওভেনে আলতো করে গরম করুন যতক্ষণ না গরম হয়।",
+   "tip": "কুচি করা এশীয় নাশপাতি শুধু মিষ্টির জন্য নয়। এতে প্রাকৃতিক ক্যালপেইন এনজাইম থাকে যা গরুর মাংসের তন্তুগুলোকে দ্রুত নরম করে এবং হালকা, পরিষ্কার মিষ্টি ভাব দেয়।"
+  }
+ },
+ "lang_new": {
+  "es": [
+   "Korean Beef Bulgogi",
+   "Láminas finísimas de tierno ribeye de res marinado en salsa de soya dulce, pera asiática rallada, ajo y aceite de sésamo, caramelizadas a fuego humeante.",
+   "Korean beef bulgogi marinado en rodajas finas chisporroteante en plato de hierro fundido con sésamo y cebolletas con el logo de ZaikaWorlds"
+  ],
+  "fr": [
+   "Korean Beef Bulgogi",
+   "Fines tranches de tendre ribeye de bœuf mariné à la sauce soja sucrée, à la poire asiatique râpée, à l'ail et à l'huile de sésame, caramélisées à feu fumant.",
+   "Korean beef bulgogi mariné émincé finement, grésillant sur plaque en fonte avec sésame et oignons verts, avec le logo ZaikaWorlds"
+  ],
+  "ar": [
+   "بولغوغي لحم بقري كوري",
+   "شرائح رقيقة جداً من ريب آي لحم بقري طري متبل في صلصة صويا حلوة وكمثرى آسيوية مبشورة وثوم وزيت سمسم، مكرملة على نار مدخنة.",
+   "بولغوغي لحم بقري كوري متبل مقطع رفيعاً يئز على طبق حديد زهر مع السمسم والبصل الأخضر مع شعار ZaikaWorlds"
+  ],
+  "pt": [
+   "Korean Beef Bulgogi",
+   "Fatias finíssimas de tenro ribeye de vaca marinado em molho de soja doce, pera asiática ralada, alho e óleo de sésamo, caramelizadas em lume fumegante.",
+   "Korean beef bulgogi marinado fatiado fino a chiar em prato de ferro fundido com sésamo e cebolinhas com o logótipo ZaikaWorlds"
+  ],
+  "rus": [
+   "Korean Beef Bulgogi",
+   "Тончайшие ломтики нежного говяжьего рибая, маринованные в сладком соевом соусе, тёртой азиатской груше, чесноке и кунжутном масле, карамелизированные на дымящемся огне.",
+   "Шипящий тонко нарезанный маринованный Korean beef bulgogi на чугунной тарелке с кунжутом и зелёным луком, с логотипом ZaikaWorlds"
+  ],
+  "zh": [
+   "Korean Beef Bulgogi",
+   "纸一样薄的嫩牛肋眼片，用甜酱油、磨碎的亚洲梨、大蒜和芝麻油腌制，在冒烟的高温下焦糖化。",
+   "铸铁盘上滋滋作响的腌制韩式牛肉 bulgogi 薄片，配芝麻和葱，带有 ZaikaWorlds 标志"
+  ],
+  "ja": [
+   "Korean Beef Bulgogi",
+   "甘い醤油、すりおろしたアジア梨、にんにく、ごま油に漬けた柔らかい牛リブアイの紙のように薄いスライスを、煙の出る高温でキャラメリゼしたもの。",
+   "ZaikaWorldsのロゴ付き、鋳鉄プレートでごまと青ねぎと一緒にジュージュー焼ける薄切りマリネ韓国牛肉プルコギ"
+  ],
+  "de": [
+   "Korean Beef Bulgogi",
+   "Hauchdünne Scheiben von zartem Rinder-Ribeye, mariniert in süßer Sojasauce, geriebener asiatischer Birne, Knoblauch und Sesamöl, bei rauchender Hitze karamellisiert.",
+   "Zischendes dünn geschnittenes mariniertes Korean Beef Bulgogi auf Gusseisenplatte mit Sesam und Frühlingszwiebeln, mit ZaikaWorlds-Logo"
+  ],
+  "tr": [
+   "Korean Beef Bulgogi",
+   "Tatlı soya sosu, rendelenmiş Asya armudu, sarımsak ve susam yağında marine edilmiş, dumanlı ateşte karamelize edilmiş kağıt inceliğinde yumuşak dana ribeye dilimleri.",
+   "ZaikaWorlds logosuyla döküm tabakta susam ve yeşil soğanla cızırdayan ince dilimlenmiş marine Kore dana bulgogi"
+  ],
+  "bn": [
+   "কোরীয় বিফ বুলগোগি",
+   "মিষ্টি সয়া সস, কুচি করা এশীয় নাশপাতি, রসুন ও তিলের তেলে ম্যারিনেট করা নরম গরুর রিবআইয়ের কাগজের মতো পাতলা টুকরো, ধোঁয়া ওঠা আঁচে ক্যারামেলাইজড।",
+   "ZaikaWorlds লোগোসহ কাস্ট আয়রন প্লেটে তিল ও পেঁয়াজকলিসহ ছ্যাঁকছ্যাঁক করা পাতলা কাটা ম্যারিনেট করা কোরীয় বিফ বুলগোগি"
+  ]
+ },
+ "lang_data": {
+  "hi": {
+   "name": "कोरियाई बीफ़ बुलगोगी",
+   "catLabel": "एशियाई खाना",
+   "diff": "आसान",
+   "servings": "4 लोगों के लिए",
+   "desc": "मीठी सोया सॉस, कद्दूकस किए एशियाई नाशपाती, लहसुन और तिल के तेल में मैरिनेट किए नरम बीफ़ रिबआई के कागज़ जैसे पतले टुकड़े, धुआँ उठती आँच पर कैरामेलाइज़्ड।",
+   "intro": "बुलगोगी का मतलब सचमुच 'आग का मांस' होता है, और यह कोरिया की सबसे पसंदीदा बारबेक्यू डिश है। पतले कटे बीफ़ रिबआई को कद्दूकस किए एशियाई नाशपाती और मिरिन से मीठे किए मैरिनेड में रखा जाता है, साथ में कुटा लहसुन और भुना तिल का तेल, फिर तेज़ आँच पर जल्दी से सेका जाता है। वे कैरामेलाइज़्ड किनारे ही पूरी बात हैं।",
+   "ing": [
+    "पतले कटे बीफ़ रिबआई या टॉप सरलॉइन 600g",
+    "कोरियाई सोया सॉस 4 बड़े चम्मच",
+    "कद्दूकस किया एशियाई नाशपाती या बॉस्क नाशपाती 0.5 कप",
+    "ब्राउन शुगर या शहद 2 बड़े चम्मच",
+    "भुना तिल का तेल 2 बड़े चम्मच",
+    "कुटा लहसुन 2 बड़े चम्मच",
+    "कद्दूकस किया ताज़ा अदरक 1 छोटा चम्मच",
+    "पतले कटे प्याज़ 1 मध्यम",
+    "कटी हरी प्याज़ 3 डंठल",
+    "भुने सफेद तिल 1 बड़ा चम्मच",
+    "खाना पकाने का तेल 1 बड़ा चम्मच",
+    "परोसने के लिए कुरकुरे सलाद पत्ते और उबले छोटे दाने वाले चावल"
+   ],
+   "steps": [
+    "एक मध्यम कटोरे में कोरियाई सोया सॉस, कद्दूकस नाशपाती, ब्राउन शुगर, तिल का तेल, कुटा लहसुन, अदरक और काली मिर्च को फेंटकर चिकना मैरिनेड बनाएँ।",
+    "पतले कटे बीफ़, कटे प्याज़ और आधी हरी प्याज़ डालें। अच्छी तरह मिलाएँ ताकि मांस की हर पट्टी लिपट जाए। कम से कम 30 मिनट मैरिनेट करें, या हो सके तो रात भर।",
+    "एक भारी कास्ट आयरन कड़ाही या आउटडोर ग्रिल पैन को धुआँ उठती तेज़ आँच पर 1 बड़ा चम्मच तेल के साथ गरम करें।",
+    "मैरिनेट किया बीफ़ एक ढीली एकल परत में डालें। इसे ज़्यादा न भरें। ज़रूरत हो तो बैच में पकाएँ।",
+    "हर तरफ 2 से 3 मिनट तक जल्दी से सेकें, जब तक मांस बस पक जाए और सॉस चिपचिपा होकर किनारों पर सिक जाए।",
+    "भुने तिल और बची हुई कटी हरी प्याज़ से भरपूर गार्निश करें।",
+    "कुरकुरे सलाद रैप्स, उबले चावल और तीखे सामजांग पेस्ट के साथ छनछनाता गरम परोसें।"
+   ],
+   "tip": "कद्दूकस किया एशियाई नाशपाती सिर्फ मिठास के लिए नहीं है। इसमें प्राकृतिक कैलपेन एंज़ाइम होते हैं जो बीफ़ के रेशों को जल्दी नरम करते हैं और साथ में हल्की, साफ मिठास देते हैं।",
+   "alt": "ZaikaWorlds लोगो के साथ कास्ट आयरन प्लेट पर तिल और हरी प्याज़ के साथ छनछनाता पतला कटा मैरिनेट किया कोरियाई बीफ़ बुलगोगी"
+  },
+  "ru": {
+   "name": "Korean Beef Bulgogi",
+   "catLabel": "Asian Khane",
+   "diff": "Aasan",
+   "servings": "4 log",
+   "desc": "Meethi soy sauce, kaddookas kiye Asian nashpati, lehsun aur til ke tel mein marinate kiye naram beef ribeye ke kaaghaz jaise patle tukre, dhuwaan uthti aanch par caramelized.",
+   "intro": "Bulgogi ka matlab waqai 'aag ka gosht' hai, aur ye Korea ki sab se pasandeeda barbecue dish hai. Patle kate beef ribeye ko kaddookas kiye Asian nashpati aur mirin se meethe kiye marinade mein rakha jata hai, saath mein kuta lehsun aur bhuna til ka tel, phir tez aanch par jaldi se seka jata hai. Wo caramelized kinare hi poori baat hain.",
+   "ing": [
+    "Patle kate beef ribeye ya top sirloin 600g",
+    "Korean soy sauce 4 khane ke chamach",
+    "Kaddookas kiya Asian nashpati ya bosc nashpati 0.5 cup",
+    "Brown sugar ya shehed 2 khane ke chamach",
+    "Bhuna til ka tel 2 khane ke chamach",
+    "Kuta lehsun 2 khane ke chamach",
+    "Kaddookas kiya taza adrak 1 chai ka chamach",
+    "Patle kati pyaaz 1 darmiyani",
+    "Kati hari pyaaz 3 danthal",
+    "Bhune safed til 1 khane ka chamach",
+    "Khana pakane ka tel 1 khane ka chamach",
+    "Parosne ke liye kurkure salad patte aur uble chhote daane wale chawal"
+   ],
+   "steps": [
+    "Ek darmiyane katore mein Korean soy sauce, kaddookas nashpati, brown sugar, til ka tel, kuta lehsun, adrak aur kaali mirch ko phent kar chikna marinade banayen.",
+    "Patle kata beef, kati pyaaz aur aadhi hari pyaaz daalen. Achi tarah milayen taake gosht ki har patti lipat jaye. Kam az kam 30 minute marinate karen, ya ho sake to raat bhar.",
+    "Ek bhari cast iron karahi ya outdoor grill pan ko dhuwaan uthti tez aanch par 1 khane ka chamach tel ke saath garam karen.",
+    "Marinate kiya beef ek dheeli single layer mein daalen. Ise zyada na bharen. Zaroorat ho to batches mein pakayen.",
+    "Har taraf 2 se 3 minute tak jaldi se seken, jab tak gosht bas pak jaye aur sauce chipchipa ho kar kinaron par sik jaye.",
+    "Bhune til aur bachi hui kati hari pyaaz se bharpur garnish karen.",
+    "Kurkure salad wraps, uble chawal aur teekhe ssamjang paste ke saath chhanchhanata garam parosen."
+   ],
+   "tip": "Kaddookas kiya Asian nashpati sirf mithaas ke liye nahi hai. Is mein qudrati calpain enzymes hote hain jo beef ke reshon ko jaldi naram karte hain aur saath mein halki, saaf mithaas dete hain.",
+   "alt": "ZaikaWorlds logo ke saath cast iron plate par til aur hari pyaaz ke saath chhanchhanata patla kata marinate kiya Korean beef bulgogi"
+  }
+ }
+}

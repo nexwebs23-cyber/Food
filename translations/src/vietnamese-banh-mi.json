@@ -1,0 +1,80 @@
+{
+ "id": "vietnamese-banh-mi",
+ "name": "Vietnamese Pork Banh Mi",
+ "desc": "Crispy French-Vietnamese baguette stuffed with sweet savory lemongrass pork, pickled carrots and daikon, fresh cilantro, jalapeño, and spicy mayo.",
+ "alt": "Crusty airy baguette stuffed with lemongrass pork pickled daikon carrot and fresh cilantro with ZaikaWorlds logo",
+ "cat": "street-food",
+ "catLabel_en": "Street Food",
+ "servings": "4 people",
+ "diff_en": "Easy",
+ "time": 25,
+ "extra_en": {
+  "faq": [
+   [
+    "What is the secret to making the best Vietnamese Pork Banh Mi?",
+    "Honestly, it's patience. Follow the technique and the resting times, use fresh ingredients, and keep the balance between the pork and the pickles as written in the method."
+   ],
+   [
+    "Can I prepare Vietnamese Pork Banh Mi in advance or freeze leftovers?",
+    "Yes. Leftovers keep in an airtight container in the fridge for up to 3 to 4 days. Reheat gently, on low heat or in the oven, so the texture stays right."
+   ],
+   [
+    "Can I make a vegetarian or lighter version of Vietnamese Pork Banh Mi?",
+    "Yes, you can swap the meat for firm tofu, mushrooms, paneer or mixed vegetables. Just adjust the cooking times so nothing overcooks."
+   ],
+   [
+    "What is the most common mistake to avoid when cooking Vietnamese Pork Banh Mi?",
+    "Rushing. Either the heat is too high or the resting step gets skipped. Cook it at the recommended temperature and let the flavours come together properly."
+   ],
+   [
+    "What dishes or sides pair best with Vietnamese Pork Banh Mi?",
+    "It goes beautifully with traditional regional sides, steamed rice, flatbreads, or a fresh salad. Anything that cuts through the richness a little."
+   ],
+   [
+    "How should I reheat Vietnamese Pork Banh Mi so it does not dry out?",
+    "Reheat it gently over medium-low heat with a small splash of water or broth, covered with a lid so the steam brings the moisture back."
+   ]
+  ],
+  "desc": "Crispy French-Vietnamese baguette stuffed with sweet savory lemongrass pork, pickled carrots and daikon, fresh cilantro, jalapeño, and spicy mayo.",
+  "intro": "Bánh Mì is Vietnam's greatest street food, born from French baking meeting bold Vietnamese flavours. A crisp, airy baguette gets layered with lemongrass grilled pork, creamy pâté or chili mayo, quick-pickled carrots and daikon, fresh cucumber and cilantro. Crunchy, tangy, fresh. All in one bite.",
+  "ing": [
+   "Individual airy French baguettes (warm & crusty) 4",
+   "Thinly sliced pork loin or chicken breast 500g",
+   "Minced fresh lemongrass 2 tbsp",
+   "Fish sauce 2 tbsp",
+   "Soy sauce 1 tbsp",
+   "Brown sugar 1.5 tbsp",
+   "Minced garlic 1 tbsp",
+   "Pickled carrot and daikon radish matchsticks (Do Chua) 1 cup",
+   "Thinly sliced English cucumber 1",
+   "Fresh cilantro sprigs 1 cup",
+   "Thinly sliced fresh jalapeño chilies 1",
+   "Mayonnaise mixed with sriracha 4 tbsp"
+  ],
+  "steps": [
+   "In a bowl, mix the minced lemongrass, fish sauce, soy sauce, brown sugar, garlic and 1 tbsp oil.",
+   "Toss the sliced meat in the lemongrass marinade and let it sit for 20 minutes.",
+   "Sear the meat in a hot skillet with 1 tbsp oil over high heat for 5 to 6 minutes, until cooked through with charred, caramelized edges.",
+   "Split the baguettes lengthwise, leaving the back hinge attached. Toast lightly so the crust crackles.",
+   "Spread the spicy sriracha mayonnaise along both inside sides of the baguette.",
+   "Layer in the warm lemongrass pork, fresh cucumber ribbons, a generous heap of drained pickled daikon and carrot, fresh jalapeño rings and sprigs of cilantro.",
+   "Close the baguette firmly and serve immediately, while the bread is still crispy and the filling is fresh."
+  ],
+  "tip": "The bread matters more than people think. You want a thin, crisp crust with a light, airy middle, so biting in doesn't squish all the pickled vegetables out the back.",
+  "alt": "Crusty airy baguette stuffed with lemongrass pork pickled daikon carrot and fresh cilantro with ZaikaWorlds logo",
+  "notes": [
+   "Use the freshest produce and authentic regional seasonings for the truest expression of Vietnamese Pork Banh Mi.",
+   "Season in thoughtful layers during each cooking phase rather than dumping all salt and spices at the end.",
+   "Rest cooked proteins on a clean cutting board for 5-10 minutes before carving to allow juices to redistribute."
+  ],
+  "mistakes": [
+   "Overcrowding the skillet or baking tray, which leads to steaming rather than high-heat browning.",
+   "Using pre-ground dull spices instead of grinding or blooming fresh whole spices in hot oil."
+  ],
+  "variations": [
+   "Alternative protein or vegetarian option: adapt with paneer, tofu, or seasonal vegetables adjusted for shorter cooking time.",
+   "Lighter touch: reduce cooking oil or butter by one third without compromising core seasoning balance."
+  ],
+  "storage": "Keep leftovers in an airtight container in the refrigerator for up to 3 days. Reheat gently in a covered skillet or oven until heated through."
+ }
+}

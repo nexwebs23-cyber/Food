@@ -1,0 +1,83 @@
+{
+ "id": "italian-chicken-parmigiana",
+ "name": "Italian Chicken Parmigiana",
+ "desc": "Golden panko-crusted chicken cutlets smothered in rich San Marzano marinara sauce, bubbling melted fresh mozzarella, and aromatic basil over spaghetti.",
+ "alt": "Crispy golden chicken cutlet baked with marinara bubbling mozzarella and fresh basil with ZaikaWorlds logo",
+ "cat": "world",
+ "catLabel_en": "World Cuisine",
+ "servings": "4 people",
+ "diff_en": "Medium",
+ "time": 35,
+ "extra_en": {
+  "faq": [
+   [
+    "What is the secret to making the best Italian Chicken Parmigiana?",
+    "Honestly, it's about sticking to the technique and the resting times. Use fresh ingredients, keep everything balanced, and follow the step-by-step method as written."
+   ],
+   [
+    "Can I prepare Italian Chicken Parmigiana in advance or freeze leftovers?",
+    "Yes. Leftovers keep in an airtight container in the fridge for up to 3 to 4 days. Reheat gently on low heat or in the oven so the texture stays right."
+   ],
+   [
+    "Can I make a vegetarian or lighter version of Italian Chicken Parmigiana?",
+    "Yes. Swap the meat for firm tofu, mushrooms, paneer, or mixed vegetables, and adjust the cooking times so nothing overcooks."
+   ],
+   [
+    "What is the most common mistake to avoid when cooking Italian Chicken Parmigiana?",
+    "Rushing. Either the heat is too high or the resting step gets skipped. Cook at the recommended temperature and let the flavours come together properly."
+   ],
+   [
+    "What dishes or sides pair best with Italian Chicken Parmigiana?",
+    "It goes beautifully with traditional regional sides, steamed rice, flatbreads, or a fresh salad. Anything that balances the richness a little."
+   ],
+   [
+    "How should I reheat Italian Chicken Parmigiana so it does not dry out?",
+    "Reheat it gently over medium-low heat with a small splash of water or broth, covered with a lid so the steam brings the moisture back."
+   ]
+  ],
+  "desc": "Golden panko-crusted chicken cutlets smothered in rich San Marzano marinara sauce, bubbling melted fresh mozzarella, and aromatic basil over spaghetti.",
+  "intro": "Chicken Parmigiana, or Chicken Parmesan, is one of those Italian-American classics everyone seems to love. Tender butterflied chicken cutlets get breaded in seasoned herbs and panko, pan-fried until golden and crunchy, ladled with garlicky tomato marinara, and broiled until the mozzarella turns golden-brown and bubbling.",
+  "ing": [
+   "Boneless skinless chicken breasts 2 large (halved horizontally into 4 thin cutlets, 600g)",
+   "Japanese panko breadcrumbs 1.5 cups",
+   "Grated Parmigiano-Reggiano cheese 0.5 cup",
+   "All-purpose flour 0.5 cup",
+   "Eggs beaten 2 large",
+   "Italian San Marzano tomato marinara sauce 2 cups",
+   "Fresh mozzarella cheese sliced or shredded 200g (7 oz)",
+   "Garlic powder 1 tsp, dried oregano 1 tsp, dried basil 1 tsp",
+   "Olive oil for shallow pan frying 0.5 cup",
+   "Fresh basil leaves for garnish",
+   "Cooked al dente spaghetti pasta for serving"
+  ],
+  "steps": [
+   "Pound the chicken cutlets between sheets of plastic wrap to an even 1/3-inch thickness, then season both sides with salt and black pepper.",
+   "Set up 3 shallow bowls: 1) flour with garlic powder, 2) beaten eggs, 3) panko breadcrumbs mixed with 1/4 cup grated parmesan, oregano, and dried basil.",
+   "Dredge each cutlet in the flour, dip it in the egg, then press it firmly into the parmesan-panko mixture until it's completely coated.",
+   "Heat olive oil in a wide skillet over medium-high heat. Fry the cutlets for 3 to 4 minutes per side until golden brown and crispy, then move them to a paper-towel-lined plate.",
+   "Heat the oven broiler to high (220°C / 425°F).",
+   "Spread 1/2 cup of marinara sauce across the bottom of a baking dish.",
+   "Arrange the crispy chicken cutlets side by side on top of the sauce.",
+   "Spoon 2 to 3 tablespoons of marinara sauce over the center of each cutlet, leaving the crusty edges bare so they stay crunchy.",
+   "Top generously with fresh mozzarella slices and the remaining grated parmesan.",
+   "Broil for 4 to 5 minutes, until the mozzarella is bubbling, melted, and flecked with golden-brown spots.",
+   "Scatter over some torn fresh basil leaves and serve hot, with marinara-tossed spaghetti alongside."
+  ],
+  "tip": "Only spoon marinara over the center of the fried cutlets before baking. Leave the edges exposed, and you'll keep that crunchy texture alongside the gooey melted cheese.",
+  "alt": "Crispy golden chicken cutlet baked with marinara bubbling mozzarella and fresh basil with ZaikaWorlds logo",
+  "notes": [
+   "Use the freshest produce and authentic regional seasonings for the truest expression of Italian Chicken Parmigiana.",
+   "Season in thoughtful layers during each cooking phase rather than dumping all salt and spices at the end.",
+   "Rest cooked proteins on a clean cutting board for 5-10 minutes before carving to allow juices to redistribute."
+  ],
+  "mistakes": [
+   "Overcrowding the skillet or baking tray, which leads to steaming rather than high-heat browning.",
+   "Using pre-ground dull spices instead of grinding or blooming fresh whole spices in hot oil."
+  ],
+  "variations": [
+   "Alternative protein or vegetarian option: adapt with paneer, tofu, or seasonal vegetables adjusted for shorter cooking time.",
+   "Lighter touch: reduce cooking oil or butter by one third without compromising core seasoning balance."
+  ],
+  "storage": "Keep leftovers in an airtight container in the refrigerator for up to 3 days. Reheat gently in a covered skillet or oven until heated through."
+ }
+}

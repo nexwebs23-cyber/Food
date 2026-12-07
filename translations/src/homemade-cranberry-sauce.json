@@ -1,0 +1,70 @@
+{
+ "id": "homemade-cranberry-sauce",
+ "name": "Homemade Spiced Cranberry Sauce",
+ "desc": "Bright, tart whole-berry cranberry sauce simmered with fresh orange juice, cinnamon, and brown sugar in just 15 minutes.",
+ "alt": "Glossy ruby-red homemade spiced cranberry sauce in a ceramic bowl with cinnamon stick and orange zest",
+ "cat": "world-food",
+ "catLabel_en": "World Food",
+ "servings": "8",
+ "diff_en": "Easy",
+ "time": 20,
+ "extra_en": {
+  "desc": "Bright, tart whole-berry cranberry sauce simmered with fresh orange juice, cinnamon, and brown sugar in just 15 minutes.",
+  "intro": "Once you make cranberry sauce from scratch in a single saucepan, it is hard to go back to the canned version. Fresh cranberries are packed with natural pectin, so they burst and thicken on their own in about 15 minutes without any cornstarch or gelatin. Simmering them with fresh orange juice, a cinnamon stick, and a pinch of salt balances their sharp tartness and cuts right through rich Christmas turkey, ham, or roast beef.",
+  "ing": [
+   "340g fresh cranberries, rinsed and picked over",
+   "150g granulated sugar",
+   "50g light brown sugar",
+   "120ml freshly squeezed orange juice",
+   "120ml water",
+   "1 tbsp finely grated orange zest",
+   "1 whole cinnamon stick",
+   "1 pinch fine sea salt"
+  ],
+  "steps": [
+   "Combine the granulated sugar, brown sugar, orange juice, water, and cinnamon stick in a medium saucepan over medium heat. Stir until the sugars dissolve completely.",
+   "Add the rinsed cranberries and salt. Bring the mixture to a gentle boil, then reduce the heat to medium-low.",
+   "Simmer uncovered for 10 to 12 minutes, stirring occasionally, until most of the cranberries have popped open and the liquid turns glossy and syrupy.",
+   "Remove from the heat, discard the cinnamon stick, and stir in the fresh orange zest.",
+   "Transfer to a serving bowl and let cool completely. The sauce will thicken into a jammy, spoonable consistency as it cools."
+  ],
+  "tip": "Stop cooking while the sauce still looks slightly loose in the pan—natural pectin sets firmly once the sauce cools down.",
+  "alt": "Glossy ruby-red homemade spiced cranberry sauce in a ceramic bowl with cinnamon stick and orange zest",
+  "faq": [
+   [
+    "Can I use frozen cranberries?",
+    "Yes, use them straight from the freezer without thawing. Just add 2 to 3 extra minutes to the simmering time."
+   ],
+   [
+    "How far in advance can I make cranberry sauce?",
+    "Up to 5 days ahead. Keep it chilled in an airtight jar and bring it to room temperature 30 minutes before serving."
+   ],
+   [
+    "My sauce turned out too thick—how do I fix it?",
+    "Warm it gently with 1 to 2 tablespoons of orange juice or water, stirring until it loosens to your liking."
+   ],
+   [
+    "Can I reduce the sugar?",
+    "You can cut the total sugar down to 150g for a sharper, more tart sauce, though cranberries are naturally very sour so taste before serving."
+   ],
+   [
+    "What can I do with leftover cranberry sauce?",
+    "Spread it on leftover turkey sandwiches, spoon it over baked brie, or swirl it into morning yogurt and oatmeal."
+   ]
+  ],
+  "notes": [
+   "Adding the orange zest off the heat keeps the citrus oils bright and fragrant rather than bitter. A tiny pinch of salt is essential; it rounds out the sweetness and makes the berry flavor pop."
+  ],
+  "mistakes": [
+   "Boiling the cranberries too hard for too long, which turns the sauce into a thick, rubbery paste once cold.",
+   "Forgetting to pick out soft or shriveled berries before cooking.",
+   "Adding the orange zest at the start, which cooks away its fresh aroma."
+  ],
+  "variations": [
+   "Stir in 2 tablespoons of toasted chopped pecans or walnuts after cooling for crunch.",
+   "Swap half the water for ruby port or pomegranate juice for a deeper holiday flavor.",
+   "Add 1 teaspoon of freshly grated ginger along with the cranberries for gentle warmth."
+  ],
+  "storage": "Store in a covered jar in the refrigerator for up to 10 days. It tastes even better after resting for 24 hours, making it an ideal make-ahead dish for Christmas."
+ }
+}

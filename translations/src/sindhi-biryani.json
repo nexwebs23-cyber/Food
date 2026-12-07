@@ -1,0 +1,81 @@
+{
+ "id": "sindhi-biryani",
+ "name": "Authentic Sindhi Mutton Biryani",
+ "desc": "Legendary intensely spiced, tangy layer-cooked basmati rice with tender mutton, whole baby potatoes, and sweet-sour dried plums.",
+ "alt": "Spicy Sindhi mutton biryani layered with whole baby potatoes, dried plums, and golden saffron basmati with ZaikaWorlds logo",
+ "cat": "rice",
+ "catLabel_en": "Rice Dishes",
+ "servings": "6 people",
+ "diff_en": "Medium",
+ "time": 70,
+ "extra_en": {
+  "faq": [
+   [
+    "What is the secret to making the best Authentic Sindhi Mutton Biryani?",
+    "Honestly, it's patience. Follow the technique and the resting times, use fresh ingredients, and keep the balance between the rice and the masala as written in the method."
+   ],
+   [
+    "Can I prepare Authentic Sindhi Mutton Biryani in advance or freeze leftovers?",
+    "Yes. Leftovers keep in an airtight container in the fridge for up to 3 to 4 days. Reheat gently, on low heat or in the oven, so the texture stays right."
+   ],
+   [
+    "Can I make a vegetarian or lighter version of Authentic Sindhi Mutton Biryani?",
+    "Yes, you can swap the meat for firm tofu, mushrooms, paneer or mixed vegetables. Just adjust the cooking times so nothing overcooks."
+   ],
+   [
+    "What is the most common mistake to avoid when cooking Authentic Sindhi Mutton Biryani?",
+    "Rushing. Either the heat is too high or the resting step gets skipped. Cook it at the recommended temperature and let the flavours come together properly."
+   ],
+   [
+    "What dishes or sides pair best with Authentic Sindhi Mutton Biryani?",
+    "It goes beautifully with traditional regional sides, steamed rice, flatbreads, or a fresh salad. Anything that cuts through the richness a little."
+   ],
+   [
+    "How should I reheat Authentic Sindhi Mutton Biryani so it does not dry out?",
+    "Reheat it gently over medium-low heat with a small splash of water or broth, covered with a lid so the steam brings the moisture back."
+   ]
+  ],
+  "desc": "Legendary intensely spiced, tangy layer-cooked basmati rice with tender mutton, whole baby potatoes, and sweet-sour dried plums.",
+  "intro": "Sindhi Biryani is famous as the boldest, most flavour-packed biryani in Pakistan. What sets it apart? Soft whole spiced potatoes and dried sour plums (aloo bukhara) tucked in with fragrant sella basmati, all slow-cooked on dum with tender spiced mutton, yogurt and mint.",
+  "ing": [
+   "Mutton with bone 800g",
+   "Aged long-grain basmati rice soaked 3 cups (600g)",
+   "Baby potatoes peeled and halved 4",
+   "Dried sour plums (aloo bukhara) 8 to 10",
+   "Whisked yogurt 1 cup",
+   "Sliced onions golden fried 1.5 cups",
+   "Tomatoes chopped 3 medium",
+   "Ginger garlic paste 2 tbsp",
+   "Sindhi biryani whole & ground spices 2 tbsp",
+   "Fresh mint and coriander leaves 1 cup",
+   "Desi ghee or oil 0.5 cup",
+   "Saffron soaked in warm milk 3 tbsp",
+   "Salt 2 tbsp (for meat and boiling rice)"
+  ],
+  "steps": [
+   "Heat the ghee in a pot, add the ginger-garlic paste and mutton, and sear for 8 minutes. Add the chopped tomatoes, yogurt, fried onions, dried plums and biryani spices.",
+   "Add the baby potatoes and 2 cups water. Cover and cook until the mutton is tender, the potatoes are cooked through, and you've got a thick, rich masala gravy.",
+   "In a separate large pot, boil the soaked basmati rice with whole spices and salt until it's 75% done, still firm to the bite. Drain completely.",
+   "Now the layering. In the heavy bottom pot, spread the mutton and potato masala over the base.",
+   "Cover with the drained basmati rice. Top with fresh mint, coriander, green chilies, and a drizzle of saffron milk and ghee.",
+   "Seal the pot with heavy foil and the lid. Cook on a high flame for 5 minutes, then on the lowest flame (dum) for 15 minutes.",
+   "Mix the layers gently from bottom to top with a flat saucer. Serve steaming hot with mint raita."
+  ],
+  "tip": "Don't skip the dried sour plums (aloo bukhara) and baby potatoes. They're the hallmark of real Sindhi biryani, and they give it that famous sweet, sour and fiery balance.",
+  "alt": "Spicy Sindhi mutton biryani layered with whole baby potatoes, dried plums, and golden saffron basmati with ZaikaWorlds logo",
+  "notes": [
+   "Use well-aged long grain basmati rice; soak for a minimum of 30 minutes to ensure grains elongate without snapping.",
+   "Ensure the cooking broth or salted water tastes noticeably salty like sea water before cooking rice, as starch absorbs seasoning deeply.",
+   "Gently fluff rice with a wide flat spatula from the edges inward to prevent breaking steaming grains."
+  ],
+  "mistakes": [
+   "Opening the sealed lid during the dum or steam-rest phase, allowing trapped aromatic heat to vent out.",
+   "Stirring vigorously while rice is boiling or steaming, which crushes tender grains into mush."
+  ],
+  "variations": [
+   "Protein swap: can be adapted with tender chicken, mutton cuts, or seasonal vegetables with adjusted cooking times.",
+   "Mild heat: reduce whole green chillies by half and balance with extra creamy cooling raita on the side."
+  ],
+  "storage": "Cool down within 1 hour and keep refrigerated in a shallow airtight container for up to 3 days. Reheat covered with 2 tbsp water sprinkled over the top in a pan on low heat until steaming hot."
+ }
+}

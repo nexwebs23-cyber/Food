@@ -1,0 +1,69 @@
+{
+ "id": "roasted-brussels-sprouts",
+ "name": "Crispy Roasted Brussels Sprouts",
+ "desc": "Halved Brussels sprouts roasted cut-side down until deeply charred and nutty, finished with toasted pecans, pomegranate seeds, and balsamic glaze.",
+ "alt": "Charred crispy roasted Brussels sprouts with toasted pecans, pomegranate seeds, and balsamic glaze",
+ "cat": "world-food",
+ "catLabel_en": "World Food",
+ "servings": "6",
+ "diff_en": "Easy",
+ "time": 35,
+ "extra_en": {
+  "desc": "Halved Brussels sprouts roasted cut-side down until deeply charred and nutty, finished with toasted pecans, pomegranate seeds, and balsamic glaze.",
+  "intro": "Anyone who claims to dislike Brussels sprouts usually only ever had them boiled until grey. Cut them in half, lay them cut-side down on a hot baking sheet, and roast them hard at 220C—the flat surfaces caramelize into dark, nutty perfection while the outer leaves turn crisp like chips. Tossing them warm with toasted pecans, tart pomegranate seeds, and a drizzle of balsamic glaze turns a humble winter vegetable into a holiday centerpiece.",
+  "ing": [
+   "700g fresh Brussels sprouts, trimmed and halved lengthwise",
+   "3 tbsp extra-virgin olive oil",
+   "1 tsp kosher salt and 1/2 tsp freshly cracked black pepper",
+   "60g pecan halves, toasted and roughly chopped",
+   "60g fresh pomegranate seeds (arils)",
+   "2 tbsp thick balsamic glaze (or balsamic reduction)"
+  ],
+  "steps": [
+   "Preheat the oven to 220C (200C fan). Place a large dark metal baking sheet inside the oven while it heats so it is piping hot.",
+   "Toss the halved Brussels sprouts in a bowl with the olive oil, salt, and black pepper until every sprout is coated.",
+   "Carefully pull out the hot baking sheet and arrange the sprouts cut-side down in a single, uncrowded layer.",
+   "Roast for 20 to 24 minutes without stirring until the cut sides are deeply browned and the outer leaves are crisp.",
+   "Transfer to a warm serving bowl, drizzle with balsamic glaze, and scatter the toasted pecans and pomegranate seeds over the top. Serve immediately."
+  ],
+  "tip": "Preheating the baking sheet for 10 minutes before the sprouts hit it gives you an instant sear on the cut sides—no soggy bottoms.",
+  "alt": "Charred crispy roasted Brussels sprouts with toasted pecans, pomegranate seeds, and balsamic glaze",
+  "faq": [
+   [
+    "Why are my roasted Brussels sprouts soggy?",
+    "Usually the oven was too cool, the sprouts were still damp after washing, or they were piled too closely on the pan."
+   ],
+   [
+    "Can I use frozen Brussels sprouts?",
+    "Fresh sprouts work far better for crispy roasting. Frozen sprouts hold too much water and turn soft."
+   ],
+   [
+    "How do I make balsamic glaze if I do not have a bottle?",
+    "Simmer 120ml of regular balsamic vinegar with 1 tablespoon of honey or brown sugar in a small pan for 8 to 10 minutes until syrupy."
+   ],
+   [
+    "Should I stir the sprouts halfway through?",
+    "No—leaving them cut-side down undisturbed lets them develop a deep, caramelized crust."
+   ],
+   [
+    "Are these sprouts vegan and gluten-free?",
+    "Yes, as written the entire dish is naturally vegan and gluten-free."
+   ]
+  ],
+  "notes": [
+   "Keep any loose outer leaves that fall off while halving; they roast into crispy little chips that taste fantastic.",
+   "Do not add the balsamic glaze until after roasting, or the sugars will burn in the hot oven."
+  ],
+  "mistakes": [
+   "Washing the sprouts and not drying them completely—water on the surface causes steaming instead of charring.",
+   "Using a glass baking dish instead of a metal sheet pan, which does not conduct heat fast enough for crisp edges.",
+   "Crowding two pounds of sprouts onto one small tray."
+  ],
+  "variations": [
+   "Swap pecans for toasted pine nuts or slivered almonds.",
+   "Toss with 2 tablespoons of freshly grated Parmesan cheese during the last 3 minutes of roasting.",
+   "Use dried cranberries instead of fresh pomegranate seeds if they are easier to find."
+  ],
+  "storage": "Best eaten fresh while the outer leaves are crisp. Leftovers keep in the fridge for 3 days and reheat best in an air fryer or 210C oven for 5 minutes."
+ }
+}

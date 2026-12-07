@@ -1,0 +1,67 @@
+{
+ "id": "yorkshire-pudding",
+ "name": "Classic British Yorkshire Pudding",
+ "desc": "Tall, crisp-edged British Yorkshire puddings with soft hollow centers, baked in smoking-hot fat for Christmas and New Year roast dinners.",
+ "alt": "Tall golden-brown Yorkshire puddings with crisp edges on a stoneware platter beside gravy",
+ "cat": "world-food",
+ "catLabel_en": "World Food",
+ "servings": "12",
+ "diff_en": "Easy",
+ "time": 45,
+ "extra_en": {
+  "desc": "Tall, crisp-edged British Yorkshire puddings with soft hollow centers, baked in smoking-hot fat for Christmas and New Year roast dinners.",
+  "intro": "A proper Yorkshire pudding needs just four everyday ingredients, yet it is the thing everyone reaches for first on a British Christmas or New Year roast table. The secret is not a fancy flour or a complicated whisking method—it is heat. Your tin and oil must be genuinely sizzling before the batter hits them, and you must resist the urge to crack the oven door open early. Get those two habits right and they will climb right out of the tin.",
+  "ing": [
+   "140g plain (all-purpose) flour",
+   "4 large eggs, at room temperature",
+   "200ml whole milk",
+   "1/2 tsp fine sea salt",
+   "4 tbsp sunflower oil or beef dripping"
+  ],
+  "steps": [
+   "Sift the flour and salt into a large jug or mixing bowl. Crack in the eggs and whisk until completely smooth with no dry lumps.",
+   "Pour in the milk gradually while whisking constantly until you have a thin, lump-free batter with the consistency of single cream. Cover and let it rest at room temperature for 30 minutes.",
+   "Preheat your oven to 220C (200C fan). Spoon about 1 teaspoon of sunflower oil or beef dripping into each hole of a 12-hole muffin tin. Place the tin on the top shelf of the oven for 12 to 15 minutes until the fat is smoking hot.",
+   "Give the rested batter one quick stir. Carefully pull out the hot tin and pour the batter evenly into each hole—it should hiss immediately on contact.",
+   "Return the tin to the oven at once and bake for 22 to 25 minutes without opening the door, until the puddings are tall, deeply golden, and crisp around the rims. Serve hot with roast beef and gravy."
+  ],
+  "tip": "Never open the oven door during the first 20 minutes of baking. A sudden rush of cool air will cause the rising steam inside the batter to collapse.",
+  "alt": "Tall golden-brown Yorkshire puddings with crisp edges on a stoneware platter beside gravy",
+  "faq": [
+   [
+    "Why did my Yorkshire puddings not rise?",
+    "The two most common reasons are an oven that was not hot enough or oil that was not sizzling before the batter went in. Give the tin a full 12 to 15 minutes to heat up."
+   ],
+   [
+    "Can I make the batter the night before?",
+    "Yes. Cover and refrigerate overnight, then pull it out 30 minutes before baking so it loses its chill and whisk it briefly before pouring."
+   ],
+   [
+    "What is the best fat for Yorkshire puddings?",
+    "Beef dripping gives the most traditional flavor, but sunflower or vegetable oil has a high smoke point and works reliably every time. Avoid butter or olive oil as they burn."
+   ],
+   [
+    "Can I use semi-skimmed milk instead of whole milk?",
+    "Yes, semi-skimmed works fine, though whole milk gives a slightly richer, softer interior."
+   ],
+   [
+    "How do I keep them crisp until dinner is served?",
+    "If they finish a few minutes early, poke a tiny hole in the side of each pudding with a knife to let trapped steam escape, and hold them in a turned-off oven with the door slightly ajar."
+   ]
+  ],
+  "notes": [
+   "Resting the batter for at least 30 minutes relaxes the gluten and lets the starch hydrate, which gives you a lighter, higher rise. Room-temperature eggs and milk also help the batter puff faster when it hits the hot fat."
+  ],
+  "mistakes": [
+   "Using oil that is only warm instead of smoking hot—this leads to flat, dense discs instead of tall puffs.",
+   "Overfilling the muffin cups past two-thirds full, which makes the batter spill over and stick to the tin.",
+   "Peeking inside the oven too early and deflating the puddings before the crust has set."
+  ],
+  "variations": [
+   "Bake in one large roasting tin with roast beef sausages for a classic Toad in the Hole.",
+   "Stir 1 tablespoon of finely chopped fresh thyme or rosemary into the batter for extra aroma.",
+   "Use duck fat or goose fat leftover from your Christmas roast for an even richer flavor."
+  ],
+  "storage": "Yorkshire puddings are best straight from the oven. Leftovers keep in an airtight container in the fridge for 2 days or frozen for 1 month; reheat directly in a 200C oven for 4 to 5 minutes until crisp again."
+ }
+}
