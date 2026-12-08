@@ -4244,6 +4244,16 @@ def validate_build(data):
         if r['id'] not in (dates.get('article') or {}):
             problems.append('%s: no article date in recipe_dates.json'
                             % r['id'])
+        # Embed-drop guard (2026-12-08): recipe_dates.json keeps a video
+        # date for every embedded language. A merge that drops a recipe's
+        # videos map leaves those dates behind, so check the reverse
+        # direction too -- otherwise dropped embeds pass --check silently
+        # (41 recipes lost embeds in the 2026-12-07 merge).
+        for lang in (dates.get('video') or {}).get(r['id'], {}):
+            if not vids.get(lang):
+                problems.append('%s: embed dropped -- recipe_dates.json '
+                                'has a %s video date but the recipe has no '
+                                '%s video' % (r['id'], lang, lang))
         # Mandatory Cooking FAQs lock (minimum 5 FAQs required for every recipe):
         # Prevents any recipe from being published without rich FAQs and FAQPage Schema.
         tx_en = r_text_en(r, data.get('extra') or {})
