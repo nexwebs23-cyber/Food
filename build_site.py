@@ -605,17 +605,31 @@ def recipe_desc_en(recipe, tx):
     return fit_desc(tx.get('desc') or '', tail)
 
 
+RECIPE_WORD = {'ru': 'recipe', 'hi': 'रेसिपी', 'es': 'receta',
+               'fr': 'recette', 'ar': 'وصفة', 'pt': 'receita',
+               'rus': 'рецепт', 'zh': '食谱', 'ja': 'レシピ',
+               'de': 'Rezept', 'tr': 'tarifi', 'bn': 'রেসিপি'}
+
+
 def recipe_title_lang(recipe, data, lang):
     """Recipe title in a language: English uses the full pattern; other
-    languages use the translated name + brand (the pattern's style/time
-    words have no translation in the data). Capped at 60 chars."""
+    languages use the translated name + local recipe word + time + brand.
+    The local word/time keeps titles unique across languages when the dish
+    name itself is identical (Ahrefs duplicate-title audit, 2026-12-08).
+    Capped at 60 chars, dropping time before the recipe word/brand."""
     name = lang_name(recipe, data, lang)
     if lang == 'en':
         return recipe_title_en(recipe, data)
-    t = '%s | Zaika Worlds' % name
-    if len(t) <= 60:
-        return t
-    return name if len(name) <= 60 else name[:60]
+    word = RECIPE_WORD.get(lang, 'recipe')
+    minute = data['ui_min'].get(lang, 'min')
+    for t in ('%s %s (%d %s) | Zaika Worlds' % (name, word, recipe['time'], minute),
+              '%s %s | Zaika Worlds' % (name, word),
+              '%s %s' % (name, word),
+              '%s | Zaika Worlds' % name,
+              name):
+        if len(t) <= 60:
+            return t
+    return name[:60]
 
 
 def recipe_desc_lang(recipe, data, lang):
@@ -3239,10 +3253,31 @@ def recipe_page(data, recipe, lang='en', dates=None):
         '<p>This recipe was tested and standardized by home cooking specialists to guarantee accurate ingredient ratios, reliable prep times, and authentic regional taste.</p></div>\n'
     )
 
-    # 11. Navigation links
+    # 11. Navigation + related-recipe internal links. Related links use the
+    # same language variant (only where a real translation exists) and a
+    # deterministic rotation so inbound links are distributed across the
+    # catalogue instead of every page linking the same first recipes.
+    _related_pool = [r for r in data['recipes']
+                     if r['id'] != recipe['id']
+                     and (r.get('cat') == recipe.get('cat')
+                          or r.get('country') == recipe.get('country'))
+                     and has_translation(data, r['id'], lang)]
+    _related_pool.sort(key=lambda r: (r.get('cat') != recipe.get('cat'),
+                                      r.get('country') != recipe.get('country'),
+                                      r['id']))
+    _start = (sum(ord(c) for c in recipe['id']) % len(_related_pool)
+              if _related_pool else 0)
+    _related = [_related_pool[(_start + i) % len(_related_pool)]
+                for i in range(min(4, len(_related_pool)))]
+    related_links = ''.join(
+        '<a href="%s">%s</a>' % (
+            esc(lang_url('/recipe/' + r['id'], lang)),
+            esc(lang_name(r, data, lang)))
+        for r in _related)
     more_links = (
         '<div class="more-block"><h2>Explore more authentic recipes</h2>\n'
         '<div class="more-links">'
+        + related_links +
         '<a href="/category/' + esc(cat_slug) + '">More ' + esc(cat_label) + ' recipes</a>'
         '<a href="/country/' + esc(ctry_slug) + '">More ' + esc(recipe['country']) + ' recipes</a>'
         '<a href="/recipes">All recipes</a>'
@@ -4244,6 +4279,16 @@ def validate_build(data):
         if r['id'] not in (dates.get('article') or {}):
             problems.append('%s: no article date in recipe_dates.json'
                             % r['id'])
+        # Embed-drop guard (2026-12-08): recipe_dates.json keeps a video
+        # date for every embedded language. A merge that drops a recipe's
+        # videos map leaves those dates behind, so check the reverse
+        # direction too -- otherwise dropped embeds pass --check silently
+        # (41 recipes lost embeds in the 2026-12-07 merge).
+        for lang in (dates.get('video') or {}).get(r['id'], {}):
+            if not vids.get(lang):
+                problems.append('%s: embed dropped -- recipe_dates.json '
+                                'has a %s video date but the recipe has no '
+                                '%s video' % (r['id'], lang, lang))
         # Mandatory Cooking FAQs lock (minimum 5 FAQs required for every recipe):
         # Prevents any recipe from being published without rich FAQs and FAQPage Schema.
         tx_en = r_text_en(r, data.get('extra') or {})
