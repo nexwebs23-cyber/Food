@@ -1380,5 +1380,65 @@
     "proteinContent": 26.8,
     "fatContent": 21.4,
     "carbohydrateContent": 23.6
+  },
+  "spaghetti-bolognese": {
+    "calories": 545,
+    "proteinContent": 31.2,
+    "fatContent": 18.4,
+    "carbohydrateContent": 61.8
+  },
+  "garlic-butter-shrimp-scampi": {
+    "calories": 340,
+    "proteinContent": 28.4,
+    "fatContent": 22.6,
+    "carbohydrateContent": 4.2
+  },
+  "crispy-buttermilk-fried-chicken": {
+    "calories": 485,
+    "proteinContent": 32.6,
+    "fatContent": 28.4,
+    "carbohydrateContent": 24.0
+  },
+  "classic-caesar-salad": {
+    "calories": 295,
+    "proteinContent": 9.8,
+    "fatContent": 22.4,
+    "carbohydrateContent": 14.6
+  },
+  "creamy-garlic-mashed-potatoes": {
+    "calories": 280,
+    "proteinContent": 4.8,
+    "fatContent": 14.2,
+    "carbohydrateContent": 34.5
+  },
+  "homemade-cinnamon-rolls": {
+    "calories": 415,
+    "proteinContent": 6.4,
+    "fatContent": 16.8,
+    "carbohydrateContent": 60.2
+  },
+  "classic-american-apple-pie": {
+    "calories": 385,
+    "proteinContent": 3.6,
+    "fatContent": 17.4,
+    "carbohydrateContent": 55.8
+  },
+  "honey-garlic-glazed-salmon": {
+    "calories": 365,
+    "proteinContent": 34.2,
+    "fatContent": 16.8,
+    "carbohydrateContent": 18.4
+  },
+  "homemade-garlic-bread": {
+    "calories": 245,
+    "proteinContent": 5.8,
+    "fatContent": 11.6,
+    "carbohydrateContent": 29.4
+  },
+  "creamy-tomato-basil-soup": {
+    "calories": 225,
+    "proteinContent": 5.2,
+    "fatContent": 12.8,
+    "carbohydrateContent": 24.6
   }
 }
