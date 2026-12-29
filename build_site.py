@@ -1881,6 +1881,51 @@ def fit_long(base, extras):
     return d
 
 
+# Unique editorial introductions for category/country hub pages
+# (AdSense low-value-content fix, 2026-12-29): listing pages must carry
+# real, page-specific guidance, not only cards. Thin hubs (<3 recipes)
+# are additionally noindexed and kept out of the sitemap below.
+CATEGORY_GUIDE = {
+ 'asian-dishes': "These are the noodle, rice and stir-fry dishes of East and Southeast Asia, where the cooking is fast once everything is cut and ready. Read the method once before you start, keep sauces measured beside the stove, and do not crowd the pan, because steaming instead of searing is the most common reason a stir-fry tastes flat. Rice and noodles should be cooked just shy of done so they finish in the sauce without turning soft.",
+ 'bbq': "Barbecue here means meat cooked over direct heat until the edges char and the marinade turns into a crust. The marinade does the seasoning, but resting the meat after grilling does the juiciness, so give it a few minutes before cutting. If you have no grill, a heavy pan or the oven grill gives a close result as long as the pieces are dry on the surface before they meet the heat.",
+ 'breakfast': "Breakfast recipes on Zaika Worlds are built for busy mornings: breads, eggs and parathas that come together with ingredients most kitchens already have. Dough-based items rest better than they rush, so mix them first and cook the filling or tea while they sit. Serve them hot and fresh, because fried breads lose their crispness within minutes of leaving the pan.",
+ 'desi-dishes': "Desi dishes are the heart of this site: curries, daals, biryanis and kebabs from Pakistan and India, built on onions cooked slowly, ginger and garlic, and spices added in the right order. The key step in most of these recipes is bhunai, frying the masala until the oil separates, which is where the deep flavour comes from. Salt and chilli are starting points, so taste near the end and adjust to your family.",
+ 'desserts': "Desserts range from milk-based sweets that need patience to baked cakes that need accuracy. For syrup sweets, the syrup consistency matters more than the clock, so use the cues in each method rather than timing alone. For baked items, weigh or level your flour and do not open the oven early, because a sudden drop in temperature is what makes cakes sink.",
+ 'drinks': "These drinks are mostly built on a strong base, whether that is brewed tea, blended fruit or spiced milk, finished with something fresh on top. Chill the base well before serving and add ice at the last moment so the flavour is not diluted. Sweetness is personal, so start with less sugar than you think you need and add more after tasting.",
+ 'fish-dishes': "Fish cooks quickly and dries out just as quickly, so the times in these recipes are short on purpose. Pat the fish dry, season it well, and leave it alone in the pan until it releases by itself instead of forcing it. A squeeze of lemon or a sharp chutney at the table lifts almost every fish dish here.",
+ 'grill-bbq': "Grill and barbecue recipes depend on dry surfaces, hot grates and patience. Marinades with yoghurt or lemon tenderise the meat, but excess marinade should drip off before grilling or it will steam and burn. Turn pieces only once or twice, rest them before serving, and serve with naan, salad and raita for a complete plate.",
+ 'rice-dishes': "Rice dishes live or die by the water ratio and the resting time. Wash the rice until the water runs clearer, soak it when the recipe asks, and let the finished dish rest covered off the heat so the grains firm up and separate. Fluff with a fork, never a spoon, and layer fried onions or herbs on top just before serving.",
+ 'street-food': "Street food is snack cooking: crisp, tangy, spicy and meant to be eaten hot with chutneys. The batter or dough consistency decides the texture, so follow the resting times and fry in small batches to keep the oil temperature steady. Assemble chaat-style dishes at the last second so the crisp parts stay crisp under the yoghurt and chutneys.",
+ 'world-food': "World food collects the dishes we cook from outside South Asia, from Italian pasta and French classics to Mexican, Japanese and Middle Eastern favourites. Each recipe keeps the technique that makes the dish itself, written with ingredients a home cook can actually buy. Start with the country pages if you want to cook one cuisine at a time, or pick by cooking time if dinner is the priority.",
+}
+COUNTRY_GUIDE = {
+ 'afghanistan': "Afghan cooking is gentle and aromatic, built on rice, carrots, raisins and warm spices rather than chilli heat. Kabuli pulao is its best-known dish, where sweet carrots and raisins sit over savoury rice.",
+ 'armenia': "Armenian food sits between the Caucasus and the Mediterranean, with grilled meats, stuffed vegetables and flatbreads. Herbs and pomegranate bring freshness to rich, slow-cooked dishes.",
+ 'australia': "Australian home cooking mixes British baking traditions with barbecue and fresh produce. Expect simple methods, good ingredients and desserts made for sharing.",
+ 'azerbaijan': "Azerbaijani cuisine is famous for plov, saffron rice layered with meat, dried fruit and herbs, cooked slowly so every grain stays separate and fragrant.",
+ 'bahrain': "Bahraini dishes reflect Gulf Arab cooking, with spiced rice, seafood and dates. Machboos-style rice, layered and steamed, is the centrepiece of most meals.",
+ 'bangladesh': "Bangladeshi cooking is built on rice, fish and mustard oil, with panch phoron five-spice giving many dishes their signature aroma. Sweets made from milk and jaggery finish the meal.",
+ 'bhutan': "Bhutanese food is famously spicy, with chillies treated as a vegetable, not just a seasoning. Cheese, rice and dried meats make up much of the everyday cooking.",
+ 'brazil': "Brazilian cooking combines Portuguese, African and Indigenous influences: black beans, rice, grilled meats and farofa. Feijoada, the slow bean and meat stew, is the national dish.",
+ 'brunei-darussalam': "Brunei shares much of its food culture with Malaysia and Indonesia, with coconut milk, lemongrass, turmeric and chilli at the centre of curries served with rice.",
+ 'cambodia': "Cambodian cooking balances sour, salty, sweet and bitter flavours, using lemongrass, galangal and fermented fish paste. Curries are milder and more aromatic than Thai versions.",
+ 'canada': "Canadian home cooking includes French-influenced dishes from Quebec alongside British baking. Poutine, fries with cheese curds and gravy, is its most famous export.",
+ 'china': "Chinese home cooking is about balance and speed: vegetables cut evenly, sauces mixed before the pan is hot, and everything cooked in minutes over high heat. Dumplings and noodle soups reward a little practice.",
+ 'cyprus': "Cypriot food is Mediterranean island cooking: grilled halloumi, olives, lemon, herbs and slow-baked meats. Simple ingredients, cooked plainly, carry the flavour.",
+ 'france': "French recipes here focus on technique: sauces built patiently, pastry handled cold, and soups and braises given time. None of it needs special equipment, just attention to each step.",
+ 'greece': "Greek cooking uses olive oil, lemon, oregano and yoghurt generously. Grilled meats, baked pasta and honey-soaked pastries show how simple ingredients become generous food.",
+ 'india': "Indian recipes on this site cover curries, breads, rice dishes and sweets from several regions. Tempering spices in hot oil or ghee at the right moment is the skill that ties them together.",
+ 'italy': "Italian dishes here are built on a few good ingredients cooked correctly: pasta in well-salted water, sauces that cling rather than drown, and cheese added off the heat so it stays silky.",
+ 'japan': "Japanese home cooking values clean flavours and careful preparation: dashi-based soups, simmered dishes and rice cooked properly. Seasoning is light, so ingredient quality matters.",
+ 'mexico': "Mexican recipes centre on corn, beans, chillies and fresh salsas. Toasting dried chillies and blending sauces properly gives the depth that shortcuts cannot.",
+ 'middle-east': "Middle Eastern cooking brings together grains, pulses, grilled meats and bright salads with lemon and herbs. Hummus, falafel and shawarma-style dishes are made for sharing.",
+ 'pakistan': "Pakistani recipes are the core of Zaika Worlds: biryani, nihari, karahi, kebabs and daals, cooked the home way with whole spices, browned onions and fresh coriander and green chillies to finish.",
+ 'south-africa': "South African cooking blends African, Dutch and Malay influences. Bobotie, spiced minced meat baked under an egg custard, shows that mix in a single dish.",
+ 'spain': "Spanish dishes here include paella-style rice, slow braises and simple tapas. Saffron, smoked paprika and olive oil give the cooking its character.",
+ 'thailand': "Thai cooking balances sweet, sour, salty and hot in every dish. Curry pastes, coconut milk, lime and fish sauce do the work, and fresh herbs go in at the end.",
+ 'vietnam': "Vietnamese food is fresh and herb-heavy, with broths simmered for clarity and plenty of mint, coriander and lime at the table. Pho is the dish most people start with.",
+}
+
 def list_info(data, kind, slug):
     """Mirror listInfo() for English: label/title/desc/intro/recipes/img.
     Country intros are unique per country (recipe names + the first
@@ -1943,9 +1988,14 @@ def list_info(data, kind, slug):
         parts.append('Recipes on this page: ' + names + '.')
     parts.append('Each recipe lists full ingredients, a step by step method, '
                  'cooking time and servings.')
+    guide = (CATEGORY_GUIDE.get(slug) if kind == 'category'
+             else COUNTRY_GUIDE.get(slug))
+    if guide:
+        parts.append(guide)
     hub_img, hub_alt, _ = hub_og(data, '/' + kind + '/' + slug, rs)
     return {'kind': kind, 'slug': slug, 'label': label, 'title': title,
             'desc': desc, 'intro': ' '.join(parts), 'recipes': rs,
+            'noindex': n < 3,
             'img': hub_img,
             'imgAlt': hub_alt,
             'url': SITE + '/' + kind + '/' + slug}
@@ -2639,8 +2689,8 @@ def recipe_json_ld(data, recipe, tx, url, lang='en', meta_desc=None,
           "name": name,
           "image": [SITE + '/' + recipe['img']],
           "description": meta_desc or tx.get('desc') or DEF_DESC,
-          "author": {"@type": "Organization", "name": "Zaika Worlds",
-                     "url": SITE},
+          "author": {"@type": "Person", "name": "Muhammad",
+                     "url": SITE + "/about"},
           "recipeYield": lang_servings(recipe, data, lang),
           "prepTime": "PT%dM" % prep_m,
           "cookTime": "PT%dM" % cook_m,
@@ -2710,8 +2760,8 @@ def recipe_json_ld(data, recipe, tx, url, lang='en', meta_desc=None,
         vld = {"@context": "https://schema.org", "@type": "VideoObject",
                "@id": url + "#video",
                "name": name,
-               "author": {"@type": "Organization", "name": "Zaika Worlds",
-                          "url": SITE},
+               "author": {"@type": "Person", "name": "Muhammad",
+                          "url": SITE + "/about"},
                "description": meta_desc or tx.get('desc') or DEF_DESC,
                "thumbnailUrl": "https://i.ytimg.com/vi/%s/hqdefault.jpg"
                                % vid,
@@ -3249,8 +3299,11 @@ def recipe_page(data, recipe, lang='en', dates=None):
 
     # 10. E-E-A-T
     eeat_html = (
-        '<div class="eeat-box"><h3>Verified by Zaika Worlds Kitchen</h3>'
-        '<p>This recipe was tested and standardized by home cooking specialists to guarantee accurate ingredient ratios, reliable prep times, and authentic regional taste.</p></div>\n'
+        '<div class="eeat-box"><h3>About this recipe</h3>'
+        '<p>Edited by Muhammad, the owner of Zaika Worlds. Quantities, times and servings are written for a home kitchen; '
+        'taste as you cook and adjust salt, chilli and acidity to your own preference, because ingredients vary. '
+        'Nutrition figures are estimates. If you spot an error in a quantity or a step, please tell us through the '
+        '<a href="/contact">contact page</a> so it can be corrected.</p></div>\n'
     )
 
     # 11. Navigation + related-recipe internal links. Related links use the
@@ -3304,12 +3357,13 @@ def recipe_page(data, recipe, lang='en', dates=None):
 
     newsletter_html = (
         '<div class="newsletter-card">\n'
-        '  <h3>Get New Authentic Recipes Weekly</h3>\n'
-        '  <p>Join thousands of home chefs. Simple step-by-step traditional Pakistani, Indian &amp; world food recipes sent straight to your inbox.</p>\n'
-        '  <form class="newsletter-form" onsubmit="event.preventDefault(); alert(\'Thank you for subscribing to Zaika Worlds!\'); this.reset();">\n'
-        '    <input type="email" placeholder="Enter your email address" required aria-label="Email address">\n'
-        '    <button type="submit">Subscribe Free</button>\n'
-        '  </form>\n'
+        '  <h3>Follow Zaika Worlds</h3>\n'
+        '  <p>New recipes are published on this site with a step by step video for every dish. '
+        'Follow along on <a href="https://www.youtube.com/@ZaikaWorlds" target="_blank" rel="noopener">YouTube</a>, '
+        '<a href="https://www.pinterest.com/zaikaworlds26/" target="_blank" rel="noopener">Pinterest</a>, '
+        '<a href="https://www.tiktok.com/@zaikaworlds" target="_blank" rel="noopener">TikTok</a> and '
+        '<a href="https://www.facebook.com/profile.php?id=1445260131997347" target="_blank" rel="noopener">Facebook</a>, '
+        'or subscribe to the <a href="/feed.xml">recipe feed</a>.</p>\n'
         '</div>\n'
     )
 
@@ -3398,7 +3452,8 @@ def list_page(data, li):
         % (esc(li['label']), esc(li['title']), esc(li['intro']),
            '\n'.join(cards)))
     return page_shell(title, li['desc'], li['url'], li['img'], li['imgAlt'],
-                      list_json_ld(li), body)
+                      list_json_ld(li), body,
+                      noindex=bool(li.get('noindex')))
 
 
 # Cross-links between the info pages (2026-10-31, audit "5 pages have
@@ -3468,6 +3523,32 @@ def info_page(data, name):
                 parts.append('<h3>%s</h3>\n<p>%s</p>\n'
                              % (esc(en['h3f1']), esc(en['p6b'])))
         parts.append('<p class="muted">%s</p>\n' % esc(en['note']))
+        parts.append(
+            '<h2>Who runs Zaika Worlds</h2>\n'
+            '<p>Zaika Worlds is run and edited by Muhammad. He chooses the '
+            'dishes, writes and edits the recipes, and publishes the step by '
+            'step video that goes with every recipe on the Zaika Worlds '
+            'YouTube channel. The site started with Pakistani and Indian '
+            'home cooking and now also covers dishes from more than twenty '
+            'other countries, each written in the same plain format: '
+            'ingredients first, then the method in cooking order.</p>\n'
+            '<h2>How recipes are written and corrected</h2>\n'
+            '<p>Every recipe gives quantities, cooking time and servings for '
+            'a home kitchen. Times are a guide, because stoves, pans and '
+            'ingredients differ, so each method also describes what the food '
+            'should look and smell like at the key steps. Salt, chilli and '
+            'sourness are starting points to adjust to your own taste. '
+            'Nutrition figures are estimates, not medical advice. If you '
+            'find a wrong quantity, a missing step or a broken link, please '
+            'report it through the <a href="/contact">contact page</a> and '
+            'it will be checked and corrected.</p>\n'
+            '<h2>Photos and videos</h2>\n'
+            '<p>Each recipe has its own dish photo and its own step by step '
+            'video, made for Zaika Worlds. The photos are created digitally '
+            'to show the finished dish, so use them as a serving guide '
+            'rather than an exact record of one cooking session. The video '
+            'on each recipe page shows the method in the same order as the '
+            'written steps.</p>\n')
         body_inner = ''.join(parts)
     elif name == 'privacy':
         parts = ['<h1>%s</h1>\n<p>%s</p>\n' % (esc(h1), esc(en['intro']))]
@@ -3532,10 +3613,12 @@ def new_list_pages(data):
     intro_trend = ui_str(data, 'en', 'trendP',
                          'If you are new here, start with these three.')
     _hi, _ha, _ = hub_og(data, '/trending')
-    pages['trending/index.html'] = list_page(data, make_list(
+    _trend = make_list(
         'Trending Recipes', fit_desc(intro_trend, ''),
         SITE + '/trending', 'Trending', intro_trend, trend_recipes,
-        _hi, _ha))
+        _hi, _ha)
+    _trend['noindex'] = True  # 3-card listing, duplicates homepage cards
+    pages['trending/index.html'] = list_page(data, _trend)
     for slug, hub in HUBS.items():
         hub_recipes = [by_id[i] for i in hub['recipes']]
         _hi, _ha, _ = hub_og(data, '/' + slug)
@@ -4624,6 +4707,12 @@ def validate_build(data):
                 and not has_translation(data, _parts[2],
                                         _pfx2lang[_parts[0]])):
             continue
+        if d == 'trending':
+            continue  # noindex thin listing, kept out of sitemap
+        if len(_parts) == 2 and _parts[0] in ('category', 'country'):
+            _li = list_info(data, _parts[0], _parts[1])
+            if _li and _li.get('noindex'):
+                continue
         want.add(norm('https://www.zaikaworlds.com/' + d))
     got = {norm(u) for u in generate_sitemap_urls(data)}
     if got != want:
@@ -4916,11 +5005,15 @@ def generate_sitemap_urls(data):
             if has_translation(data, r['id'], lang):
                 urls.append('/%s/recipe/%s' % (LANG_PREFIX[lang], r['id']))
     for slug in sorted(data['cat_by_slug']):
-        urls.append('/category/' + slug)
+        if len([r for r in data['recipes']
+                if r['cat'] == data['cat_by_slug'][slug]]) >= 3:
+            urls.append('/category/' + slug)
     for slug in sorted(data['country_by_slug']):
-        urls.append('/country/' + slug)
+        if len([r for r in data['recipes']
+                if r['country'] == data['country_by_slug'][slug]]) >= 3:
+            urls.append('/country/' + slug)
     for name in ('about', 'privacy', 'contact', 'terms', 'recipes',
-                 'trending', 'faqs', 'eid-recipes', 'ramadan-recipes'):
+                 'faqs', 'eid-recipes', 'ramadan-recipes'):
         urls.append('/' + name)
     urls.append('/guides/dum-cooking')
     return [SITE + u for u in urls]
