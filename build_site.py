@@ -185,6 +185,9 @@ HUB_OG = {
     '/eid-recipes': 'pekingduck',
     '/ramadan-recipes': 'samosa',
     '/guides/dum-cooking': 'sushi',
+    '/guides/bhunai-and-tarka': 'dal-tadka',
+    '/guides/basmati-rice-guide': 'sindhi-biryani',
+    '/guides/yogurt-marinades-for-kebab-and-tikka': 'charsi-tikka',
     '/privacy': 'tacos',
     '/contact': 'tikka',
     '/category/asian-dishes': 'kabuli-pulao',
@@ -2452,6 +2455,9 @@ SITE_FOOTER = ('''<footer class="site-footer">
           <li><a href="/eid-recipes">Eid Recipes</a></li>
           <li><a href="/ramadan-recipes">Ramadan Recipes</a></li>
           <li><a href="/guides/dum-cooking">Dum Cooking Guide</a></li>
+          <li><a href="/guides/bhunai-and-tarka">Bhunai and Tarka Guide</a></li>
+          <li><a href="/guides/basmati-rice-guide">Basmati Rice Guide</a></li>
+          <li><a href="/guides/yogurt-marinades-for-kebab-and-tikka">Yogurt Marinades Guide</a></li>
           <li><a href="/faqs">Cooking FAQs</a></li>
           <li><a href="/about">About Us</a></li>
           <li><a href="/privacy">Privacy Policy</a></li>
@@ -3661,6 +3667,251 @@ def faq_page(data):
                       ''.join(parts))
 
 
+# ---------------------------------------------------------------------------
+# Original English guides (AdSense low-value audit follow-up, 30 Dec 2026).
+# English only on purpose: translating into all 13 languages at once would
+# add near-duplicate pages. Content authored for Zaika Worlds, links only
+# to recipes that exist on the site, no tested/audience claims.
+# ---------------------------------------------------------------------------
+
+GUIDES = [{'faq': [('Can I do bhunai in a non-stick pan?',
+           'Yes, but a heavy pan holds heat more evenly and browns the base better. Stir more '
+           'often in a thin pan.'),
+          ('How long does bhunai take?',
+           'Usually 8 to 15 minutes for an onion and tomato base, depending on how much water the '
+           'tomatoes hold. Judge by oil separation and colour, not the clock.'),
+          ('Is tarka the same as tempering?',
+           'Yes. Tarka, tadka, baghar and tempering all describe blooming spices in hot fat and '
+           'adding them to a dish.')],
+  'h1': 'Bhunai and Tarka: How Curry Bases Get Their Flavour',
+  'meta': 'Bhunai cooks the masala until the oil separates, and tarka finishes a dish with spices bloomed in hot fat. How both steps work and when each is done.',
+  'og_recipe': 'dal-tadka',
+  'sections': [('Why two curries with the same spices taste different',
+                ['Most home curries use a short list of spices. What separates a flat curry from a '
+                 'deep one is usually not the list. It is two cooking steps: bhunai at the start, '
+                 'and tarka at the end. If you understand what each step is doing, you can fix a '
+                 'curry that tastes raw, thin or dull without adding more spice.']),
+               ('Bhunai: cooking the base until the oil separates',
+                ['Bhunai means frying the onion, tomato and spice base slowly, stirring often, '
+                 'until the water cooks out. At first the mixture steams and looks pale. As the '
+                 'water leaves, three things change. The colour deepens from light orange to a '
+                 'rich reddish brown. The raw smell of onion and tomato turns sweet and rounded. '
+                 'And oil starts to bead at the edges of the pan, which cooks call oil separation.',
+                 'That oil at the edge is your signal. It means the base is no longer boiling in '
+                 'water, it is frying in fat, and frying is what builds flavour. If you add '
+                 'chicken, meat or water before this point, the base stays watery and the finished '
+                 'curry often tastes of raw tomato no matter how long it simmers later. In dishes '
+                 'like [Chicken Korma](https://www.zaikaworlds.com/recipe/chicken-korma) and '
+                 '[Butter Chicken](https://www.zaikaworlds.com/recipe/butter-chicken), this step '
+                 'carries most of the flavour, so it is worth the extra five minutes.',
+                 'A few practical points. Keep the heat at medium, not high, because a scorched '
+                 'base turns bitter and cannot be rescued. Add a splash of water only if the '
+                 'masala sticks hard, then cook it out again. Ground spices go in after the onion '
+                 'has softened, never into dry hot oil on their own, because powders burn in '
+                 'seconds.']),
+               ('Tarka: blooming whole spices in hot fat',
+                ['Tarka is the opposite end of the dish. Whole spices, garlic, dried chillies or '
+                 'curry leaves are heated in ghee or oil for a few seconds until fragrant, then '
+                 'poured over the finished food. The hot fat pulls flavour out of the spices '
+                 'quickly and carries it across the surface, so the first spoonful smells fresh '
+                 'and sharp.',
+                 '[Dal Tadka](https://www.zaikaworlds.com/recipe/dal-tadka) is the clearest '
+                 'example. The lentils are mild on purpose. The tarka of ghee, garlic, cumin and '
+                 'dried red chilli is where the character comes from. The same idea finishes '
+                 '[Daal](https://www.zaikaworlds.com/recipe/daal) and many vegetable dishes.',
+                 'Order matters because ingredients burn at different speeds. Mustard and cumin '
+                 'seeds go first and should crackle. Garlic slices come next and should turn pale '
+                 'gold, not brown. Dried chillies and curry leaves need only a few seconds. '
+                 'Powdered spices, if used, go in off the heat at the very end. If the garlic '
+                 'turns dark brown, throw the tarka away and start again. It takes one minute, and '
+                 'burnt garlic will flavour the whole pot.']),
+               ('Which step fixes which problem',
+                ['If a curry tastes raw or sour, the bhunai was probably rushed. Next time cook '
+                 'the base longer before adding liquid. If a curry tastes fine but flat, it may '
+                 'need a fresh tarka or a squeeze of lemon at the end, not more ground spice. If '
+                 'it tastes bitter, something scorched, usually garlic in the tarka or the base on '
+                 'high heat.'])],
+  'short': 'Bhunai and Tarka Guide',
+  'slug': 'bhunai-and-tarka',
+  'title': 'Bhunai and Tarka: Curry Base Flavour | Zaika Worlds'},
+ {'faq': [('Should I add oil or ghee to plain rice?',
+           'A teaspoon of ghee or oil helps grains stay separate and adds aroma, but washing and '
+           'resting matter more.'),
+          ('Can I cook basmati without soaking?',
+           'Yes, with a little more water and a longer rest, but the grains will be shorter and '
+           'less even.'),
+          ('Why does restaurant biryani rice look longer?',
+           'Aged basmati, a proper soak, parboiling in salted water, and gentle layering without '
+           'pressing the rice down.')],
+  'h1': 'Basmati Rice Guide: Washing, Soaking and Cooking Without Sticking',
+  'meta': 'Long, separate grains come from washing off surface starch, soaking right, and resting after cooking. A guide for biryani, pulao and plain rice.',
+  'og_recipe': 'sindhi-biryani',
+  'sections': [('The grain decides the method',
+                ['Basmati is a long grain rice that stretches as it cooks. Good basmati, cooked '
+                 'well, gives separate grains that do not clump. Sticky or broken rice usually '
+                 'comes from one of three mistakes: surface starch left on the grain, the wrong '
+                 'amount of water, or stirring and serving before the rice has rested.']),
+               ('Wash until the water runs mostly clear',
+                ['Put the rice in a bowl, cover with cold water, swirl gently with your hand, and '
+                 'drain. Repeat three or four times. The first water looks milky. That milkiness '
+                 'is loose starch, and loose starch is what glues grains together. Stop when the '
+                 'water is only slightly cloudy. Washing more than that wastes time and can break '
+                 'grains.']),
+               ('Soak, but do not over-soak',
+                ['Soaking lets water reach the centre of the grain, so it cooks evenly and '
+                 'stretches instead of bursting. For plain rice and pulao, 20 to 30 minutes is '
+                 'enough. For [Biryani](https://www.zaikaworlds.com/recipe/biryani) and [Sindhi '
+                 'Biryani](https://www.zaikaworlds.com/recipe/sindhi-biryani), where the rice is '
+                 'parboiled and then steamed in layers, about 30 minutes is a safe middle ground. '
+                 'Soaking for hours makes grains fragile. They break when you drain and layer '
+                 'them, and broken grains turn soft and mushy in the steam.']),
+               ('Water ratios that work as a starting point',
+                ['For absorption cooking, where all the water stays in the pot, start with 1 cup '
+                 'of soaked, drained basmati to 1.5 cups of water. Older, drier rice may need a '
+                 'little more. Fresh rice may need a little less. Dishes like [Mutton '
+                 'Pulao](https://www.zaikaworlds.com/recipe/mutton-pulao) and [Kabuli '
+                 'Pulao](https://www.zaikaworlds.com/recipe/kabuli-pulao) cook the rice in stock '
+                 'with meat and vegetables, so follow the recipe ratio there, because the other '
+                 'ingredients also release and absorb liquid.',
+                 'For biryani, the rice is boiled in plenty of salted water, like pasta, then '
+                 'drained. The water should taste properly salty, because this is the only chance '
+                 'to season the grain itself. Drain the rice when it is about 70 percent cooked: '
+                 'the grain bends, stretches, and still has a firm white core when pressed. It '
+                 'finishes in the steam of the layered pot. If it is fully soft before layering, '
+                 'the final biryani will be wet and heavy.']),
+               ('Resting is part of cooking',
+                ['When the heat goes off, leave the lid on for at least 10 minutes. Steam '
+                 'redistributes, the surface of the grains firms up, and the rice separates when '
+                 'you fluff it with a fork. Serving straight from a boiling pot is a common reason '
+                 'rice looks wet even when the ratio was right. Fluff from the sides, lifting '
+                 'rather than stirring, so you do not break the grains.']),
+               ('Fixing common problems',
+                ['Rice that is hard in the centre needed more water or more resting time. Add two '
+                 'or three tablespoons of hot water, cover, and steam on the lowest heat for five '
+                 'minutes. Rice that is soft and sticky had too much water or was not washed. '
+                 'Spread it on a tray to cool for fried rice, where drier grains work better, as '
+                 'in [Korean Kimchi Fried '
+                 'Rice](https://www.zaikaworlds.com/recipe/korean-kimchi-fried-rice). Rice that '
+                 'sticks to the bottom usually cooked on heat that was too high after the water '
+                 'came to a boil. Bring it to a boil, then drop to the lowest setting.'])],
+  'short': 'Basmati Rice Guide',
+  'slug': 'basmati-rice-guide',
+  'title': 'Basmati Rice Guide: Cooking Without Sticking | Zaika Worlds'},
+ {'faq': [('Can I use lemon juice instead of yogurt?',
+           'For a short marinade, yes, but lemon is stronger. Use less, keep it under an hour for '
+           'chicken, and expect a sharper flavour with less char.'),
+          ('Why did my tikka turn out dry?',
+           'Usually overcooking, or pieces cut too small for the cooking time. Marinade cannot '
+           'protect meat that stays on high heat too long.'),
+          ('Can I freeze meat in yogurt marinade?',
+           'Yes. Freeze it flat in a bag, thaw in the fridge, and drain off the extra liquid '
+           'before cooking. Texture is best within a month.')],
+  'h1': 'Yogurt Marinades for Kebab and Tikka: Timing, Salt and Char',
+  'meta': 'Yogurt tenderises gently and carries spice, but too long in the marinade ruins texture. Timing for chicken, meat and paneer, and how to get char.',
+  'og_recipe': 'charsi-tikka',
+  'sections': [('What yogurt actually does in a marinade',
+                ['Yogurt is mildly acidic, so it tenderises the surface of meat slowly, much more '
+                 'gently than lemon juice or vinegar. It also clings to the surface, which makes '
+                 'it a good carrier for ginger, garlic and ground spices. On a hot grill or in a '
+                 'hot pan, the yogurt coating browns and chars in spots, and those dark edges are '
+                 'a large part of tikka flavour.',
+                 'That same coating can work against you. Too much wet marinade on the surface '
+                 'steams instead of browning. The meat turns pale and soft, and the spices taste '
+                 'boiled. Most marinade problems come from time and excess liquid, not from the '
+                 'spice mix.']),
+               ('Timing by ingredient',
+                ['Chicken pieces for [Tikka](https://www.zaikaworlds.com/recipe/tikka) and '
+                 '[Chicken Tikka Masala](https://www.zaikaworlds.com/recipe/chicken-tikka-masala) '
+                 'do well with 2 to 8 hours. Overnight is acceptable for large bone-in pieces, but '
+                 'small boneless cubes left a full day can turn chalky at the surface. Minced meat '
+                 'for [Seekh Kebab](https://www.zaikaworlds.com/recipe/seekh-kebab) and '
+                 '[Chapli](https://www.zaikaworlds.com/recipe/chapli) usually needs only 30 '
+                 'minutes to 2 hours of resting, mainly for the spices and salt to settle. Longer '
+                 'resting makes the mixture loose and harder to shape. [Paneer '
+                 'Tikka](https://www.zaikaworlds.com/recipe/paneer-tikka) needs only 30 to 60 '
+                 'minutes. Paneer does not tenderise, it only picks up surface flavour, and long '
+                 'soaking makes it crumble. Fish, as in [Fish '
+                 'Tikka](https://www.zaikaworlds.com/recipe/fish-tikka), should stay under an '
+                 'hour, because acid firms and then breaks delicate flesh quickly.']),
+               ('Salt, and when to add it',
+                ['Salt seasons the meat and helps it hold moisture, but salt also draws water out '
+                 'of minced meat and vegetables. For seekh kebab, salt the mince, mix until it '
+                 'turns slightly sticky, then rest it cold. The stickiness helps the kebab hold on '
+                 'the skewer. For chicken tikka, salting at the start of the marinade is fine. For '
+                 'paneer and vegetables, salt closer to cooking so they do not sit in their own '
+                 'liquid.']),
+               ('Thick yogurt, thin coating',
+                ['Hung yogurt, or Greek yogurt, gives a coating that stays on the meat. Thin '
+                 'yogurt slides off and pools in the tray. If your yogurt is watery, drain it in a '
+                 'cloth or sieve for 30 minutes. Before grilling, lift each piece out and let the '
+                 'excess drip off. You want a thin, even layer, not a thick paste. This single '
+                 'step is the difference between charred edges and steamed meat in many home '
+                 'kitchens.']),
+               ('Heat and spacing',
+                ['Tikka needs high, direct heat and space between pieces. Crowded skewers trap '
+                 'steam, and the coating never dries enough to char. In an oven, use the highest '
+                 'temperature with the grill element if you have one, put the tray near the top, '
+                 'and turn once. In a pan, cook in batches and leave the pieces alone for the '
+                 'first two minutes so a crust can form. Dishes like [Chicken Reshmi '
+                 'Handi](https://www.zaikaworlds.com/recipe/chicken-reshmi-handi) and [Chicken '
+                 'White Handi](https://www.zaikaworlds.com/recipe/chicken-white-handi) use yogurt '
+                 'differently, as a sauce base rather than a grill coating, so there the yogurt is '
+                 'cooked gently and stirred to stop it splitting.'])],
+  'short': 'Yogurt Marinades Guide',
+  'slug': 'yogurt-marinades-for-kebab-and-tikka',
+  'title': 'Yogurt Marinades for Kebab and Tikka | Zaika Worlds'}]
+
+
+def _guide_para(p):
+    """Escape a guide paragraph, turning [text](/recipe/x) markdown links
+    (authored as full zaikaworlds.com URLs) into internal anchors."""
+    out, last = [], 0
+    for m in re.finditer(r'\[([^\]]+)\]\((?:https://www\.zaikaworlds\.com)?(/[^)]+)\)', p):
+        out.append(esc(p[last:m.start()]))
+        out.append('<a href="%s">%s</a>' % (esc(m.group(2)), esc(m.group(1))))
+        last = m.end()
+    out.append(esc(p[last:]))
+    return ''.join(out)
+
+
+def article_guide_page(data, g):
+    """One /guides/<slug> original English guide page."""
+    url = SITE + '/guides/' + g['slug']
+    intro = g['meta']
+    parts = ['<nav class="crumb"><a href="/">Home</a> &rsaquo; '
+             '<span>Guides</span> &rsaquo; <span>%s</span></nav>\n'
+             '<h1>%s</h1>\n<p>%s</p>\n'
+             % (esc(g['short']), esc(g['h1']), esc(intro))]
+    for heading, paras in g['sections']:
+        parts.append('<h2>%s</h2>\n' % esc(heading))
+        for p in paras:
+            parts.append('<p>%s</p>\n' % _guide_para(p))
+    parts.append('<h2>FAQ</h2>\n')
+    for q, a in g['faq']:
+        parts.append('<h3>%s</h3>\n<p>%s</p>\n' % (esc(q), esc(a)))
+    others = ''.join('<a href="/guides/%s">%s</a> &middot; '
+                     % (o['slug'], esc(o['short']))
+                     for o in GUIDES if o['slug'] != g['slug'])
+    parts.append('<p>More guides: %s<a href="/guides/dum-cooking">'
+                 'Dum Cooking Guide</a></p>\n' % others)
+    ald = {"@context": "https://schema.org", "@type": "Article",
+           "headline": g['h1'], "description": g['meta'], "url": url,
+           "inLanguage": "en",
+           "author": {"@type": "Person", "name": "Muhammad"},
+           "publisher": {"@type": "Organization", "name": "Zaika Worlds",
+                         "url": SITE + "/"},
+           "mainEntityOfPage": url,
+           "isPartOf": {"@type": "WebSite", "name": "Zaika Worlds",
+                        "url": SITE + "/"}}
+    fld = {"@context": "https://schema.org", "@type": "FAQPage",
+           "mainEntity": [{"@type": "Question", "name": q,
+                           "acceptedAnswer": {"@type": "Answer", "text": a}}
+                          for q, a in g['faq']]}
+    hub_img, hub_alt, _ = hub_og(data, '/guides/' + g['slug'])
+    return page_shell(g['title'], g['meta'], url, hub_img, hub_alt,
+                      [ald, fld], ''.join(parts))
+
+
 def guide_page(data):
     """The /guides/dum-cooking page (issue O): one short technique guide
     from real tips/notes/steps in the biryani, karahi and nihari data,
@@ -3777,6 +4028,9 @@ def write_static_pages(data):
         w(rel, html)
     w('faqs/index.html', faq_page(data))
     w('guides/dum-cooking/index.html', guide_page(data))
+    for g in GUIDES:
+        w('guides/%s/index.html' % g['slug'],
+          article_guide_page(data, g))
     return out
 
 
@@ -4435,6 +4689,9 @@ def validate_build(data):
         add(rel, html)
     add('faqs/index.html', faq_page(data))
     add('guides/dum-cooking/index.html', guide_page(data))
+    for g in GUIDES:
+        add('guides/%s/index.html' % g['slug'],
+            article_guide_page(data, g))
 
     def _anchor_problems(rel, html):
         """Anchor-text / alt / wa.me guards (Ahrefs audit 2026-10-31).
@@ -5016,6 +5273,8 @@ def generate_sitemap_urls(data):
                  'faqs', 'eid-recipes', 'ramadan-recipes'):
         urls.append('/' + name)
     urls.append('/guides/dum-cooking')
+    for g in GUIDES:
+        urls.append('/guides/' + g['slug'])
     return [SITE + u for u in urls]
 
 
